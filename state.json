@@ -1,9 +1,200 @@
 {
-  "lastCheckedAt": "2026-12-02T06:18:00+08:00",
-  "previousCheckedAt": "2026-12-01T06:21:00+08:00",
-  "windowStart": "2026-12-01T06:21:00+08:00",
+  "lastCheckedAt": "2026-12-02T23:23:00+08:00",
+  "previousCheckedAt": "2026-12-02T06:18:00+08:00",
+  "windowStart": "2026-12-02T06:18:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Satflow 铭文借贷（@Satflow）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-02T23:23:00+08:00",
+      "firstSeen": "2026-12-02T10:52:25+08:00",
+      "latestAt": "2026-12-02T10:52:25+08:00",
+      "kolScore": 10,
+      "keywords": [
+        "Satflow",
+        "铭文借贷",
+        "inscription lending",
+        "Ordinals",
+        "借贷",
+        "新机制"
+      ],
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keyTweets": [
+        {
+          "id": "2127959039548252448",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-02 10:52（Asia/Shanghai）",
+          "kolScore": 10
+        }
+      ],
+      "summary": "Satflow（官号 @Satflow）被用户重点关注账号 @CG_BRC20（约 4.4 万粉）写入 12 月 2 日信息整理：铭文交易市场上线铭文借贷，现在能抵押铭文借 BTC，也能先买后还；抵押中的铭文仍可挂卖，卖掉先还款；跌价不会被强平，但到期没还，放贷人可以拿走铭文。本轮对 Satflow 的定向检索里，大量帖只是在讨论它作为 Ordinals 市场的地板价和成交，没有纳入可交叉核对的 @Satflow 官号「借贷产品已上线」原帖，因此机制描述以该日报为准，不写成已经有独立成交验证、或已对普通用户广泛开放的借贷市场。KOL 加权 10，来自用户重点关注 @CG_BRC20。这是铭文抵押/借贷机制，不是以白名单为核心的 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "用户重点关注账号给出了具体玩法：抵押铭文借 BTC、先买后还、不因跌价强平、到期未还可被拿走抵押物，比口号更具体。但本轮没有交叉核对官号原帖或实际借贷成交，先盯官方入口和规则页是否公开，不要写成已经可安全借贷的确认机会。",
+      "volume": "关键介绍来自 @CG_BRC20 的 12 月 2 日日报；同窗口大量 Satflow 讨论是市场成交，不计入借贷产品的有效声量。KOL 加权 10。"
+    },
+    {
+      "name": "PQB（Fireblocks Post-Quantum Bitcoin）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-02T23:23:00+08:00",
+      "firstSeen": "2026-12-02T10:52:25+08:00",
+      "latestAt": "2026-12-02T23:09:14+08:00",
+      "kolScore": 10,
+      "keywords": [
+        "PQB",
+        "Post-Quantum Bitcoin",
+        "Fireblocks",
+        "抗量子",
+        "orenyomtov",
+        "UniSat",
+        "新机制"
+      ],
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keyTweets": [
+        {
+          "id": "2127959039548252448",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-02 10:52（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2128077815178514771",
+          "author": "AshCrypto",
+          "createdAt": "2026-12-02 18:44（Asia/Shanghai）"
+        },
+        {
+          "id": "2128104396240364008",
+          "author": "The_NewsCrypto",
+          "createdAt": "2026-12-02 20:30（Asia/Shanghai）"
+        },
+        {
+          "id": "2128146420075290913",
+          "author": "0xmediaco",
+          "createdAt": "2026-12-02 23:17（Asia/Shanghai）"
+        },
+        {
+          "id": "2128144465823232121",
+          "author": "FireblocksHQ",
+          "createdAt": "2026-12-02 23:09（Asia/Shanghai）"
+        }
+      ],
+      "summary": "Fireblocks 研究员 @orenyomtov 在 12 月 1 日前后开源了 Post-Quantum Bitcoin（PQB）：公开说明是在不修改比特币共识、不做软分叉的前提下，用哈希一次性签名再叠加普通 ECDSA，把 BTC 锁进抗量子输出，并有主网演示。多家媒体和讨论帖转述，单笔花费的 GPU 成本大约从 60 美元降到 3 美元，这是转述的研究数字，不是本看板的测算；同时也有帖指出，这类交易往往不能走普通内存池，需要直接交给愿意收录的矿工（讨论里常见 MARA Slipstream），代码审计情况仍有人提醒要谨慎。用户重点关注 @CG_BRC20 在 12 月 2 日日报里写到，UniSat 创始人 @lorenzonical 解读后表示想着手做钱包原型。这是意向，不是已经上线的 UniSat 产品。KOL 加权 10，来自用户重点关注 @CG_BRC20。@AshCrypto 等大号有讨论，但不在当前 XHunt 榜单文件中，不另加分。这是比特币交易格式/机制研究，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "有可指出的名称、研究方和「不改共识、已有主网演示」的具体说法，而且用户重点关注账号把它写进当日要点，并提到 UniSat 想做钱包原型。它还不是普通钱包里可日常使用的产品：广播路径、审计和钱包接入都未完成。不要写成已经能给普通用户保命的抗量子方案，也不要发明对币价的影响。",
+      "volume": "窗口内中英文讨论样本较多，包括 @FireblocksHQ 官号、媒体号和用户重点关注 @CG_BRC20 的日报。KOL 加权 10。"
+    },
+    {
+      "name": "NVNM Chain（@NVNM_Chain）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-02T23:23:00+08:00",
+      "firstSeen": "2026-12-02T20:05:03+08:00",
+      "latestAt": "2026-12-02T23:21:25+08:00",
+      "kolScore": 0,
+      "keywords": [
+        "NVNM",
+        "NVNM Chain",
+        "NVNM_Chain",
+        "Inveniam",
+        "mainnet",
+        "主网",
+        "新链"
+      ],
+      "kolMentions": [],
+      "keyTweets": [
+        {
+          "id": "2128098116603940945",
+          "author": "InveniamIO",
+          "createdAt": "2026-12-02 20:05（Asia/Shanghai）"
+        },
+        {
+          "id": "2128127104890163271",
+          "author": "NVNM_Chain",
+          "createdAt": "2026-12-02 22:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2128142406151512384",
+          "author": "NVNM_Chain_News",
+          "createdAt": "2026-12-02 23:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2128142507238097039",
+          "author": "TonieAnselm",
+          "createdAt": "2026-12-02 23:01（Asia/Shanghai）"
+        }
+      ],
+      "summary": "NVNM Chain（官号 @NVNM_Chain，样本约 1.7 万粉）及其关联账号 @InveniamIO、@NVNM_Chain_News 在 12 月 2 日窗口内发帖或转发称主网已上线、开始出块，并写到机构可以开始在链上 attest agentic data。官号还预告次日 Town Hall，把这条链写成面向可验证私募市场数据与 agentic finance 的主权 L1。独立交叉来源不多，部分转发话术相似，本轮没有核验区块浏览器或对普通用户开放的使用入口。评论里出现的 TGE 说法不是已纳入的官方时间表。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是新链/主网跟踪，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号和关联机构账号把主网写成已经出块，标的和定位都具体，值得核对浏览器和公开节点是否真的可用。本轮没有独立核验出块，也不是面向散户的公平铸造。先观察，不要把机构数据链的上线声明写成已经可参与的确认机会，也不要发明 TGE 或市值。",
+      "volume": "有效说明主要来自 @NVNM_Chain、@InveniamIO 和 @NVNM_Chain_News，另有少量转发。未见榜内 KOL，KOL 加权为 0。"
+    },
+    {
+      "name": "JURY（TON / Telemarket）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-02T23:23:00+08:00",
+      "firstSeen": "2026-12-02T14:50:35+08:00",
+      "latestAt": "2026-12-02T21:22:29+08:00",
+      "kolScore": 10,
+      "keywords": [
+        "JURY",
+        "$JURY",
+        "Telemarket",
+        "TON",
+        "DeDust",
+        "电报",
+        "新资产"
+      ],
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keyTweets": [
+        {
+          "id": "2128018977939153227",
+          "author": "AKAKAY04",
+          "createdAt": "2026-12-02 14:50（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2128035948462227735",
+          "author": "Metajian",
+          "createdAt": "2026-12-02 15:58（Asia/Shanghai）"
+        },
+        {
+          "id": "2128117601716805782",
+          "author": "OGxTRADE",
+          "createdAt": "2026-12-02 21:22（Asia/Shanghai）"
+        }
+      ],
+      "summary": "用户重点关注账号 @AKAKAY04（约 1.6 万粉）在 12 月 2 日 14:50（Asia/Shanghai）发帖称电报上的 JURY 已经 3 倍，并给出 DeDust 交易链接（TON jetton，地址以 Ef-_fgHq 开头）。另有小账号把它写成 Telegram 预测市场 Telemarket 的平台代币，并提到预售和加池；这些说法没有纳入可交叉核对的官号或官方产品页。涨幅数字来自喊单帖，本看板未独立核验成交或完全稀释估值。KOL 加权 10，来自用户重点关注 @AKAKAY04。这是代币/预测市场资产跟踪，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "用户重点关注账号给出了具体代币名和交易场所，值得核对它到底是不是新的 Telegram 预测市场代币。但目前主要是喊单和已宣布的涨幅，官方产品说明不足。先观察并标明风险，不要写成已确认机会，也不要沿用 3 倍等未核验数字。",
+      "volume": "有效帖很少：@AKAKAY04 一条重点关注帖，另有少量中小账号讨论 $JURY / Telemarket。检索里还有大量无关的英文 jury 噪声。KOL 加权 10。"
+    },
     {
       "name": "Telcoin Network（$TEL 主网 genesis）",
       "type": "新链/主网",
@@ -11,7 +202,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-02T06:18:00+08:00",
       "firstSeen": "2026-12-01T23:30:36+08:00",
-      "latestAt": "2026-12-02T06:00:00+08:00",
+      "latestAt": "2026-12-02T22:25:19+08:00",
       "kolScore": 0,
       "keywords": [
         "Telcoin",
@@ -25,6 +216,16 @@
       ],
       "kolMentions": [],
       "keyTweets": [
+        {
+          "id": "2128133414830170404",
+          "author": "apyshare",
+          "createdAt": "2026-12-02 22:25（Asia/Shanghai）"
+        },
+        {
+          "id": "2127994401976701034",
+          "author": "apyshare",
+          "createdAt": "2026-12-02 13:12（Asia/Shanghai）"
+        },
         {
           "id": "2127787455931896258",
           "author": "adaplusplus",
@@ -44,16 +245,11 @@
           "id": "2127818321160532475",
           "author": "L1bertyLad",
           "createdAt": "2026-12-02 01:33（Asia/Shanghai）"
-        },
-        {
-          "id": "2127825103387849057",
-          "author": "Torontxo",
-          "createdAt": "2026-12-02 02:00（Asia/Shanghai）"
         }
       ],
-      "summary": "Telcoin Network 被多条 12 月 1 日晚至 2 日晨的日历和社区帖写成将在 12 月 2 日进行主网 genesis 的 EVM L1，验证者方向是 GSMA 成员电信商；蒙古 Mobicom 被写为启动验证者之一，公开主网则有帖称要到 12 月中下旬。$TEL 本身是已存在的代币，本条跟踪的是这条新链/主网步骤，而不是把旧币行情当作新资产。截至本轮数据截止（2026-12-02 06:18 Asia/Shanghai，对应 2026-12-01 22:18 UTC），检索样本主要是社区和日历说明，没有纳入可交叉核对的 Telcoin 官号「genesis 已出块」公告，因此不写成已经对公众开放的主网。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是新链/主网跟踪，不是 NFT 发行，不计入 20% 配额。",
-      "whyWatch": "如果 genesis 按社区所说在 12 月 2 日发生，这会是一个以电信商为验证者的具体新链步骤，值得核对官方是否确认出块和公开使用时间。窗口截止时还不能把它写成已经上线。不要把 $TEL 旧币涨跌或未经核验的主网效果写成确定机会。",
-      "volume": "本窗口定向检索约 27 条，多为中小账号和日历转发，观点里也有对上线效果的怀疑。未见榜内 KOL，KOL 加权为 0。"
+      "summary": "Telcoin Network 被写成将在 12 月 2 日进行主网 genesis 的 EVM L1，验证者方向是 GSMA 成员电信商，蒙古 Mobicom 被写为启动验证者之一；公开主网则仍有帖称要到 12 月中下旬。本轮已是社区所说的 genesis 日：有中小账号称 Telcoin Association 的 GitHub 已发布 Mainnet v1.0.0，带验证签名和 10 个 Genesis 验证者配置，同时也写明「官方软件发布」不等于「对公众开放的主网」。检索仍没有纳入可交叉核对的 @telcoin / @TelcoinTAO 官号「genesis 已出块、公众可用来」公告。社区还有 BingX 支持 TEL 合约升级的说法，本看板未核验交易所公告原文。$TEL 本身是已存在的代币，本条跟踪的是这条新链/主网步骤。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是新链/主网跟踪，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "12 月 2 日已经过去，社区开始讨论软件发布和验证者配置，值得继续核对该 GitHub 发布是否属实、以及官方是否确认出块和公开使用时间。窗口截止时仍不能把它写成已经对公众开放的主网。不要把 $TEL 旧币涨跌、交易所升级传言或未确认的主网效果写成确定机会。",
+      "volume": "本轮定向检索约 40 条，仍以社区和粉丝账号为主，没有纳入官号出块公告。未见榜内 KOL，KOL 加权为 0。"
     },
     {
       "name": "TTEQ（Robinhood / T. Rowe Price Technology ETF）",
@@ -478,7 +674,7 @@
       "type": "新协议/新机制",
       "status": "观察",
       "firstSeen": "2026-11-27T12:15:00+08:00",
-      "latestAt": "2026-11-30T18:00:47+08:00",
+      "latestAt": "2026-12-02T22:55:15+08:00",
       "keywords": [
         "Tacit",
         "tacitfi",
@@ -491,10 +687,21 @@
         "Project Zombi",
         "抗量子"
       ],
-      "summary": "Tacit（官号 @tacitfi，本窗口约 4,149 粉）此前已记录为比特币/跨链隐私协议，并已记录过跨链治理入口和 11 月 30 日 03:36 官号推出的 Project Zombi 演练场（register、migrate、checkpoint、tripwire、recover、sunset 等步骤，以及把 Tacit（Zombi）chain 写成 rescue fork）。本窗口用户重点关注账号 @CG_BRC20（约 43,746 粉）在 11 月 30 日 09:54（Asia/Shanghai）的每日整理中把同一演练场列为当日比特币生态要点之一（20 赞），写 Tacit 推出 Project Zombi，可在网页演练比特币和以太坊签名机制失效时的迁移。随后 @hardriver（约 8,331 粉，不在 XHunt 三份 Top 100 榜内）在 18:00 发帖（28 赞）把方案浓缩为：趁旧私钥仍安全时提前登记抗量子新钥匙（称使用 SLH-DSA / ML-DSA），并定期给两条链的账本打快照；官号在 18:36 转发了该说明。演练场、救援链和算法细节都是介绍口径，本看板未打开该页面或核验合约。代码尚未独立审计、互换仍是有额度限制的试点，这些前提仍在。KOL 加权 10：用户重点关注 @CG_BRC20 +10。这不是 NFT 发行，不计入 20% 配额。",
-      "whyWatch": "用户重点关注账号把已记录的 Project Zombi 演练场写入当日比特币要点，随后又有更细的抗量子登记和快照说明，并被官号转发。演练场和合约仍未经核验，代码审计和互换试点限制仍在，继续观察，不要写成已确认的量子/密钥失效备份方案。",
-      "volume": "本窗口互动较高的是 @hardriver 的机制说明约 28 赞、账号约 8,331 粉，以及用户重点关注 @CG_BRC20 的每日整理约 20 赞、账号约 43,746 粉。KOL 加权 10：用户重点关注 @CG_BRC20 +10。",
+      "summary": "Tacit（官号 @tacitfi，本窗口约 4,149 粉）此前已记录为比特币/跨链隐私协议，并已记录过跨链治理入口和 11 月 30 日 03:36 官号推出的 Project Zombi 演练场（register、migrate、checkpoint、tripwire、recover、sunset 等步骤，以及把 Tacit（Zombi）chain 写成 rescue fork）。本窗口用户重点关注账号 @CG_BRC20（约 43,746 粉）在 11 月 30 日 09:54（Asia/Shanghai）的每日整理中把同一演练场列为当日比特币生态要点之一（20 赞），写 Tacit 推出 Project Zombi，可在网页演练比特币和以太坊签名机制失效时的迁移。随后 @hardriver（约 8,331 粉，不在 XHunt 三份 Top 100 榜内）在 18:00 发帖（28 赞）把方案浓缩为：趁旧私钥仍安全时提前登记抗量子新钥匙（称使用 SLH-DSA / ML-DSA），并定期给两条链的账本打快照；官号在 18:36 转发了该说明。演练场、救援链和算法细节都是介绍口径，本看板未打开该页面或核验合约。代码尚未独立审计、互换仍是有额度限制的试点，这些前提仍在。KOL 加权 10：用户重点关注 @CG_BRC20 +10。这不是 NFT 发行，不计入 20% 配额。 本轮用户重点关注 @CG_BRC20 在 12 月 2 日日报中写到，开发者 @z0r0zzz 称隐私 Rollup 的 TAC 质押量已超过 60 万枚，此前披露是 50 万枚以上；这是项目方/整理帖口径，本看板未核验。 官号 @tacitfi 同日还介绍 tETH：一种接入以太坊公开 DeFi、并可桥到比特币的跨链机密资产，并称存款也可赚 TAC。这些是产品说明，不是新的主网或新的合约已由本看板核验。KOL 加权保持 10。",
+      "whyWatch": "用户重点关注账号继续跟踪质押规模，官号也在介绍 tETH 和存款赚 TAC，说明产品仍在推进。演练场、审计和实际可用性仍未由本看板核验。继续观察，不要写成已确认的隐私资产或收益机会。",
+      "volume": "本轮更新来自 @CG_BRC20 日报和官号 @tacitfi。KOL 加权保持 10：用户重点关注 @CG_BRC20 +10。",
       "keyTweets": [
+        {
+          "id": "2128048521492430915",
+          "author": "tacitfi",
+          "createdAt": "2026-12-02 16:47（Asia/Shanghai）"
+        },
+        {
+          "id": "2127959039548252448",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-02 10:52（Asia/Shanghai）",
+          "kolScore": 10
+        },
         {
           "id": "2127342066195976285",
           "author": "hardriver",
@@ -667,7 +874,7 @@
       "type": "新链/主网",
       "status": "观察",
       "firstSeen": "2026-11-27T03:15:00+08:00",
-      "latestAt": "2026-11-30T20:33:00+08:00",
+      "latestAt": "2026-12-02T18:44:00+08:00",
       "keywords": [
         "GME Chain",
         "GMEChainXYZ",
@@ -676,10 +883,20 @@
         "mainnet",
         "新链"
       ],
-      "summary": "GME Chain（官号 @GMEChainXYZ，本窗口约 148 粉）此前已记录自称主网已上线（Chain ID 12821），并披露过单一运营者、验证者白名单、升级密钥尚无 timelock、暂无外部审计等控制条件；上一窗口官号还给出过全链示意图。本窗口官号在 11 月 30 日 09:21（Asia/Shanghai）发帖（7 赞）称 GmeGasRouter 和 GmeFeeTokenPricer 在 Sourcify 上为 Exact Match，代码公开，并可用脚本按字节对照仓库与已部署合约。同日 20:33 发帖（5 赞）写下一步是 World 4：先把链所有权交到带 timelock 的多签，之后（写明是 planned not promised）才考虑外部审计、漏洞赏金、开放验证者集和自建 RPC。核验说明和路线图都是官号口径，本看板未打开 Sourcify 或应用逐项核对。账号仍然很小，控制权风险此前已披露，多签和 timelock 还不是已经完成的变更。本窗口未见榜内账号提及，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
-      "whyWatch": "官号在此前已披露控制权风险之后，本窗口给出了合约与仓库字节对照的核验说法，以及把所有权改到带 timelock 多签的下一步计划。这些仍是计划或官号声明，不是已经完成的治理变更。账号仍然很小，继续观察，不要写成已确认的安全新链或已可参与的发射台。",
-      "volume": "本窗口互动最高的是官号 14:58 的社区说明约 10 赞，其次是 Sourcify 对照约 7 赞和 20:33 的下一步说明约 5 赞，账号约 148 粉。未见独立大号或榜内账号交叉介绍。KOL 加权为 0。",
+      "summary": "GME Chain（官号 @GMEChainXYZ，本窗口约 148 粉）此前已记录自称主网已上线（Chain ID 12821），并披露过单一运营者、验证者白名单、升级密钥尚无 timelock、暂无外部审计等控制条件；上一窗口官号还给出过全链示意图。本窗口官号在 11 月 30 日 09:21（Asia/Shanghai）发帖（7 赞）称 GmeGasRouter 和 GmeFeeTokenPricer 在 Sourcify 上为 Exact Match，代码公开，并可用脚本按字节对照仓库与已部署合约。同日 20:33 发帖（5 赞）写下一步是 World 4：先把链所有权交到带 timelock 的多签，之后（写明是 planned not promised）才考虑外部审计、漏洞赏金、开放验证者集和自建 RPC。核验说明和路线图都是官号口径，本看板未打开 Sourcify 或应用逐项核对。账号仍然很小，控制权风险此前已披露，多签和 timelock 还不是已经完成的变更。本窗口未见榜内账号提及，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。 本轮官号继续说明桥接：持有 Robinhood Chain 上的 ETH 可通过官方桥路由换成 GME 作为 gas；并称 Robinhood Chain 上的 ERC-20 也可以经标准网关进入 GME Chain，使用与 Arbitrum 链相同的桥接合约。这些仍是官号口径，账号仍然很小，控制权风险此前已披露。KOL 加权保持 0。",
+      "whyWatch": "官号补充了从 Robinhood Chain 过桥取 gas、以及 ERC-20 跨入的具体说法，比纯口号更可核对。控制权、验证者白名单和审计问题并未在本轮写成已经解决。继续观察，不要写成已确认安全的新链或已可参与的发射台。",
+      "volume": "本轮进展来自官号 @GMEChainXYZ 的桥接说明。未见独立大号或榜内账号交叉介绍。KOL 加权为 0。",
       "keyTweets": [
+        {
+          "id": "2128077717191213285",
+          "author": "GMEChainXYZ",
+          "createdAt": "2026-12-02 18:44（Asia/Shanghai）"
+        },
+        {
+          "id": "2127908351564792169",
+          "author": "GMEChainXYZ",
+          "createdAt": "2026-12-02 07:31（Asia/Shanghai）"
+        },
         {
           "id": "2127380372929277958",
           "author": "GMEChainXYZ",
@@ -861,7 +1078,7 @@
       "type": "新协议/新机制",
       "status": "值得盯",
       "firstSeen": "2026-11-26T21:15:00+08:00",
-      "latestAt": "2026-12-01T00:07:23+08:00",
+      "latestAt": "2026-12-02T21:46:01+08:00",
       "keywords": [
         "SatSea",
         "thesatsea",
@@ -871,10 +1088,20 @@
         "铭文",
         "Bitcoin"
       ],
-      "summary": "SatSea（官号 @thesatsea，约 2,038 粉）此前已按 Bitcoin RGB 上的 NFT/UDA 交易市场跟踪，并称主网已上线。本窗口官号在 12 月 1 日 00:07（Asia/Shanghai）发帖（16 赞）称 UNSEEN（Bitcoin RGB 上的隐私 UDA 收藏）正在 SatSea 铸造，并启用 Fair Launch Protection：写明所有版本会同时开放二级交易，避免有人提前转售。窗口内也有收藏方和社区讨论免费铸造与实际标价不一致的争议，这些是 UNSEEN 收藏本身的发行争议，不是 SatSea 市场协议的新主网或新合约。UNSEEN / SecretWiz 等收藏属 NFT/UDA，只作为 SatSea 市场进展提及，不单独计入活跃看板，以免占用 NFT 配额。SatSea 仍按 RGB 市场/协议跟踪，不计入 20% 配额。既有华语区第 87 名 @xueqiu88 的加权 2 保持不变。",
-      "whyWatch": "官号在已上线的市场上为新收藏启用了「同时开放二级」的 Fair Launch Protection，是可核对的产品步骤。单个收藏的定价争议和白名单条件仍要单独看官方页面，不要写成 SatSea 本身的免费铸造或已确认收益。",
-      "volume": "本窗口互动可见的是官号 UNSEEN 开铸说明约 16 赞，账号约 2,038 粉；另有社区对免费铸造口径的讨论。KOL 加权保持 2。",
+      "summary": "SatSea（官号 @thesatsea，约 2,038 粉）此前已按 Bitcoin RGB 上的 NFT/UDA 交易市场跟踪，并称主网已上线。本窗口官号在 12 月 1 日 00:07（Asia/Shanghai）发帖（16 赞）称 UNSEEN（Bitcoin RGB 上的隐私 UDA 收藏）正在 SatSea 铸造，并启用 Fair Launch Protection：写明所有版本会同时开放二级交易，避免有人提前转售。窗口内也有收藏方和社区讨论免费铸造与实际标价不一致的争议，这些是 UNSEEN 收藏本身的发行争议，不是 SatSea 市场协议的新主网或新合约。UNSEEN / SecretWiz 等收藏属 NFT/UDA，只作为 SatSea 市场进展提及，不单独计入活跃看板，以免占用 NFT 配额。SatSea 仍按 RGB 市场/协议跟踪，不计入 20% 配额。既有华语区第 87 名 @xueqiu88 的加权 2 保持不变。 本轮官号在 12 月 2 日 17:20（Asia/Shanghai）称 UNSEEN 已在 SatSea 铸售罄，并写铸造收入合计 1.725 BTC（约 104,000 美元，均为官号口径）。21:46 又发帖对 UNSEEN 表示尊重：售罄后项目方按参与者铸造支出的 100% 预留等额 BTC，并自行承担 SatSea 铸造手续费。UNSEEN 仍是 NFT/UDA 收藏，只作为 SatSea 市场进展提及，不单独计入活跃看板，以免占用 NFT 配额。SatSea 仍按 RGB 市场/协议跟踪，不计入 20% 配额。既有华语区第 87 名 @xueqiu88 的加权 2 保持不变。",
+      "whyWatch": "官号确认 UNSEEN 铸售罄，并转述项目方把铸造收入对等预留为 BTC、同时承担平台手续费，是可核对的市场事件。这是单个收藏的发行安排，不是 SatSea 本身的新主网或新合约。不要把退款/空投宣传写成 SatSea 的固定收益，也不要把 UNSEEN 当作本看板新增的 NFT 条目。",
+      "volume": "本轮进展来自官号 @thesatsea 对 UNSEEN 售罄和退回铸造支出的说明。KOL 加权保持 2。",
       "keyTweets": [
+        {
+          "id": "2128123523147440440",
+          "author": "thesatsea",
+          "createdAt": "2026-12-02 21:46（Asia/Shanghai）"
+        },
+        {
+          "id": "2128056688959742237",
+          "author": "thesatsea",
+          "createdAt": "2026-12-02 17:20（Asia/Shanghai）"
+        },
         {
           "id": "2127434326698549354",
           "author": "thesatsea",
@@ -894,11 +1121,6 @@
           "id": "2126070682564042756",
           "author": "UnseenOrdo",
           "createdAt": "2026-11-27 05:48（Asia/Shanghai）"
-        },
-        {
-          "id": "2126074807913734496",
-          "author": "8x8x8_x",
-          "createdAt": "2026-11-27 06:05（Asia/Shanghai）"
         }
       ],
       "kolScore": 2,
@@ -1268,7 +1490,7 @@
       "type": "新协议/新机制",
       "status": "值得盯",
       "firstSeen": "2026-11-20T22:23:44+08:00",
-      "latestAt": "2026-12-02T00:03:56+08:00",
+      "latestAt": "2026-12-02T16:59:43+08:00",
       "addedAt": "2026-11-21T00:30:00+08:00",
       "isNftOffering": false,
       "keywords": [
@@ -1279,10 +1501,15 @@
         "AI agent",
         "testnet"
       ],
-      "summary": "KForge（官号 @KForge_xyz，约 901 粉）是已记录的 Kaspa L1 发射/交易协议，此前官号已把平台代币 $KFORGE 的上线时间写成 12 月 1 日 9:00（纽约时间，14:00 UTC，即 22:00 Asia/Shanghai），并把 AI agent 迁主网写成 12 月 7 日至 10 日。本窗口官号在 11 月 28 日 20:57（Asia/Shanghai）发帖（13 赞）更新公共测试网累计数据：2,111 笔交易（过去 24 小时 237 笔）、由 agent 发射的代币 74 个，并称第一个 agent 代币已经毕业进入池子，前三名 agent 的收益写成 +23.1%、+21.2% 和 +19.8%，合计 +14.3%。官号再次写明：先是 12 月 1 日上线 $KFORGE，随后 agent 在 12 月 7 日至 10 日迁到主网，之后它们发射和交易的代币都会进入 $KFORGE 的回购销毁；并给出测试网搭建入口。这些测试网数字、毕业和收益都是官号口径，本看板未核验。上线时刻和迁主网窗口与此前宣布一致，不是新的时间表。本窗口未做新的榜内定向检索，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。 本轮官号在 12 月 1 日 22:10（Asia/Shanghai）宣布协议代币 $KFORGE 已按平台其他代币同样的方式在联合曲线上线，总量 10 亿、无预售，并给出唯一交易链接；帖中还写从第一笔交易起，10% 的 $KFORGE 交易费用于买回并销毁，由 covenant 约束。12 月 2 日 00:03 官号再次确认 $KFORGE is live，并预告 AI agents 将于 12 月 7 日至 10 日进入 KForge 主网（在公开测试网数周之后迁到 Kaspa L1），代理可按所有者设定的限额自行发币和签名交易。本轮未见新的榜内加点，KOL 加权保持 0。",
-      "whyWatch": "协议代币已由官号宣布上线，并且给出了代理主网的时间窗口，是可核对的产品步骤。交易请只走官号给出的链接，注意仿盘；代理主网是否按时上线需到日期再核验，不要把预告写成已经可托付的自动交易。",
+      "summary": "KForge（官号 @KForge_xyz，约 901 粉）是已记录的 Kaspa L1 发射/交易协议，此前官号已把平台代币 $KFORGE 的上线时间写成 12 月 1 日 9:00（纽约时间，14:00 UTC，即 22:00 Asia/Shanghai），并把 AI agent 迁主网写成 12 月 7 日至 10 日。本窗口官号在 11 月 28 日 20:57（Asia/Shanghai）发帖（13 赞）更新公共测试网累计数据：2,111 笔交易（过去 24 小时 237 笔）、由 agent 发射的代币 74 个，并称第一个 agent 代币已经毕业进入池子，前三名 agent 的收益写成 +23.1%、+21.2% 和 +19.8%，合计 +14.3%。官号再次写明：先是 12 月 1 日上线 $KFORGE，随后 agent 在 12 月 7 日至 10 日迁到主网，之后它们发射和交易的代币都会进入 $KFORGE 的回购销毁；并给出测试网搭建入口。这些测试网数字、毕业和收益都是官号口径，本看板未核验。上线时刻和迁主网窗口与此前宣布一致，不是新的时间表。本窗口未做新的榜内定向检索，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。 本轮官号在 12 月 1 日 22:10（Asia/Shanghai）宣布协议代币 $KFORGE 已按平台其他代币同样的方式在联合曲线上线，总量 10 亿、无预售，并给出唯一交易链接；帖中还写从第一笔交易起，10% 的 $KFORGE 交易费用于买回并销毁，由 covenant 约束。12 月 2 日 00:03 官号再次确认 $KFORGE is live，并预告 AI agents 将于 12 月 7 日至 10 日进入 KForge 主网（在公开测试网数周之后迁到 Kaspa L1），代理可按所有者设定的限额自行发币和签名交易。本轮未见新的榜内加点，KOL 加权保持 0。 本轮官号在 12 月 2 日 16:59（Asia/Shanghai）再次更新公共测试网累计：2,535 笔交易（过去 24 小时 130 笔）、由 agent 发射的代币 80 个，并称第一个 agent 代币已毕业进入池子；还写到交易超过 100 KAS 的 agent 全部盈利。这些仍是官号口径，本看板未核验。官号同时提醒，$KFORGE 昨日刚上线，部分钱包索引尚未识别，并不等于代币丢失。代理主网仍按此前的 12 月 7 日至 10 日窗口预告。KOL 加权保持 0。",
+      "whyWatch": "协议代币已由官号宣布上线，测试网数据在更新，代理主网窗口仍是 12 月 7 日至 10 日。交易请只走官号链接，注意仿盘和钱包识别延迟。不要把测试网收益或迁主网预告写成已经可托付的自动交易。",
       "volume": "本轮关键进展来自官号 @KForge_xyz。KOL 加权保持 0。",
       "keyTweets": [
+        {
+          "id": "2128051474634596514",
+          "author": "KForge_xyz",
+          "createdAt": "2026-12-02 16:59（Asia/Shanghai）"
+        },
         {
           "id": "2127767206817587621",
           "author": "KForge_xyz",
@@ -2634,7 +2861,7 @@
       "type": "Fair mint/铸造/打新",
       "status": "观察",
       "firstSeen": "2026-11-18T10:03:00+08:00",
-      "latestAt": "2026-12-01T18:12:15+08:00",
+      "latestAt": "2026-12-02T18:05:47+08:00",
       "keywords": [
         "JAGENT",
         "jagerbnb",
@@ -2643,8 +2870,18 @@
         "铸造",
         "Agent ID"
       ],
-      "summary": "JAGENT（相关账号 @jagerbnb_，约 7,332 粉）此前已记录多次换约/迁移；上一窗口官号公布新代币合约 0xcb478eeb24c01697756917ae97e732353175a8a9 和新铸造入口。本窗口官号在 11 月 29 日 09:51（Asia/Shanghai）发帖（38 赞）称铸造分配已在 02:04（Asia/Shanghai）上链调整：回购销毁 20%→30%，Blackhole LP 20%→0，新增交易赛奖金池 10%，其余份额不变，并预告 Trading Contest。同日 17:47 发帖（25 赞）称买卖税从 5% 降到 3%，20% 利润税已取消；3% 中 2% 卖成 USDT 进入 LP 金库分红，1% 用于运营和营销。22:57 另发帖（14 赞）预告 $JAGENT Vault Guardians · Treasury Arena 抽卡将于 11 月 30 日 20:00 开启，铸造可获免费抽卡，并写抽卡、战斗和派奖都在链上。分配、税率和抽卡规则都是官号口径，本看板未核验链上参数或打开抽卡页。项目此前已多次换约，注意仿站和旧合约残留盘口。本窗口未做新的榜内定向检索，KOL 加权保持 0。核心仍是代币铸造，不是 NFT 发行，不计入 20% 配额。 本轮官号 @jagerbnb_ 在 12 月 1 日 14:39（Asia/Shanghai）宣布新的 $JAGENT mint 已开放，并给出页面 jager.live/jagent 与新代币合约 0xcb478eeb24c01697756917ae97e732353175a8a9；同时把旧代币 0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15 写成单独轨道、不可兑换。铸造说明要求 .ai Agent ID，并拆分每笔支付用途（买回销毁、LP、金库、推荐、卡片池和交易赛）。18:12 官号再次解释新旧代币与交易税关系。合约与铸造页需自行核验。KOL 加权保持 0。",
+      "summary": "JAGENT（相关账号 @jagerbnb_，约 7,332 粉）此前已记录多次换约/迁移；上一窗口官号公布新代币合约 0xcb478eeb24c01697756917ae97e732353175a8a9 和新铸造入口。本窗口官号在 11 月 29 日 09:51（Asia/Shanghai）发帖（38 赞）称铸造分配已在 02:04（Asia/Shanghai）上链调整：回购销毁 20%→30%，Blackhole LP 20%→0，新增交易赛奖金池 10%，其余份额不变，并预告 Trading Contest。同日 17:47 发帖（25 赞）称买卖税从 5% 降到 3%，20% 利润税已取消；3% 中 2% 卖成 USDT 进入 LP 金库分红，1% 用于运营和营销。22:57 另发帖（14 赞）预告 $JAGENT Vault Guardians · Treasury Arena 抽卡将于 11 月 30 日 20:00 开启，铸造可获免费抽卡，并写抽卡、战斗和派奖都在链上。分配、税率和抽卡规则都是官号口径，本看板未核验链上参数或打开抽卡页。项目此前已多次换约，注意仿站和旧合约残留盘口。本窗口未做新的榜内定向检索，KOL 加权保持 0。核心仍是代币铸造，不是 NFT 发行，不计入 20% 配额。 本轮官号 @jagerbnb_ 在 12 月 1 日 14:39（Asia/Shanghai）宣布新的 $JAGENT mint 已开放，并给出页面 jager.live/jagent 与新代币合约 0xcb478eeb24c01697756917ae97e732353175a8a9；同时把旧代币 0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15 写成单独轨道、不可兑换。铸造说明要求 .ai Agent ID，并拆分每笔支付用途（买回销毁、LP、金库、推荐、卡片池和交易赛）。18:12 官号再次解释新旧代币与交易税关系。合约与铸造页需自行核验。KOL 加权保持 0。 本轮官号 @jagerbnb_ 在 12 月 2 日 11:19（Asia/Shanghai）发起铸造基金分配投票，窗口为 12 月 2 日 12:00 至 12 月 3 日 12:00 UTC，投票权按快照时已铸造的新 $JAGENT 计算。同日 18:05 更新称，旧 $JAGENT 的交易税将继续为新代币池做市，并提到近两日累计税收流入约 3,000（单位以官号原文为准，本看板未换算或核验）。新旧合约并存的风险仍在。KOL 加权保持 0。",
       "keyTweets": [
+        {
+          "id": "2128068102458122618",
+          "author": "jagerbnb_",
+          "createdAt": "2026-12-02 18:05（Asia/Shanghai）"
+        },
+        {
+          "id": "2127965731224772750",
+          "author": "jagerbnb_",
+          "createdAt": "2026-12-02 11:19（Asia/Shanghai）"
+        },
         {
           "id": "2127653875054481443",
           "author": "jagerbnb_",
@@ -2664,18 +2901,13 @@
           "id": "2126976367174861290",
           "author": "jagerbnb_",
           "createdAt": "2026-11-29 17:47（Asia/Shanghai）"
-        },
-        {
-          "id": "2126856541215326284",
-          "author": "jagerbnb_",
-          "createdAt": "2026-11-29 09:51（Asia/Shanghai）"
         }
       ],
       "kolScore": 0,
       "kolMentions": {},
       "addedAt": "2026-11-18T12:25:00+08:00",
       "isNftOffering": false,
-      "whyWatch": "官号已给出新铸造页和新合约，是比口号更具体的发行步骤。新旧合约并存，且绑定 Agent ID，先核验官方入口，不要把旧池或仿盘当成新主线，也不要发明收益。",
+      "whyWatch": "官号在新 mint 之后继续给出资金分配投票和旧税流入新池的做市说明，是可跟踪的治理/迁移步骤。新旧合约并存，注意仿站和旧池。不要把税收做市或投票预告写成已确认收益。",
       "volume": "本轮说明来自官号 @jagerbnb_。KOL 加权保持 0。"
     },
     {
@@ -2683,7 +2915,7 @@
       "type": "Fair mint/铸造/打新",
       "status": "观察",
       "firstSeen": "2026-11-18T08:17:00+08:00",
-      "latestAt": "2026-12-02T00:48:42+08:00",
+      "latestAt": "2026-12-02T22:31:37+08:00",
       "keywords": [
         "BAgent",
         "BAGENT",
@@ -2692,8 +2924,18 @@
         "铸造",
         "BSC"
       ],
-      "summary": "BAgent（官号 @Bagent_binance，约 2,177 粉）此前已记录为绑定币安 Agentic AI 钱包的公平铸造，并有交易者在 11 月 19 日转述它曾在蝴蝶 @flapdotsh 上售罄开盘；当时官号帖较少，合约也未经本看板独立核实。本窗口官号在 11 月 28 日 14:01（Asia/Shanghai）发帖（8 赞）公布分档铸造规则，并写成大约在 2026 年 12 月 1 日至 12 月 2 日之间开始：越晚铸造单价越高，前面 1–10,000 份为每份 2U，单枚 Agent ID 限 10 份，其后还有 10,001–30,000 份等后续档位。同日 23:20 另发帖（1 赞）称开发者、社区和共识持有人都是建设者。分档价格、开始时间和限额都是官号口径。它与 11 月 19 日交易者所说的「已售罄开盘」是同一轮还是新的一轮，帖文本身没有写清，本看板也未打开铸造页或合约核对。本窗口未做新的榜内定向检索，KOL 加权保持 0。这是普通代币铸造，不是 NFT 发行，不计入 20% 配额。 本轮官号 @Bagent_binance 在 12 月 2 日 00:48（Asia/Shanghai）称距离 official launch 不到 24 小时：每个 Agent ID 对应 10 个有效铸造份额，Genesis 1 万份、每份 2 USDT，满 1 万份后自动开池。这是官号自己的倒计时，截止本轮仍不是已开盘确认。KOL 加权保持 0。",
+      "summary": "BAgent（官号 @Bagent_binance，约 2,177 粉）此前已记录为绑定币安 Agentic AI 钱包的公平铸造，并有交易者在 11 月 19 日转述它曾在蝴蝶 @flapdotsh 上售罄开盘；当时官号帖较少，合约也未经本看板独立核实。本窗口官号在 11 月 28 日 14:01（Asia/Shanghai）发帖（8 赞）公布分档铸造规则，并写成大约在 2026 年 12 月 1 日至 12 月 2 日之间开始：越晚铸造单价越高，前面 1–10,000 份为每份 2U，单枚 Agent ID 限 10 份，其后还有 10,001–30,000 份等后续档位。同日 23:20 另发帖（1 赞）称开发者、社区和共识持有人都是建设者。分档价格、开始时间和限额都是官号口径。它与 11 月 19 日交易者所说的「已售罄开盘」是同一轮还是新的一轮，帖文本身没有写清，本看板也未打开铸造页或合约核对。本窗口未做新的榜内定向检索，KOL 加权保持 0。这是普通代币铸造，不是 NFT 发行，不计入 20% 配额。 本轮官号 @Bagent_binance 在 12 月 2 日 18:45（Asia/Shanghai）发帖称 $BAGENT Genesis Mint 已正式开启，并再次给出规则：一个 Agent ID 对应 10 份有效铸造、创世 10,000 份、每份 2 USDT（每份 100 万枚）。同日 22:31 另发社区说明，回应参与过代币互换的人：创世 10,000 份铸满并自动开池后，会再处理互换相关问题。 铸造页和规则仍是官号口径，本看板未打开铸造页或核验合约。宣传帖较多，注意仿站。KOL 加权保持 0。这是普通代币铸造，不是 NFT 发行，不计入 20% 配额。",
       "keyTweets": [
+        {
+          "id": "2128135001036423351",
+          "author": "Bagent_binance",
+          "createdAt": "2026-12-02 22:31（Asia/Shanghai）"
+        },
+        {
+          "id": "2128078019948589469",
+          "author": "Bagent_binance",
+          "createdAt": "2026-12-02 18:45（Asia/Shanghai）"
+        },
         {
           "id": "2127807110914478155",
           "author": "Bagent_binance",
@@ -2719,15 +2961,15 @@
       "kolMentions": null,
       "addedAt": "2026-11-18T09:16:00+08:00",
       "isNftOffering": false,
-      "whyWatch": "官号给出了即将开盘的份额和开池条件，节奏比此前更近。是否按时开盘要以官方页面为准，不要把倒计时写成已经可交易或确定收益。",
-      "volume": "本轮更新来自官号 @Bagent_binance。KOL 加权保持 0。"
+      "whyWatch": "官号已宣布创世铸造正式开启，并给出份额、单价和 Agent ID 限额，是可核对的发行步骤。是否铸满、何时开池、互换如何映射，仍以官方页面为准。不要把铸造开启写成已经可交易或确定收益，也不要使用非官方链接。",
+      "volume": "本轮更新来自官号 @Bagent_binance，另有一批中文转发铸造开启。KOL 加权保持 0。"
     },
     {
       "name": "Hooja（@hoojafun）",
       "type": "Fair mint/铸造/打新",
       "status": "值得盯",
       "firstSeen": "2026-11-16T13:46:00+08:00",
-      "latestAt": "2026-12-02T06:15:22+08:00",
+      "latestAt": "2026-12-02T21:16:15+08:00",
       "keywords": [
         "Hooja",
         "hoojafun",
@@ -2737,8 +2979,13 @@
         "铸造",
         "MetaMask"
       ],
-      "summary": "Hooja（官号 @hoojafun，本窗口约 1.0 万粉）是 Robinhood / OpenSea 上的 NFT 发行，已在活跃看板保留配额内。上一窗口官号给出了 12 月 1 日 OpenSea 最终铸造说明。本轮官号继续推进：21:27（Asia/Shanghai）称 Anvil 储备 1,110 枚已铸造完毕；23:00 宣布 OG claim 开始；12 月 2 日 03:11 称 Hooja minted out，并预告 Anvil AMM 将用该储备生成 $HOOJA；06:15 又称 Hooja token 与 NFT 将在当天 17:30 ET 于 Stonklauncher 开始交易，并描述 99%% 税每分钟降 1%、99 分钟后降为 0% 再把流动性锁进 Uniswap v3 的防狙击设置。官号多次提醒只通过其 OpenSea 页面铸造。条目仍属 NFT 发行，计入 20% 配额。未见榜内 KOL，KOL 加权保持 0。",
+      "summary": "Hooja（官号 @hoojafun，本窗口约 1.0 万粉）是 Robinhood / OpenSea 上的 NFT 发行，已在活跃看板保留配额内。上一窗口官号给出了 12 月 1 日 OpenSea 最终铸造说明。本轮官号继续推进：21:27（Asia/Shanghai）称 Anvil 储备 1,110 枚已铸造完毕；23:00 宣布 OG claim 开始；12 月 2 日 03:11 称 Hooja minted out，并预告 Anvil AMM 将用该储备生成 $HOOJA；06:15 又称 Hooja token 与 NFT 将在当天 17:30 ET 于 Stonklauncher 开始交易，并描述 99%% 税每分钟降 1%、99 分钟后降为 0% 再把流动性锁进 Uniswap v3 的防狙击设置。官号多次提醒只通过其 OpenSea 页面铸造。条目仍属 NFT 发行，计入 20% 配额。未见榜内 KOL，KOL 加权保持 0。 本轮官号在 12 月 2 日 21:16（Asia/Shanghai）发帖称距离 reveal 不足 4 小时，时间为当天 12:00 ET（即 12 月 3 日 01:00 Asia/Shanghai）。截止本轮 23:23（Asia/Shanghai）时，reveal 尚未发生；官号也未在本轮样本里给出 Stonklauncher 已开盘的确认。条目仍属 NFT 发行，计入 20% 配额。KOL 加权保持 0。",
       "keyTweets": [
+        {
+          "id": "2128116034435481979",
+          "author": "hoojafun",
+          "createdAt": "2026-12-02 21:16（Asia/Shanghai）"
+        },
         {
           "id": "2127889318656037075",
           "author": "hoojafun",
@@ -2768,19 +3015,14 @@
           "id": "2127040607210099092",
           "author": "hoojafun",
           "createdAt": "2026-11-29 22:02（Asia/Shanghai）"
-        },
-        {
-          "id": "2126321511317266852",
-          "author": "hoojafun",
-          "createdAt": "2026-11-27 22:25（Asia/Shanghai）"
         }
       ],
       "kolScore": 0,
       "kolMentions": {},
       "addedAt": "2026-11-18T09:16:00+08:00",
       "isNftOffering": true,
-      "whyWatch": "铸造已宣告售罄，并且官号给出了代币开盘时间、场所和防狙击规则，是可核对的新步骤。开盘是否按时、最终税率和锁仓以官方链接为准，不要把预告写成已经形成的可交易市场，也不要使用非官方铸造链接。",
-      "volume": "本轮进展均来自官号 @hoojafun 连续公告。未见榜内 KOL，KOL 加权保持 0。"
+      "whyWatch": "铸造已宣告售罄，官号继续给出 reveal 倒计时，是可核对的下一步。截止本轮数据时 reveal 和此前预告的代币开盘都还不能写成已经完成。是否按时揭晓、开盘规则以官方链接为准，不要使用非官方铸造或交易链接。",
+      "volume": "本轮官号 @hoojafun 持续互动并发布 reveal 倒计时，社区转发较多。未见榜内 KOL，KOL 加权保持 0。"
     },
     {
       "name": "Wagon launchpad（$WAGON）",
@@ -4675,8 +4917,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-02T06:18:00+08:00",
-    "dataCutoffAt": "2026-12-02T06:18:00+08:00",
+    "updatedAt": "2026-12-02T23:23:00+08:00",
+    "dataCutoffAt": "2026-12-02T23:23:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -4689,7 +4931,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 83,
+    "activeNonNft": 87,
     "activeNft": 4,
     "archivedNft": 22,
     "keptNft": [
