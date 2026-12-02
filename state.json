@@ -1,9 +1,94 @@
 {
-  "lastCheckedAt": "2026-12-02T23:23:00+08:00",
-  "previousCheckedAt": "2026-12-02T06:18:00+08:00",
-  "windowStart": "2026-12-02T06:18:00+08:00",
+  "lastCheckedAt": "2026-12-03T06:50:00+08:00",
+  "previousCheckedAt": "2026-12-02T23:23:00+08:00",
+  "windowStart": "2026-12-02T23:23:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "LOOP（@looplabsmeme）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-03T06:50:00+08:00",
+      "firstSeen": "2026-12-03T00:00:04+08:00",
+      "latestAt": "2026-12-03T05:40:54+08:00",
+      "kolScore": 0,
+      "keywords": [
+        "LOOP",
+        "looplabsmeme",
+        "looplabs.meme",
+        "发射台",
+        "BNB Chain",
+        "预注册",
+        "新机制"
+      ],
+      "kolMentions": [],
+      "keyTweets": [
+        {
+          "id": "2128200157871387071",
+          "author": "102BTC",
+          "createdAt": "2026-12-03 02:50（Asia/Shanghai）"
+        },
+        {
+          "id": "2128157258190364891",
+          "author": "looplabsmeme",
+          "createdAt": "2026-12-03 00:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2128220063165792330",
+          "author": "Goback103795",
+          "createdAt": "2026-12-03 04:09（Asia/Shanghai）"
+        }
+      ],
+      "summary": "LOOP（官号 @looplabsmeme，样本约 3.0 万粉）被中文区账号 @102BTC（约 5.6 万粉）在 12 月 3 日 02:50（Asia/Shanghai）写成 BSC 上正在讨论的新东西：这不是已经开盘可买的打新，当前还在预注册；方向是在 BNB Chain 上做社区发射台，自称一周最多只上 1 只新 meme，由有实力的社区带队，积分决定空投、白名单和挖矿算力份额，并称合格资产可留在自己手里按数量、价格和权重计算力。官号同日 00:00 发帖称社区与个人排行榜将从 12 月 5 日 24:00（UTC+8）起开放查看，并会先做女巫/机器人筛查；同时在做口号挑战和白名单活动。官号也发帖提醒被标记的空投工作室可用真实账号回来。@102BTC 转述「别人跟我讲的」开盘市值与第二只上线门槛，这不是官号原文，本看板不采信为已确认数字。注册页出现在介绍帖里，本看板未核验积分规则或是否已对普通用户开放发射。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是代币发射台/积分机制，不是以白名单为核心的 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "有具体官号、玩法说明和中文区介绍帖，标的不是口号：社区发射台、预注册积分、自称限制上币频率。目前仍在预注册和筛查阶段，还夹杂空投活动话术，也有未核实的市值传闻。先观察官号规则页和排行榜是否按时公开，不要写成已经可打新的确认机会，也不要沿用未核验的市值数字。",
+      "volume": "官号说明帖样本约 136 赞 / 81 转 / 119 回复，账号约 3.0 万粉；另有 @102BTC（约 5.6 万粉）介绍帖，以及其他独立账号讨论。未见榜内 KOL，KOL 加权为 0。"
+    },
+    {
+      "name": "Note Systems（@notesystems）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-03T06:50:00+08:00",
+      "firstSeen": "2026-12-02T23:30:01+08:00",
+      "latestAt": "2026-12-03T06:20:43+08:00",
+      "kolScore": 0,
+      "keywords": [
+        "Note Systems",
+        "notesystems",
+        "autocallable",
+        "structured notes",
+        "Robinhood Chain",
+        "Stock Tokens",
+        "新机制"
+      ],
+      "kolMentions": [],
+      "keyTweets": [
+        {
+          "id": "2128187443736113506",
+          "author": "notesystems",
+          "createdAt": "2026-12-03 02:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2128149697244373096",
+          "author": "notesystems",
+          "createdAt": "2026-12-02 23:30（Asia/Shanghai）"
+        },
+        {
+          "id": "2128196556465827907",
+          "author": "HOODdailyTK",
+          "createdAt": "2026-12-03 02:36（Asia/Shanghai）"
+        },
+        {
+          "id": "2128221415350345780",
+          "author": "HoodInsiderHB",
+          "createdAt": "2026-12-03 04:15（Asia/Shanghai）"
+        }
+      ],
+      "summary": "Note Systems（官号 @notesystems，样本约 3,652 粉）在 12 月 2 日 23:30 和 12 月 3 日 02:00（Asia/Shanghai）发帖，称将把自动赎回结构票据（autocallable notes）首次做到链上，并写明计划于 12 月 3 日（按其「tomorrow」口径，对应 UTC 日期）在 Robinhood Chain 主网上线。官号把机制写成两边用户直接成交：一方拿每周票息，另一方买障碍价以下的保护；对手方是其他用户而不是银行或做市商；票息由供需决定；付款预先托管，宣称没有保证金追加和清算；结算用标的本身，并写到建立在 Robinhood 的代币化美股 Stock Tokens 上。Robinhood Chain 方向账号 @HOODdailyTK（约 10.7 万粉）在评论里点名这次主网上线；@HoodInsiderHB 的日报也把它列入当日进展。截止本轮数据时（约 06:50 Asia/Shanghai，仍早于部分 UTC 12 月 3 日白天时段），本看板没有核验产品是否已经开放，也没有打开官方应用或核对成交。个别小账号还提到 $NOTE 回购等代币细节，这不是官号原文，不写入机制结论。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是结构化票据/新协议跟踪，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号给出了可核对的产品名、链和机制说明：链上自动赎回票据、票息与保护对手盘、预先托管、基于 Stock Tokens，并宣布了主网上线时间。截止本轮仍不能把它写成已经开放的确认交易机会，规则、风险和入口以官方页面为准。不要发明票息、规模或代币细节，也不要把第三方转述的测试网或审计数字当成已核验事实。",
+      "volume": "官号长帖样本约 42 赞 / 15 转；另有 @HOODdailyTK（约 10.7 万粉）和 @HoodInsiderHB（约 2.2 万粉）提及。未见榜内 KOL，KOL 加权为 0。"
+    },
     {
       "name": "Satflow 铭文借贷（@Satflow）",
       "type": "新协议/新机制",
@@ -2969,7 +3054,7 @@
       "type": "Fair mint/铸造/打新",
       "status": "值得盯",
       "firstSeen": "2026-11-16T13:46:00+08:00",
-      "latestAt": "2026-12-02T21:16:15+08:00",
+      "latestAt": "2026-12-03T06:11:16+08:00",
       "keywords": [
         "Hooja",
         "hoojafun",
@@ -2979,8 +3064,13 @@
         "铸造",
         "MetaMask"
       ],
-      "summary": "Hooja（官号 @hoojafun，本窗口约 1.0 万粉）是 Robinhood / OpenSea 上的 NFT 发行，已在活跃看板保留配额内。上一窗口官号给出了 12 月 1 日 OpenSea 最终铸造说明。本轮官号继续推进：21:27（Asia/Shanghai）称 Anvil 储备 1,110 枚已铸造完毕；23:00 宣布 OG claim 开始；12 月 2 日 03:11 称 Hooja minted out，并预告 Anvil AMM 将用该储备生成 $HOOJA；06:15 又称 Hooja token 与 NFT 将在当天 17:30 ET 于 Stonklauncher 开始交易，并描述 99%% 税每分钟降 1%、99 分钟后降为 0% 再把流动性锁进 Uniswap v3 的防狙击设置。官号多次提醒只通过其 OpenSea 页面铸造。条目仍属 NFT 发行，计入 20% 配额。未见榜内 KOL，KOL 加权保持 0。 本轮官号在 12 月 2 日 21:16（Asia/Shanghai）发帖称距离 reveal 不足 4 小时，时间为当天 12:00 ET（即 12 月 3 日 01:00 Asia/Shanghai）。截止本轮 23:23（Asia/Shanghai）时，reveal 尚未发生；官号也未在本轮样本里给出 Stonklauncher 已开盘的确认。条目仍属 NFT 发行，计入 20% 配额。KOL 加权保持 0。",
+      "summary": "Hooja（官号 @hoojafun，本窗口约 9,933 粉）是 Robinhood / OpenSea 上的 NFT 发行，已在活跃看板保留配额内。此前窗口官号已称铸造售罄，并预告 reveal 与代币相关安排。本轮官号在 12 月 3 日 01:12（Asia/Shanghai）发帖称 Hooja reveal is now live on OpenSea，并给出收藏页；该帖样本约 220 赞 / 27 转 / 70 回复 / 6.2 万展示。随后官号持续转发和评论揭晓后的稀有款。条目仍属 NFT 发行，计入 20% 配额。未见榜内或用户重点关注账号点名，KOL 加权保持 0。",
       "keyTweets": [
+        {
+          "id": "2128175449268244566",
+          "author": "hoojafun",
+          "createdAt": "2026-12-03 01:12（Asia/Shanghai）"
+        },
         {
           "id": "2128116034435481979",
           "author": "hoojafun",
@@ -3021,8 +3111,8 @@
       "kolMentions": {},
       "addedAt": "2026-11-18T09:16:00+08:00",
       "isNftOffering": true,
-      "whyWatch": "铸造已宣告售罄，官号继续给出 reveal 倒计时，是可核对的下一步。截止本轮数据时 reveal 和此前预告的代币开盘都还不能写成已经完成。是否按时揭晓、开盘规则以官方链接为准，不要使用非官方铸造或交易链接。",
-      "volume": "本轮官号 @hoojafun 持续互动并发布 reveal 倒计时，社区转发较多。未见榜内 KOL，KOL 加权保持 0。"
+      "whyWatch": "官号已宣布 reveal 在 OpenSea 揭晓，这是可核对的进展。铸造此前已宣告售罄。交易、代币规则和非官方链接仍有风险，只以官号给出的 OpenSea 收藏页为准，不要使用来路不明的铸造或交易链接。",
+      "volume": "本轮官号宣布 reveal 已在 OpenSea 上线，关键帖样本约 220 赞 / 27 转 / 70 回复；之后持续与社区互动。未见榜内 KOL，KOL 加权保持 0。"
     },
     {
       "name": "Wagon launchpad（$WAGON）",
@@ -4583,7 +4673,7 @@
       "type": "Fair mint/铸造/打新",
       "status": "观察",
       "firstSeen": "2026-11-17T18:26:37+08:00",
-      "latestAt": "2026-11-18T14:25:51+08:00",
+      "latestAt": "2026-12-03T06:13:09+08:00",
       "keywords": [
         "DeBugz",
         "Bugz",
@@ -4592,8 +4682,13 @@
         "铸造",
         "Robinhood"
       ],
-      "summary": "官号已确认当日铸造因 DDoS 改期。本轮社区称 11 月 19 日 10:00 开空间、11:00 铸造，未见官号书面确认；官方铸造页仍为 UnVault.com/Bugz。本轮官号 @unvault 称今日测试失败、先前把故障说成 DDoS 是当时技术团队的判断，随后纠正；新铸造时间表待修复完成后公布。上述均为官号陈述。",
+      "summary": "官号 @unvault（约 2.7 万粉）在 12 月 3 日 06:13（Asia/Shanghai）发帖，宣布 Bugz Mint 与 Anvil Launch 时间为 Thursday, December 3。铸造写为 11:00 AM PST 起，分两阶段（11:00–11:25、11:25–11:50），并写明没有公开阶段；资格是持有合格合作系列 NFT（铸造前会做 Preheat 快照）或已在白名单。Anvil AMM 写为中午 12:00 PST 启动，并带 99 分钟防狙击；其后计划开放 Bugz 与 DeBugz 交易。官方链接为 unvault.com/bugz。该帖样本约 124 赞 / 22 转 / 34 回复。项目仍因 NFT 配额与筛选优先级留在归档，不是判定为骗局，也不作为本轮新写入重新加入活跃看板。未见榜内 KOL。",
       "keyTweets": [
+        {
+          "id": "2128251148545208547",
+          "author": "unvault",
+          "createdAt": "2026-12-03 06:13（Asia/Shanghai）"
+        },
         {
           "id": "2122937370542817283",
           "author": "unvault",
@@ -4631,8 +4726,8 @@
       "isNftOffering": true,
       "archivedAt": "2026-11-18T13:21:34+08:00",
       "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
-      "whyWatch": "官号已明确宣布当日铸造未能上线、两个系列都将改期，并给出仍有效的官方铸造页；社区传出次日时刻，但未见官号书面确认，继续观察。",
-      "volume": "本轮官号 @unvault（约 2.8 万粉）发长帖约 242 赞、37 转、108 回复：称昨日 Space 时团队曾理解为 DDoS，后来复查后纠正，并称今天的测试失败、合约本身撑住了，新时间表要等修复完成再公布；随后回复称流量问题已解决。此前改期长帖约 528 赞。项目仍因 NFT 配额与筛选优先级留在归档，不是判定为骗局。未见榜内 KOL。"
+      "whyWatch": "官号这次给出了可核对的新时间表和官方铸造页，属于铸造即将开始的重大进展，但仍是 NFT/白名单发行。按用户配额规则继续留在归档，不因本轮进度回到默认看板。规则、资格和入口以官方页面为准，不要使用非官方链接。",
+      "volume": "本轮官号宣布 12 月 3 日（PST）铸造与 Anvil 上线时间表，关键帖样本约 124 赞 / 22 转。项目仍在配额归档中。未见榜内 KOL。"
     },
     {
       "name": "Spike（Spike__wtf）",
@@ -4917,8 +5012,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-02T23:23:00+08:00",
-    "dataCutoffAt": "2026-12-02T23:23:00+08:00",
+    "updatedAt": "2026-12-03T06:50:00+08:00",
+    "dataCutoffAt": "2026-12-03T06:50:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -4931,7 +5026,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 87,
+    "activeNonNft": 89,
     "activeNft": 4,
     "archivedNft": 22,
     "keptNft": [
