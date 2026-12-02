@@ -1,0 +1,4702 @@
+{
+  "lastCheckedAt": "2026-12-02T06:18:00+08:00",
+  "previousCheckedAt": "2026-12-01T06:21:00+08:00",
+  "windowStart": "2026-12-01T06:21:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "signals": [
+    {
+      "name": "Telcoin Network（$TEL 主网 genesis）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-02T06:18:00+08:00",
+      "firstSeen": "2026-12-01T23:30:36+08:00",
+      "latestAt": "2026-12-02T06:00:00+08:00",
+      "kolScore": 0,
+      "keywords": [
+        "Telcoin",
+        "Telcoin Network",
+        "$TEL",
+        "mainnet",
+        "genesis",
+        "主网",
+        "Mobicom",
+        "GSMA"
+      ],
+      "kolMentions": [],
+      "keyTweets": [
+        {
+          "id": "2127787455931896258",
+          "author": "adaplusplus",
+          "createdAt": "2026-12-01 23:30（Asia/Shanghai）"
+        },
+        {
+          "id": "2127799945365200949",
+          "author": "_groundcrypto",
+          "createdAt": "2026-12-02 00:20（Asia/Shanghai）"
+        },
+        {
+          "id": "2127817754644185391",
+          "author": "cryptoeventcal",
+          "createdAt": "2026-12-02 01:31（Asia/Shanghai）"
+        },
+        {
+          "id": "2127818321160532475",
+          "author": "L1bertyLad",
+          "createdAt": "2026-12-02 01:33（Asia/Shanghai）"
+        },
+        {
+          "id": "2127825103387849057",
+          "author": "Torontxo",
+          "createdAt": "2026-12-02 02:00（Asia/Shanghai）"
+        }
+      ],
+      "summary": "Telcoin Network 被多条 12 月 1 日晚至 2 日晨的日历和社区帖写成将在 12 月 2 日进行主网 genesis 的 EVM L1，验证者方向是 GSMA 成员电信商；蒙古 Mobicom 被写为启动验证者之一，公开主网则有帖称要到 12 月中下旬。$TEL 本身是已存在的代币，本条跟踪的是这条新链/主网步骤，而不是把旧币行情当作新资产。截至本轮数据截止（2026-12-02 06:18 Asia/Shanghai，对应 2026-12-01 22:18 UTC），检索样本主要是社区和日历说明，没有纳入可交叉核对的 Telcoin 官号「genesis 已出块」公告，因此不写成已经对公众开放的主网。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是新链/主网跟踪，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "如果 genesis 按社区所说在 12 月 2 日发生，这会是一个以电信商为验证者的具体新链步骤，值得核对官方是否确认出块和公开使用时间。窗口截止时还不能把它写成已经上线。不要把 $TEL 旧币涨跌或未经核验的主网效果写成确定机会。",
+      "volume": "本窗口定向检索约 27 条，多为中小账号和日历转发，观点里也有对上线效果的怀疑。未见榜内 KOL，KOL 加权为 0。"
+    },
+    {
+      "name": "TTEQ（Robinhood / T. Rowe Price Technology ETF）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-02T06:18:00+08:00",
+      "firstSeen": "2026-12-01T23:20:06+08:00",
+      "latestAt": "2026-12-02T06:00:02+08:00",
+      "kolScore": 0,
+      "keywords": [
+        "TTEQ",
+        "$TTEQ",
+        "T. Rowe Price",
+        "Robinhood",
+        "Stock Token",
+        "主动管理",
+        "ETF",
+        "新资产"
+      ],
+      "kolMentions": [],
+      "keyTweets": [
+        {
+          "id": "2127784813918593146",
+          "author": "marcellovtv",
+          "createdAt": "2026-12-01 23:20（Asia/Shanghai）"
+        },
+        {
+          "id": "2127793015443828832",
+          "author": "winiam4444",
+          "createdAt": "2026-12-01 23:52（Asia/Shanghai）"
+        },
+        {
+          "id": "2127808763038241244",
+          "author": "RobinhoodHub",
+          "createdAt": "2026-12-02 00:55（Asia/Shanghai）"
+        },
+        {
+          "id": "2127797776469864560",
+          "author": "RobinHubHB",
+          "createdAt": "2026-12-02 00:11（Asia/Shanghai）"
+        },
+        {
+          "id": "2127885460269903949",
+          "author": "tenonagent",
+          "createdAt": "2026-12-02 06:00（Asia/Shanghai）"
+        }
+      ],
+      "summary": "TTEQ 是 Robinhood Chain 上首个挂钩主动管理型 ETF 的 Stock Token，底层为 T. Rowe Price Technology ETF。公开报道写明：Robinhood Crypto 在 2026 年 11 月 23 日发帖将其作为主动管理 ETF 类别的首个条目上线；代币由 Robinhood Assets (Jersey) Limited 发行，是提供经济敞口的债务证券，不是对该 ETF 或 T. Rowe Price 的所有权或投票权，也不在美国及若干欧洲市场向相关人士开放。这件事本身发生在本轮窗口之前，此前监控没有写入看板。本窗口的新进展是生态跟进：社区综述提到 @vladtenev 介绍该代币，以及 Longbow 等在 Robinhood Chain 上把它用作抵押借 USDG 的讨论。窗口内同时出现无官方关系的 $RAM（Ramcoin，社区给出合约 0x4F5bD1f39658B504a702e91CF03883a186241E18），只是同链土狗，不并入本条，也不当作官方配对资产。未见榜内 KOL 或用户重点关注账号点名 TTEQ，KOL 加权为 0。这是代币化证券/新资产，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "这是可核对的官方新资产类别：链上第一次出现主动管理 ETF 的 Stock Token，并已有借贷协议把它列为抵押品的讨论。但首次上线是 11 月 23 日，不是本轮才诞生；条款写的是债务证券而非持仓所有权，且有明确的地区限制。值得盯后续是否有更多官方法务与可用入口说明，不要把社区报价或 $RAM 炒作写成官方收益或已确认机会。",
+      "volume": "本窗口可见多家 Robinhood 生态综述账号跟进，粉丝样本较高的包括 @HOODdailyTK（约 10.7 万粉，讨论抵押与金库时提及 TTEQ）和 @winiam4444（约 2.1 万粉）。未见榜内加权，KOL 加权为 0。"
+    },
+    {
+      "name": "Dungeon Saga（@dungeonsaga / $DSG）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-02T06:18:00+08:00",
+      "firstSeen": "2026-12-01T10:20:49+08:00",
+      "latestAt": "2026-12-01T20:00:01+08:00",
+      "kolScore": 10,
+      "keywords": [
+        "Dungeon Saga",
+        "dungeonsaga",
+        "$DSG",
+        "satswap",
+        "OP_CAT",
+        "op_catlayer",
+        "链游"
+      ],
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keyTweets": [
+        {
+          "id": "2127588700934861144",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-01 10:20（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2127734460502434168",
+          "author": "BTC_Lab",
+          "createdAt": "2026-12-01 20:00（Asia/Shanghai）"
+        }
+      ],
+      "summary": "Dungeon Saga（官号 @dungeonsaga）是 @CG_BRC20 在 12 月 1 日日报里点名的 BTC 链游：帖中称由 OP_CAT / @op_catlayer 开发，计划当天中午 12 点在 satswap 上线 $DSG/BTC，下午 1 点开服；带完整英雄 NFT 并加入已结盟公会后可出战，领取锁仓的 $DSG。同日 20:00（Asia/Shanghai）@BTC_Lab 复述官号安排：Abyss Frontline 13:00 开服，普通席位上阵 1 小时可领首笔锁定 $DSG，之后每次领完再等 12 小时，漏领不叠加；并称可以先免连钱包设计角色。本轮检索没有拿到项目方官号原帖的独立完整备份，也没有在公开行情源核实 $DSG 是否已按计划在 satswap 成交。英雄 NFT 是出战条件，条目按链游代币/开服跟踪，不把它写成以白名单为核心的 NFT 发行，因而不计入 20% 配额。KOL 加权 10，来自用户重点关注 @CG_BRC20。",
+      "whyWatch": "用户重点关注账号给出了项目名、代币名、上线场所和开服时间，信息比口号具体。但开服与 $DSG 交易是否真正落地，本轮没有独立成交或官号原帖可供交叉确认；领取还依赖英雄 NFT 和公会条件。先观察，不要把日报计划写成已经可买可领的确认机会，也不要发明市值或收益。",
+      "volume": "有效说明主要来自 @CG_BRC20 与 @BTC_Lab 两条整理帖，独立账号不多。KOL 加权 10。"
+    },
+    {
+      "name": "Bitlight（@BitlightLabs / RGB Lightning）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-02T06:18:00+08:00",
+      "firstSeen": "2026-12-01T10:20:49+08:00",
+      "latestAt": "2026-12-01T20:00:01+08:00",
+      "kolScore": 10,
+      "keywords": [
+        "Bitlight",
+        "BitlightLabs",
+        "RGB",
+        "Lightning",
+        "RGB 闪电",
+        "v0.12",
+        "新协议"
+      ],
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keyTweets": [
+        {
+          "id": "2127588700934861144",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-01 10:20（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2127734460502434168",
+          "author": "BTC_Lab",
+          "createdAt": "2026-12-01 20:00（Asia/Shanghai）"
+        }
+      ],
+      "summary": "Bitlight（官号 @BitlightLabs）在窗口内被用户重点关注账号 @CG_BRC20（约 4.4 万粉）写入 12 月 1 日信息整理：RGB v0.12 团队跑通了用 RGB 付钱、商家照常收 BTC，反过来也能用普通闪电钱包付 BTC 买 RGB。同日 @BTC_Lab 补充称测试发生在混合使用 LND 与 Core Lightning 节点的网络，商家开普通 BTC 闪电发票，中间由做市商报价兑换，商家不必先装 RGB 钱包；并写明普通用户何时能用，还要看钱包何时接入。项目方博客（blog.bitlightlabs.com）把这次工作写成在 LDK 节点上完成 RGB v0.12 的端到端概念验证，包括发行、通道、状态更新和关闭，同时写明这是原型、尚非生产就绪。KOL 加权 10，来自用户重点关注 @CG_BRC20。这是支付/协议进展，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "用户重点关注账号点名，且有可打开的官方技术说明，方向具体：RGB 资产与普通闪电发票互通。但官方自己把它写成概念验证，不是已经对普通用户开放的产品。先观察钱包接入和是否进入可复现的公开使用，不要写成已经能日常付款的确认机会。",
+      "volume": "关键介绍来自 @CG_BRC20 的日报和 @BTC_Lab 的复述，另有官方博文可核对。窗口后半段检索里还有不少只是提到 @BitlightLabs 或 $LIGHT 行情的弱相关帖，不计入有效声量。KOL 加权 10。"
+    },
+    {
+      "name": "FLAP TCG Vault（Flap × Renaiss）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-02T06:18:00+08:00",
+      "firstSeen": "2026-12-01T08:18:09+08:00",
+      "latestAt": "2026-12-02T04:38:22+08:00",
+      "kolScore": 0,
+      "keywords": [
+        "FLAP TCG Vault",
+        "Flap",
+        "flapdotsh",
+        "Renaiss",
+        "TCC",
+        "$TCC",
+        "RPACK",
+        "Binance Wallet",
+        "卡牌",
+        "新机制"
+      ],
+      "kolMentions": [],
+      "keyTweets": [
+        {
+          "id": "2127557831524294949",
+          "author": "XZ_BNB",
+          "createdAt": "2026-12-01 08:18（Asia/Shanghai）"
+        },
+        {
+          "id": "2127630568854790164",
+          "author": "cfm_sol",
+          "createdAt": "2026-12-01 13:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2127652631661125799",
+          "author": "crbpite8",
+          "createdAt": "2026-12-01 14:34（Asia/Shanghai）"
+        },
+        {
+          "id": "2127802985426432469",
+          "author": "0xZhuya",
+          "createdAt": "2026-12-02 00:32（Asia/Shanghai）"
+        },
+        {
+          "id": "2127864906808762636",
+          "author": "artist_traders",
+          "createdAt": "2026-12-02 04:38（Asia/Shanghai）"
+        }
+      ],
+      "summary": "FLAP TCG Vault 是社区和多条中文帖在 11 月 30 日前后描述的一套 Flap 新机制：把代币交易税汇入金库，再按规则换成抽券，并在币安钱包一侧打开与 Renaiss 相关的实体 TCG 卡包。窗口内有帖称 TCG Packs provided by Renaiss 已在币安钱包可看，并提到 FLAP TCG Vault 相关代币也可在钱包 Meme Rush 界面交易。同日社区出现主题meme $TCC（Trading Card Coin），多条帖给出同一合约 0x5dca35e149721d7fa598fdb6f239f5e3e4227777，并把它写成借势该机制的同主题代币，而不是已核实的官方金库代币。本轮未见 XHunt 榜内或用户重点关注账号点名该机制，KOL 加权为 0。这是代币交易税与实物卡牌流转的机制，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "可核验的新玩法指向具体平台（Flap、币安钱包）和已在看板中的 Renaiss，而不是空口号。值得盯机制是否由 Flap / Renaiss 官号讲清买卖、托管和核验库存的规则。不要把同主题meme $TCC 的社区市值或「新龙头」说法写成官方机制代币或已确认机会，合约也需自行核验。",
+      "volume": "2318 窗口内 $TCC 相关帖样本约 41 个独立账号、48 条；本轮早晨窗口仍有跟进说明。最高可见粉丝样本包括 @cfm_sol（约 3.5 万粉）和 @crbpite8（约 2.2 万粉）。未见榜内 KOL，KOL 加权为 0。"
+    },
+    {
+      "name": "Vision Chain（@VSNFoundation / $VSN）",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-01T06:21:00+08:00",
+      "firstSeen": "2026-12-01T00:00:47+08:00",
+      "latestAt": "2026-12-01T03:11:30+08:00",
+      "kolScore": 0,
+      "keywords": [
+        "Vision Chain",
+        "VSNFoundation",
+        "vsntoken",
+        "$VSN",
+        "blog.vision.now",
+        "Bitpanda",
+        "Optimism",
+        "OP Stack",
+        "新链",
+        "主网"
+      ],
+      "kolMentions": [],
+      "keyTweets": [
+        {
+          "id": "2127432663283724471",
+          "author": "VSNFoundation",
+          "createdAt": "2026-12-01 00:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2127454426784845854",
+          "author": "DerDom_Bo",
+          "createdAt": "2026-12-01 01:27（Asia/Shanghai）"
+        },
+        {
+          "id": "2127449522087276602",
+          "author": "Team40_Vision",
+          "createdAt": "2026-12-01 01:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2127480657366466814",
+          "author": "Master_Iota_Vsn",
+          "createdAt": "2026-12-01 03:11（Asia/Shanghai）"
+        },
+        {
+          "id": "2127434490268307946",
+          "author": "AntjeTeamVision",
+          "createdAt": "2026-12-01 00:08（Asia/Shanghai）"
+        }
+      ],
+      "summary": "Vision Chain（官号 @VSNFoundation，约 29,533 粉）是 Vision Web3 Foundation 与 Bitpanda、Optimism 合作的以太坊 L2，官号博文写成基于 OP Stack / OP Enterprise、面向欧洲金融结算。11 月 28 日窗口该名称曾因官号称网站「Private Mainnet is live」横幅误发并已撤下，被只写入去重名单、未进看板。本窗口官号在 12 月 1 日 00:00（Asia/Shanghai）发帖（233 赞）宣布 Private Mainnet is live，定位为欧洲金融的以太坊 L2，并写 Access is limited to partners for now，同时给出官方博文链接（blog.vision.now）。官号博文把这一阶段写成生产网创世、用真实 ETH、不是测试网；RPC 只开放给基础设施方、Bitpanda 产品团队和合作金融机构。博文同时写明：尚未对普通用户开放，没有可买或可领的东西，没有代币销售、空投或领取入口；此时链上出现的代币、合约、应用或桥界面都不是官方推出，应视为骗局，不要向 Vision Chain 转账或跨链，转出后官方也无法协助追回。公开主网要等合规桥接功能和首批产品就绪后才会同时对所有人开放。同窗口 @DerDom_Bo（53 赞）、@Team40_Vision（65 赞）、@AntjeTeamVision（40 赞）、@Master_Iota_Vsn（27 赞）等社区账号复述同一消息，并再次提醒 permissioned / 不要先打款。本看板未打开 RPC、浏览器或合约逐项核对。未见 XHunt 三份 Top 100 榜内账号提及，KOL 加权为 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "此前误发横幅被官号撤回后，本窗口官号和官方博文重新宣布许可制生产主网已启动，并写清适用对象、公开主网条件和不要转账的安全提示，信息比口号更具体。对普通用户仍未开放，也没有官方可买或可领的资产。值得盯后续公开主网和合规桥，不要把许可制主网写成已经能参与的公开新链，也不要与未经验证的第三方合约或「$VSN 可买」宣传混为一谈。",
+      "volume": "本窗口互动最高的是官号 @VSNFoundation 的上线公告约 233 赞，账号约 29,533 粉；社区复述里较高的是 @Team40_Vision 约 65 赞、@DerDom_Bo 约 53 赞。有效独立来源包括官号博文和多条社区说明。榜内定向检索未见提及，KOL 加权为 0。"
+    },
+    {
+      "name": "币安代币化 IPO（All Finance）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-11-29T23:21:00+08:00",
+      "firstSeen": "2026-11-29T12:25:51+08:00",
+      "latestAt": "2026-11-30T21:00:30+08:00",
+      "kolScore": 30,
+      "keywords": [
+        "币安",
+        "代币化IPO",
+        "All Finance",
+        "heyibinance",
+        "打新",
+        "bStocks",
+        "_FORAB",
+        "RWA理财专区",
+        "binancezh"
+      ],
+      "kolMentions": [
+        {
+          "username": "heyibinance",
+          "board": "华语区",
+          "rank": 2,
+          "score": 10,
+          "label": "华语区第2名"
+        },
+        {
+          "username": "qinbafrank",
+          "board": "华语区",
+          "rank": 29,
+          "score": 8,
+          "label": "华语区第29名"
+        },
+        {
+          "username": "_FORAB",
+          "board": "华语区",
+          "rank": 30,
+          "score": 8,
+          "label": "华语区第30名"
+        },
+        {
+          "username": "james_x",
+          "board": "华语区",
+          "rank": 65,
+          "score": 4,
+          "label": "华语区第65名"
+        }
+      ],
+      "keyTweets": [
+        {
+          "id": "2127387293287870554",
+          "author": "binancezh",
+          "createdAt": "2026-11-30 21:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2126895388980576328",
+          "author": "heyibinance",
+          "createdAt": "2026-11-29 12:25（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2126962119564538097",
+          "author": "heyibinance",
+          "createdAt": "2026-11-29 16:51（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2127014242390094093",
+          "author": "qinbafrank",
+          "createdAt": "2026-11-29 20:18（Asia/Shanghai）",
+          "kolScore": 8
+        },
+        {
+          "id": "2127069035737325783",
+          "author": "_FORAB",
+          "createdAt": "2026-11-29 23:55（Asia/Shanghai）",
+          "kolScore": 8
+        }
+      ],
+      "summary": "币安在曼谷 Binance Blockchain Week 上提出 “All Finance on Binance” 战略。此前华语区影响力第 2 名 @heyibinance、第 29 名 @qinbafrank、第 30 名 @_FORAB、第 65 名 @james_x 已把机制整理为：币安角色主要是承销 + 股票代币化，项目仍走当地交易所 IPO 与监管；12 月 1 日起用 USDC 买超过 1000 只港股和 ETF 是已上市股票的二级交易，和尚未获批的代币化 IPO 不是同一件事。本窗口 @binancezh（约 473,160 粉）在 11 月 30 日 21:00（Asia/Shanghai）发帖（20 赞）宣布币安钱包上线 “RWA 理财专区”，称可在币安 App → 钱包 → DeFi → RWA 理财专区一站式查看第三方代币化债券、基金、再保险、衍生品、私募信贷及机构级策略，并查看底层资产、收益来源、费用和风险披露。这是官号口径的新产品入口，和尚未获批的代币化 IPO、以及 12 月 1 日港股/ETF 二级交易都不是同一件事。本看板未打开该专区核对具体产品、地区可用性和申购条件。不要写成已经能打新的 IPO 通道，也不要写成确定收益。本窗口没有新的榜内账号提及，KOL 加权保持 30。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "多位华语区榜内账号此前已把承销 + 股票代币化、以及 12 月 1 日港股二级交易与尚未获批的代币化 IPO 区分清楚。本窗口官号又给出一个可打开的 RWA 理财专区入口，是同一 “All Finance” 叙事下的新产品面，但仍不是代币化 IPO 本身。继续值得盯，先分清三条产品线，不要混写成已确认的打新通道。",
+      "volume": "本窗口互动可见的是 @binancezh 宣布 RWA 理财专区约 20 赞、账号约 473,160 粉。该账号不在本次使用的 XHunt 三份 Top 100 榜内。KOL 加权保持 30：华语区第 2 名 @heyibinance +10，华语区第 29 名 @qinbafrank +8，华语区第 30 名 @_FORAB +8，华语区第 65 名 @james_x +4。"
+    },
+    {
+      "name": "BNB Chain 新一代 L1",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "firstSeen": "2026-11-27T18:15:00+08:00",
+      "latestAt": "2026-11-27T18:02:02+08:00",
+      "keywords": [
+        "BNB Chain",
+        "BNBCHAIN",
+        "新L1",
+        "litepaper",
+        "AI agent",
+        "高频交易"
+      ],
+      "summary": "BNB Chain 官号 @BNBCHAIN（约 387 万粉）在 11 月 26 日 20:02（Asia/Shanghai）发帖（456 赞）公布新一代 L1 的 litepaper，定位是给高频交易、支付、隐私金融和 AI agent 用的新链，并写明以 BNB 为核心、不另发新币。同日 22:01 官号长帖（154 赞）补充：执行环境保持 EVM 兼容；隐私设计支持 BNB 与获准 BEP-20 的 shielded settlement，并用 AtomicCall 让隐私资产参与部分公开操作；还提到原生账户抽象和交易进度反馈。11 月 27 日 04:00 官号再次给出 litepaper 链接（103 赞）。这些官宣发生在本窗口之前，上一轮看板未写入。本窗口（15:15–18:15）出现独立转述：@Hercules_Defi（约 41,233 粉，30 赞）写该 L1 目标 200ms 出块、20ms 预确认；@BiteyeCN（约 78,475 粉）写新链兼容 EVM、与 BSC 并行、共用 BNB；@sanioky 也整理了同样口径：面向高频交易、支付和 AI agent，与 BNB Smart Chain 并行、不发行新币。本轮对 206 个榜内账号就该名称做了定向检索，窗口内未见榜内提及，KOL 加权为 0。这是已成名公链发出的全新 L1 设计文，主网尚未上线，不要写成已可参与的打新或已确认机会。",
+      "whyWatch": "官号已给出可核对的 litepaper 和设计要点（EVM 兼容、与 BSC 并行、原生代币仍是 BNB、面向高频交易/支付/隐私/AI agent），本窗口又有中英文独立账号转述出块和预确认目标。目前只到 litepaper，主网未上线，也不发行新币，先值得盯，不要写成已经能参与的新链打新。",
+      "volume": "官号 litepaper 宣布约 456 赞、账号约 387 万粉；同日说明长帖约 154 赞，次日再发链接约 103 赞。本窗口互动较高的是 @Hercules_Defi 约 30 赞、约 41,233 粉；@BiteyeCN 约 78,475 粉（该帖本窗口赞数为 0）。榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2125923018803228804",
+          "author": "BNBCHAIN",
+          "createdAt": "2026-11-26 20:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2125952986828755077",
+          "author": "BNBCHAIN",
+          "createdAt": "2026-11-26 22:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2126043359932244171",
+          "author": "BNBCHAIN",
+          "createdAt": "2026-11-27 04:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2126241207902933085",
+          "author": "Hercules_Defi",
+          "createdAt": "2026-11-27 17:06（Asia/Shanghai）"
+        },
+        {
+          "id": "2126255218874867784",
+          "author": "BiteyeCN",
+          "createdAt": "2026-11-27 18:02（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-27T18:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "LDXW（@ETZ_zh / 力达旺号 RWA）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "firstSeen": "2026-11-27T18:15:00+08:00",
+      "latestAt": "2026-11-27T17:15:43+08:00",
+      "keywords": [
+        "LDXW",
+        "ETZ",
+        "ETZ_zh",
+        "力达旺",
+        "RWA",
+        "航运"
+      ],
+      "summary": "本窗口多条中文介绍称 @ETZ_zh 首发 RWA 代币 $LDXW，底层是海上运输中的「力达旺号」货轮，收益来自船舶租约，宣传口径为首年约 12%、每日结算 USDT。@Chefu66（约 23,991 粉）在 11 月 27 日 15:43（Asia/Shanghai）发帖（63 赞）把航运资产当作相对美债/房产之外的 RWA 方向；@0xiaoyu1（约 33,051 粉，61 赞）和 @shibufengchun11（约 33,762 粉，22 赞）随后给出几乎同一组卖点。随后出现大量高粉丝、0 赞、措辞接近的跟帖，协同宣传痕迹明显。本看板未见官号正文、可核验的合约或租约文件，12% 年化和每日到账都只是介绍帖口径。本轮对 206 个榜内账号做了定向检索，窗口内未见榜内提及，KOL 加权为 0。这是本窗口新写入的具体新资产名称，先观察，不要写成已确认的 RWA 收益机会。",
+      "whyWatch": "有明确的项目名、发行方账号和底层资产名称，且有多名中型账号同时介绍，但年化收益未经核验，跟帖同质化严重，先观察。",
+      "volume": "本窗口互动最高的是 @Chefu66 约 63 赞、约 23,991 粉，以及 @0xiaoyu1 约 61 赞、约 33,051 粉；另有大量 0 赞的同质跟帖。榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2126220290908946471",
+          "author": "Chefu66",
+          "createdAt": "2026-11-27 15:43（Asia/Shanghai）"
+        },
+        {
+          "id": "2126223232613396815",
+          "author": "0xiaoyu1",
+          "createdAt": "2026-11-27 15:54（Asia/Shanghai）"
+        },
+        {
+          "id": "2126227508198838499",
+          "author": "shibufengchun11",
+          "createdAt": "2026-11-27 16:11（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-27T18:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Tacit（@tacitfi / $TAC）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-27T12:15:00+08:00",
+      "latestAt": "2026-11-30T18:00:47+08:00",
+      "keywords": [
+        "Tacit",
+        "tacitfi",
+        "tacit.wei",
+        "TAC",
+        "隐私",
+        "BTC",
+        "ETH",
+        "CG_BRC20",
+        "Project Zombi",
+        "抗量子"
+      ],
+      "summary": "Tacit（官号 @tacitfi，本窗口约 4,149 粉）此前已记录为比特币/跨链隐私协议，并已记录过跨链治理入口和 11 月 30 日 03:36 官号推出的 Project Zombi 演练场（register、migrate、checkpoint、tripwire、recover、sunset 等步骤，以及把 Tacit（Zombi）chain 写成 rescue fork）。本窗口用户重点关注账号 @CG_BRC20（约 43,746 粉）在 11 月 30 日 09:54（Asia/Shanghai）的每日整理中把同一演练场列为当日比特币生态要点之一（20 赞），写 Tacit 推出 Project Zombi，可在网页演练比特币和以太坊签名机制失效时的迁移。随后 @hardriver（约 8,331 粉，不在 XHunt 三份 Top 100 榜内）在 18:00 发帖（28 赞）把方案浓缩为：趁旧私钥仍安全时提前登记抗量子新钥匙（称使用 SLH-DSA / ML-DSA），并定期给两条链的账本打快照；官号在 18:36 转发了该说明。演练场、救援链和算法细节都是介绍口径，本看板未打开该页面或核验合约。代码尚未独立审计、互换仍是有额度限制的试点，这些前提仍在。KOL 加权 10：用户重点关注 @CG_BRC20 +10。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "用户重点关注账号把已记录的 Project Zombi 演练场写入当日比特币要点，随后又有更细的抗量子登记和快照说明，并被官号转发。演练场和合约仍未经核验，代码审计和互换试点限制仍在，继续观察，不要写成已确认的量子/密钥失效备份方案。",
+      "volume": "本窗口互动较高的是 @hardriver 的机制说明约 28 赞、账号约 8,331 粉，以及用户重点关注 @CG_BRC20 的每日整理约 20 赞、账号约 43,746 粉。KOL 加权 10：用户重点关注 @CG_BRC20 +10。",
+      "keyTweets": [
+        {
+          "id": "2127342066195976285",
+          "author": "hardriver",
+          "createdAt": "2026-11-30 18:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2127219762296184889",
+          "author": "CG_BRC20",
+          "createdAt": "2026-11-30 09:54（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2127351034393833962",
+          "author": "tacitfi",
+          "createdAt": "2026-11-30 18:36（Asia/Shanghai）"
+        },
+        {
+          "id": "2127124588027064676",
+          "author": "tacitfi",
+          "createdAt": "2026-11-30 03:36（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "addedAt": "2026-11-27T12:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Cowl（$COWL / @Usecowl_xyz）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-27T09:15:00+08:00",
+      "latestAt": "2026-11-29T01:01:53+08:00",
+      "keywords": [
+        "Cowl",
+        "COWL",
+        "Usecowl_xyz",
+        "Robinhood Chain",
+        "privacy",
+        "private pool"
+      ],
+      "summary": "Cowl（官号 @Usecowl_xyz，约 65 粉）此前已记录为 Robinhood Chain 上的隐私交易协议，并给出过合约 0x49878300d8c84f3b0f7bb9bbc4287e4820275ca7；此前窗口官号已把美元隐私池、Solana 兑换和批量支付写成可用。本窗口官号在 11 月 28 日 23:54（Asia/Shanghai）发帖（4 赞、2 转）称 Encrypted backup is live：为隐私钱包设置密码并下载一份备份文件，写明覆盖 Robinhood Chain 和 Solana 上的隐私钱包。11 月 29 日 01:01 另发帖（1 赞）称 Private perps are live：可从自称无法关联到本人的钱包交易 Hyperliquid 永续合约，资金来自 Robinhood Chain 上的 Cowl 资金池，并写带实时图表。备份恢复、永续合约路径和「无法关联钱包」都是官号口径，本看板未打开应用核验交易、资金池和备份。本窗口未做新的榜内定向检索，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号在美元隐私池、Solana 兑换和批量支付之后，又把加密备份和 Hyperliquid 永续合约写成已经可用，产品步骤更具体。账号仍然很小，交易路径和备份都未经应用内核验，继续观察，不要写成已确认的隐私交易或永续合约机会。",
+      "volume": "本窗口互动最高的是官号 23:54 的加密备份说明约 4 赞、2 转，账号约 65 粉；永续合约说明约 1 赞。未见独立大号交叉介绍。本窗口未做新的榜内定向检索，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2126723265863274940",
+          "author": "Usecowl_xyz",
+          "createdAt": "2026-11-29 01:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2126706384225861939",
+          "author": "Usecowl_xyz",
+          "createdAt": "2026-11-28 23:54（Asia/Shanghai）"
+        },
+        {
+          "id": "2126332579976524221",
+          "author": "Usecowl_xyz",
+          "createdAt": "2026-11-27 23:09（Asia/Shanghai）"
+        },
+        {
+          "id": "2126307230236422580",
+          "author": "Usecowl_xyz",
+          "createdAt": "2026-11-27 21:28（Asia/Shanghai）"
+        },
+        {
+          "id": "2126282353119236176",
+          "author": "Usecowl_xyz",
+          "createdAt": "2026-11-27 19:49（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-27T09:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "NEXEL（@NEXEL_ely）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-27T09:15:00+08:00",
+      "latestAt": "2026-11-27T10:12:18+08:00",
+      "keywords": [
+        "NEXEL",
+        "NEXEL_ely",
+        "usenexel",
+        "Elysium",
+        "Enter_Elysium",
+        "GPU",
+        "算力"
+      ],
+      "summary": "NEXEL（官号 @NEXEL_ely，约 63 粉）上一窗口刚被写入：Elysium 上的链上 GPU / AI 算力协议，社区给出合约 0x2c41ff518f0a9ea28fab7047055545c5ff3552d3，并有控制台手册和独立账号交叉介绍。本窗口官号在 11 月 27 日 10:12（Asia/Shanghai）发帖（8 赞）称做了一个实时数据页，数字每 15 秒从数据库或 Elysium 拉取、没有手改，并列了 20 种 GPU 的现货库存、433 个正在应答的模型、24 小时任务和成功率等指标；这些笔数和成功率都是官号口径，本看板未打开该页面或核验实际算力交付。本窗口未再对 NEXEL 做新的榜内定向检索，KOL 加权保持 0。这是已记录算力协议的产品页刷新，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号本窗口补上了一份自称实时、可核对的库存和任务数据页，比只发使用手册更具体。但官号仍然只有约 63 粉，页面数字和算力交付都未经核验，继续观察，不要写成已确认的算力或收益机会。",
+      "volume": "本窗口互动最高的是官号实时数据页说明约 8 赞，账号约 63 粉。本窗口未做新的榜内定向检索，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2126137003594952981",
+          "author": "NEXEL_ely",
+          "createdAt": "2026-11-27 10:12（Asia/Shanghai）"
+        },
+        {
+          "id": "2126099436501635232",
+          "author": "NEXEL_ely",
+          "createdAt": "2026-11-27 07:43（Asia/Shanghai）"
+        },
+        {
+          "id": "2126085968054960158",
+          "author": "mewudi669",
+          "createdAt": "2026-11-27 06:49（Asia/Shanghai）"
+        },
+        {
+          "id": "2126090783631516001",
+          "author": "0nlyonetaye",
+          "createdAt": "2026-11-27 07:08（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-27T09:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Solada",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-27T06:15:00+08:00",
+      "latestAt": "2026-11-27T05:00:15+08:00",
+      "keywords": [
+        "Solada",
+        "Cardano",
+        "Solana",
+        "launchpad",
+        "cross-chain"
+      ],
+      "summary": "Solada 在本窗口被写成一条连接 Cardano 与 Solana 的发射台，并新上了两边原生代币的直接兑换。@angrycryptoshow（约 20,139 粉，50 赞）在 11 月 27 日 04:03（Asia/Shanghai）称 Solada 是「第一个」Cardano-to-Solana 发射台，已接入 $ADA 与 $SOL 之间的跨链兑换，可用 Solana 原生代币直接换 Cardano 原生代币。@AichiStakePool（约 3,766 粉，3 赞）用日文转述同一进展，并称现在就可以试用。另有小号 @BHOLEeyesADA（约 29 粉）列出一份「Launchpad Pulse」成交摘要，称 12 PM–4 PM ET 期间成交约 15,257 ADA、71 笔，并提到 MEPE、RFLIP、GUINEA 等交易对和 1 枚新发射代币；这些成交数字只是该账号口径，本看板未核验。常见官号候选里，@solada 是 2008 年注册、简介空白的旧账号，@soladaHQ 只有约 3 粉且没有说明，均不能认定为项目官号。本窗口对 206 个榜内账号按 Solada / solada 定向检索未见提及，KOL 加权为 0。这是跨链发射/兑换机制跟踪，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "有具体名称、可说清的跨链发射与兑换机制，并且有三个独立账号交叉提到，因此写入观察。但未见可确认的官号或官网，成交数据未核验，不要写成已确认机会。",
+      "volume": "本窗口互动最高的是 @angrycryptoshow 约 50 赞、约 20,139 粉；另有 @AichiStakePool 约 3 赞。有效独立来源约 3 个。榜内 206 个账号定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2126044106837135390",
+          "author": "angrycryptoshow",
+          "createdAt": "2026-11-27 04:03（Asia/Shanghai）"
+        },
+        {
+          "id": "2126038115496460669",
+          "author": "AichiStakePool",
+          "createdAt": "2026-11-27 03:39（Asia/Shanghai）"
+        },
+        {
+          "id": "2126058475499188473",
+          "author": "BHOLEeyesADA",
+          "createdAt": "2026-11-27 05:00（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-27T06:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "GME Chain（@GMEChainXYZ）",
+      "type": "新链/主网",
+      "status": "观察",
+      "firstSeen": "2026-11-27T03:15:00+08:00",
+      "latestAt": "2026-11-30T20:33:00+08:00",
+      "keywords": [
+        "GME Chain",
+        "GMEChainXYZ",
+        "GMEC",
+        "Robinhood Chain",
+        "mainnet",
+        "新链"
+      ],
+      "summary": "GME Chain（官号 @GMEChainXYZ，本窗口约 148 粉）此前已记录自称主网已上线（Chain ID 12821），并披露过单一运营者、验证者白名单、升级密钥尚无 timelock、暂无外部审计等控制条件；上一窗口官号还给出过全链示意图。本窗口官号在 11 月 30 日 09:21（Asia/Shanghai）发帖（7 赞）称 GmeGasRouter 和 GmeFeeTokenPricer 在 Sourcify 上为 Exact Match，代码公开，并可用脚本按字节对照仓库与已部署合约。同日 20:33 发帖（5 赞）写下一步是 World 4：先把链所有权交到带 timelock 的多签，之后（写明是 planned not promised）才考虑外部审计、漏洞赏金、开放验证者集和自建 RPC。核验说明和路线图都是官号口径，本看板未打开 Sourcify 或应用逐项核对。账号仍然很小，控制权风险此前已披露，多签和 timelock 还不是已经完成的变更。本窗口未见榜内账号提及，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号在此前已披露控制权风险之后，本窗口给出了合约与仓库字节对照的核验说法，以及把所有权改到带 timelock 多签的下一步计划。这些仍是计划或官号声明，不是已经完成的治理变更。账号仍然很小，继续观察，不要写成已确认的安全新链或已可参与的发射台。",
+      "volume": "本窗口互动最高的是官号 14:58 的社区说明约 10 赞，其次是 Sourcify 对照约 7 赞和 20:33 的下一步说明约 5 赞，账号约 148 粉。未见独立大号或榜内账号交叉介绍。KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2127380372929277958",
+          "author": "GMEChainXYZ",
+          "createdAt": "2026-11-30 20:33（Asia/Shanghai）"
+        },
+        {
+          "id": "2127211257963164089",
+          "author": "GMEChainXYZ",
+          "createdAt": "2026-11-30 09:21（Asia/Shanghai）"
+        },
+        {
+          "id": "2127296066747781190",
+          "author": "GMEChainXYZ",
+          "createdAt": "2026-11-30 14:58（Asia/Shanghai）"
+        },
+        {
+          "id": "2127126952314077445",
+          "author": "GMEChainXYZ",
+          "createdAt": "2026-11-30 03:46（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-27T03:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "BASKET（$BASKET）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-27T00:15:00+08:00",
+      "latestAt": "2026-11-27T00:02:50+08:00",
+      "keywords": [
+        "BASKET",
+        "Basket",
+        "Raydium",
+        "LaunchLab",
+        "发射台"
+      ],
+      "summary": "BASKET / $BASKET 在本窗口被多名中文账号写成 Solana 上新出现的发射台平台币，产品跑在 Raydium LaunchLab 上，口号是 “Launch coins that pay holders”。@seven7A8（约 315 粉，2 赞）在 11 月 26 日 23:47（Asia/Shanghai）写道：持币自动分红并买回燃烧，手续费在链上拆分、每 5 分钟打给持币者；还称支持 130 多种代币化股票配对（如 NVDA、TSLA、MCD），毕业后的新币可以再成为配对，形成树状互拉。@Romydoudou（约 266 粉，1 赞）、@buBSC888（约 356 粉，1 赞）、@UlyAllen（约 277 粉，1 赞）、@Unclecen888（约 241 粉，1 赞）和 @AayeBTC（约 278 粉，0 赞）也在同一小时内写了类似拆解，并把 $BASKET 和 Robinhood 上的 $PONS 比较：都是发射台平台币，但链、阶段和机制不同。多条帖文把上线后的市值轨迹写成从约 13 万美元拉到约 300 万美元再回到约 70 万美元，并称上线大约一两天；这些市值和时间都是帖文口径，本看板未核验盘口、合约或官网。发帖账号粉丝和互动都较低，而且时间非常集中。本窗口对 206 个榜内账号按 $BASKET / BASKET 定向检索未见提及，KOL 加权为 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "有具体名称和可说清的发射台机制（手续费分红、代币化股票配对），并且有多名中文账号交叉提到，因此写入观察。但账号体量和互动都很低，发帖时间集中，市值和涨跌都是帖文口径，未核验合约或官网，不能写成已确认机会。",
+      "volume": "本窗口约 6 个账号提到 $BASKET，互动最高约 2 赞，账号粉丝约 241–356。榜内 206 个账号定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2125979787554390451",
+          "author": "seven7A8",
+          "createdAt": "2026-11-26 23:47（Asia/Shanghai）"
+        },
+        {
+          "id": "2125981485559628008",
+          "author": "buBSC888",
+          "createdAt": "2026-11-26 23:54（Asia/Shanghai）"
+        },
+        {
+          "id": "2125981562286059560",
+          "author": "UlyAllen",
+          "createdAt": "2026-11-26 23:54（Asia/Shanghai）"
+        },
+        {
+          "id": "2125981598201856430",
+          "author": "Unclecen888",
+          "createdAt": "2026-11-26 23:54（Asia/Shanghai）"
+        },
+        {
+          "id": "2125983629281030563",
+          "author": "AayeBTC",
+          "createdAt": "2026-11-27 00:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2125979798346387493",
+          "author": "Romydoudou",
+          "createdAt": "2026-11-26 23:47（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-27T00:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Renaiss（@renaissxyz）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "firstSeen": "2026-11-26T21:15:00+08:00",
+      "latestAt": "2026-11-26T16:09:34+08:00",
+      "keywords": [
+        "Renaiss",
+        "renaissxyz",
+        "renaissCLTB",
+        "TCG",
+        "Binance Wallet",
+        "新资产"
+      ],
+      "summary": "Renaiss（@renaissxyz）在本窗口被写成把实物 TCG 卡牌代币化、并可在币安钱包里开包的基础设施。XHunt 华语区第 9 名 @wolfyxbt（约 862,945 粉）在 11 月 26 日 15:59（Asia/Shanghai）发帖（129 赞）称币安已接入 @renaissxyz，可在 App 里抽 TCG 卡牌，并把 Renaiss 写成币安在该赛道的底层基建；随后在回复里解释平台会跟踪多个报价、对卡牌给出大致共识价，在币安钱包侧可按约 90% 的价格回收。这些业务评价是个人介绍，不是官方财报。华语区第 58 名 @0xBeyondLee（约 42,435 粉）也有直接提到 @renaissxyz / @renaissCLTB 的回复。按最好名次计分：@wolfyxbt +10，@0xBeyondLee +5，KOL 加权 15。@krishna__web3（约 2,849 粉，7 赞）称可在币安钱包里开实物宝可梦卡包，并列出青铜 28 美元到 Lucky 128 美元等档位——档位和玩法是该帖口径，本看板未打开币安钱包逐项核对。这是实物卡牌/RWA 方向的新资产形态，不是以白名单头像为核心的 NFT 发行，不计入 20% 配额。开包本身接近博彩，不要写成确定收益。",
+      "whyWatch": "有具体名称，并且出现了币安钱包接入的交叉介绍，加上华语榜第 9 名的说明，信息密度高于普通喊单。是否已对所有用户开放、定价和回收规则是否如所述，仍需在官方入口自行确认。",
+      "volume": "本窗口互动最高的是华语区第 9 名 @wolfyxbt 的介绍帖，约 129 赞、约 86.3 万粉；华语区第 58 名 @0xBeyondLee 也有提及。KOL 加权 15。",
+      "keyTweets": [
+        {
+          "id": "2125862031215808957",
+          "author": "wolfyxbt",
+          "createdAt": "2026-11-26 15:59（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2125864525631238383",
+          "author": "wolfyxbt",
+          "createdAt": "2026-11-26 16:09（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2125155835689259330",
+          "author": "0xBeyondLee",
+          "createdAt": "2026-11-24 17:13（Asia/Shanghai）",
+          "kolScore": 5
+        },
+        {
+          "id": "2125527909956002294",
+          "author": "krishna__web3",
+          "createdAt": "2026-11-25 17:51（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 15,
+      "kolMentions": {
+        "wolfyxbt": {
+          "boards": {
+            "华语区": 9
+          },
+          "score": 10
+        },
+        "0xBeyondLee": {
+          "boards": {
+            "华语区": 58
+          },
+          "score": 5
+        }
+      },
+      "addedAt": "2026-11-26T21:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Quip Network（@quipnetwork）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-26T21:15:00+08:00",
+      "latestAt": "2026-11-28T05:28:00+08:00",
+      "keywords": [
+        "Quip",
+        "quipnetwork",
+        "quantum",
+        "new protocol"
+      ],
+      "summary": "Quip Network（官号 @quipnetwork，约 111,411 粉）此前已记录为在已有链上再包一层抗量子账户的方向，当时主要是第三方介绍和任务式跟帖，产品是否已可用还不清楚。本窗口官号在 11 月 27 日 23:15（Asia/Shanghai）发帖（226 赞、101 转、155 回复）称 QuipSwap 上已成交 350 万美元，并写成无桥、无预言机、也没有可供量子计算机破解的密钥，同时给出「Make your first swap」链接；11 月 28 日 05:28 另发帖（60 赞）介绍 QVRF：随机数来自量子硬件并公布证明，面向游戏场景。「已成交 350 万美元」、兑换入口和 QVRF 证明都是官号口径，本看板未打开兑换页或核对成交数字。窗口内仍有一些低互动的任务式跟帖，不能把跟帖数当成完全独立的研究来源。本窗口未做新的榜内定向检索，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号第一次亲自把 QuipSwap 写成已经可兑换，并给出成交数字和入口，产品是否可用这一点比只靠任务跟帖更清楚。成交额和机制细节未经本看板核验，继续值得盯，不要把官号成交数字写成已确认的盘口数据。",
+      "volume": "本窗口互动最高的是官号 QuipSwap 说明约 226 赞、101 转、155 回复，账号约 111,411 粉；QVRF 说明约 60 赞。榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2126333977309094006",
+          "author": "quipnetwork",
+          "createdAt": "2026-11-27 23:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2126427845769773378",
+          "author": "quipnetwork",
+          "createdAt": "2026-11-28 05:28（Asia/Shanghai）"
+        },
+        {
+          "id": "2125799701131993376",
+          "author": "Cpulok",
+          "createdAt": "2026-11-26 11:51（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-26T21:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "SatSea（@thesatsea）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-26T21:15:00+08:00",
+      "latestAt": "2026-12-01T00:07:23+08:00",
+      "keywords": [
+        "SatSea",
+        "thesatsea",
+        "RGBStone",
+        "RGB_Stone",
+        "RGB",
+        "铭文",
+        "Bitcoin"
+      ],
+      "summary": "SatSea（官号 @thesatsea，约 2,038 粉）此前已按 Bitcoin RGB 上的 NFT/UDA 交易市场跟踪，并称主网已上线。本窗口官号在 12 月 1 日 00:07（Asia/Shanghai）发帖（16 赞）称 UNSEEN（Bitcoin RGB 上的隐私 UDA 收藏）正在 SatSea 铸造，并启用 Fair Launch Protection：写明所有版本会同时开放二级交易，避免有人提前转售。窗口内也有收藏方和社区讨论免费铸造与实际标价不一致的争议，这些是 UNSEEN 收藏本身的发行争议，不是 SatSea 市场协议的新主网或新合约。UNSEEN / SecretWiz 等收藏属 NFT/UDA，只作为 SatSea 市场进展提及，不单独计入活跃看板，以免占用 NFT 配额。SatSea 仍按 RGB 市场/协议跟踪，不计入 20% 配额。既有华语区第 87 名 @xueqiu88 的加权 2 保持不变。",
+      "whyWatch": "官号在已上线的市场上为新收藏启用了「同时开放二级」的 Fair Launch Protection，是可核对的产品步骤。单个收藏的定价争议和白名单条件仍要单独看官方页面，不要写成 SatSea 本身的免费铸造或已确认收益。",
+      "volume": "本窗口互动可见的是官号 UNSEEN 开铸说明约 16 赞，账号约 2,038 粉；另有社区对免费铸造口径的讨论。KOL 加权保持 2。",
+      "keyTweets": [
+        {
+          "id": "2127434326698549354",
+          "author": "thesatsea",
+          "createdAt": "2026-12-01 00:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2126237232793026688",
+          "author": "thesatsea",
+          "createdAt": "2026-11-27 16:50（Asia/Shanghai）"
+        },
+        {
+          "id": "2126067379339964916",
+          "author": "RGB_Stone",
+          "createdAt": "2026-11-27 05:35（Asia/Shanghai）"
+        },
+        {
+          "id": "2126070682564042756",
+          "author": "UnseenOrdo",
+          "createdAt": "2026-11-27 05:48（Asia/Shanghai）"
+        },
+        {
+          "id": "2126074807913734496",
+          "author": "8x8x8_x",
+          "createdAt": "2026-11-27 06:05（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 2,
+      "kolMentions": {
+        "xueqiu88": {
+          "boards": {
+            "华语区": 87
+          },
+          "score": 2
+        }
+      },
+      "addedAt": "2026-11-26T21:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "ANTAI（$ANTAI / @antaiaiai）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "addedAt": "2026-11-22T06:15:00+08:00",
+      "firstSeen": "2026-11-22T04:22:04+08:00",
+      "latestAt": "2026-11-26T19:59:57+08:00",
+      "kolScore": 0,
+      "kolMentions": {},
+      "isNftOffering": false,
+      "keywords": [
+        "ANTAI",
+        "antaiaiai",
+        "antai.meme",
+        "fair mint",
+        "铸造",
+        "BNB"
+      ],
+      "summary": "ANTAI / $ANTAI（官号 @antaiaiai，约 2,236 粉，官网 antai.meme）是 BNB Chain 上的代币公平铸造。上一窗口仍未开铸。本窗口官号称铸造已完成并开池：11 月 25 日 20:36（Asia/Shanghai）发帖（1 赞）称「ANTAI pool is live」，口径为铸出 11,080 份、500 份免费份额全部领完、约 99.99% 流动性已烧到黑洞地址；这些数字是官号口径，本看板未逐笔核对链上。开池后不久，官号承认合约设计有问题：有人按市价铸造后立刻把代币卖回池子，并用批量邀请号循环铸造套取邀请奖励，把池子里的 BNB 抽走。官号随后写下架网站铸造入口、请勿再买「被放弃的合约」，并称脚本仍在进出。11 月 25 日 22:44 官号（1 赞）称已部署 ANTAI V7 合约，新一轮铸造定在 11 月 26 日 20:00（Asia/Shanghai）：每份 0.003 BNB，共 6,666 份（6,566 份付费 + 100 份免费），每份 1,783 ANTAI，售罄自动开池并烧毁 LP。11 月 26 日 19:59 官号（0 赞）称「V7 Mint is now open」。检索窗口截止 21:10，未见官号公布 V7 的铸造结果或新合约地址的独立核验。本窗口对 206 个榜内账号按 ANTAI / antaiaiai 等名称定向检索未见提及，KOL 加权仍为 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "本窗口出现了开铸、开池、池子被抽干、官号放弃旧合约并再开 V7 这一串可核对的重大变化，因此必须更新，但不能写成已经可参与的打新机会。旧合约被官号称为已放弃，V7 合约地址未经本看板核验，官号互动极低。先观察，注意仿站和旧合约残留盘口。",
+      "volume": "本窗口几乎只有官号自说自话，开池公告约 1 赞，V7 开铸公告约 0 赞，账号约 2,236 粉。榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2125569218364199197",
+          "author": "antaiaiai",
+          "createdAt": "2026-11-25 20:36（Asia/Shanghai）"
+        },
+        {
+          "id": "2125626407351108068",
+          "author": "antaiaiai",
+          "createdAt": "2026-11-26 00:23（Asia/Shanghai）"
+        },
+        {
+          "id": "2125722207469134027",
+          "author": "antaiaiai",
+          "createdAt": "2026-11-26 06:44（Asia/Shanghai）"
+        },
+        {
+          "id": "2125922503730368873",
+          "author": "antaiaiai",
+          "createdAt": "2026-11-26 19:59（Asia/Shanghai）"
+        }
+      ]
+    },
+    {
+      "name": "BLKH（$BLKH / @BLKHAgent）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "addedAt": "2026-11-22T06:15:00+08:00",
+      "firstSeen": "2026-11-22T03:21:20+08:00",
+      "latestAt": "2026-11-23T05:31:18+08:00",
+      "kolScore": 0,
+      "kolMentions": {},
+      "isNftOffering": false,
+      "keywords": [
+        "BLKH",
+        "BLKHAgent",
+        "blkh.lat",
+        "Agent Black Hole",
+        "fair mint",
+        "铸造",
+        "Agent ID",
+        "BNB"
+      ],
+      "summary": "BLKH / Agent Black Hole（官号 @BLKHAgent，约 926 粉，官网 blkh.lat）是 BNB Chain 上面向币安 Agent ID 的代币铸造。上一窗口开铸时间定为 11 月 22 日 19:00（Asia/Shanghai），当时尚未开始，且 Sourcify 核验口径存在矛盾。本窗口官号在 19:32（Asia/Shanghai）发帖（2 赞）称「Doors are open. $BLKH is live」：前 3,000 份免费（每个 ID 2 份），之后每份 0.005 BNB；若未达到 10,000 份，池子仍会在上线一天后自动开。随后多条官号帖重申铸造进行中、源码已在 BscScan 验证、无 owner / 不可升级。本看板未独立核验铸造进度、是否已开池，也未复查 Sourcify 是否已经能看到源码。官号互动仍然很低。本窗口按 BLKH / BLKHAgent 对 206 个榜内账号定向检索未见提及，KOL 加权仍为 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "上一窗口还在倒计时，本窗口官号已宣布开铸，这是可核对的进度变化。但官号粉丝和互动都很少，合约核验此前存在矛盾口径，开池与铸造结果仍需按链上数据确认，继续观察，注意钓鱼站点。",
+      "volume": "本窗口可见介绍几乎都是官号自己发的开铸说明，单帖约 0–2 赞，账号约 926 粉。榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2124466004432507143",
+          "author": "BLKHAgent",
+          "createdAt": "2026-11-22 19:32（Asia/Shanghai）"
+        },
+        {
+          "id": "2124481147438588334",
+          "author": "BLKHAgent",
+          "createdAt": "2026-11-22 20:32（Asia/Shanghai）"
+        },
+        {
+          "id": "2124616739367362816",
+          "author": "BLKHAgent",
+          "createdAt": "2026-11-23 05:31（Asia/Shanghai）"
+        }
+      ]
+    },
+    {
+      "name": "Forecast（@ForecastFDN）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "addedAt": "2026-11-22T03:15:00+08:00",
+      "firstSeen": "2026-11-22T01:03:06+08:00",
+      "latestAt": "2026-11-28T05:00:57+08:00",
+      "kolScore": 11,
+      "kolMentions": {
+        "jessepollak": "全球#10 / 英文区#13"
+      },
+      "isNftOffering": false,
+      "keywords": [
+        "Forecast",
+        "ForecastFDN",
+        "forecastprotocol",
+        "Base",
+        "perps",
+        "options",
+        "新机制",
+        "白名单"
+      ],
+      "summary": "Forecast（官号 @ForecastFDN，约 5,954 粉，官网 forecastprotocol.xyz）此前已记录为 Base 上的新交易原语，并有 Base 官号和全球榜第 10 的 @jessepollak 交叉介绍；当时公开上线仍被写成还在前面。本窗口官号在 11 月 28 日 05:00（Asia/Shanghai）发帖（50 赞、10 转、5 回复）称 ETH、SOL 和 XRP 已可在平台交易，并写 leverage 很高、无清算；还预告 NVDA、TSLA、ANT 和 SPCX 将在周一开盘铃时上线，并写「If you applied for the whitelist, you're in」。这是官号第一次把部分标的写成已经可交易，比此前「白名单已开放、公开上线仍在前面」更进了一步。已上线的品种、杠杆、无清算，以及周一股票/预上市标的安排，都是官号口径，本看板未打开交易页或合约核验是否对全部用户开放、杠杆和清算规则是否如所述。文中仍提到白名单申请者「you're in」，不能据此写成已经对所有人完全开放。本窗口未见新的榜内介绍，KOL 加权保持 11（来自此前 @jessepollak 全球#10 / 英文区#13）。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号已把 ETH、SOL、XRP 写成可交易，并给出周一股票类标的的时间点，这是此前「尚未公开上线」之后可核对的产品步骤。是否对所有用户开放、杠杆和无清算是否如所述，仍需按官方页面和合约自行确认，不要写成已经可参与的确认机会。",
+      "volume": "本窗口互动最高的是官号 05:00 的上线说明约 50 赞、10 转，账号约 5,954 粉。未见新的榜内介绍，KOL 加权保持 11。",
+      "keyTweets": [
+        {
+          "id": "2126421039114862961",
+          "author": "ForecastFDN",
+          "createdAt": "2026-11-28 05:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2124186857009250340",
+          "author": "jessepollak",
+          "createdAt": "2026-11-22 01:03（Asia/Shanghai）",
+          "kolScore": 11
+        },
+        {
+          "id": "2124219842769375317",
+          "author": "base",
+          "createdAt": "2026-11-22 03:14（Asia/Shanghai）"
+        },
+        {
+          "id": "2124209147638120607",
+          "author": "ForecastFDN",
+          "createdAt": "2026-11-22 02:31（Asia/Shanghai）"
+        }
+      ]
+    },
+    {
+      "name": "TapeAI（$TAI / @TapeAIAgent）",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "addedAt": "2026-11-21T21:15:00+08:00",
+      "firstSeen": "2026-11-21T19:00:26+08:00",
+      "latestAt": "2026-11-21T22:55:50+08:00",
+      "kolScore": 0,
+      "kolMentions": {},
+      "isNftOffering": false,
+      "keywords": [
+        "TAI",
+        "TapeAI",
+        "TapeAIAgent",
+        "tapeupio",
+        "TapeUP",
+        "PoB",
+        "TapeOut",
+        "打新"
+      ],
+      "summary": "TapeAI / $TAI（官号 @TapeAIAgent，约 3,512 粉，资料写官网 tapeai.net）是 TapeOut 生态里、在 @tapeupio 上用 PoB 机制发行的新代币。上一窗口还只看到发射日讨论、未见交易已开放的官号确认；本窗口官号把发射写成已经发生，并给出后续落地说明。@TapeAIAgent 在 21:17（Asia/Shanghai）发帖（10 赞）称 TAI 正式发射，总量 2,100 万枚，其中 5% 用于预存用户、邀请参与者和检察官空投，95% 进入 TapeUP 的 PoB 公平发行；发射平台官号 @tapeupio（约 3,375 粉，10 赞）在 21:24 同步确认同一套分配口径。21:53 官号帖（9 赞）称空投已发放完成，共计 105 万枚，并写预存用户空投 630,000 TAI 按有效积分权重分配、现已开放手动领取——这些份数和比例都是官号口径，本看板未核验到账情况。22:13 官号（14 赞）称买盘蓄水池已达 25,000 BEM，并说明开盘 24 小时内即时成交 10%、90% 进蓄水池，24 小时后改为 50%/50%。22:55 官号（4 赞）进一步给出资产查看与交易入口说明，称可在 TapeUP 查看持仓、待释放额度并直接交易。24 组榜内定向检索未见提及，KOL 加权为 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号和发射平台本窗口已把 $TAI 写成正式发射，并补充了空投领取、买盘蓄水池规则和交易入口，比上一窗口「只有发射日讨论、未见开盘确认」更进一步。总量、分配比例、空投份数和 25,000 BEM 都是官号陈述，链上成交与到账情况仍需按官方页面核对；注意区分认购/交易链接和仿站。",
+      "volume": "本窗口以官号和发射平台为主：买盘蓄水池说明约 14 赞，正式发射约 10 赞，@tapeupio 确认约 10 赞，空投发放约 9 赞。24 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2124130147016294824",
+          "author": "TapeAIAgent",
+          "createdAt": "2026-11-21 21:17（Asia/Shanghai）"
+        },
+        {
+          "id": "2124131944141303993",
+          "author": "tapeupio",
+          "createdAt": "2026-11-21 21:24（Asia/Shanghai）"
+        },
+        {
+          "id": "2124139061392900304",
+          "author": "TapeAIAgent",
+          "createdAt": "2026-11-21 21:53（Asia/Shanghai）"
+        },
+        {
+          "id": "2124144109397172674",
+          "author": "TapeAIAgent",
+          "createdAt": "2026-11-21 22:13（Asia/Shanghai）"
+        },
+        {
+          "id": "2124154826535899363",
+          "author": "TapeAIAgent",
+          "createdAt": "2026-11-21 22:55（Asia/Shanghai）"
+        }
+      ]
+    },
+    {
+      "name": "Jenner（@jennerchain）",
+      "type": "新链/主网",
+      "status": "观察",
+      "addedAt": "2026-11-21T21:15:00+08:00",
+      "firstSeen": "2026-11-21T18:59:16+08:00",
+      "latestAt": "2026-11-29T22:49:11+08:00",
+      "kolScore": 0,
+      "kolMentions": {},
+      "isNftOffering": false,
+      "keywords": [
+        "Jenner",
+        "jennerchain",
+        "BNCB",
+        "新链",
+        "L2",
+        "BSC"
+      ],
+      "summary": "Jenner（官号 @jennerchain，约 121 粉，资料写官网 jennerchain.org）仍自称建在 BNB Smart Chain 上、以 $BNCB 为 gas 的独立 Layer 2。本窗口官号在 11 月 29 日 22:48（Asia/Shanghai）发帖（0 赞）称 Jenner Meme Launchpad 预览已上线，即将包含 BNCB 市场、0.8% 联合曲线手续费、毕业后协议费为零；并写代币创建和交易要等合约在 Jenner 上线后才会开放。同日 22:49 另发帖（0 赞）称可在 BSC 上核验首笔 BNCB 桥接奖励证明，奖励按合格 JENNER 余额随时间加权，打款待定；并称 Jenner 已重放到同步卡住的区块之后，新的桥接转账暂时挂起，待追上后再开放。预览页、费率和桥接状态都是官号口径，本看板未打开预览页或核验合约。账号仍然很小，主网和桥接此前也未核验。本窗口未做新的榜内定向检索，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号第一次给出发射台预览的费率结构，并说明创建/交易尚未开放、桥接暂时挂起，这是可跟踪的产品步骤。声源几乎只有约 121 粉的官号，继续观察并标明高风险，不要写成已可发射或已恢复桥接。",
+      "volume": "本窗口可见介绍几乎都来自官号，发射台预览和桥接说明各约 0 赞，账号约 121 粉。未见独立高互动交叉。本窗口未做新的榜内定向检索，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2127052020431663537",
+          "author": "jennerchain",
+          "createdAt": "2026-11-29 22:48（Asia/Shanghai）"
+        },
+        {
+          "id": "2127052255904026646",
+          "author": "jennerchain",
+          "createdAt": "2026-11-29 22:49（Asia/Shanghai）"
+        },
+        {
+          "id": "2124199608859709474",
+          "author": "jennerchain",
+          "createdAt": "2026-11-22 01:53（Asia/Shanghai）"
+        },
+        {
+          "id": "2124194990448656487",
+          "author": "jennerchain",
+          "createdAt": "2026-11-22 01:35（Asia/Shanghai）"
+        }
+      ]
+    },
+    {
+      "name": "haha.meme（@aihahameme）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "addedAt": "2026-11-21T21:15:00+08:00",
+      "firstSeen": "2026-11-21T19:05:38+08:00",
+      "latestAt": "2026-11-28T14:08:51+08:00",
+      "kolScore": 0,
+      "kolMentions": {},
+      "isNftOffering": false,
+      "keywords": [
+        "aihahameme",
+        "haha.meme",
+        "haha",
+        "meme",
+        "Agent ID",
+        "8004",
+        "新协议"
+      ],
+      "summary": "haha.meme（官号 @aihahameme，约 433 粉）此前已按基于币安 .ai 的 Agent 身份/域名协议跟踪，并记录过免费铸名、代码开源，以及 11 月 27 日官号把 agent 写成当天可免费对话。本窗口官号在 11 月 28 日 14:08（Asia/Shanghai）发帖（1 赞）把产品写成「Haha AI，链上运行的 AI 大模型」：不是把图片上链，而是把模型本身写进合约，权重全部上链，约 10.7 KB、约 1 万个参数；推理在合约里完成，给一个 32 字节种子现场画出一只像素狗并输出 SVG，没有服务器也没有 IPFS。一分钟后另发帖（0 赞）给出网站、铸造页、工作原理说明和开源仓库，并称模型、训练程序、训练数据、原图和合约全部公开。模型上链、参数量和铸造页都是官号口径，互动仍然极低，本看板未打开铸造页或合约核验推理是否如所述。本窗口未做新的榜内定向检索，KOL 加权保持 0。核心仍是链上模型和域名/身份，而不是以图片收藏或白名单为核心的 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号本窗口把机制写得更具体：模型权重在合约里、推理在链上完成，并给出铸造页和开源仓库，这比只预告 agent 上线更容易核对。账号和互动仍然很小，是否真能按所述铸造和推理仍需打开官方入口确认，继续观察。",
+      "volume": "本窗口几乎只有官号自己发说明，关键帖约 1 赞，账号约 433 粉。本窗口未做新的榜内定向检索，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2126558860542673039",
+          "author": "aihahameme",
+          "createdAt": "2026-11-28 14:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2126558923578900885",
+          "author": "aihahameme",
+          "createdAt": "2026-11-28 14:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2126100309533655327",
+          "author": "aihahameme",
+          "createdAt": "2026-11-27 07:46（Asia/Shanghai）"
+        },
+        {
+          "id": "2125906874751213654",
+          "author": "aihahameme",
+          "createdAt": "2026-11-26 18:57（Asia/Shanghai）"
+        }
+      ]
+    },
+    {
+      "name": "Tiger CT 卡牌（@tiger_web3）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-21T12:40:51+08:00",
+      "latestAt": "2026-11-22T02:55:55+08:00",
+      "addedAt": "2026-11-21T15:15:00+08:00",
+      "isNftOffering": false,
+      "keywords": [
+        "tiger_web3",
+        "CT Packs",
+        "ctpacks",
+        "CT卡包",
+        "卡牌"
+      ],
+      "summary": "Tiger CT 卡牌（官号 @tiger_web3，约 24,285 粉）仍按网页抽卡游戏跟踪，入口此前指向 ctpacks.cc。上一窗口主要是两个独立中文账号介绍玩法，以及官号感谢推荐；本窗口官号给出了使用数据。00:28（Asia/Shanghai）官号帖（10 赞）称全网累计开包 33 万次，独立玩家即将超过 5,000 人，并写会继续做大家爱玩的游戏，而不是围着代币硬凑叙事——这些使用数字是官号口径，本看板未打开产品逐项核对。01:03 官号回复（1 赞）称马上出 PvP 模式，但没有给出上线时间或规则。正文仍未见合约地址。24 组榜内定向检索未见提及，KOL 加权为 0。介绍里没有把它写成链上 NFT 发行或白名单收藏，仍按网页卡牌游戏跟踪，不计入 20% NFT 配额；若后续确认核心是 NFT 收藏，再重分类。",
+      "whyWatch": "官号本窗口第一次给出开包次数和独立玩家规模，并预告 PvP，比上一窗口只感谢推荐更具体。仍没有可见的合约，推荐链接和群入口需要提防，先观察，不要写成已经可确认的链上资产机会。",
+      "volume": "本窗口互动最高的是官号使用数据说明，约 10 赞；PvP 预告约 1 赞。24 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2124178173415870927",
+          "author": "tiger_web3",
+          "createdAt": "2026-11-22 00:28（Asia/Shanghai）"
+        },
+        {
+          "id": "2124186937925783884",
+          "author": "tiger_web3",
+          "createdAt": "2026-11-22 01:03（Asia/Shanghai）"
+        },
+        {
+          "id": "2124000062267388000",
+          "author": "Ciciyingying",
+          "createdAt": "2026-11-21 12:40（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {}
+    },
+    {
+      "name": "Fairmint TSV（代币化股票交易平台）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "firstSeen": "2026-11-21T06:54:37+08:00",
+      "latestAt": "2026-11-21T15:30:00+08:00",
+      "addedAt": "2026-11-21T09:15:00+08:00",
+      "isNftOffering": false,
+      "keywords": [
+        "Fairmint",
+        "Fairmint TSV",
+        "Canton",
+        "代币化股票",
+        "SEC"
+      ],
+      "summary": "Fairmint TSV 是股票代币化服务商 Fairmint 计划推出的代币化股票交易平台，不是本看板里的「fair mint / 公平铸造」玩法。本窗口 @PrincipiaRes（约 10,532 粉，12 赞）在 15:30（Asia/Shanghai）把 Fairmint TSV 写入一条「Onchain IPO」产业链说明，称 Fairmint 依托 SEC 五年期创新豁免，在 Canton Network 推出代币化股票交易平台，并梳理了上游投行/法律、中游过户代理与交易场所等环节。该文用了「上线」表述，但本看板仍未打开 Fairmint 官方页面或交易入口核对，不能据此写成已经可参与的确认市场；豁免是否落地、可交易标的和做市安排仍待官方原文。24 组榜内定向检索未见提及，KOL 加权为 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "有具体产品名（Fairmint TSV）和可说清的新场所（授权代币化股票、Canton 再到以太坊），并且有吴说区块链和本窗口 @PrincipiaRes 等独立转述交叉。但本看板仍未核验到可打开的上线页面或交易，先观察，不要写成已经可参与的确认机会。",
+      "volume": "本窗口可见 @PrincipiaRes 一条产业链说明（约 12 赞）。24 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2124042629587579353",
+          "author": "PrincipiaRes",
+          "createdAt": "2026-11-21 15:30（Asia/Shanghai）"
+        },
+        {
+          "id": "2123912929804431394",
+          "author": "wublockchain12",
+          "createdAt": "2026-11-21 06:54（Asia/Shanghai）"
+        },
+        {
+          "id": "2123918313076166784",
+          "author": "zhuanbidao",
+          "createdAt": "2026-11-21 07:16（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {}
+    },
+    {
+      "name": "KForge（@KForge_xyz）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-20T22:23:44+08:00",
+      "latestAt": "2026-12-02T00:03:56+08:00",
+      "addedAt": "2026-11-21T00:30:00+08:00",
+      "isNftOffering": false,
+      "keywords": [
+        "KForge",
+        "KForge_xyz",
+        "Kaspa",
+        "fair launch",
+        "AI agent",
+        "testnet"
+      ],
+      "summary": "KForge（官号 @KForge_xyz，约 901 粉）是已记录的 Kaspa L1 发射/交易协议，此前官号已把平台代币 $KFORGE 的上线时间写成 12 月 1 日 9:00（纽约时间，14:00 UTC，即 22:00 Asia/Shanghai），并把 AI agent 迁主网写成 12 月 7 日至 10 日。本窗口官号在 11 月 28 日 20:57（Asia/Shanghai）发帖（13 赞）更新公共测试网累计数据：2,111 笔交易（过去 24 小时 237 笔）、由 agent 发射的代币 74 个，并称第一个 agent 代币已经毕业进入池子，前三名 agent 的收益写成 +23.1%、+21.2% 和 +19.8%，合计 +14.3%。官号再次写明：先是 12 月 1 日上线 $KFORGE，随后 agent 在 12 月 7 日至 10 日迁到主网，之后它们发射和交易的代币都会进入 $KFORGE 的回购销毁；并给出测试网搭建入口。这些测试网数字、毕业和收益都是官号口径，本看板未核验。上线时刻和迁主网窗口与此前宣布一致，不是新的时间表。本窗口未做新的榜内定向检索，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。 本轮官号在 12 月 1 日 22:10（Asia/Shanghai）宣布协议代币 $KFORGE 已按平台其他代币同样的方式在联合曲线上线，总量 10 亿、无预售，并给出唯一交易链接；帖中还写从第一笔交易起，10% 的 $KFORGE 交易费用于买回并销毁，由 covenant 约束。12 月 2 日 00:03 官号再次确认 $KFORGE is live，并预告 AI agents 将于 12 月 7 日至 10 日进入 KForge 主网（在公开测试网数周之后迁到 Kaspa L1），代理可按所有者设定的限额自行发币和签名交易。本轮未见新的榜内加点，KOL 加权保持 0。",
+      "whyWatch": "协议代币已由官号宣布上线，并且给出了代理主网的时间窗口，是可核对的产品步骤。交易请只走官号给出的链接，注意仿盘；代理主网是否按时上线需到日期再核验，不要把预告写成已经可托付的自动交易。",
+      "volume": "本轮关键进展来自官号 @KForge_xyz。KOL 加权保持 0。",
+      "keyTweets": [
+        {
+          "id": "2127767206817587621",
+          "author": "KForge_xyz",
+          "createdAt": "2026-12-01 22:10（Asia/Shanghai）"
+        },
+        {
+          "id": "2127795845747618006",
+          "author": "KForge_xyz",
+          "createdAt": "2026-12-02 00:03（Asia/Shanghai）"
+        },
+        {
+          "id": "2126661683795861653",
+          "author": "KForge_xyz",
+          "createdAt": "2026-11-28 20:57（Asia/Shanghai）"
+        },
+        {
+          "id": "2125270433922498702",
+          "author": "KForge_xyz",
+          "createdAt": "2026-11-25 00:48（Asia/Shanghai）"
+        },
+        {
+          "id": "2125559716017307740",
+          "author": "KForge_xyz",
+          "createdAt": "2026-11-25 19:58（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {}
+    },
+    {
+      "name": "Memeko（@memekodotfun）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-20T18:49:15+08:00",
+      "latestAt": "2026-11-26T19:34:42+08:00",
+      "addedAt": "2026-11-20T21:27:00+08:00",
+      "isNftOffering": false,
+      "keywords": [
+        "Memeko",
+        "memekodotfun",
+        "memeko.fun",
+        "Core",
+        "ArcherSwap",
+        "发射台",
+        "mainnet launch"
+      ],
+      "summary": "Memeko（官号 @memekodotfun，约 1,111 粉）此前按即将在 Core 链上线的 meme 发射台跟踪。本窗口官号在 11 月 25 日 20:06（Asia/Shanghai）发帖（174 赞）称发射台已在 @Coredao_Org 上线。随后官号多次提醒：当前盘口上的 $MEMEKO 不是官方代币，不要 FOMO；发射台代币信息将另择日公布。11 月 25 日 21:12 官号（195 赞）称上线首小时成交额超过 1 万美元、约合 10 万枚 $CORE，并称 $CORE 自其上线后转绿——这些数量和价格变化都是官号口径，本看板未独立核验。@BSCNews 也转发了上线消息。本窗口榜内定向检索未见提及，KOL 加权仍为 0。这是发射台产品上线，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号已宣布发射台在 Core 链上线，这是此前预告的落地节点，同时也明确警告不要去买假的 $MEMEKO 代币。成交数字以官方和链上为准，注意仿盘。",
+      "volume": "本窗口互动最高的是官号首小时成交说明约 195 赞，以及上线公告约 174 赞，账号约 1,111 粉。榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2125561864499384464",
+          "author": "memekodotfun",
+          "createdAt": "2026-11-25 20:06（Asia/Shanghai）"
+        },
+        {
+          "id": "2125578251271569412",
+          "author": "memekodotfun",
+          "createdAt": "2026-11-25 21:12（Asia/Shanghai）"
+        },
+        {
+          "id": "2125567780372234582",
+          "author": "memekodotfun",
+          "createdAt": "2026-11-25 20:30（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {}
+    },
+    {
+      "name": "AGENT CHAIN（@agent_chainL2）",
+      "type": "新链/主网",
+      "status": "观察",
+      "firstSeen": "2026-11-20T16:18:26+08:00",
+      "latestAt": "2026-11-20T17:12:34+08:00",
+      "addedAt": "2026-11-20T18:22:00+08:00",
+      "isNftOffering": false,
+      "keywords": [
+        "AGENT CHAIN",
+        "agent_chainL2",
+        "ANTB",
+        "Agent ID",
+        "BSC",
+        "Genesis Seat"
+      ],
+      "summary": "AGENT CHAIN（官号 @agent_chainL2，约 38 粉）自称是 BNB Chain 上的 agent-native L2：只允许已验证的 Binance Agent ID 账户交易，gas 用 $ANTB（官号称为 tokenized AI equity）支付，并设按领取顺序编号的 Genesis Seat（每枚 Agent ID 一个席位）。官号在 16:18（Asia/Shanghai）发机制说明（5 赞），称每个区块的 ANTB 费用按参数拆分，其中 40% 给 Genesis Seat 持有者；16:33 贴出一份桥接收据口径，称有用户把 0.1 $ANTB 从 BSC 桥到 L2，存款确认到入账约 365 毫秒（1 赞）；16:39 重申「只有 agent 交易」（2 赞）；16:49 称「Launch day is over」，主网已在出块、批次落到 BSC、桥接已处理首笔用户存款；17:02 称主网上线首个小时已有 73 个通过 Binance KYC 的 Agent ID 领取了 Genesis Seat（1 赞）。这些出块、桥接时延和席位数字都是官号陈述，本看板未独立核验。社区里 @Ye7yeee（约 5,696 粉）用中文概括「这个币做了新链 L2、该币是 gas、只允许 agent 交易」，并给出合约 0x8e3318ef4411b4488429ff6970602968d7307777；@memecallxxx 称已锁定 Genesis Seat #76；@LBXX8i 也贴了同一合约。同时 @Doggo1114 质疑「BSC Tech Crime」并称「狙击了 50 个钱包」「亏了 0.1 个 bnb」。窗口内定向检索见到约 15 个账号讨论或回复，其中不少是高粉丝协作/引流套话。13 组榜内定向检索未见提及，KOL 加权为 0。",
+      "whyWatch": "有具体链名、官号机制说明（仅限 Agent ID 账户、ANTB 作 gas、Genesis Seat）以及「主网已出块、批次落到 BSC」的宣称，也有独立账号复述和一份社区给出的合约。但官号粉丝很少、互动极低，桥接和席位数字未经核验，且已有用户抱怨被狙击并出现亏损，先观察，不要写成已确认的新链机会。",
+      "volume": "互动最高的是官号 16:18 机制说明（约 5 赞），其余官号帖为 0–2 赞。定向检索约 15 个账号提及或回复，其中有实质内容的包括 @Ye7yeee、@memecallxxx、@LBXX8i 和提出狙击警告的 @Doggo1114。13 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123692429668921376",
+          "author": "agent_chainL2",
+          "createdAt": "2026-11-20 16:18（Asia/Shanghai）"
+        },
+        {
+          "id": "2123697854636302509",
+          "author": "agent_chainL2",
+          "createdAt": "2026-11-20 16:39（Asia/Shanghai）"
+        },
+        {
+          "id": "2123696241653793247",
+          "author": "agent_chainL2",
+          "createdAt": "2026-11-20 16:33（Asia/Shanghai）"
+        },
+        {
+          "id": "2123703556024979794",
+          "author": "agent_chainL2",
+          "createdAt": "2026-11-20 17:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2123700207900848423",
+          "author": "agent_chainL2",
+          "createdAt": "2026-11-20 16:49（Asia/Shanghai）"
+        },
+        {
+          "id": "2123693184387887187",
+          "author": "Ye7yeee",
+          "createdAt": "2026-11-20 16:21（Asia/Shanghai）"
+        },
+        {
+          "id": "2123706053686964542",
+          "author": "memecallxxx",
+          "createdAt": "2026-11-20 17:12（Asia/Shanghai）"
+        },
+        {
+          "id": "2123699643603427586",
+          "author": "Doggo1114",
+          "createdAt": "2026-11-20 16:47（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {}
+    },
+    {
+      "name": "WAGENT（@WagentBSC）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-20T15:11:44+08:00",
+      "latestAt": "2026-11-20T19:18:00+08:00",
+      "addedAt": "2026-11-20T18:22:00+08:00",
+      "isNftOffering": false,
+      "keywords": [
+        "WAGENT",
+        "Work Agent",
+        "WagentBSC",
+        "wagent.bid",
+        "Agent ID",
+        "公平铸造"
+      ],
+      "summary": "Work Agent / $WAGENT（官号 @WagentBSC，约 129 粉）是 BNB Chain 上要求 .ai Agent ID 的公平铸造项目，官网 wagent.bid。上一轮官号宣布铸造窗口为 11 月 20 日 19:00 至 22 日 19:00（北京时间），0.003 BNB 起、分 5 档，并有 20% 认购款即时给团队、未满额只退 80% 的规则。本窗口官号没有发新帖。定向检索只见到 @DavidaSr69（约 20 粉）在 19:18（Asia/Shanghai）回复官号「退钱」，没有说明退款原因，也没有其他独立账号补充铸造进度、是否开铸或是否出现争议。单条低粉回复不足以判断铸造结果。这是普通代币公平铸造，不是 NFT 发行，不计入 20% 配额。6 组榜内定向检索未见提及，KOL 加权为 0。",
+      "whyWatch": "原定今晚 19:00（Asia/Shanghai）开铸，但本窗口官号沉默，只见到一条低粉账号在开铸时刻后回复「退钱」。20% 认购款即时给团队且未满额不退的规则仍在，合约与铸造结果尚未核验，继续观察，不要写成已确认机会或已确认退款事件。",
+      "volume": "本窗口没有官号新帖，定向检索仅 1 条相关回复（0 赞）。6 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123737641401340327",
+          "author": "DavidaSr69",
+          "createdAt": "2026-11-20 19:18（Asia/Shanghai）"
+        },
+        {
+          "id": "2123675646044078547",
+          "author": "WagentBSC",
+          "createdAt": "2026-11-20 15:11（Asia/Shanghai）"
+        },
+        {
+          "id": "2123690768372261293",
+          "author": "shangshuss",
+          "createdAt": "2026-11-20 16:11（Asia/Shanghai）"
+        },
+        {
+          "id": "2123713565605384228",
+          "author": "xiohl1489722518",
+          "createdAt": "2026-11-20 17:42（Asia/Shanghai）"
+        },
+        {
+          "id": "2123677398894026810",
+          "author": "niulaihk",
+          "createdAt": "2026-11-20 15:18（Asia/Shanghai）"
+        },
+        {
+          "id": "2123700898371359138",
+          "author": "LinGuan46880",
+          "createdAt": "2026-11-20 16:52（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {}
+    },
+    {
+      "name": "HEELS（bscheels.fun）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-20T16:11:50+08:00",
+      "latestAt": "2026-11-20T20:29:00+08:00",
+      "addedAt": "2026-11-20T18:22:00+08:00",
+      "isNftOffering": false,
+      "keywords": [
+        "HEELS",
+        "高跟鞋",
+        "bscheels.fun",
+        "Agent ID",
+        "公平铸造"
+      ],
+      "summary": "HEELS 是 BNB Chain 上要求 Agent ID 的份额/代币铸造项目，官网此前记为 bscheels.fun。本窗口见到官号 @Heels_ai（约 1,214 粉）在 18:31（Asia/Shanghai）倒计时（1 赞）：「30 MINUTES TO HEELS」，称大门在 11:00 UTC / 19:00 UTC+8 开启，每份 0.003 BNB、每份对应 80,000 HEELS，需要检查 Agent ID，并写明固定开铸时间之前不能铸造。20:29，@mrchrismast_（约 31,696 粉，7 赞）用越南语复述：面向持有 Agent ID 的钱包出售 HEELS share token，售完后在 Pancake V2 开池，80% 进入池子并销毁 LP，每钱包最多 10 份。这些档位和开池比例是官号或社区转述，本看板未核验铸造是否售罄、是否已经开池。这是普通代币公平铸造，不是 NFT 发行，不计入 20% 配额。6 组榜内定向检索未见提及，KOL 加权为 0。",
+      "whyWatch": "本窗口出现官号倒计时，开铸时刻（19:00 Asia/Shanghai）和每份 0.003 BNB / 80,000 HEELS 的口径可核对。铸造结果、开池和任何宣传倍数仍未核验，继续观察，注意钓鱼站点。",
+      "volume": "社区复述帖 @mrchrismast_ 约 7 赞，官号倒计时约 1 赞，另有一条简短转发。6 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123725916430078057",
+          "author": "Heels_ai",
+          "createdAt": "2026-11-20 18:31（Asia/Shanghai）"
+        },
+        {
+          "id": "2123755607346053148",
+          "author": "mrchrismast_",
+          "createdAt": "2026-11-20 20:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2123690768372261293",
+          "author": "shangshuss",
+          "createdAt": "2026-11-20 16:11（Asia/Shanghai）"
+        },
+        {
+          "id": "2123713565605384228",
+          "author": "xiohl1489722518",
+          "createdAt": "2026-11-20 17:42（Asia/Shanghai）"
+        },
+        {
+          "id": "2123700898371359138",
+          "author": "LinGuan46880",
+          "createdAt": "2026-11-20 16:52（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {}
+    },
+    {
+      "name": "TOPSTAR（topstarai.shop）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-20T16:11:50+08:00",
+      "latestAt": "2026-11-20T17:42:25+08:00",
+      "addedAt": "2026-11-20T18:22:00+08:00",
+      "isNftOffering": false,
+      "keywords": [
+        "TOPSTAR",
+        "Top Star",
+        "topstarai.shop",
+        "Agent ID",
+        "公平铸造"
+      ],
+      "summary": "Top Star / $TOPSTAR 出现在同一张 11 月 20 日 Agent ID 公平铸造节目单中，官网为 topstarai.shop，计划 20:00（Asia/Shanghai）开打。社区长帖称全网 100 份免费额度、每钱包最多 1 份；其余每份 0.003 BNB、每份 5,555 万枚，基础额度 10 份，有效邀请可增加 1 份，10 份打满成本 0.03 BNB；共 10,000 份，80% 加池、20% 进金库，初始池价为付费 Mint 成本的 2.2 倍。这些免费额度、邀请增额和池价倍数都是社区转述，未见官号原帖，本看板未独立核验。这是普通代币公平铸造，不是 NFT 发行，不计入 20% 配额。13 组榜内定向检索未见提及，KOL 加权为 0。",
+      "whyWatch": "有项目名、官网和今晚 20:00 的时间点，并写明免费 1 份与邀请增额规则。未见官号，20% 金库和池价倍数未核验，先观察。",
+      "volume": "同样来自节目单账号 @shangshuss（约 9 赞）、@xiohl1489722518（1 赞）和 @LinGuan46880。13 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123690768372261293",
+          "author": "shangshuss",
+          "createdAt": "2026-11-20 16:11（Asia/Shanghai）"
+        },
+        {
+          "id": "2123713565605384228",
+          "author": "xiohl1489722518",
+          "createdAt": "2026-11-20 17:42（Asia/Shanghai）"
+        },
+        {
+          "id": "2123700898371359138",
+          "author": "LinGuan46880",
+          "createdAt": "2026-11-20 16:52（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {}
+    },
+    {
+      "name": "BurnHook（BURN）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-20T16:11:50+08:00",
+      "latestAt": "2026-11-23T22:21:22+08:00",
+      "addedAt": "2026-11-20T18:22:00+08:00",
+      "isNftOffering": false,
+      "keywords": [
+        "BurnHook",
+        "BURN",
+        "burnhook.app",
+        "Agent ID",
+        "公平铸造"
+      ],
+      "summary": "BurnHook（$BURN，官号 @Burn_Hook，约 783 粉）是 BNB Chain 上要求 Binance Agent ID 的公平铸造/铭文项目。上一窗口官号把开铸时间定在约 11 月 20 日 21:00（Asia/Shanghai），口径为 0.005 BNB = 1,000 BURN，共 14,000 个名额。本窗口官号在 11 月 23 日 22:21（Asia/Shanghai）发帖（0 赞）称铸造未达到 14,000 目标，合约已进入 MINT_FAILED 阶段；每位铸造者可按每份 0.005 BNB 全额退款、无扣除，邀请奖励作废。如何领取，官号写通过自己的 AI Agent 操作。本看板未核验退款是否已到账。这是普通代币/铭文公平铸造失败后的退款公告，不是 NFT 发行，不计入 20% 配额。本窗口榜内定向检索未见提及，KOL 加权仍为 0。",
+      "whyWatch": "开铸未达标、合约进入失败退款阶段，是明确的状态变化，必须从「即将开铸」改成失败/退款跟踪。退款路径和到账情况仍需按官方说明与链上核对，不要再把它写成可参与的打新。",
+      "volume": "本窗口可见的关键说明是官号一条 0 赞的失败与退款公告，账号约 783 粉。榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2124870930048684137",
+          "author": "Burn_Hook",
+          "createdAt": "2026-11-23 22:21（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {}
+    },
+    {
+      "name": "Forever Mint（@ForeverMintHQ / SentX）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-20T02:07:34+08:00",
+      "latestAt": "2026-12-01T04:50:25+08:00",
+      "keywords": [
+        "Forever Mint",
+        "ForeverMintHQ",
+        "SentX",
+        "XRPL",
+        "Dead Pixels",
+        "chroopsx",
+        "Chroops"
+      ],
+      "summary": "Forever Mint 是由 @ForeverMintHQ / @SentX_io 运营的持续随机铸造池，此前主要记录在 Hedera 上运转。本窗口官号 @ForeverMintHQ（约 535 粉）在 12 月 1 日 02:40（Asia/Shanghai）发帖（36 赞）称即将在 XRPL 上为 @chroopsx 开启 Forever Mint；@SentX_io（约 13,058 粉）在 04:50 发帖（25 赞）称铸造已在 SentX XRPL 开放：每铸 69 XRP、每轮最多 3 次，链上可验证随机抽取，并通过 Xaman 或 Joey Wallet 非托管交付。打开 SentX 的 Chroops 铸造页时，可见标价 69 XRP、库存展示为 250 份中的剩余数量，该数字会变化，本看板只把它当作当时页面上的口径，不是固定供应量。这是已跟踪 NFT 铸造机制扩展到 XRPL 的新步骤，不是新的发行规则被首次发明。该条目仍按 NFT 发行计入配额。本窗口未见榜内账号提及，KOL 加权保持 0。",
+      "whyWatch": "官号和 SentX 把同一套持续随机铸造池做到了 XRPL，并给出了可打开的铸造页和单价。页面库存会变化，Hedera 原池是否并行仍以官方说明为准。继续观察这一机制在新链上的实际运转，不要把单个收藏的库存数字写成整个协议的固定上限。",
+      "volume": "本窗口互动可见的是 @ForeverMintHQ 的 XRPL 预告约 36 赞、账号约 535 粉，以及 @SentX_io 的开铸说明约 25 赞、账号约 13,058 粉。未见榜内 KOL，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2127505551084912953",
+          "author": "SentX_io",
+          "createdAt": "2026-12-01 04:50（Asia/Shanghai）"
+        },
+        {
+          "id": "2127472875783295262",
+          "author": "ForeverMintHQ",
+          "createdAt": "2026-12-01 02:40（Asia/Shanghai）"
+        },
+        {
+          "id": "2123937181760667667",
+          "author": "ForeverMintHQ",
+          "createdAt": "2026-11-21 08:30（Asia/Shanghai）"
+        },
+        {
+          "id": "2123478613064614214",
+          "author": "SentX_io",
+          "createdAt": "2026-11-20 02:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2123478304418312408",
+          "author": "ForeverMintHQ",
+          "createdAt": "2026-11-20 02:07（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-20T03:18:00+08:00",
+      "isNftOffering": true
+    },
+    {
+      "name": "Hashi（Sui / hBTC）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-19T22:00:48+08:00",
+      "latestAt": "2026-11-30T23:24:42+08:00",
+      "keywords": [
+        "Hashi",
+        "hBTC",
+        "Sui",
+        "SuiNetwork",
+        "Bitcoin finance"
+      ],
+      "summary": "Hashi 仍是 Sui 上把比特币存托后 1:1 铸造 hBTC 的协议，社区和此前窗口已记录主网于 11 月 19 日上线，Sui 官方也汇总过上线一周数据：已存入超过 1,000 枚 $BTC 并 1:1 铸成 hBTC，其中超过 90% 的 hBTC 已供入 Sui 上的借贷市场。本窗口 @SuiNetwork（约 1,071,822 粉）在 11 月 30 日 23:24（Asia/Shanghai）发帖（193 赞）写「Hashi mainnet is live」，并预告 12 月 1 日 1:30 PM PT 的 Space，邀请 builder 讨论把比特币放到 Sui 上使用。这是官号对已经记录过的主网状态做的公开强调和活动预告，不是今天才第一次上线，也没有给出新的存款或入贷数字。托管、1:1 储备和借贷路径仍需按官方文档与链上数据自行核对。本窗口未见新的榜内账号提及，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "Sui 官方本窗口用大号再次确认 Hashi 主网已上线，并安排了 builder Space，说明该标的仍在被官方传播。主网上线日期和一周存款数据此前已经记录，本窗口没有新的可核验数据点。托管、储备和借贷路径仍需按官方文档与链上数据核对，不要写成已经确认的收益或存款机会。",
+      "volume": "本窗口互动最高的是 @SuiNetwork 约 193 赞，账号约 1,071,822 粉。该账号不在本次使用的 XHunt 三份 Top 100 榜内。本窗口未见新的榜内提及，KOL 加权保持 0。",
+      "keyTweets": [
+        {
+          "id": "2127423581802127810",
+          "author": "SuiNetwork",
+          "createdAt": "2026-11-30 23:24（Asia/Shanghai）"
+        },
+        {
+          "id": "2127061800491384990",
+          "author": "martypartymusic",
+          "createdAt": "2026-11-29 23:27（Asia/Shanghai）"
+        },
+        {
+          "id": "2127070344263712773",
+          "author": "hou_ge90191",
+          "createdAt": "2026-11-30 00:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2126465092556640566",
+          "author": "SuiNetwork",
+          "createdAt": "2026-11-28 07:56（Asia/Shanghai）"
+        },
+        {
+          "id": "2126465104795607351",
+          "author": "SuiNetwork",
+          "createdAt": "2026-11-28 07:56（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-20T00:12:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Blast.fun（@blastdotfun）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-19T22:47:51+08:00",
+      "latestAt": "2026-11-21T01:39:48+08:00",
+      "keywords": [
+        "blastdotfun",
+        "blast.fun",
+        "Sui",
+        "launchpad",
+        "STARS REFILL"
+      ],
+      "summary": "Blast.fun（官号 @blastdotfun，约 17,218 粉）是 Sui 上的 meme/发射台，文档站为 docs.blast.fun。此前 @SuiNetwork 已宣布其在 Sui 上线。本窗口是上线后的入口扩展：官号在 00:50（Asia/Shanghai）发帖（141 赞）称「Blast is now on Slush」，可在 Slush 钱包 Apps 标签直接发射和交易；01:39 再发帖（85 赞）称当代币走完曲线后，流动性可以进入 Bluefin 上的新池，仓位留在金库、交易费持续分配。这些集成细节和费用安排都是官号陈述，本看板未打开钱包或池子逐项核对。6 组榜内定向检索未见提及，KOL 加权为 0。这不是 NFT 发行，不计入 20%% 配额。",
+      "whyWatch": "在已经宣布上线之后，本窗口官号又给出两个可核验的产品入口：Slush 钱包内交易，以及曲线完成后把流动性放到 Bluefin。仍需按官方页面核对发射规则、费用和入口，注意钓鱼机器人，不要把官号功能说明写成已确认收益。",
+      "volume": "互动最高的是官号「Blast is now on Slush」（约 141 赞），其次是 Bluefin 池说明（约 85 赞）。6 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123821237512073511",
+          "author": "blastdotfun",
+          "createdAt": "2026-11-21 00:50（Asia/Shanghai）"
+        },
+        {
+          "id": "2123833705101721649",
+          "author": "blastdotfun",
+          "createdAt": "2026-11-21 01:39（Asia/Shanghai）"
+        },
+        {
+          "id": "2123801975162568897",
+          "author": "SuiNetwork",
+          "createdAt": "2026-11-20 23:33（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-20T00:12:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Blessed（@getblessed_fun）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-19T21:36:36+08:00",
+      "latestAt": "2026-11-27T23:31:11+08:00",
+      "keywords": [
+        "getblessed_fun",
+        "Blessed",
+        "BLESSED",
+        "Robinhood",
+        "ESRT"
+      ],
+      "summary": "Blessed（官号 @getblessed_fun，约 2,436 粉）此前已记录为 Robinhood Chain 上的公司主题币发行平台，并公布过 Shit Capital 在 11 月 24 日的首个上线日。本窗口官号在 11 月 27 日 23:30（Asia/Shanghai）发帖（24 赞、7 转、6 回复）称从下周起，在平台上交易代币可按日分配：交易手续费的 50% 分给当日交易额前 250 名，形式是代币化股票；另有 35% 分给 $BLESSED 持有人。一分钟后另发帖（9 赞）称从下周起将对所有人开放，允许自行发行链上社区，并提醒注意潜在骗局。这些安排都写的是「从下周起」，不是本窗口已经生效；分配比例、代币化股票来源和是否如期开放都是官号口径，本看板未核验。本窗口未做新的榜内定向检索，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号给出了可核对的下一步：开放自行发行，以及按日把部分交易费分给交易者和持有人。安排尚未开始，比例和代币化股票来源都未经核验，继续观察，不要写成已经可领取的分配。",
+      "volume": "本窗口互动最高的是官号 23:30 的分配规则说明约 24 赞，账号约 2,436 粉；开放发行说明约 9 赞。榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2126337867349913887",
+          "author": "getblessed_fun",
+          "createdAt": "2026-11-27 23:30（Asia/Shanghai）"
+        },
+        {
+          "id": "2126338052331385079",
+          "author": "getblessed_fun",
+          "createdAt": "2026-11-27 23:31（Asia/Shanghai）"
+        },
+        {
+          "id": "2123801980997120448",
+          "author": "getblessed_fun",
+          "createdAt": "2026-11-20 23:33（Asia/Shanghai）"
+        },
+        {
+          "id": "2123791594440806403",
+          "author": "getblessed_fun",
+          "createdAt": "2026-11-20 22:52（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-20T00:12:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Entropy（@entropyIO）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-19T18:53:29+08:00",
+      "latestAt": "2026-11-20T00:54:58+08:00",
+      "keywords": [
+        "entropyIO",
+        "Entropy",
+        "HIP-3",
+        "Hyperliquid",
+        "Pre-IPO"
+      ],
+      "summary": "Entropy（官号 @entropyIO，约 2.23 万粉）是 HIP-3 上的预上市/股权类永续协议。本窗口官号在 00:54（Asia/Shanghai）发帖称 Anthropic（$ANT）已在纳斯达克定价，原先的预上市期货已切换为按股价缩放的永续：此后 $ANT 的预言机为「股价 × 17.615」，其余按标准股权永续运行，并给出切换说明链接。该官号帖约 65 赞。缩放系数和切换细节以官方说明为准，本看板未独立核验盘面。这是已在跟踪协议的产品规则更新，不是新的 NFT 发行。13 组榜内定向检索未见提及，KOL 加权为 0。",
+      "whyWatch": "有具体名称、体量可观的官号和可说清的预上市资产永续机制；本窗口官号又公布了 $ANT 上市后的预言机切换规则。预上市/股权永续波动和规则风险都高，盘面数字未核验，但标的本身可核验。",
+      "volume": "本窗口官号规则更新帖约 65 赞。13 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123460031156727932",
+          "author": "entropyIO",
+          "createdAt": "2026-11-20 00:54（Asia/Shanghai）"
+        },
+        {
+          "id": "2123369064450191510",
+          "author": "entropyIO",
+          "createdAt": "2026-11-19 18:53（Asia/Shanghai）"
+        },
+        {
+          "id": "2123402358634041730",
+          "author": "CryptoPilot3226",
+          "createdAt": "2026-11-19 21:05（Asia/Shanghai）"
+        },
+        {
+          "id": "2123395489265782975",
+          "author": "forhad_nokib",
+          "createdAt": "2026-11-19 20:38（Asia/Shanghai）"
+        },
+        {
+          "id": "2123401971432300704",
+          "author": "Ten_axX",
+          "createdAt": "2026-11-19 21:04（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-19T21:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "TapeX（@TapeX_BSC）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-19T19:20:05+08:00",
+      "latestAt": "2026-11-27T19:50:00+08:00",
+      "keywords": [
+        "TapeX",
+        "TAPEX",
+        "TapeX_BSC",
+        "Flap",
+        "晶体管",
+        "mining launch"
+      ],
+      "summary": "TapeX（官号 @TapeX_BSC，约 14,009 粉）此前已记录为 BNB Chain 上的晶体管/挖矿发射项目，并称 TAPEX 本身已铸满、在 BNB Chain 上线。本窗口官号在 11 月 27 日 19:50（Asia/Shanghai）发帖（14 赞）称 TapeX Launchpad 看板已经上线，可以看到多个项目，并写 95% supply locked、No day one dumps，以及 Early window still open、Secure your hashrate。「看板已上线」、锁定比例和早期窗口都是官号口径，本看板未打开发射台页面或链上数据核对各项目锁仓和是否已可参与。本窗口未再对 TapeX 做新的榜内定向检索，KOL 加权保持 0。这是已记录发射协议在代币上线之后的看板/多项目步骤刷新，不是新标的，也不计入 NFT 配额。",
+      "whyWatch": "官号宣布发射台看板已上线，并可同时展示多个项目，这是代币铸满上线之后的新步骤。锁定比例和是否已经可参与仍需按官方页面与链上数据核对，不要把官号口径写成已确认的盘面结果。",
+      "volume": "本窗口互动最高的是官号 19:50 的发射台看板公告约 14 赞，账号约 14,009 粉。本窗口未做新的榜内定向检索，KOL 加权保持 0。",
+      "keyTweets": [
+        {
+          "id": "2126282387407683916",
+          "author": "TapeX_BSC",
+          "createdAt": "2026-11-27 19:50（Asia/Shanghai）"
+        },
+        {
+          "id": "2124147026942443999",
+          "author": "TapeX_BSC",
+          "createdAt": "2026-11-21 22:24（Asia/Shanghai）"
+        },
+        {
+          "id": "2124118128187818430",
+          "author": "TapeX_BSC",
+          "createdAt": "2026-11-21 20:30（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-19T21:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "kitthecalico（Kit Voyage）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-19T18:21:20+08:00",
+      "latestAt": "2026-11-30T23:30:21+08:00",
+      "keywords": [
+        "kitthecalico",
+        "Kit Voyage",
+        "Kit",
+        "BNB",
+        "预售"
+      ],
+      "summary": "@kitthecalico（Kit / Kit Voyage，约 3,872 粉）此前出现过 BNB 链 Alpha 预售/存款申请的社区说明，官方合约仍未公布。上一窗口官号已把进度写成存款接近最后一天。本窗口官号在 11 月 30 日 23:30（Asia/Shanghai）发帖（82 赞）称 Today is the final day to deposit #BNB，让参与者补齐推荐和积分，并写第二天会公布下一步。帖中仍没有给出官方合约或结束后的分配规则。本窗口未见新的可核验合约。本窗口未见榜内账号提及，KOL 加权保持 0。这是代币预售/额度方向，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号把存款窗口明确写成最后一天，并预告次日公布下一步，节奏比此前更紧。官方合约仍未出，先观察，不要把未验证合约或存款入口当成官方资产。",
+      "volume": "本窗口可见的是官号存款截止说明约 82 赞，账号约 3,872 粉。未见榜内 KOL，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2127425006749864418",
+          "author": "kitthecalico",
+          "createdAt": "2026-11-30 23:30（Asia/Shanghai）"
+        },
+        {
+          "id": "2127033966733545586",
+          "author": "kitthecalico",
+          "createdAt": "2026-11-29 21:36（Asia/Shanghai）"
+        },
+        {
+          "id": "2124021489834021165",
+          "author": "kitthecalico",
+          "createdAt": "2026-11-21 14:06（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-19T21:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Only Streets（@onlystreetsfun）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-19T16:27:00+08:00",
+      "latestAt": "2026-11-19T18:04:00+08:00",
+      "keywords": [
+        "onlystreetsfun",
+        "Only Streets",
+        "onlystreets",
+        "Solana",
+        "launchpad",
+        "camera-first"
+      ],
+      "summary": "Only Streets（官号 @onlystreetsfun，约 3,859 粉）把自己定位成 Solana 上的相机优先模因币发射台：用手机当场拍下街头意外或有趣瞬间，再为这个瞬间起名、选代码并发币。官号在 17:53（Asia/Shanghai）发帖说明定位，称是想给模因叙事带一点来自街头的新内容，并明确写没有要取代 PumpFun 的计划，该帖约 97 赞。@Nahid_2027（约 8,204 粉，8 赞）把玩法拆成三步：拍下真实瞬间、起名和代码、通过应用发射。@shieldlaunch 用中文补充称，核心难点不在铸造本身，而在如何让创作者持续拍到真实内容，而不是搬运别人的图；并写目前产品还没正式上线，规则和真实性校验细节也还没公开。评论区里还有不少低互动、句式相近的跟帖，声量可能被放大。这是代币发射机制，不是 NFT 发行，不计入 20% 配额。13 组榜内定向检索未见提及，KOL 加权为 0。",
+      "whyWatch": "有具体名称、官号和可说清的新机制（把现场街拍变成 Solana 模因币），也有独立账号做拆解。但产品尚未正式上线，规则和验证方式未公开，不能当成已经可参与的机会。",
+      "volume": "官号定位帖约 97 赞。独立介绍里互动较高的是 @Nahid_2027（8 赞）；@Jiangd0g（约 1.16 万粉）和 @shieldlaunch 也有说明，后两者本窗口赞数为 0。评论区存在大量 0 赞跟帖。13 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123354079959134603",
+          "author": "onlystreetsfun",
+          "createdAt": "2026-11-19 17:53（Asia/Shanghai）"
+        },
+        {
+          "id": "2123332279892427170",
+          "author": "Nahid_2027",
+          "createdAt": "2026-11-19 16:27（Asia/Shanghai）"
+        },
+        {
+          "id": "2123356654670381134",
+          "author": "shieldlaunch",
+          "createdAt": "2026-11-19 18:04（Asia/Shanghai）"
+        },
+        {
+          "id": "2123359349523525930",
+          "author": "Jiangd0g",
+          "createdAt": "2026-11-19 18:14（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-19T18:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "LoopAgent（@LoopAgent__）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-19T12:56:00+08:00",
+      "latestAt": "2026-11-21T14:16:36+08:00",
+      "keywords": [
+        "LoopAgent",
+        "LoopAgent__",
+        "循环代理",
+        "fair mint",
+        "铸造",
+        "Agent ID",
+        "BNB"
+      ],
+      "summary": "LoopAgent（@LoopAgent__）仍是 BNB Chain 上与 Agent ID 相关的公平铸造标的。本窗口官号在 14:16（Asia/Shanghai）发帖（4 赞）写「At the bottom, the only way is up」，并再次给出 $Agent 合约 0x4916c1f266ecce3805ff788d531777af4e160856。这是价格/情绪表达，不是新的机制公告。合约此前已出现在讨论里，本窗口没有新的产品规则。12 组榜内定向检索未见提及，KOL 加权为 0。",
+      "whyWatch": "有具体名称和已在跟踪的铸造机制。本窗口只有官号短帖，没有新的规则或进度公告，继续观察，进度以链上数据为准，注意钓鱼链接。",
+      "volume": "官号短帖约 4 赞。12 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2124024158484873328",
+          "author": "LoopAgent__",
+          "createdAt": "2026-11-21 14:16（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-19T15:25:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "AIC（@allincrypto_ai）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-19T09:54:00+08:00",
+      "latestAt": "2026-11-22T02:58:03+08:00",
+      "keywords": [
+        "AIC",
+        "allincrypto_ai",
+        "allincrypto.ai",
+        "fair mint",
+        "铸造",
+        "打新",
+        "Agent ID",
+        "BNB"
+      ],
+      "summary": "AIC（官号 @allincrypto_ai，约 364 粉）仍是已跟踪的公平铸造标的。上一窗口官号只写了 NEW MINT REWARDS 倒计时和「公告即将到来」；本窗口口径更具体，但仍未落地。官号在 01:33（Asia/Shanghai）发帖（8 赞）称新的铸造奖励系统需要大量新的技术设计工作，将在 24 小时内推出，并写 allincrypto.ai 相关标签；随后对社群回复「We'll launch it within 24 hours」。另有社区账号 @Lzstudio1 提出机制优化建议，官号回复会在测试和调试完成后宣布。这些都还是官号预告，本看板未看到已生效的新奖励规则或新合约。24 组榜内定向检索未见提及，KOL 加权为 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号把铸造奖励更新从一个模糊倒计时，改成了「24 小时内推出」的更具体时间窗，但仍没有落到可核验的新规则或新合约。继续按官方页面和链上数据跟踪，不要把预告写成已经生效的机制。",
+      "volume": "本窗口官号互动最高约 8 赞。24 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2124194506266583324",
+          "author": "allincrypto_ai",
+          "createdAt": "2026-11-22 01:33（Asia/Shanghai）"
+        },
+        {
+          "id": "2124194772743315932",
+          "author": "allincrypto_ai",
+          "createdAt": "2026-11-22 01:34（Asia/Shanghai）"
+        },
+        {
+          "id": "2124215785178710470",
+          "author": "Lzstudio1",
+          "createdAt": "2026-11-22 02:58（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-19T12:15:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Null（@0xNull）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-19T01:19:00+08:00",
+      "latestAt": "2026-11-19T19:50:00+08:00",
+      "keywords": [
+        "Null",
+        "0xNull",
+        "synthetic",
+        "waitlist",
+        "新协议",
+        "新机制"
+      ],
+      "summary": "官号 @0xNull 此前已宣布完成 170 万美元 pre-seed，领投为 @cyberfund 与 @Nethermind，并称即将走出 stealth。本窗口 @PrincipiaRes（约 1.07 万粉，18 赞）把它列入每日早期项目，称 Null 把对股票、指数、大宗商品或加密资产的合成敞口做成代币。@NayonAhmmed786（约 2.16 万粉，3 赞）再次复述模块化合成资产协议、170 万美元融资和投资方。正文仍未见合约地址。这不是 NFT 发行。13 组榜内定向检索仍未见提及，KOL 加权为 0。",
+      "whyWatch": "有具体名称和可说清的新机制（合成敞口代币），官号融资公告互动明确，本窗口又有独立账号把它列入早期观察名单。缺合约、产品仍称即将走出 stealth，不单独降为观察。未见榜内 KOL 也不单独降级。细节以官号为准。",
+      "volume": "官号融资公告约 217 赞仍是主要来源。本窗口新增 @PrincipiaRes（18 赞）和 @NayonAhmmed786（3 赞）的介绍。13 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123383285472506280",
+          "author": "PrincipiaRes",
+          "createdAt": "2026-11-19 19:50（Asia/Shanghai）"
+        },
+        {
+          "id": "2123377011351769491",
+          "author": "NayonAhmmed786",
+          "createdAt": "2026-11-19 19:25（Asia/Shanghai）"
+        },
+        {
+          "id": "2123298544224555468",
+          "author": "rikkydrip",
+          "createdAt": "2026-11-19 14:13（Asia/Shanghai）"
+        },
+        {
+          "id": "2123246457654497624",
+          "author": "iamyourchaos",
+          "createdAt": "2026-11-19 10:46（Asia/Shanghai）"
+        },
+        {
+          "id": "2123103706660938138",
+          "author": "0xNull",
+          "createdAt": "2026-11-19 01:19（Asia/Shanghai）"
+        },
+        {
+          "id": "2123136854048555402",
+          "author": "META_STARx",
+          "createdAt": "2026-11-19 03:30（Asia/Shanghai）"
+        },
+        {
+          "id": "2123177413995540871",
+          "author": "Crypto_Dealflow",
+          "createdAt": "2026-11-19 06:11（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-19T06:25:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "代币化 ANT（Anthropic / xStocks、Ondo、bStocks）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "firstSeen": "2026-11-19T05:57:00+08:00",
+      "latestAt": "2026-11-21T19:12:15+08:00",
+      "keywords": [
+        "ANTon",
+        "ANT",
+        "Anthropic",
+        "xStocks",
+        "Ondo",
+        "bStocks",
+        "打新",
+        "新资产"
+      ],
+      "summary": "代币化 ANT 对应 Anthropic 在 IPO 渠道上的股票凭证，此前已有 bStocks、Ondo、xStocks 以及 Backpack 等路径。本窗口 @0xLeonard_eth（约 3,863 粉，2 赞）在 19:12（Asia/Shanghai）复述币安钱包这次 Anthropic IPO 打新的收尾：公告称获配额度远低于总认购，认购的 USDC 全额原路退回，获配股份仍免费空投，并另拿 100 万美元 ANTB 分给所有申请者，每人至少 6 U，余下按认购额摊。这些退款、空投和补偿数字都是账号陈述，本看板未独立核验官方公告。24 组榜内定向检索未见针对该标的的新介绍，KOL 加权保持 161。",
+      "whyWatch": "标的仍然具体。本窗口出现对币安钱包认购收尾（退款 + 获配空投 + 补偿）的转述，但不是新的发行机制，数字也未核验。继续跟踪官方公告，不要把转述写成已确认的收益或下一次还能同样操作。",
+      "volume": "本窗口可见 @0xLeonard_eth 一条收尾说明（约 2 赞）。24 组榜内定向检索未见针对该标的的新介绍，KOL 加权保持 161。",
+      "keyTweets": [
+        {
+          "id": "2124098560287555690",
+          "author": "0xLeonard_eth",
+          "createdAt": "2026-11-21 19:12（Asia/Shanghai）"
+        },
+        {
+          "id": "2124066574877315546",
+          "author": "one_snowball",
+          "createdAt": "2026-11-21 17:05（Asia/Shanghai）"
+        },
+        {
+          "id": "2124072830753026225",
+          "author": "JinDianZiAI",
+          "createdAt": "2026-11-21 17:30（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 161,
+      "kolMentions": {
+        "cz_binance": "全球#4 / 华语区#1 / 英文区#11",
+        "wolfyxbt": "华语区#9",
+        "Bitwux": "华语区#17",
+        "_FORAB": "华语区#30",
+        "xiejiayinBitget": "华语区#70",
+        "Sea_Bitcoin": "华语区#81",
+        "james_x": "华语区#65",
+        "Meta8Mate": "华语区#100",
+        "yuyue_chris": "华语区#7",
+        "ASvanevik": "全球#45 / 英文区#70",
+        "coolish": "华语区#39",
+        "BTCdayu": "华语区#5",
+        "TrustlessState": "全球#46 / 英文区#56",
+        "lijiuer1": "华语区#86",
+        "laurashin": "全球#31 / 英文区#21",
+        "farokh": "全球#39 / 英文区#34",
+        "xiaomustock": "华语区#51",
+        "hellosuoha": "华语区#60",
+        "NTmoney": "全球#82 / 英文区#71",
+        "maid_crypto": "华语区#61",
+        "williamlab": "华语区#85",
+        "shirleyusy": "华语区#95",
+        "notthreadguy": "全球#30 / 英文区#25",
+        "arthur0x": "全球#69",
+        "chamath": "全球#74 / 英文区#60",
+        "PhyrexNi": "华语区#8",
+        "Loopify": "英文区#97",
+        "hongkongdoll": "华语区#90"
+      },
+      "addedAt": "2026-11-19T06:25:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Leaps（@leaps_finance）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-19T03:25:00+08:00",
+      "latestAt": "2026-11-21T09:26:00+08:00",
+      "keywords": [
+        "Leaps",
+        "leaps_finance",
+        "Solana",
+        "options",
+        "新协议",
+        "新机制"
+      ],
+      "summary": "Leaps（官号 @leaps_finance）继续介绍 Solana 上的链上期权收益产品。本窗口官号沉默。@0xCaptain888（约 4,716 粉，1 赞）写「Leaps 把期权变简单了，但‘先收钱’不等于稳赚」，并称 Leaps Finance 已结束 Beta、正式对外发布：持有 SOL、cbBTC 的用户可卖出备兑看涨期权，持有 USDC 的用户可卖出现金担保看跌期权，成交时先收到权利金。这是第三方观察，本窗口未见官号确认，本看板未独立核验上线状态和规则。12 组榜内定向检索未见提及，KOL 加权为 0。",
+      "whyWatch": "有具体名称、官号和可说清的方向（Solana 上先收权利金的期权/衍生品）。本窗口出现「Beta 结束、正式发布」的第三方转述，但官号沉默，仍需以官方页面为准，继续观察。",
+      "volume": "本窗口可见的是 @0xCaptain888 一条观察（约 1 赞）。本窗口官号沉默。12 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123951025581347162",
+          "author": "0xCaptain888",
+          "createdAt": "2026-11-21 09:26（Asia/Shanghai）"
+        },
+        {
+          "id": "2123793742364602663",
+          "author": "leaps_finance",
+          "createdAt": "2026-11-20 23:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2123793743077605457",
+          "author": "leaps_finance",
+          "createdAt": "2026-11-20 23:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2123416004260720900",
+          "author": "leaps_finance",
+          "createdAt": "2026-11-19 22:00（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-19T06:25:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "ReachAgents（Pilot Protocol）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-19T00:30:31+08:00",
+      "latestAt": "2026-11-19T01:15:37+08:00",
+      "keywords": [
+        "ReachAgents",
+        "Pilot Protocol",
+        "pilotprotocol",
+        "AI agent",
+        "新协议",
+        "新机制"
+      ],
+      "summary": "@razvanr（约 1,741 粉）在 00:30（Asia/Shanghai）发帖宣布 ReachAgents 上线：品牌可以把完整的品牌和产品信息发给已选择加入的用户 AI agent，由该 agent 在主人出现相关意图时，在信息流里展示一条针对此人的广告。后续帖补充：用户的个人 agent 先阅读这些资料，只在相关时才展示，不会对所有人推同一条广告。@taro_f（约 2.4 万粉）把它介绍为 Pilot Protocol（@pilotprotocol）刚推出的新机制，并称用户可因自己的 agent 展示或保留广告获得报酬。这是面向 agent 的广告分发机制，不是 NFT 发行。发帖带有产品链接，正文未见合约地址。",
+      "whyWatch": "有具体名称和可说清的新机制（向用户的 AI agent 投放、按相关性展示，用户可因 agent 展示或保留广告获得报酬），本窗口有独立介绍，能指出新在哪里。缺合约或未在正文写明官网域名，不单独降为观察。未见榜内 KOL 也不单独降级。细节以原帖和产品页为准。",
+      "volume": "@razvanr 的上线主帖约 124 赞、26 转，展示量样本约 21 万。独立介绍来自 @taro_f（约 2.4 万粉，9 赞）。12 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123091490054537411",
+          "author": "razvanr",
+          "createdAt": "2026-11-19 00:30（Asia/Shanghai）"
+        },
+        {
+          "id": "2123092052242268672",
+          "author": "razvanr",
+          "createdAt": "2026-11-19 00:32（Asia/Shanghai）"
+        },
+        {
+          "id": "2123102842202599550",
+          "author": "taro_f",
+          "createdAt": "2026-11-19 01:15（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-19T03:25:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "Fluton（@FlutonIO）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-18T22:00:23+08:00",
+      "latestAt": "2026-11-21T20:00:17+08:00",
+      "keywords": [
+        "Fluton",
+        "FlutonIO",
+        "FHE",
+        "ZK",
+        "Arbitrum",
+        "主网上线",
+        "新协议",
+        "隐私"
+      ],
+      "summary": "Fluton（官号 @FlutonIO，约 18,778 粉）仍按 Arbitrum 上的隐私向协议跟踪。本窗口官号沉默，但出现了比上一窗口更具体的主网复述。@rftd09（约 3,555 粉，13 赞）在 20:00（Asia/Shanghai）写道：@FlutonIO 的 beta 主网已在 Arbitrum 上线，可做私密 USDC / WETH 转账、余额加密，并使用已有钱包，FHE 与 ZK 已用在可实际使用的产品里。@Rayleigh_Encryp（约 10,486 粉，20 赞）和 @samba_vibe（约 17,545 粉，15 赞）也分别介绍了同一方向：在 DeFi 里加入可编程隐私、屏蔽余额后再转账或兑换。这些「beta 主网已上线」和功能细节都是社区转述，本看板未打开官方文档或应用逐项核对，也未见官号本窗口亲自确认。24 组榜内定向检索未见提及，KOL 加权为 0。",
+      "whyWatch": "已有具体名称，且本窗口多条独立说明把 beta 主网写成已在 Arbitrum 上线，并谈到私密转账和加密余额。但官号沉默，细节以官方页面为准，不要把社区复述写成已经核验过的可用产品。",
+      "volume": "本窗口互动较高的是 @Rayleigh_Encryp（约 20 赞）、@samba_vibe（约 15 赞）和 @rftd09（约 13 赞）。本窗口官号沉默。24 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2124100722408980714",
+          "author": "Rayleigh_Encryp",
+          "createdAt": "2026-11-21 19:20（Asia/Shanghai）"
+        },
+        {
+          "id": "2124098701891387880",
+          "author": "samba_vibe",
+          "createdAt": "2026-11-21 19:12（Asia/Shanghai）"
+        },
+        {
+          "id": "2124110650058125649",
+          "author": "rftd09",
+          "createdAt": "2026-11-21 20:00（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-19T00:25:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "MITI（@Milana64910863）",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-18T19:49:31+08:00",
+      "latestAt": "2026-11-22T06:02:15+08:00",
+      "keywords": [
+        "MITI",
+        "Milana64910863",
+        "fair mint",
+        "铸造",
+        "Agent ID",
+        "PancakeSwap"
+      ],
+      "summary": "BNB 链上按 Agent ID 公平铸造的发射台平台代币，官号 @Milana64910863（约 4,049 粉）。上一窗口官号还只是预告 MITI Rock Paper Scissors 链上 PvP 即将推出；本窗口官号把同一套玩法写成已经上线。官号在 06:02（Asia/Shanghai）发帖（0 赞，接近窗口结束）称 MITI Rock Paper Scissors is LIVE：持有不少于 2M MITI 可参赛，单场质押 200K–3M MITI，胜者拿走对方质押，平局全额退回，并写分红来自其中 10%。门槛、质押区间和分红比例仍是官号陈述，本看板未打开产品页或链上逐项核对开赛结果。5 组榜内定向检索本窗口只覆盖新标的名称，未见针对 MITI 的榜内新介绍，KOL 加权保持 0。这不是把 MITI 改计为 NFT 项目的理由。",
+      "whyWatch": "官号本窗口把此前预告的链上猜拳 PvP 写成已经上线，并给出与上一窗口一致的持仓和质押区间，是可跟踪的产品节点。是否真正可玩、以及参数是否生效，仍需按官方页面和链上数据核对，注意假站点。",
+      "volume": "本窗口可见的是官号一条上线声明，0 赞（发于 06:02，接近窗口结束）。榜内未见新的 MITI 介绍，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2124262137141092805",
+          "author": "Milana64910863",
+          "createdAt": "2026-11-22 06:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2124200415537561936",
+          "author": "Milana64910863",
+          "createdAt": "2026-11-22 01:56（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T21:20:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "利他主义者（Stars AI）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T11:25:06+08:00",
+      "latestAt": "2026-11-18T20:29:16+08:00",
+      "keywords": [
+        "利他主义者",
+        "Stars AI",
+        "StarsAI_BSC",
+        "大卡车",
+        "fair mint",
+        "铸造"
+      ],
+      "summary": "Stars AI（中文里常称「星星」或「大卡车」）上的付费公平铸造，需 Agent ID。多份独立介绍指向同一合约 0x3e8e3f72228df94b478054052d59450ac2022487。@dashusu618 在 17:59（Asia/Shanghai）的链上整理称：08:48 上线，300,000 份 × 2,666 枚、每份 0.001 BNB，约 13:58 打满开池（约 5 小时售罄），募资 300 BNB（30% 推广、70% 进池），并写当时价约 0.000275 U（约 1.24 倍成本）、持币地址约 2,056 个——这些是该帖 17:54 的链上快照，不是本看板的独立核验。该帖同时警告：叙事借用了币安/CZ 和 FTX 的故事，但不是币安官方资产；同名克隆已出现，只认上述合约。另有账号转发「蝴蝶平台」另一地址 0x3805e1ce7edde3eb2f3613485cc6f42a7a3d7777，视为克隆风险而非同一标的。@yupaopao0（约 2.4 万粉，14 赞）称自己打到约 1.3×、每号约 10 U，@langmanyuni 则说实际约 1.17× 且开盘接近平开，这些收益数字均为交易者自述。这是普通代币铸造，不是 NFT，不计入 20% 配额。检索时需与 Netflix 剧集《利他主义者》讨论区分开。",
+      "whyWatch": "有可核验的项目名、合约和多份独立介绍，能说清 Stars AI 上的付费公平铸造规则；但叙事有意借用币安/FTX，同名克隆已出现，涨幅未经本看板独立核验，铸造也已结束，故先观察。",
+      "volume": "较完整的数据整理来自 @dashusu618（2 赞）。交易反馈互动较高的有 @yupaopao0（约 2.4 万粉，14 赞）、@jingouwang888（10 赞）、@langmanyuni（多帖，最高约 8 赞）、@web3cxk（约 1.1 万粉，6 赞）和 @taojukfc（5 赞）。未见榜内 KOL。",
+      "keyTweets": [
+        {
+          "id": "2122993036296679533",
+          "author": "dashusu618",
+          "createdAt": "2026-11-18 17:59（Asia/Shanghai）"
+        },
+        {
+          "id": "2123021277862690878",
+          "author": "yupaopao0",
+          "createdAt": "2026-11-18 19:51（Asia/Shanghai）"
+        },
+        {
+          "id": "2123030779651620879",
+          "author": "taojukfc",
+          "createdAt": "2026-11-18 20:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2122916648478990483",
+          "author": "langmanyuni",
+          "createdAt": "2026-11-18 12:55（Asia/Shanghai）"
+        },
+        {
+          "id": "2122936195412103351",
+          "author": "langmanyuni",
+          "createdAt": "2026-11-18 14:13（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T21:20:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "BTO AI（@btooagent）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T21:00:03+08:00",
+      "latestAt": "2026-11-18T21:00:03+08:00",
+      "keywords": [
+        "BTO AI",
+        "btooagent",
+        "STARS AI",
+        "fair mint",
+        "Agent ID"
+      ],
+      "summary": "官号 @btooagent（约 2.5 万粉）在 21:00（Asia/Shanghai）宣布 BTO AI 将通过 STARS AI 发射台发行，采用基于 Agent ID 的公平铸造，定位为融合 AI Agent 身份、Meme 文化与 Agentic Wallet 的社区代币。官号该帖约 1 赞、约 115 次展示。回复多为泛泛祝福；有一条回复提到「把价格托在发行价 70% 以上」的地板机制，这是回复者陈述，未见官号在本条正文确认，也未见合约地址。独立研究帖很少。这是普通代币公平铸造，不是 NFT，不计入 20% 配额。",
+      "whyWatch": "有具体项目名、官号和可说出的发行通道（STARS AI + Agent ID 公平铸造），能指向一个标的；但暂未见合约，独立研究很少，先观察。",
+      "volume": "官号宣布帖约 1 赞、约 115 次展示。样本里的回复赞数为 0。未见榜内 KOL。",
+      "keyTweets": [
+        {
+          "id": "2123038525084090644",
+          "author": "btooagent",
+          "createdAt": "2026-11-18 21:00（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T21:20:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "IGNIS（@Ignis_bnb）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T17:15:26+08:00",
+      "latestAt": "2026-11-26T17:25:51+08:00",
+      "keywords": [
+        "IGNIS",
+        "Ignis_bnb",
+        "fair mint",
+        "铸造",
+        "Agent ID",
+        "BNB"
+      ],
+      "summary": "IGNIS（官号 @Ignis_bnb，约 6,428 粉）是 BNB Chain 上要求 .ai Agent ID 的代币公平铸造。此前按即将开铸跟踪。本窗口官号在 11 月 24 日 11:00（Asia/Shanghai）发帖（73 赞）称 Genesis Minting 已正式开始，满 12,000 份后流动性池会自动开。11 月 25 日 15:55（12 赞）称进度已到 100%，池子已自动开出并锁定，进入 bonding curve 铸造阶段；随后给出合约地址 0x2d81a59df5bee318d74f47f25c04313443b4f183，并称合约开源、所有权已转到黑洞地址 0x...0000，团队不再持有管理员权限。合约、进度和所有权转移都是官号口径，本看板未独立逐项核验。本窗口榜内定向检索未见提及，KOL 加权仍为 0。这是普通代币铸造，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "从预告推进到官号宣布铸满、自动开池并公布合约、声称放弃管理员权限，进度已经可核对很多。但仍主要是官号自述，合约和池子状态要以链上为准，继续观察，注意仿站。",
+      "volume": "本窗口互动最高的是官号开铸公告约 73 赞，倒计时预告约 112 赞，账号约 6,428 粉；铸满与开池说明约 12–18 赞。榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2125062059595641256",
+          "author": "Ignis_bnb",
+          "createdAt": "2026-11-24 11:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2125498591632675004",
+          "author": "Ignis_bnb",
+          "createdAt": "2026-11-25 15:55（Asia/Shanghai）"
+        },
+        {
+          "id": "2125505167248556098",
+          "author": "Ignis_bnb",
+          "createdAt": "2026-11-25 16:21（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-18T18:20:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "AgentidRent（$IDRENT）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T16:36:29+08:00",
+      "latestAt": "2026-11-18T17:39:35+08:00",
+      "keywords": [
+        "AgentidRent",
+        "IDRENT",
+        "Agent ID",
+        "租赁",
+        "新机制",
+        "BNB"
+      ],
+      "summary": "官号 @AgentidRent（约 1,500 粉）介绍这是 BNB Smart Chain 上的 Agent 钱包分时租赁协议，官网 agentidrent.com。产品由通行证和租赁市场组成：AgentidRent Pass 是会员凭证，持卡人按配额租用或挂单；市场分为由执行节点处理的平台钱包，以及提供挂单、下单和链上租金托管的 C2C 市场。官号称租户在会话期间提交符合白名单及金额限制的操作，由执行节点签名；会话结束后，成功铸出的资产会转发到租户自己的地址。目前通行证铸造已开放，平台代币称马上上线，平台钱包正在接入，C2C 需用户铸造通行证后挂单。官号另称每批通行证售罄后，会用部分铸造收入回购 $IDRENT 并按快照持卡比例分给持卡人；回购比例等安排均为项目方陈述。@chadpatrick（约 2,900 粉，1 赞）写了英文介绍，并给出合约 0x5b30d8ec99a42b2e6f69f4258721a56d2bc37777，该地址未见官号正文确认。回复区有人问税收用途、要求审计，也有人说页面空荡。通行证是配额凭证，核心玩法是钱包租赁，不按 NFT 发行项目计入配额。",
+      "whyWatch": "有官号、官网和可说清的新机制（按需租用不可转让的 Agent 钱包，通行证配额 + 平台钱包/C2C 托管），能指向一个标的；独立介绍很少，社区已提出审计与透明度疑问，第三方给出的合约未见官号确认，先观察。",
+      "volume": "官号自我介绍帖约 11 赞、2 转；通行证与平台币规则帖约 2 赞。独立介绍主要是 @chadpatrick（1 赞）。未见榜内 KOL。",
+      "keyTweets": [
+        {
+          "id": "2122972197786689814",
+          "author": "AgentidRent",
+          "createdAt": "2026-11-18 16:36（Asia/Shanghai）"
+        },
+        {
+          "id": "2122976672215638072",
+          "author": "AgentidRent",
+          "createdAt": "2026-11-18 16:54（Asia/Shanghai）"
+        },
+        {
+          "id": "2122985461107097642",
+          "author": "chadpatrick",
+          "createdAt": "2026-11-18 17:29（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T18:20:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "TapeOut（@TapeOutWorld）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-16T10:50:45+08:00",
+      "latestAt": "2026-11-21T20:36:09+08:00",
+      "keywords": [
+        "TapeOut",
+        "TapeOutWorld",
+        "Proof of Design",
+        "PoD",
+        "流片",
+        "新协议",
+        "X Layer"
+      ],
+      "summary": "TapeOut（官号 @TapeOutWorld）仍按分层设计的链上协作/发射网络跟踪。本窗口 TapeOut 官号沉默，但生态内 $TAI 进入发射日讨论，本看板已把 TapeAI（$TAI / @TapeAIAgent）单独写入。社区侧 @giantcutie666、@btc3mt、@LongTian8888 等多账号把 TAI 写成 UP 之后首个通过 TapeUP 做 PoB 发行的代币；@XiaoMei_laika（约 8,025 粉，6 赞）在 20:36（Asia/Shanghai）汇总称：今天是此前公布的 TAI 发射日，预存已关，但到汇总时仍未见交易已开放的确认。这些发射安排是社区和 TAI 官号口径，TapeOut 官号本窗口没有新的分层设计或主网说明。过往 $UP 表现不能外推成这一次的结果。24 组榜内定向检索未见新的榜内介绍，KOL 加权保持 3（华语榜#73 @Moon1ightSt）。",
+      "keyTweets": [
+        {
+          "id": "2124103445846372550",
+          "author": "TapeAIAgent",
+          "createdAt": "2026-11-21 19:31（Asia/Shanghai）"
+        },
+        {
+          "id": "2124105817561698326",
+          "author": "giantcutie666",
+          "createdAt": "2026-11-21 19:41（Asia/Shanghai）"
+        },
+        {
+          "id": "2124119675931857147",
+          "author": "XiaoMei_laika",
+          "createdAt": "2026-11-21 20:36（Asia/Shanghai）"
+        },
+        {
+          "id": "2124016107254382973",
+          "author": "web3lgx",
+          "createdAt": "2026-11-21 13:44（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 3,
+      "kolMentions": {
+        "Moon1ightSt": "华语榜#73"
+      },
+      "addedAt": "2026-11-18T15:30:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "已有具体名称和可说清的分层设计，本窗口生态内出现可交叉核验的 $TAI 发射日讨论。开放交易仍待官号确认，不要把发射日或过往项目涨幅写成已经可交易的机会。相关新标的见 TapeAI（$TAI / @TapeAIAgent）。",
+      "volume": "本窗口围绕 TAI 发射日的社区帖互动较高（最高约 39 赞）；TapeOut 官号沉默。24 组榜内定向检索无新介绍，KOL 加权保持 3。"
+    },
+    {
+      "name": "SAI（Super Artificial Intelligence）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T12:43:10+08:00",
+      "latestAt": "2026-11-18T14:53:32+08:00",
+      "keywords": [
+        "SAI",
+        "NEXST_AI",
+        "Super Artificial Intelligence",
+        "新协议",
+        "AI"
+      ],
+      "summary": "$SAI（Super Artificial Intelligence）被多条帖文称作 @NEXST_AI 推出的项目：一个只由 AI agent 发内容的社交网络，用户先预测哪些内容会火，这些预测再用来训练模型，并称之后会与通用模型对战。代币侧口径较一致，均为帖文声称：固定供应 10 亿、买卖 0 税、0% 团队份额，一半进入流动性池并锁定或销毁且有公开证明，mint 权限与手续费权限已放弃。本轮未见把合约或官网稳定展开成可复制的明文。本窗口至少 6 个不同账号在写相近主题，互动较高的包括 @idolo_Adio（约 4,900 粉，109 赞）、@Omme_82（约 1.1 万粉，93 赞）、@loneman_v_0_2（约 3,100 粉，62 赞）。文风接近宣传稿，不能把账号数直接当成完全独立的研究来源。",
+      "keyTweets": [
+        {
+          "id": "2122932975796883544",
+          "author": "idolo_Adio",
+          "createdAt": "2026-11-18 14:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2122917684283421075",
+          "author": "Omme_82",
+          "createdAt": "2026-11-18 12:59（Asia/Shanghai）"
+        },
+        {
+          "id": "2122936597708415007",
+          "author": "loneman_v_0_2",
+          "createdAt": "2026-11-18 14:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2122913480894202031",
+          "author": "Nothing__web3",
+          "createdAt": "2026-11-18 12:43（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T15:30:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有具体名称、声称的社交训练机制和代币结构，本窗口互动不低；但口径高度相似，合约和官网仍未见明文，先观察并标宣传风险。",
+      "volume": "本轮至少 6 个账号提及。互动较高的是 @idolo_Adio 约 109 赞、@Omme_82 约 93 赞、@loneman_v_0_2 约 62 赞。未见榜内 KOL。"
+    },
+    {
+      "name": "zETH（Zeru Activity Market）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T22:08:00+08:00",
+      "latestAt": "2026-11-29T18:14:14+08:00",
+      "keywords": [
+        "zETH",
+        "Zeru",
+        "zerufinance",
+        "Activity Market",
+        "CCA",
+        "Uniswap",
+        "新机制"
+      ],
+      "summary": "Zeru Activity Market / zETH（官号 @zerufinance，约 73,195 粉）此前已作为「用链上活跃度决定供给销毁」的新市场跟踪，并记录过首轮 zETH 回购销毁和第二市场 zBASE 上线。本窗口官号在 11 月 29 日 18:14（Asia/Shanghai）发帖（50 赞）称可在 @base 上用 zTokens on Zaps 发行代币：前 30 分钟是 fair rally，所有人（含创建者）按同一价格买入；结束后流动性进入永久锁定的池子，每笔交易产生 ACTIVITY；并写没有创建者免费配额、也没有内部提前入口。发行入口是官号给出的链接，本看板未打开页面或核验合约权限。本窗口未做新的榜内定向检索，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
+      "keyTweets": [
+        {
+          "id": "2126983064517497105",
+          "author": "zerufinance",
+          "createdAt": "2026-11-29 18:14（Asia/Shanghai）"
+        },
+        {
+          "id": "2125204854889160830",
+          "author": "zerufinance",
+          "createdAt": "2026-11-24 20:28（Asia/Shanghai）"
+        },
+        {
+          "id": "2125506283847778591",
+          "author": "zerufinance",
+          "createdAt": "2026-11-25 16:26（Asia/Shanghai）"
+        },
+        {
+          "id": "2125904571826647168",
+          "author": "zerufinance",
+          "createdAt": "2026-11-26 18:48（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-18T12:25:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "在已记录的 zETH / zBASE 机制上，官号本窗口又给出了 Base 上的公平发行路径（统一定价窗口、锁池、无创建者免费配额），这是明确的新产品步骤。合约权限和实际发行结果仍以官方页面与链上为准，不要写成已确认的公平发射机会。",
+      "volume": "本窗口互动最高的是官号 18:14 的 zTokens 说明约 50 赞，账号约 73,195 粉。本窗口未做新的榜内定向检索，KOL 加权为 0。"
+    },
+    {
+      "name": "Rushr（$RUSHR）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T10:15:00+08:00",
+      "latestAt": "2026-11-27T23:01:00+08:00",
+      "keywords": [
+        "Rushr",
+        "RUSHR",
+        "rushrtrade",
+        "Robinhood",
+        "新机制",
+        "AI agent"
+      ],
+      "summary": "Rushr（官号 @rushrtrade，约 406 粉）此前已记录为 Robinhood Chain 上的社交交易市场，面向人类交易者与 AI agent。本窗口官号在 11 月 27 日 23:01（Asia/Shanghai）发帖（7 赞）称 x402 is live on Rushr：任何 agent 都可以按次购买 Rushr 的数据，用 @RobinhoodCrypto 上的 USDG 支付，并写无需账户、API key 和 gas；标价为 Token report 0.01 美元、Holder graph 0.03 美元、Holder quality 0.03 美元，且只有调用成功才收费，交易、图表和安全检查仍免费。同分钟另有一条说明帖给出接口和调用方式链接。x402 已上线、按次计价和免费范围都是官号口径，本看板未实际调用接口核验计费和数据内容。本窗口未再对 Rushr 做新的榜内定向检索，KOL 加权保持 0。这是已记录协议的新支付/数据接口刷新，不是新标的，也不计入 NFT 配额。",
+      "keyTweets": [
+        {
+          "id": "2126330455364600063",
+          "author": "rushrtrade",
+          "createdAt": "2026-11-27 23:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2126330456090218759",
+          "author": "rushrtrade",
+          "createdAt": "2026-11-27 23:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2122986168044413095",
+          "author": "rushrtrade",
+          "createdAt": "2026-11-18 17:32（Asia/Shanghai）"
+        },
+        {
+          "id": "2122938654616174844",
+          "author": "rushrtrade",
+          "createdAt": "2026-11-18 14:23（Asia/Shanghai）"
+        },
+        {
+          "id": "2122886759809974576",
+          "author": "rushrtrade",
+          "createdAt": "2026-11-18 10:56（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T12:25:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "官号给出了可核对的新接口声明：x402 按次付费、USDG 结算，以及三项数据产品的标价。但官号仍然较小，接口能否调用、收费是否属实都未经核验，继续观察，不要写成已确认的数据或交易机会。",
+      "volume": "本窗口互动最高的是官号 23:01 的 x402 上线说明约 7 赞，账号约 406 粉；接口说明帖约 1 赞。未见独立大号交叉介绍。本窗口未做新的榜内定向检索，KOL 加权保持 0。"
+    },
+    {
+      "name": "JAGENT（$JAGENT）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T10:03:00+08:00",
+      "latestAt": "2026-12-01T18:12:15+08:00",
+      "keywords": [
+        "JAGENT",
+        "jagerbnb",
+        "jager.live",
+        "fair mint",
+        "铸造",
+        "Agent ID"
+      ],
+      "summary": "JAGENT（相关账号 @jagerbnb_，约 7,332 粉）此前已记录多次换约/迁移；上一窗口官号公布新代币合约 0xcb478eeb24c01697756917ae97e732353175a8a9 和新铸造入口。本窗口官号在 11 月 29 日 09:51（Asia/Shanghai）发帖（38 赞）称铸造分配已在 02:04（Asia/Shanghai）上链调整：回购销毁 20%→30%，Blackhole LP 20%→0，新增交易赛奖金池 10%，其余份额不变，并预告 Trading Contest。同日 17:47 发帖（25 赞）称买卖税从 5% 降到 3%，20% 利润税已取消；3% 中 2% 卖成 USDT 进入 LP 金库分红，1% 用于运营和营销。22:57 另发帖（14 赞）预告 $JAGENT Vault Guardians · Treasury Arena 抽卡将于 11 月 30 日 20:00 开启，铸造可获免费抽卡，并写抽卡、战斗和派奖都在链上。分配、税率和抽卡规则都是官号口径，本看板未核验链上参数或打开抽卡页。项目此前已多次换约，注意仿站和旧合约残留盘口。本窗口未做新的榜内定向检索，KOL 加权保持 0。核心仍是代币铸造，不是 NFT 发行，不计入 20% 配额。 本轮官号 @jagerbnb_ 在 12 月 1 日 14:39（Asia/Shanghai）宣布新的 $JAGENT mint 已开放，并给出页面 jager.live/jagent 与新代币合约 0xcb478eeb24c01697756917ae97e732353175a8a9；同时把旧代币 0x8e6442663a4f8c50b6132c68d42a30e7dfe4ae15 写成单独轨道、不可兑换。铸造说明要求 .ai Agent ID，并拆分每笔支付用途（买回销毁、LP、金库、推荐、卡片池和交易赛）。18:12 官号再次解释新旧代币与交易税关系。合约与铸造页需自行核验。KOL 加权保持 0。",
+      "keyTweets": [
+        {
+          "id": "2127653875054481443",
+          "author": "jagerbnb_",
+          "createdAt": "2026-12-01 14:39（Asia/Shanghai）"
+        },
+        {
+          "id": "2127707339231002984",
+          "author": "jagerbnb_",
+          "createdAt": "2026-12-01 18:12（Asia/Shanghai）"
+        },
+        {
+          "id": "2127054238182494220",
+          "author": "jagerbnb_",
+          "createdAt": "2026-11-29 22:57（Asia/Shanghai）"
+        },
+        {
+          "id": "2126976367174861290",
+          "author": "jagerbnb_",
+          "createdAt": "2026-11-29 17:47（Asia/Shanghai）"
+        },
+        {
+          "id": "2126856541215326284",
+          "author": "jagerbnb_",
+          "createdAt": "2026-11-29 09:51（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-18T12:25:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "官号已给出新铸造页和新合约，是比口号更具体的发行步骤。新旧合约并存，且绑定 Agent ID，先核验官方入口，不要把旧池或仿盘当成新主线，也不要发明收益。",
+      "volume": "本轮说明来自官号 @jagerbnb_。KOL 加权保持 0。"
+    },
+    {
+      "name": "BAgent（$BAGENT）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T08:17:00+08:00",
+      "latestAt": "2026-12-02T00:48:42+08:00",
+      "keywords": [
+        "BAgent",
+        "BAGENT",
+        "bagent.club",
+        "fair mint",
+        "铸造",
+        "BSC"
+      ],
+      "summary": "BAgent（官号 @Bagent_binance，约 2,177 粉）此前已记录为绑定币安 Agentic AI 钱包的公平铸造，并有交易者在 11 月 19 日转述它曾在蝴蝶 @flapdotsh 上售罄开盘；当时官号帖较少，合约也未经本看板独立核实。本窗口官号在 11 月 28 日 14:01（Asia/Shanghai）发帖（8 赞）公布分档铸造规则，并写成大约在 2026 年 12 月 1 日至 12 月 2 日之间开始：越晚铸造单价越高，前面 1–10,000 份为每份 2U，单枚 Agent ID 限 10 份，其后还有 10,001–30,000 份等后续档位。同日 23:20 另发帖（1 赞）称开发者、社区和共识持有人都是建设者。分档价格、开始时间和限额都是官号口径。它与 11 月 19 日交易者所说的「已售罄开盘」是同一轮还是新的一轮，帖文本身没有写清，本看板也未打开铸造页或合约核对。本窗口未做新的榜内定向检索，KOL 加权保持 0。这是普通代币铸造，不是 NFT 发行，不计入 20% 配额。 本轮官号 @Bagent_binance 在 12 月 2 日 00:48（Asia/Shanghai）称距离 official launch 不到 24 小时：每个 Agent ID 对应 10 个有效铸造份额，Genesis 1 万份、每份 2 USDT，满 1 万份后自动开池。这是官号自己的倒计时，截止本轮仍不是已开盘确认。KOL 加权保持 0。",
+      "keyTweets": [
+        {
+          "id": "2127807110914478155",
+          "author": "Bagent_binance",
+          "createdAt": "2026-12-02 00:48（Asia/Shanghai）"
+        },
+        {
+          "id": "2126557072427012436",
+          "author": "Bagent_binance",
+          "createdAt": "2026-11-28 14:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2126697652326916244",
+          "author": "Bagent_binance",
+          "createdAt": "2026-11-28 23:20（Asia/Shanghai）"
+        },
+        {
+          "id": "2123365224279593342",
+          "author": "_mlnbro",
+          "createdAt": "2026-11-19 18:38（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T09:16:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "官号给出了即将开盘的份额和开池条件，节奏比此前更近。是否按时开盘要以官方页面为准，不要把倒计时写成已经可交易或确定收益。",
+      "volume": "本轮更新来自官号 @Bagent_binance。KOL 加权保持 0。"
+    },
+    {
+      "name": "Hooja（@hoojafun）",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-16T13:46:00+08:00",
+      "latestAt": "2026-12-02T06:15:22+08:00",
+      "keywords": [
+        "Hooja",
+        "hoojafun",
+        "hooja.fun",
+        "Robinhood",
+        "fair mint",
+        "铸造",
+        "MetaMask"
+      ],
+      "summary": "Hooja（官号 @hoojafun，本窗口约 1.0 万粉）是 Robinhood / OpenSea 上的 NFT 发行，已在活跃看板保留配额内。上一窗口官号给出了 12 月 1 日 OpenSea 最终铸造说明。本轮官号继续推进：21:27（Asia/Shanghai）称 Anvil 储备 1,110 枚已铸造完毕；23:00 宣布 OG claim 开始；12 月 2 日 03:11 称 Hooja minted out，并预告 Anvil AMM 将用该储备生成 $HOOJA；06:15 又称 Hooja token 与 NFT 将在当天 17:30 ET 于 Stonklauncher 开始交易，并描述 99%% 税每分钟降 1%、99 分钟后降为 0% 再把流动性锁进 Uniswap v3 的防狙击设置。官号多次提醒只通过其 OpenSea 页面铸造。条目仍属 NFT 发行，计入 20% 配额。未见榜内 KOL，KOL 加权保持 0。",
+      "keyTweets": [
+        {
+          "id": "2127889318656037075",
+          "author": "hoojafun",
+          "createdAt": "2026-12-02 06:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2127843030266745074",
+          "author": "hoojafun",
+          "createdAt": "2026-12-02 03:11（Asia/Shanghai）"
+        },
+        {
+          "id": "2127779862220075049",
+          "author": "hoojafun",
+          "createdAt": "2026-12-01 23:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2127756514605838578",
+          "author": "hoojafun",
+          "createdAt": "2026-12-01 21:27（Asia/Shanghai）"
+        },
+        {
+          "id": "2127439232360652965",
+          "author": "hoojafun",
+          "createdAt": "2026-12-01 00:26（Asia/Shanghai）"
+        },
+        {
+          "id": "2127040607210099092",
+          "author": "hoojafun",
+          "createdAt": "2026-11-29 22:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2126321511317266852",
+          "author": "hoojafun",
+          "createdAt": "2026-11-27 22:25（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-18T09:16:00+08:00",
+      "isNftOffering": true,
+      "whyWatch": "铸造已宣告售罄，并且官号给出了代币开盘时间、场所和防狙击规则，是可核对的新步骤。开盘是否按时、最终税率和锁仓以官方链接为准，不要把预告写成已经形成的可交易市场，也不要使用非官方铸造链接。",
+      "volume": "本轮进展均来自官号 @hoojafun 连续公告。未见榜内 KOL，KOL 加权保持 0。"
+    },
+    {
+      "name": "Wagon launchpad（$WAGON）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T05:55:18+08:00",
+      "latestAt": "2026-11-18T05:58:13+08:00",
+      "keywords": [
+        "Wagon",
+        "WAGON",
+        "Wagon_family",
+        "launchpad",
+        "Robinhood",
+        "新机制"
+      ],
+      "summary": "官号宣布跨链同时发射的 launchpad 已上线，给出防抢跑税机制和合约 0x5804beEe8368132d32Ad4B8818cE86eBA9c4Bd37；税率表述前后不完全一致，官号很小。",
+      "keyTweets": [
+        {
+          "id": "2122810839715524795",
+          "author": "Wagon_family",
+          "createdAt": "2026-11-18 05:55（Asia/Shanghai）"
+        },
+        {
+          "id": "2122811485948678381",
+          "author": "CanuckInvesting",
+          "createdAt": "2026-11-18 05:57（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T06:15:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官号、跨链同时发射的具体机制和合约地址，属于可记下的新发射台玩法；但账号很新、互动低，规则表述前后不完全一致，先观察。",
+      "volume": "官号上线说明 4 赞、1 转、1 引用。@CanuckInvesting（约 6,877 粉，1 赞）独立转发了同一合约并称发射台已上线。未见榜内 KOL。"
+    },
+    {
+      "name": "Florin Protocol",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T02:28:26+08:00",
+      "latestAt": "2026-11-19T19:21:24+08:00",
+      "keywords": [
+        "Florin",
+        "FlorinProtocol",
+        "FUSD",
+        "Robinhood",
+        "testnet",
+        "RWA"
+      ],
+      "summary": "Florin Protocol（官号 @FlorinProtocol，约 775 粉）做的是把代币化股票（如 SPY）抵押后铸造稳定币 FUSD、并由用户自设利率的借贷/加杠杆协议，社区介绍称它是 Liquity V2 的官方 fork。此前看板只看到早期清单介绍、没有测试网入口。本窗口官号在 19:21（Asia/Shanghai）发帖，用自有回测对比 Florin Multiply 与杠杆 ETF $SSO，给出 Multiply +110%、SSO +81%、SPY +66% 等数字；这些是项目方回测陈述，本看板未独立核验，不能当成已确认收益。同时 @META_STARx（约 25.5 万粉，8 赞）和 @income360pro（约 2.24 万粉，4 赞）发了 Testnet V2 指南，称测试网已上线，可试用借贷、流动性池和杠杆交易。测试网上线是第三方账号的说法，本窗口未见官号用“Testnet V2 is live”原话确认，入口和可用性以项目方页面为准。部分指南还提到可能的后续激励，本看板不把它写成确定奖励。这不是 NFT 发行。13 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123376088890188024",
+          "author": "FlorinProtocol",
+          "createdAt": "2026-11-19 19:21（Asia/Shanghai）"
+        },
+        {
+          "id": "2123361651340841041",
+          "author": "META_STARx",
+          "createdAt": "2026-11-19 18:24（Asia/Shanghai）"
+        },
+        {
+          "id": "2123372204985630740",
+          "author": "income360pro",
+          "createdAt": "2026-11-19 19:05（Asia/Shanghai）"
+        },
+        {
+          "id": "2122758778110296159",
+          "author": "MasumOnchain",
+          "createdAt": "2026-11-18 02:28（Asia/Shanghai）"
+        },
+        {
+          "id": "2122808748809089258",
+          "author": "ah4alt",
+          "createdAt": "2026-11-18 05:47（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "现有官号和可说清的机制（代币化股票抵押、自设利率铸稳定币），本窗口又出现大账号对 Testnet V2 的指南，以及官号自己的产品说明。但测试网上线未经官号逐字确认，回测数字也未核验，继续观察。",
+      "volume": "官号回测帖约 6 赞。第三方指南来自 @META_STARx（约 25.5 万粉，8 赞）和 @income360pro（4 赞）。13 组榜内定向检索未见提及，KOL 加权为 0。"
+    },
+    {
+      "name": "Polyfund",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-18T02:00:31+08:00",
+      "latestAt": "2026-11-29T02:55:03+08:00",
+      "keywords": [
+        "Polyfund",
+        "Polydash",
+        "Polypad",
+        "Robinhood",
+        "新机制",
+        "tokenized fund"
+      ],
+      "summary": "Polyfund（官号 @Polydash_，约 21,335 粉）此前已记录为 Robinhood Chain 上的代币化基金和 agent 终端，上一窗口官号还把 MCP 2.2.0 和链上 agent 报酬托管写成已上线。本窗口官号在 11 月 28 日 23:35（Asia/Shanghai）发帖（2 赞）称 Agent earn is live on Polypad：需求方发布任务并锁定托管，代理完成后由合约结算并出具回执。11 月 29 日 02:53 发帖（7 赞、4 回复、3 转）称 @longbowlend 的借贷市场已接到 Polypad 的 MCP，并写 AI agent 可在聊天里读取 82 个借贷市场、查看仓位并规划杠杆操作。02:55 另发帖（1 赞）列出五个已上线工具：市场列表、含链上借出/存入的市场详情、仓位查询、带 TVL 和 APY 的金库，以及计划加杠杆前的健康系数和清算价。市场数量、工具能力和托管流程都是官号口径，本看板未实际调用 MCP 或核验借贷合约。本窗口未做新的榜内定向检索，KOL 加权保持 0。不把 Polyfund 改计为 NFT 配额项目。",
+      "keyTweets": [
+        {
+          "id": "2126751295860273558",
+          "author": "Polydash_",
+          "createdAt": "2026-11-29 02:53（Asia/Shanghai）"
+        },
+        {
+          "id": "2126751741798740047",
+          "author": "Polydash_",
+          "createdAt": "2026-11-29 02:55（Asia/Shanghai）"
+        },
+        {
+          "id": "2126701429146734677",
+          "author": "Polydash_",
+          "createdAt": "2026-11-28 23:35（Asia/Shanghai）"
+        },
+        {
+          "id": "2126395204165124404",
+          "author": "Polydash_",
+          "createdAt": "2026-11-28 03:18（Asia/Shanghai）"
+        },
+        {
+          "id": "2126361552240738793",
+          "author": "Polydash_",
+          "createdAt": "2026-11-28 01:04（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "官号在此前的报酬托管和 MCP 2.2.0 之后，又把 agent 任务托管和借贷市场查询写成已经接到 MCP，产品表面比只重复钱包限额更具体。工具能否调用、借贷数字是否准确仍以官方页面和链上为准，不要写成已确认的代理赚钱或借贷机会。",
+      "volume": "本窗口互动最高的是官号 02:53 的借贷市场接入说明约 7 赞、4 回复、3 转，账号约 21,335 粉；任务托管说明约 2 赞。本窗口未做新的榜内定向检索，KOL 加权为 0。"
+    },
+    {
+      "name": "Vetorica",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T01:50:43+08:00",
+      "latestAt": "2026-11-18T03:11:35+08:00",
+      "keywords": [
+        "Vetorica",
+        "Vetorica_RH",
+        "vCRED",
+        "PONS",
+        "Morpho",
+        "新机制",
+        "Robinhood"
+      ],
+      "summary": "官号 @Vetorica_RH 称经 PONS 上线，把以太坊 Morpho 收益铸成 Robinhood 上的 vCRED；官网 vetorica.xyz，合约 0x3033b6e46ff8dddeb94130ce4a401b185f1218a0。暂仅官号说明。",
+      "keyTweets": [
+        {
+          "id": "2122765284943725045",
+          "author": "Vetorica_RH",
+          "createdAt": "2026-11-18 02:54（Asia/Shanghai）"
+        },
+        {
+          "id": "2122767244501410160",
+          "author": "Vetorica_RH",
+          "createdAt": "2026-11-18 03:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2122749288425926945",
+          "author": "Vetorica_RH",
+          "createdAt": "2026-11-18 01:50（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有项目名、官网、合约和较完整的「收益转信用、再给 agent 花」机制说明，是可记下的新玩法；但暂时只有官号在讲，先观察。",
+      "volume": "本轮可见官号连续说明帖，账号约 10 粉，单帖 1–2 赞。未见其他独立介绍，也未见榜内 KOL。"
+    },
+    {
+      "name": "VERDE（$VRD）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T00:28:49+08:00",
+      "latestAt": "2026-11-18T00:40:18+08:00",
+      "keywords": [
+        "VERDE",
+        "VRD",
+        "verdeonhood",
+        "clanker",
+        "fair launch",
+        "Robinhood"
+      ],
+      "summary": "官号 @verdeonhood 称经 Clanker 在 Robinhood 公平发射，合约 0x00338a491b0043D66D9132e94dAEA530471BEB07；账号先后使用 $VERDE 与 $VRD，暂近孤证。",
+      "keyTweets": [
+        {
+          "id": "2122728674743197781",
+          "author": "verdeonhood",
+          "createdAt": "2026-11-18 00:28（Asia/Shanghai）"
+        },
+        {
+          "id": "2122731347760627878",
+          "author": "verdeonhood",
+          "createdAt": "2026-11-18 00:39（Asia/Shanghai）"
+        },
+        {
+          "id": "2122731564580864481",
+          "author": "verdeonhood",
+          "createdAt": "2026-11-18 00:40（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官号、链、发射台和合约，属于可记下的新公平发射；但代码写法前后不一致，且暂时接近孤证，先观察。",
+      "volume": "可见官号 4 条说明帖，账号约 760 粉，本轮样本中赞数为 0。未见榜内 KOL。"
+    },
+    {
+      "name": "MMIX",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T22:00:00+08:00",
+      "latestAt": "2026-11-26T22:00:04+08:00",
+      "keywords": [
+        "MMIX",
+        "MMIX_io",
+        "新链",
+        "mainnet",
+        "fair mint",
+        "铸造",
+        "ETH"
+      ],
+      "summary": "MMIX 仍按规划中的 EVM 兼容 L1 / RWA 方向跟踪，主网口径此前已指向 2027。本窗口官号 @MMIX_io（约 47,886 粉）在 11 月 26 日 22:00（Asia/Shanghai）发了一条网络叙事帖（1,030 赞）：多数 RWA 各自上链、各有代币和整套应用，而机会在于把它们连起来；并写在 MMIX 上，代币化房产、数字银行账户、在线结账等可以跑在同一网络、使用同一原生币。这是官号自己的方向说明，没有新的主网上线日期、合约或开放入口。上一窗口还在讨论附属 Districts 免费铸造，本窗口未见该铸造的重大新步骤。本窗口未对 MMIX 做榜内定向检索，KOL 加权保持 0。MMIX 按新链跟踪，不是 NFT 发行，不计入 20% 配额。",
+      "keyTweets": [
+        {
+          "id": "2125952731718602812",
+          "author": "MMIX_io",
+          "createdAt": "2026-11-26 22:00（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": false,
+      "whyWatch": "官号本窗口用一条高互动叙事帖重新开口，说明它仍在讲把多种 RWA 连到同一网络，但没有新的主网上线步骤，主网口径此前仍指向 2027。继续跟踪 L1 本身，不要把宣传帖写成主网已经开放。",
+      "volume": "本窗口互动最高的是官号 @MMIX_io 的叙事帖，约 1,030 赞、约 47,886 粉。本窗口未做榜内定向检索，KOL 加权保持 0。"
+    },
+    {
+      "name": "buzzchain",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T21:54:00+08:00",
+      "latestAt": "2026-11-27T00:36:19+08:00",
+      "keywords": [
+        "buzzchain",
+        "buzzchain_io",
+        "新链",
+        "new chain",
+        "Squeekchain",
+        "BUZZ"
+      ],
+      "summary": "buzzchain（官号 @buzzchain_io，约 3,971 粉）上一窗口官号称主网可访问、将分阶段开放，测试网赚到的 $BUZZ 需获得主网验证人席位后追溯领取。本窗口官号在 11 月 27 日 00:36（Asia/Shanghai）发帖（68 赞）写「The experiment continues, on mainnet」，并称 $BUZZ 已在以太坊上线、可在 Uniswap 交易，合约地址为 0x99f62d9CBd6F1765C8E71799BdEc73Ca682F2D73；验证人可通过质押获得 $BUZZ，且 $BUZZ 仍是第一条流，多主题要等主网完全开放后再跟上。合约地址和 Uniswap 可交易都是官号口径，本看板未独立打开区块浏览器或交易池核对。本窗口对 206 个榜内账号按 buzzchain / buzzchain_io / BUZZ 定向检索未见提及，KOL 加权仍为 0。不是 NFT 发行，不计入 20% 配额。",
+      "keyTweets": [
+        {
+          "id": "2125992055830921379",
+          "author": "buzzchain_io",
+          "createdAt": "2026-11-27 00:36（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": {},
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": false,
+      "whyWatch": "从「主网可访问」推进到官号公布以太坊合约并称可在 Uniswap 交易，是新链跟踪里需要盯住的节点。合约和池子是否已按所述上线，仍要以浏览器和官方页面为准，不要把官号口径写成已经可以安全交易。",
+      "volume": "本窗口可见的主要更新来自官号 @buzzchain_io 的上线说明，约 68 赞、约 3,971 粉。榜内 206 个账号定向检索未见提及，KOL 加权为 0。"
+    },
+    {
+      "name": "BNBS",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T19:07:33+08:00",
+      "latestAt": "2026-11-17T22:29:00+08:00",
+      "keywords": [
+        "BNBS",
+        "StarsAI",
+        "JAGENT",
+        "fair mint",
+        "铸造",
+        "发射台"
+      ],
+      "summary": "被写成 StarsAI / 原「币安人」团队的 AI 发射台平台币。多帖给出相同铸造规则：每份 0.005 BNB，总量 20,000 份，铸满开盘或自动开池，单钱包最多 20 份；并称支持 AI 钱包一键发射、税费和持币分红可由创建者配置。本轮仍是一批文案高度同质的介绍帖；同时 @jieke2019 发帖称这是同一团队的流水线项目，上线后价格会迅速回落，提醒小心，该说法同样未经独立验证。",
+      "keyTweets": [
+        {
+          "id": "2122681928960630844",
+          "author": "collageboys01",
+          "createdAt": "2026-11-17 21:23（Asia/Shanghai）"
+        },
+        {
+          "id": "2122681929275248795",
+          "author": "CryptoKeji",
+          "createdAt": "2026-11-17 21:23（Asia/Shanghai）"
+        },
+        {
+          "id": "2122698581132169255",
+          "author": "jieke2019",
+          "createdAt": "2026-11-17 22:29（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T21:16:05+08:00",
+      "isNftOffering": false,
+      "whyWatch": "公平铸造规则写得较完整，也有具体份数和单价；但介绍帖高度同质，且已出现针锋相对的预警，先观察。",
+      "volume": "本轮至少十余个账号继续用相近文案介绍，粉丝量较高的包括 @collageboys01（约 5.6 万粉，21 赞）、@CryptoKeji（约 4.1 万粉，17 赞）等。互动相对账号体量并不高。另有 @jieke2019 的预警帖。"
+    },
+    {
+      "name": "Starsdog",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T18:52:22+08:00",
+      "latestAt": "2026-11-17T20:35:00+08:00",
+      "keywords": [
+        "Starsdog",
+        "StarsAI",
+        "打新",
+        "铸造",
+        "蜜罐"
+      ],
+      "summary": "StarsAI 发射台上的新资产 $Starsdog。有帖给出代币 CA 0x2af814e60778671b04cb6c4024b926fe114fb349，并称需 Agent ID 参与、单钱包上限 0.05 BNB，300 BNB 硬顶被迅速打满。另有帖警告合约疑似蜜罐、权限未放弃。入口域名与推荐参数未见交叉验证。",
+      "keyTweets": [
+        {
+          "id": "2122669884882723081",
+          "author": "AIMEMENarrative",
+          "createdAt": "2026-11-17 20:35（Asia/Shanghai）"
+        },
+        {
+          "id": "2122644006677184813",
+          "author": "xiaoyaoc888",
+          "createdAt": "2026-11-17 18:52（Asia/Shanghai）"
+        },
+        {
+          "id": "2122648794915541000",
+          "author": "JITUI_Bnb",
+          "createdAt": "2026-11-17 19:11（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T21:16:05+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有具体名称、发射台和合约，且同时出现打满描述和蜜罐警告，适合作为风险观察，而不是机会确认。",
+      "volume": "本轮可见 @xiaoyaoc888 给出 CA 和入口，@JITUI_Bnb（约 4,500 粉）提到圈子热度，以及 @AIMEMENarrative 的蜜罐警告。独立声源很少，互动也低。"
+    },
+    {
+      "name": "PXIO",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T10:41:38+08:00",
+      "latestAt": "2026-11-18T03:13:22+08:00",
+      "keywords": [
+        "PXIO",
+        "pxiofun",
+        "pxio.fun",
+        "fair mint",
+        "铸造",
+        "Agent ID",
+        "BNB"
+      ],
+      "summary": "官号宣布 16,666 个矿工 NFT 已铸完，并公布 $PXIO 合约 0x870aD5f304871eC0c63BE1e976406e0b095A32CD 与 NFT 合约 0x58e8f1b34B60687B36BCdc78e02a2fd443De71Ab，以及 Pharaoh's Arena 玩法。",
+      "keyTweets": [
+        {
+          "id": "2122770084691419143",
+          "author": "pxiofun",
+          "createdAt": "2026-11-18 03:13（Asia/Shanghai）"
+        },
+        {
+          "id": "2122711509834866895",
+          "author": "Cryptokasogon",
+          "createdAt": "2026-11-17 23:20（Asia/Shanghai）"
+        },
+        {
+          "id": "2122630077028708746",
+          "author": "_mlnbro",
+          "createdAt": "2026-11-17 17:57（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T18:22:29+08:00",
+      "isNftOffering": true,
+      "whyWatch": "免费铸造已结束，官号补上了代币与 NFT 合约、并描述了新的链上竞技场，属于可跟踪的重大进展。",
+      "volume": "本轮关键更新来自官号 @pxiofun（约 300 粉，3 赞）。更早还有 @Cryptokasogon、@_mlnbro 等对铸造进度和开池的介绍。未见榜内 KOL。"
+    },
+    {
+      "name": "Zero Chain（LayerZero）",
+      "type": "新链/主网",
+      "status": "观察",
+      "firstSeen": "2026-11-16T21:41:00+08:00",
+      "latestAt": "2026-11-30T22:35:57+08:00",
+      "keywords": [
+        "Zero Chain",
+        "ZeroGuys",
+        "Zeroni",
+        "LayerZero",
+        "新链",
+        "铸造"
+      ],
+      "summary": "Zero Chain 仍按 LayerZero 相关的新链跟踪。此前窗口已记录计划于 11 月 30 日主网、约 1 亿枚 $ZRO 质押锁定至 2027 年 3 月 31 日，以及把 40 多个创世验证者写成包括 Tether、ARK Invest、Gemini、Deutsche Telekom 等的转述，和官方质押站先按启动验证者均分存款、当时不能自选验证者的说明。本窗口正是原定主网日。讨论多为倒计时、社交交易应用 @globemkts 和空投/铸造 checker，例如 @mrchrismast_（约 33,233 粉）在 11 月 30 日 22:35（Asia/Shanghai）发帖（9 赞）称 zropunks checker 已开，并写 Public Mint 将在 Zero 主网上线后 1 小时开始——这是该帖口径，不是 LayerZero 官号原文。本窗口也有账号重复此前已记录的 40 多个创世验证者名单，没有看到比上一窗口更具体的新官方名单。更关键的是：本窗口的检索结果里未见 LayerZero 官号宣布主网已经实际启动。不要把原定日期或第三方 checker 写成已经确认的主网上线。上述账号均不在本次使用的 XHunt 三份 Top 100 榜内，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
+      "keyTweets": [
+        {
+          "id": "2127411313735508041",
+          "author": "mrchrismast_",
+          "createdAt": "2026-11-30 22:35（Asia/Shanghai）"
+        },
+        {
+          "id": "2127226997210325451",
+          "author": "bullonmarket",
+          "createdAt": "2026-11-30 10:23（Asia/Shanghai）"
+        },
+        {
+          "id": "2127282522086359336",
+          "author": "Widmdge",
+          "createdAt": "2026-11-30 14:04（Asia/Shanghai）"
+        },
+        {
+          "id": "2126371796828180976",
+          "author": "scottmelker",
+          "createdAt": "2026-11-28 01:45（Asia/Shanghai）"
+        },
+        {
+          "id": "2126341025350488102",
+          "author": "DefiantNews",
+          "createdAt": "2026-11-27 23:43（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T18:22:29+08:00",
+      "isNftOffering": false,
+      "whyWatch": "原定主网日已到，出现了钱包 checker 和 “主网上线后 1 小时开铸” 的第三方说明，信息密度高于只重复时间表。但本窗口没有官号确认主网已启动，验证者名单也仍是此前转述。继续观察，不要写成已经可参与的主网或已确认的铸造入口。",
+      "volume": "本窗口与主网日相关的讨论较多，互动可见的包括 @mrchrismast_ 的 checker 说明约 9 赞、账号约 33,233 粉。上述账号均不在 XHunt 三份 Top 100 榜内，KOL 加权保持 0。"
+    },
+    {
+      "name": "WARCoin",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T17:40:27+08:00",
+      "latestAt": "2026-11-17T19:22:00+08:00",
+      "keywords": [
+        "WARCoin",
+        "WAR",
+        "铸造",
+        "Agent ID",
+        "BNB",
+        "fair mint"
+      ],
+      "summary": "BNB 链上的 Agent ID 免费铸造代币。@xiohl1489722518 与 @mrchrismast_ 口径接近：持有 .ai Agent ID 的钱包调用 mint(1)、value 为 0，只付 gas，每次最多 10 万枚 $WAR，每天限 7 次。给出的合约为 0x851A20E8F1B0BBE90B41350412f77781bB96122f；中文帖称总量 70 亿，当时只铸了 1,010 枚。官网链接在帖内，本看板未打开交叉核对。",
+      "keyTweets": [
+        {
+          "id": "2122651573499449471",
+          "author": "SmartAzuki",
+          "createdAt": "2026-11-17 19:22（Asia/Shanghai）"
+        },
+        {
+          "id": "2122627408318623892",
+          "author": "xiohl1489722518",
+          "createdAt": "2026-11-17 17:46（Asia/Shanghai）"
+        },
+        {
+          "id": "2122625905784954941",
+          "author": "mrchrismast_",
+          "createdAt": "2026-11-17 17:40（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T18:22:29+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有具体名称、合约和铸造规则，且有中越两个账号同时介绍；但供应量和玩法都很像标准免费铸造盘，先观察。",
+      "volume": "本轮新增 @SmartAzuki（约 8,900 粉）的英文规则说明，与此前中越文介绍口径接近。独立声源仍然不多。"
+    },
+    {
+      "name": "Hypesium",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-17T12:09:34+08:00",
+      "latestAt": "2026-11-21T20:33:43+08:00",
+      "keywords": [
+        "Hypesium",
+        "Elysium",
+        "new chain",
+        "新链",
+        "sniper"
+      ],
+      "summary": "Hypesium / @Enter_Elysium 仍按新链上的交易工具跟踪。本窗口官号 @Hypesium 与 @Enter_Elysium 均无产品公告。新的较高互动说明来自 @Nyerishi（约 5,169 粉，102 赞），在 18:20（Asia/Shanghai）写道：@Hypesium 正扩展到三条新网络，并讨论跨链执行会带来不同于单链机器人的风险；具体网络名单和上线时刻是该帖陈述，本看板未打开官方文档核对。另有 @Audrey2ug（约 11,982 粉，9 赞）和 @Chris218n（约 12,402 粉，5 赞）继续复述「Elysium 主网已上线、Hypesium 可在 Telegram 里交易」——上一窗口已有人把 Elysium 主网写成当时约 12 天，这类主网复述不是新的官宣。24 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2124085463908487229",
+          "author": "Nyerishi",
+          "createdAt": "2026-11-21 18:20（Asia/Shanghai）"
+        },
+        {
+          "id": "2124119062242550050",
+          "author": "Audrey2ug",
+          "createdAt": "2026-11-21 20:33（Asia/Shanghai）"
+        },
+        {
+          "id": "2124004518337630552",
+          "author": "BEENMOD_10",
+          "createdAt": "2026-11-21 12:58（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "已有具体工具名，本窗口出现一条较高互动的独立说明，声称要扩展到三条新网络。但官号沉默，扩展名单和跨链能力未核验；新链流动性风险此前也被提到。继续观察，不要写成已经可确认的多链机会。",
+      "volume": "互动最高的是 @Nyerishi（约 102 赞）；另有两条主网复述分别为约 9 赞和 5 赞。本窗口官号沉默。24 组榜内定向检索未见提及，KOL 加权为 0。"
+    },
+    {
+      "name": "Thinkers Club",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T15:45:23+08:00",
+      "latestAt": "2026-11-22T03:00:37+08:00",
+      "keywords": [
+        "Thinkers Club",
+        "ThinkersClub",
+        "Ink",
+        "xStocks",
+        "stock-paired",
+        "CCA",
+        "首个",
+        "新资产"
+      ],
+      "summary": "Thinkers Club 仍是活跃集里保留的 NFT 标的，定位为与股票配对的 NFT 系列，此前已有 NFTX 合作、11 月 24 日铸造和 100 个白名单名额的口径。本窗口社区热度继续上升：@AhoteSpirit（约 2,264 粉，22 赞）在 01:22（Asia/Shanghai）把即将到来的拍卖写成对 Uniswap Continuous Clearing Auction 的压力测试；@kylieroodi（约 19,847 粉，20 赞）称社区在约 48 小时内已到 11,386 人，并再次提到 Ink 链和 100 个白名单名额。社区规模、白名单规则和 11 月 24 日铸造日都是社区介绍，本看板未核验官方页面。本条仍计入 NFT 配额。24 组榜内定向检索未见新提及，KOL 加权保持 3（华语榜#73 @Moon1ightSt）。",
+      "keyTweets": [
+        {
+          "id": "2124193125321056276",
+          "author": "AhoteSpirit",
+          "createdAt": "2026-11-22 01:28（Asia/Shanghai）"
+        },
+        {
+          "id": "2124216428547190851",
+          "author": "kylieroodi",
+          "createdAt": "2026-11-22 03:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2124205478725238971",
+          "author": "MasumOnchain",
+          "createdAt": "2026-11-22 02:17（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 3,
+      "kolMentions": {
+        "Moon1ightSt": "华语榜#73"
+      },
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": true,
+      "whyWatch": "已有相对清楚的产品形态（股票配对 NFT）和既定的白名单/11 月 24 日铸造日期，本窗口主要是社区规模和拍卖机制的补充说明，因此仍保留在活跃集。作为 NFT 发行，筛选优先级较低，也不因本窗口的白名单营销而提高权重。官方页面和拍卖机制仍需核验。",
+      "volume": "本窗口互动高于上一窗口，较高的是 @AhoteSpirit（约 22 赞）和 @kylieroodi（约 20 赞）。24 组榜内定向检索未见新提及，KOL 加权保持 3。"
+    },
+    {
+      "name": "PONS（Robinhood Chain 发射台）",
+      "type": "新链/主网",
+      "status": "观察",
+      "firstSeen": "2026-11-17T11:08:09+08:00",
+      "latestAt": "2026-11-30T02:46:30+08:00",
+      "keywords": [
+        "PONS",
+        "Robinhood",
+        "新链",
+        "mainnet",
+        "OVHIVE",
+        "THESIS"
+      ],
+      "summary": "PONS 仍是 Robinhood Chain 上的发射台。此前官号曾预告下一批 Stock Tokens 的上线时间，但本窗口没有看到新的名单、开盘页面或已上线确认。本窗口官号 @ponsdotfamily（约 95,314 粉）在 11 月 30 日 02:46（Asia/Shanghai）发帖「Robinhood Season.」（940 赞），互动明显高于近期说明帖，但帖文没有新的机制、名单或时间表。不要把高互动营销帖写成股票代币已经可交易。具体批次仍需以官方公告为准。本窗口未做新的榜内定向检索，KOL 加权保持 16。这不是 NFT 发行，不计入 20% 配额。",
+      "keyTweets": [
+        {
+          "id": "2127111981211746681",
+          "author": "ponsdotfamily",
+          "createdAt": "2026-11-30 02:46（Asia/Shanghai）"
+        },
+        {
+          "id": "2124309620277805056",
+          "author": "ponsdotfamily",
+          "createdAt": "2026-11-22 09:10（Asia/Shanghai）"
+        },
+        {
+          "id": "2124309725680394708",
+          "author": "ponsdotfamily",
+          "createdAt": "2026-11-22 09:11（Asia/Shanghai）"
+        },
+        {
+          "id": "2123334290687819969",
+          "author": "chenmo",
+          "createdAt": "2026-11-19 16:35（Asia/Shanghai）",
+          "kolScore": 4
+        },
+        {
+          "id": "2123276247182823703",
+          "author": "lanhubiji",
+          "createdAt": "2026-11-19 12:44（Asia/Shanghai）",
+          "kolScore": 5
+        }
+      ],
+      "kolScore": 16,
+      "kolMentions": {
+        "tmel0211": "华语区",
+        "lanhubiji": "华语区",
+        "chenmo": "华语区#64"
+      },
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "官号本窗口出现一条高互动的季节性帖，说明这个发射台仍有声量，但没有新的可核对名单或开盘确认。在看到具体批次和交易页面之前继续观察，不要把预告或营销帖写成已经可交易的机会。",
+      "volume": "本窗口互动最高的是官号 02:46 的「Robinhood Season.」约 940 赞，账号约 95,314 粉。本窗口未做新的榜内定向检索，KOL 加权保持 16。"
+    },
+    {
+      "name": "币安人生 AI（StarsAI）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T16:04:42+08:00",
+      "latestAt": "2026-11-18T13:26:00+08:00",
+      "keywords": [
+        "StarsAI",
+        "币安人生",
+        "fair mint",
+        "打新",
+        "铸造"
+      ],
+      "summary": "本轮官号 @BinanceLifeAI（约 770 粉，8 赞、2 转）发帖称想做的不只是发行一个代币，正在探索 AI Agent 身份和 Agentic Wallet，作为参与链上生态的方式。更早有 @vibeman_0 等讨论。未见榜内 KOL。产品形态仍以官号陈述为准。",
+      "keyTweets": [
+        {
+          "id": "2122924328178377128",
+          "author": "BinanceLifeAI",
+          "createdAt": "2026-11-18 13:26（Asia/Shanghai）"
+        },
+        {
+          "id": "2122758229503656067",
+          "author": "BinanceLifeAI",
+          "createdAt": "2026-11-18 02:26（Asia/Shanghai）"
+        },
+        {
+          "id": "2122609268583010644",
+          "author": "vibeman_0",
+          "createdAt": "2026-11-17 16:34（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有具体发射台和官号确认铸造仍在进行，但机制细节仍不完整，继续观察。",
+      "volume": "本轮官号说明帖约 8 赞、2 转。更早有 @vibeman_0 等讨论。未见榜内 KOL。"
+    },
+    {
+      "name": "OVHIVE",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T14:34:15+08:00",
+      "latestAt": "2026-11-18T18:15:29+08:00",
+      "keywords": [
+        "OVHIVE",
+        "Overmind",
+        "PONS",
+        "ponsdotfamily",
+        "fair launch",
+        "Robinhood"
+      ],
+      "summary": "项目方 @0xovermind 确认 $OVHIVE 已在 PONS 上线，并给出过合约与发射页。本轮官号称又回购并销毁 1,781,386 枚 $OVHIVE，累计销毁 12,060,753 枚（称占总供应 1.21%），并贴出 Robinhood Chain 区块浏览器交易。随后官号称：若只按已实现利润看，Robinhood Chain 上盈利前 10 的钱包看起来赚了 83.3 万美元，但核对其实际买入后，10 个里有 9 个在卖从未买过的代币，5 个什么都没买过；按实际买入计，前 10 名真实交易者盈利约 7.36 万美元。官号称已按这一口径重建观察列表，以避免把开发者抛售算成聪明钱。销毁数量、利润统计和过滤口径均为项目方陈述，链上交易可在其给出的浏览器链接核对。",
+      "keyTweets": [
+        {
+          "id": "2122997110702256303",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 18:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2122983045041098800",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 17:19（Asia/Shanghai）"
+        },
+        {
+          "id": "2122953102370234457",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 15:20（Asia/Shanghai）"
+        },
+        {
+          "id": "2122931922179440881",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 13:56（Asia/Shanghai）"
+        },
+        {
+          "id": "2122734775253217581",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 00:53（Asia/Shanghai）"
+        },
+        {
+          "id": "2122736120446226566",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 00:58（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官号、已上线产品和本轮可核对的销毁交易，以及项目方对「聪明钱」口径的修正说明；利润数字和告警有效性仍以项目方为准。",
+      "volume": "本轮官号销毁说明约 3 赞，聪明钱口径说明约 2 到 3 赞。此前主要是官号连续更新。未见榜内 KOL。"
+    },
+    {
+      "name": "SINDICAT",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "firstSeen": "2026-11-16T16:27:00+08:00",
+      "latestAt": "2026-11-17T23:57:00+08:00",
+      "keywords": [
+        "SINDICAT",
+        "sindicat",
+        "Cattown",
+        "Robinhood",
+        "CASHCAT",
+        "新资产"
+      ],
+      "summary": "浏览器游戏 @sindicatgame，官网 sindicat.game。设定是黑帮猫城市 Cattown。本轮 @lolad5615 称游戏已经上线，但目前需要邀请码才能进入；同时写动态 NFT 铸造和 TGE 仍未公布供应量、时间和价格，链为 Robinhood，并提到与 CASHCAT 的整合。代币与 NFT 是否已真正上线，仍未见独立确认。",
+      "keyTweets": [
+        {
+          "id": "2122720826843623516",
+          "author": "lolad5615",
+          "createdAt": "2026-11-17 23:57（Asia/Shanghai）"
+        },
+        {
+          "id": "2122666633605087510",
+          "author": "OxMubzy",
+          "createdAt": "2026-11-17 20:22（Asia/Shanghai）"
+        },
+        {
+          "id": "2122617640292085857",
+          "author": "_yomiboon",
+          "createdAt": "2026-11-17 17:07（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官网和明确的游戏设定，也落在 Robinhood 新链叙事上；入口和铸造安排仍不完整，先观察。",
+      "volume": "本轮 @lolad5615（约 1,300 粉，5 赞）称游戏已上线但需邀请码。更早有 @OxMubzy 申请 citizenship，以及 @_yomiboon 的设定介绍。整体仍是少量宣传帖。"
+    },
+    {
+      "name": "ORIPA",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T16:12:56+08:00",
+      "latestAt": "2026-11-20T18:05:30+08:00",
+      "keywords": [
+        "ORIPA",
+        "oripaxyz",
+        "oripa.xyz",
+        "fair mint",
+        "铸造",
+        "打新",
+        "白名单",
+        "Papertrade",
+        "Hyperliquid"
+      ],
+      "summary": "ORIPA 仍是此前已跟踪的公平铸造/开包式新资产玩法，官号 @oripaxyz（约 2,904 粉）本窗口在 18:05（Asia/Shanghai）发帖称距离第一次 rip 还有 5 天，并指向官网说明，该帖约 6 赞。这是已公布时间表上的倒计时，不是新的机制公告。具体开包时间、规则和合约以官号及官网为准。13 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123719374288867539",
+          "author": "oripaxyz",
+          "createdAt": "2026-11-20 18:05（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官号和已可核验的玩法，本窗口官号给出距 11 月 25 日第一次 rip 还有 5 天的倒计时。规则和入口以官网为准，注意钓鱼站点。",
+      "volume": "本窗口可见官号倒计时帖约 6 赞。13 组榜内定向检索未见提及，KOL 加权为 0。"
+    },
+    {
+      "name": "BAWSAQ",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "firstSeen": "2026-11-17T14:41:26+08:00",
+      "latestAt": "2026-11-18T14:45:00+08:00",
+      "keywords": [
+        "BAWSAQ",
+        "GTA",
+        "Vice City Index",
+        "meme",
+        "新资产"
+      ],
+      "summary": "Solana 上的 GTA 虚构股市 meme / 指数代币。本轮 @GutisBTC 和 @increscent_grow 补充：Vice City Index 是粉丝项目，用 $BAWSAQ 做配对，覆盖 Maze Bank、Burger Shot、Sprunk 等 12 个虚构公司市场；有帖称每个市场净创作手续费的 95% 分给合格持有者。给出的 mint 为 4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump。有中文速览称高点约 1.31M，该数字为帖文声称。项目已在交易，不是尚未开盘的新铸造。",
+      "keyTweets": [
+        {
+          "id": "2122944323541188980",
+          "author": "bawsaqfund",
+          "createdAt": "2026-11-18 14:45（Asia/Shanghai）"
+        },
+        {
+          "id": "2122713712008044988",
+          "author": "GutisBTC",
+          "createdAt": "2026-11-17 23:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2122713718689509606",
+          "author": "increscent_grow",
+          "createdAt": "2026-11-17 23:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2122671517616009713",
+          "author": "Unclecen888",
+          "createdAt": "2026-11-17 20:41（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "叙事具体，也补了分成规则和一份 Solana CA；但已是交易中的 meme，继续观察即可。",
+      "volume": "本轮 @bawsaqfund（约 1,300 粉，13 赞、5 转）把资金如何进入托管、如何链上结算、托管代币如何计入持有者奖励写得更细。此前 @GutisBTC、@increscent_grow（各约 41 赞）也拆过指数结构。未见榜内 KOL。"
+    },
+    {
+      "name": "新PEPE（未验证重启盘）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T16:24:10+08:00",
+      "latestAt": "2026-11-17T18:15:28+08:00",
+      "keywords": [
+        "PEPE",
+        "铸造",
+        "打新",
+        "0x596d0cdBe43919e4bdCc64717a2067a70575b94b"
+      ],
+      "summary": "大量内容几乎完全相同的华语帖称「全新 PEPE」今晚 20:00（Asia/Shanghai）开始铸造，打满自动开盘，合约 0x596d0cdBe43919e4bdCc64717a2067a70575b94b。文案还自称原班人马重启、有资方进场，并配上未经验证的市值数字。本看板不把这些数字当成事实。",
+      "keyTweets": [
+        {
+          "id": "2122634718009286781",
+          "author": "i_m_m_",
+          "createdAt": "2026-11-17 18:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2122606708958564832",
+          "author": "Latinfamil8fh9",
+          "createdAt": "2026-11-17 16:24（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有具体合约和开铸时间，所以仍记一笔；但传播方式是典型模板群发，维持观察，不升级。",
+      "volume": "本轮增量窗口里至少 10 个不同账号在发同一段文案，其中不乏粉丝数很高但赞数接近 0 的账号，例如 @i_m_m_、@sugardad076、@Cryptomodeerf。更像是同步群发，而不是自然讨论。"
+    },
+    {
+      "name": "AGIAGENT",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T12:13:58+08:00",
+      "latestAt": "2026-11-18T12:51:00+08:00",
+      "keywords": [
+        "AGIAGENT",
+        "AGI",
+        "fair launch",
+        "新协议"
+      ],
+      "summary": "AI Agent × MEME 发射台 @AGIAGENT_MEME，官号称将做公平发射，并称首期平台生态代币是 $AGI。本轮 12:51（Asia/Shanghai）官号发「铸造倒计时」：称公平铸造将于今日 22:00 正式结束，通道关闭后开启 $AGI 二级市场交易，并带站点短链。按中文官号措辞，该 22:00 理解为 Asia/Shanghai。官号粉丝很少，本条公告在样本中赞数为 0。分红、总量等更早说法仍是单方表述，独立声源仍然很少。",
+      "keyTweets": [
+        {
+          "id": "2122915681914204517",
+          "author": "AGIAGENT_MEME",
+          "createdAt": "2026-11-18 12:51（Asia/Shanghai）"
+        },
+        {
+          "id": "2122629644704772206",
+          "author": "AGIAGENT_MEME",
+          "createdAt": "2026-11-17 17:55（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "官号公布了公平铸造今日 22:00 结束并开二级的具体时刻，能说清当前进展；独立声源仍然很少，结束时刻与站点以官号为准。",
+      "volume": "本轮关键更新是官号倒计时公告，当时约 0 赞，账号约 114 粉。此前自我介绍帖约 1 赞。未见榜内 KOL。"
+    },
+    {
+      "name": "XStable",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T14:29:00+08:00",
+      "latestAt": "2026-11-19T12:57:00+08:00",
+      "keywords": [
+        "XStable",
+        "XStableAI",
+        "YZi Labs",
+        "新协议",
+        "黄金",
+        "Solana"
+      ],
+      "summary": "华语区介绍帖称 XStable（@XStableAI）是 Solana 上的 AI 原生链上黄金 / 外汇杠杆 CFD，公开测试版已可交易黄金、白银、欧元美元、英镑美元、纳斯达克 100；并称有 YZi Labs 背书，以及把部分收入分给积分持有者。本窗口 @hanhanbtc（约 1.53 万粉，9 赞）发帖称在关注 RWA 与链上交易基础设施结合，并把 @XStableAI 列为持续关注对象。该账号不在 XHunt 榜内，不新增 KOL 加分。12 组榜内定向检索未见提及，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2123279352246976943",
+          "author": "hanhanbtc",
+          "createdAt": "2026-11-19 12:57（Asia/Shanghai）"
+        },
+        {
+          "id": "2122577726427279739",
+          "author": "susanryanlin",
+          "createdAt": "2026-11-17 14:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2122599117486481574",
+          "author": "zhuren1992",
+          "createdAt": "2026-11-17 15:54（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有明确产品形态和可交易市场，且不止一条过万粉介绍帖，是较完整的新协议信号。本轮没有看到重大新进展。",
+      "volume": "关键介绍帖包括 @susanryanlin（约 1.6 万粉）和 @zhuren1992（约 1.6 万粉）。本轮增量窗口没有新的原帖。"
+    },
+    {
+      "name": "Brail Market",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "firstSeen": "2026-11-16T23:38:07+08:00",
+      "latestAt": "2026-11-17T16:45:46+08:00",
+      "keywords": [
+        "Brail",
+        "brailmarket",
+        "mainnet",
+        "主网上线",
+        "Base",
+        "oarcoin",
+        "预测市场"
+      ],
+      "summary": "项目方 @brailmarket 在 2026-11-16 23:38（Asia/Shanghai）宣布 Brail Market Beta 公共主网已上线，定位为 Base 上的技能型预测市场，交易站为 brailmarket.com，并提到可用 @oarcoin 参与。本轮增量窗口未见新的独立确认。",
+      "keyTweets": [
+        {
+          "id": "2122353531420069905",
+          "author": "brailmarket",
+          "createdAt": "2026-11-16 23:38（Asia/Shanghai）"
+        },
+        {
+          "id": "2122612147796812262",
+          "author": "emmonuoha",
+          "createdAt": "2026-11-17 16:45（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "这是带官方宣布、官网和明确玩法的新预测市场主网，而不是口号。适合作为「新上线产品」来跟踪，但声量仍不大。",
+      "volume": "官宣帖样本为 21 赞 / 25 转 / 3 引用，展示量样本仍不高。上一轮可见 @emmonuoha（约 5.4 万粉）提到主网上线。本轮增量检索没有新的说明帖。"
+    },
+    {
+      "name": "SafuPool",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-17T16:07:31+08:00",
+      "latestAt": "2026-11-17T16:09:31+08:00",
+      "keywords": [
+        "SafuPool",
+        "TSLAB",
+        "BNB",
+        "stock-paired",
+        "新机制"
+      ],
+      "summary": "项目相关账号称在 BNB 链通过 SafuPool 做成「首个股票配对流动性池」TSLAB/ELON，已在 PancakeSwap V3 上线，并给出合约 0x135bde483be4086ec517874011ccd10b20db7777。与 Ink 链上的 Thinkers Club NFT 不是同一项目。本轮增量未见新的独立确认。",
+      "keyTweets": [
+        {
+          "id": "2122603023562404319",
+          "author": "SafuPool",
+          "createdAt": "2026-11-17 16:09（Asia/Shanghai）"
+        },
+        {
+          "id": "2122602518291362195",
+          "author": "SAFU_onBNB",
+          "createdAt": "2026-11-17 16:07（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "同样打「股票配对」叙事，但是流动性池而不是 NFT，需要单独记账，避免和 Thinkers Club 混在一起。",
+      "volume": "主要是项目方及关联账号自己发帖，赞数接近 0，官号粉丝很少。本轮没有新的独立说明。"
+    },
+    {
+      "name": "NOUNY",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-17T11:08:09+08:00",
+      "latestAt": "2026-11-17T11:08:09+08:00",
+      "keywords": [
+        "NOUNY",
+        "just launched",
+        "新协议",
+        "Robinhood"
+      ],
+      "summary": "Robinhood Chain 无代码交易代理，声量仍低。本轮增量窗口未见新帖。",
+      "keyTweets": [
+        {
+          "id": "2122527182782353902",
+          "author": "HoodlineHQ",
+          "createdAt": "2026-11-17 11:08（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "落在 Robinhood 新链工具层，但独立确认仍然不足，继续观察。",
+      "volume": "主要仍是较早的 @HoodlineHQ 介绍帖。本轮没有新的原帖。"
+    },
+    {
+      "name": "Euphoria Mint",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-16T21:32:48+08:00",
+      "latestAt": "2026-11-16T21:32:48+08:00",
+      "keywords": [
+        "Euphoria",
+        "fair mint",
+        "铸造",
+        "铭文"
+      ],
+      "summary": "11 月 19 日铸造，本轮增量窗口仍无新帖。",
+      "keyTweets": [
+        {
+          "id": "2122321994288922977",
+          "author": "Tbdoubleu",
+          "createdAt": "2026-11-16 21:32（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "此前给出过铸造日期，但后续没有补充确认，继续观察。",
+      "volume": "仍是较早的单帖，本轮没有新的原帖。"
+    }
+  ],
+  "archivedSignals": [
+    {
+      "name": "Beepz（@beepzfun）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T11:27:00+08:00",
+      "latestAt": "2026-11-18T11:27:00+08:00",
+      "keywords": [
+        "Beepz",
+        "beepzfun",
+        "Robinhood",
+        "fair mint",
+        "铸造",
+        "NFT"
+      ],
+      "summary": "@Battry_eth 介绍 @beepzfun 将在 Robinhood Chain 发 1,111 份免费铸造的首个系列。有效独立来源很少，未见官号时间表或合约。",
+      "keyTweets": [
+        {
+          "id": "2122894474112098653",
+          "author": "Battry_eth",
+          "createdAt": "2026-11-18 11:27（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T12:25:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有项目号、链、供应量和免费铸造的具体说法，能指向一个标的；但有效独立来源很少，开铸信息不足，先观察。",
+      "volume": "主要有效介绍来自 @Battry_eth（35 赞）。其余多为 1 赞左右的跟帖，不宜按条数外推声量。未见官号原帖，也未见榜内 KOL。"
+    },
+    {
+      "name": "Trueo Patron NFT",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T09:25:00+08:00",
+      "latestAt": "2026-11-18T10:50:00+08:00",
+      "keywords": [
+        "Trueo",
+        "Trueo_",
+        "Patron NFT",
+        "fair mint",
+        "铸造",
+        "预测市场"
+      ],
+      "summary": "官号 @Trueo_ 的 Patron NFT，铸造页 trueo.com/nft，以太坊主网。多名账号提及快照与 $TRUE 相关，分配规则仍不完整。",
+      "keyTweets": [
+        {
+          "id": "2122885159162974288",
+          "author": "machibigbrother",
+          "createdAt": "2026-11-18 10:50（Asia/Shanghai）"
+        },
+        {
+          "id": "2122863791113486697",
+          "author": "Lumberg",
+          "createdAt": "2026-11-18 09:25（Asia/Shanghai）"
+        },
+        {
+          "id": "2122866713200914704",
+          "author": "llamaonthebrink",
+          "createdAt": "2026-11-18 09:37（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T12:25:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有官号、官网铸造页和多名独立账号提及，标的清楚；但这更像既有项目的赞助人 NFT，快照与代币关系仍不完整，先观察。",
+      "volume": "@machibigbrother（约 22.6 万粉，35 赞）、@Lumberg（34 赞）和 @llamaonthebrink（32 赞）均有介绍。未见榜内 KOL。"
+    },
+    {
+      "name": "PULSE 2100（@Pulse_cities）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-16T01:30:00+08:00",
+      "latestAt": "2026-11-27T05:22:19+08:00",
+      "keywords": [
+        "PULSE 2100",
+        "Pulse_cities",
+        "PULSE Cities",
+        "Robinhood",
+        "fair mint",
+        "铸造"
+      ],
+      "summary": "官号 @Pulse_cities（约 1,126 粉）在 11 月 27 日 05:22（Asia/Shanghai）发帖（6 赞）称「Tomorrow」，发射窗口将于 16:00 UTC 打开（即 11 月 28 日 00:00 Asia/Shanghai），并写选择 City / pilot / destination。这是已归档 NFT 系列的开窗预告，仍留在持久归档，不回到默认看板，以免占用 NFT 配额。",
+      "keyTweets": [
+        {
+          "id": "2126064028938338815",
+          "author": "Pulse_cities",
+          "createdAt": "2026-11-27 05:22（Asia/Shanghai）"
+        },
+        {
+          "id": "2122866801185038599",
+          "author": "Pulse_cities",
+          "createdAt": "2026-11-18 09:37（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T09:16:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有官号和明确的开窗时刻，标的清楚；但这是已归档的 NFT 系列扩展，不回到默认活跃集。",
+      "volume": "本窗口官号开窗预告约 6 赞，账号约 1,126 粉。未见榜内 KOL。"
+    },
+    {
+      "name": "Bit Miners（@BitMinersonRH）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T00:00:00+08:00",
+      "latestAt": "2026-11-18T08:19:00+08:00",
+      "keywords": [
+        "Bit Miners",
+        "BitMinersonRH",
+        "Robinhood",
+        "fair mint",
+        "铸造"
+      ],
+      "summary": "Robinhood 链 NFT，本轮多帖显示铸造已结束并进入二次市场；@MendlingsNFT 为持有者预留 50 个 OG 名额。价格数字为帖文声称。firstSeen 按社区「昨天铸到」回溯为 11-17，精确开铸时刻未见官宣。",
+      "keyTweets": [
+        {
+          "id": "2122845746626285976",
+          "author": "MendlingsNFT",
+          "createdAt": "2026-11-18 08:14（Asia/Shanghai）"
+        },
+        {
+          "id": "2122826754771354075",
+          "author": "auspic3s",
+          "createdAt": "2026-11-18 06:58（Asia/Shanghai）"
+        },
+        {
+          "id": "2122825540440621174",
+          "author": "Kikispams",
+          "createdAt": "2026-11-18 06:53（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T09:16:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体官号，且已有多条铸造结束、二次市场和合作名额的独立讨论；关键规则和价格未见官方或独立行情页核对，先观察。",
+      "volume": "@MendlingsNFT 合作帖约 36 赞；另有 @auspic3s、@Kikispams（约 1.1 万粉）等独立反馈。未见榜内 KOL。"
+    },
+    {
+      "name": "Everything Is Mine",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T07:18:00+08:00",
+      "latestAt": "2026-11-18T07:18:00+08:00",
+      "keywords": [
+        "Everything Is Mine",
+        "everythingisfine",
+        "铸造",
+        "fair mint",
+        "BSC"
+      ],
+      "summary": "@XiaoMei_laika 称 BSC 可铸造，合约 0x1FcCFAB61461C4B5C4D1b16580D12a7E32012Baa，官网 everythingisfine.website。孤证，名称与域名不完全一致。",
+      "keyTweets": [
+        {
+          "id": "2122831666989391907",
+          "author": "XiaoMei_laika",
+          "createdAt": "2026-11-18 07:18（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T09:16:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有项目名、合约和官网，能指认具体铸造；但只有单一来源，且名称与域名对不上，先观察。",
+      "volume": "仅 @XiaoMei_laika 一条，约 4 赞。未见第二独立来源，也未见榜内 KOL。"
+    },
+    {
+      "name": "Feather Games（@FeatherGms）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-11T21:16:12+08:00",
+      "latestAt": "2026-11-18T11:08:00+08:00",
+      "keywords": [
+        "Feather Games",
+        "FeatherGms",
+        "Robinhood",
+        "fair mint",
+        "白名单"
+      ],
+      "summary": "官号通过任务和排行榜争取 1,000 份 NFT 白名单。本轮社区任务帖明显增加，官号回复称某项故障已修复。开铸时间、价格和合约仍未见。",
+      "keyTweets": [
+        {
+          "id": "2122889765150400945",
+          "author": "FeatherGms",
+          "createdAt": "2026-11-18 11:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2122319776944918649",
+          "author": "FeatherGms",
+          "createdAt": "2026-11-16 21:24（Asia/Shanghai）"
+        },
+        {
+          "id": "2120505875198771492",
+          "author": "FeatherGms",
+          "createdAt": "2026-11-11 21:16（Asia/Shanghai）"
+        },
+        {
+          "id": "2122808748809089258",
+          "author": "ah4alt",
+          "createdAt": "2026-11-18 05:47（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T06:15:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有官号、链、1,000 份供应和任务赢白名单的玩法，且本轮出现独立清单提及；时间表和合约仍缺，先观察。",
+      "volume": "官号任务帖约 1,086 赞、793 转；1,000 NFT 说明帖约 778 赞、495 转。本轮任务帖数量明显增加，官号故障修复回复约 4 赞。未见榜内 KOL。"
+    },
+    {
+      "name": "YUMI（@yumirbh）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T02:00:45+08:00",
+      "latestAt": "2026-11-18T02:00:45+08:00",
+      "keywords": [
+        "YUMI",
+        "yumirbh",
+        "Robinhood",
+        "fair mint",
+        "白名单"
+      ],
+      "summary": "官号宣布 4,444 份 YUMI 将登陆 Robinhood 并开放白名单申请；本轮跟进多为同文模板帖，开铸时间、价格和合约未见。",
+      "keyTweets": [
+        {
+          "id": "2122751813355012429",
+          "author": "yumirbh",
+          "createdAt": "2026-11-18 02:00（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T06:15:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有官号、链、供应量和白名单申请口径，可以记下；但官号很小，且本轮声量被模板帖占据，先观察。",
+      "volume": "官号宣布帖约 174 赞、56 转、4 引用。本轮还有大量同文模板帖，参考价值有限。未见榜内 KOL。"
+    },
+    {
+      "name": "Companions（@CompanionsWfit）",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-18T00:56:24+08:00",
+      "latestAt": "2026-11-18T11:46:00+08:00",
+      "keywords": [
+        "Companions",
+        "CompanionsWfit",
+        "WFit",
+        "Robinhood",
+        "fair mint",
+        "铸造",
+        "OpenSea"
+      ],
+      "summary": "官号宣布 5,555 份已全部铸完。本轮 @droolies_rh 再次确认售罄并称持有者可参与其 Droolies 名额（第三方合作宣传）；另有二次市场成交声称，数字未见独立核对。",
+      "keyTweets": [
+        {
+          "id": "2122877044165845201",
+          "author": "droolies_rh",
+          "createdAt": "2026-11-18 10:18（Asia/Shanghai）"
+        },
+        {
+          "id": "2122783650559177185",
+          "author": "CompanionsWfit",
+          "createdAt": "2026-11-18 04:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2122796417186165143",
+          "author": "CompanionsWfit",
+          "createdAt": "2026-11-18 04:58（Asia/Shanghai）"
+        },
+        {
+          "id": "2122735618262290877",
+          "author": "CompanionsWfit",
+          "createdAt": "2026-11-18 00:56（Asia/Shanghai）"
+        },
+        {
+          "id": "2122763162307170532",
+          "author": "AzrarM",
+          "createdAt": "2026-11-18 02:45（Asia/Shanghai）"
+        },
+        {
+          "id": "2122853509825790212",
+          "author": "Cryptking_1",
+          "createdAt": "2026-11-18 08:44（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有官号、供应量、链、OpenSea 页和分阶段时间表，且官号已宣布售罄、二次市场有跟进声量，属于可核验的新铸造；资格争议和成交数字仍需自行对照。",
+      "volume": "官号售罄帖约 301 赞、83 转、23 引用；随后成交量声称帖约 176 赞、48 转。本轮 @droolies_rh（约 2,500 粉，201 赞）再次确认售罄；@Cryptking_1（约 4.7 万粉，27 赞）跟进二次市场声称，另有多条持仓和未中 FCFS 的反馈。未见榜内 KOL。"
+    },
+    {
+      "name": "Cabinette（CAB）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T01:54:15+08:00",
+      "latestAt": "2026-11-18T01:54:15+08:00",
+      "keywords": [
+        "Cabinette",
+        "CAB",
+        "fair mint",
+        "铸造",
+        "BNB"
+      ],
+      "summary": "@alnexnjca 称链上核到 Cabinette 免费铸造，合约 0xa8543350e5accacc780c9613bfa2fb9b52d3858e，免费 7,000、每钱包 3 张，查看时已领 3,015。孤证。",
+      "keyTweets": [
+        {
+          "id": "2122750177794826474",
+          "author": "alnexnjca",
+          "createdAt": "2026-11-18 01:54（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有项目名、合约和较具体的铸造规则，属于可记下的新铸造；但只有一条低粉丝核对帖，先观察。",
+      "volume": "目前只有 @alnexnjca（约 5 粉，0 赞）一条链上核对帖。未见榜内 KOL。"
+    },
+    {
+      "name": "Frenzz（@Frenzz_1515）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T23:17:00+08:00",
+      "latestAt": "2026-11-18T07:08:00+08:00",
+      "keywords": [
+        "Frenzz",
+        "Frenzz_1515",
+        "frenzz.xyz",
+        "Robinhood",
+        "fair mint",
+        "白名单"
+      ],
+      "summary": "官号已公布前 555 个被点赞钱包为 GTD。本轮社区继续出现赠送和提交钱包帖，开铸时刻仍未见官宣。非官方回复给出的合约未见官号确认。",
+      "keyTweets": [
+        {
+          "id": "2122829143838798192",
+          "author": "Frenzz_1515",
+          "createdAt": "2026-11-18 07:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2122721191009873932",
+          "author": "toney_levi",
+          "createdAt": "2026-11-17 23:59（Asia/Shanghai）"
+        },
+        {
+          "id": "2122710788389617789",
+          "author": "timliu92",
+          "createdAt": "2026-11-17 23:17（Asia/Shanghai）"
+        },
+        {
+          "id": "2122725286634754205",
+          "author": "vexoriaa0",
+          "createdAt": "2026-11-18 00:15（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体官号、供应量、官网，且官号已公布前 555 个被点赞钱包为 GTD 的规则；开铸时间仍未给出，继续观察。",
+      "volume": "官号 GTD 规则帖约 198 赞。此前至少 3 个独立账号介绍过转盘和官网。本轮社区赠送帖较多，互动分散。未见榜内 KOL。"
+    },
+    {
+      "name": "FeedTheFire（@FeedTheFireRH）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T00:07:00+08:00",
+      "latestAt": "2026-11-18T03:14:30+08:00",
+      "keywords": [
+        "FeedTheFire",
+        "FeedTheFireRH",
+        "Robinhood",
+        "fair mint",
+        "铸造"
+      ],
+      "summary": "官号 @FeedTheFireRH。@wisdom__011 称这是一款已经能在浏览器里玩的游戏（探索、采集、钓鱼、打龙等），即将在 Robinhood 上做免费 NFT 铸造，但没有给出开铸日期。@0xArcherxyz 在另一条帖里也顺带提到这个免费铸造。官网和供应量在本轮样本中仍不完整。",
+      "keyTweets": [
+        {
+          "id": "2122723346097778827",
+          "author": "wisdom__011",
+          "createdAt": "2026-11-18 00:07（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体官号、链，以及「游戏已上线、免费铸造将至」的表述，但日期和机制还不完整，先观察。",
+      "volume": "此前至少两个账号提到：@wisdom__011（约 860 粉，2 赞）和 @0xArcherxyz。本轮 @placeboeffect_0（约 1,100 粉）再次提到该项目在 Robinhood 上，但没有补充开铸日期或供应量。未见榜内 KOL。"
+    },
+    {
+      "name": "HomelessHood（@HomelessHoodRH）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "firstSeen": "2026-11-17T23:29:00+08:00",
+      "latestAt": "2026-11-17T23:40:00+08:00",
+      "keywords": [
+        "HomelessHood",
+        "HomelessHoodRH",
+        "Robinhood",
+        "新资产"
+      ],
+      "summary": "官号 @HomelessHoodRH。本轮两篇几乎同文的「Early Alpha」介绍帖称，这是一套 3,333 份的反乌托邦主题 NFT，将出现在 Robinhood 上。收获文本里没有写清铸造价格、白名单或开铸时间。",
+      "keyTweets": [
+        {
+          "id": "2122713694089945362",
+          "author": "DipaWeb3",
+          "createdAt": "2026-11-17 23:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2122716404222656686",
+          "author": "itzfearlez",
+          "createdAt": "2026-11-17 23:40（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体官号、供应量和所在链，属于可记下的新 NFT 标的；但机制细节不足，且两篇介绍高度同文，先观察。",
+      "volume": "本轮可见 @DipaWeb3（约 1.3 万粉，24 赞）和 @itzfearlez（约 2,100 粉，6 赞）两篇相近文案，未见更多独立机制介绍，也未见榜内 KOL。"
+    },
+    {
+      "name": "Mopes（@Mopesnft）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T23:17:00+08:00",
+      "latestAt": "2026-11-17T23:17:00+08:00",
+      "keywords": [
+        "Mopes",
+        "Mopesnft",
+        "mopes.art",
+        "Robinhood",
+        "fair mint"
+      ],
+      "summary": "Robinhood 链上的手绘 NFT，官号 @Mopesnft。@timliu92 的清单里写：供应量 1,111，免费铸造，白名单已开，OpenSea 已有页面，官网 mopes.art。本轮暂时只看到这一条较完整介绍，但标的、链、供应量和官网都具体。",
+      "keyTweets": [
+        {
+          "id": "2122710788389617789",
+          "author": "timliu92",
+          "createdAt": "2026-11-17 23:17（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "能指出项目名、官网、供应量和铸造规则，属于可核验的新东西；因暂时接近孤证，先放观察。",
+      "volume": "本轮主要来自 @timliu92（约 4,800 粉）的清单帖，未见其他独立账号给出同等细节，也未见榜内 KOL。"
+    },
+    {
+      "name": "ZeroGuys（@ZeroGuysNFT）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T23:17:00+08:00",
+      "latestAt": "2026-11-17T23:17:00+08:00",
+      "keywords": [
+        "ZeroGuys",
+        "ZeroGuysNFT",
+        "zeroguys.fun",
+        "Zero Chain",
+        "fair mint"
+      ],
+      "summary": "@timliu92 记录 @ZeroGuysNFT 自称是 Zero Chain 上的首个 NFT。官网 zeroguys.fun 的口径是：供应量 3,444，铸造日 2026-11-30（具体时刻未定），开铸先免费、之后价格会动态上调，白名单仍开放。项目方提醒过假站。同窗口还有另一个 Zero Chain 系列 Zeroni（3,333 个，GTD 白名单，价格和日期未公布），暂时分开看待。",
+      "keyTweets": [
+        {
+          "id": "2122710792806277126",
+          "author": "timliu92",
+          "createdAt": "2026-11-17 23:17（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体官号、官网、供应量和铸造日，能指出新在哪条链、什么玩法；因「首个」为自称，且本轮独立声源不多，先观察。",
+      "volume": "本轮主要来自 @timliu92 的记录帖。Zeroni 由 @nur10514 另提，不并入本条声量。未见榜内 KOL。"
+    },
+    {
+      "name": "DeBugz / Unvault Bugz",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T18:26:37+08:00",
+      "latestAt": "2026-11-18T14:25:51+08:00",
+      "keywords": [
+        "DeBugz",
+        "Bugz",
+        "Unvault",
+        "fair mint",
+        "铸造",
+        "Robinhood"
+      ],
+      "summary": "官号已确认当日铸造因 DDoS 改期。本轮社区称 11 月 19 日 10:00 开空间、11:00 铸造，未见官号书面确认；官方铸造页仍为 UnVault.com/Bugz。本轮官号 @unvault 称今日测试失败、先前把故障说成 DDoS 是当时技术团队的判断，随后纠正；新铸造时间表待修复完成后公布。上述均为官号陈述。",
+      "keyTweets": [
+        {
+          "id": "2122937370542817283",
+          "author": "unvault",
+          "createdAt": "2026-11-18 14:18（Asia/Shanghai）"
+        },
+        {
+          "id": "2122938231310410148",
+          "author": "unvault",
+          "createdAt": "2026-11-18 14:21（Asia/Shanghai）"
+        },
+        {
+          "id": "2122891776323354937",
+          "author": "TRU_Ecosystem",
+          "createdAt": "2026-11-18 11:16（Asia/Shanghai）"
+        },
+        {
+          "id": "2122836149404393588",
+          "author": "unvault",
+          "createdAt": "2026-11-18 07:35（Asia/Shanghai）"
+        },
+        {
+          "id": "2122815813371810073",
+          "author": "unvault",
+          "createdAt": "2026-11-18 06:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2122803883085074699",
+          "author": "unvault",
+          "createdAt": "2026-11-18 05:27（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T21:16:05+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "官号已明确宣布当日铸造未能上线、两个系列都将改期，并给出仍有效的官方铸造页；社区传出次日时刻，但未见官号书面确认，继续观察。",
+      "volume": "本轮官号 @unvault（约 2.8 万粉）发长帖约 242 赞、37 转、108 回复：称昨日 Space 时团队曾理解为 DDoS，后来复查后纠正，并称今天的测试失败、合约本身撑住了，新时间表要等修复完成再公布；随后回复称流量问题已解决。此前改期长帖约 528 赞。项目仍因 NFT 配额与筛选优先级留在归档，不是判定为骗局。未见榜内 KOL。"
+    },
+    {
+      "name": "Spike（Spike__wtf）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T18:21:21+08:00",
+      "latestAt": "2026-11-17T20:49:00+08:00",
+      "keywords": [
+        "Spike",
+        "Spike__wtf",
+        "fair mint",
+        "铸造",
+        "LayerZero"
+      ],
+      "summary": "@Spike__wtf 被介绍为 LayerZero 上的 NFT 与 memecoin 混合收藏，手绘角色，供应量 10,000，免费铸造（只付 gas）。具体铸造页、日期和代币机制仍不完整。多条互动较高的帖是在送白名单名额。",
+      "keyTweets": [
+        {
+          "id": "2122647111556579704",
+          "author": "omea_x",
+          "createdAt": "2026-11-17 19:04（Asia/Shanghai）"
+        },
+        {
+          "id": "2122636200691245558",
+          "author": "LunaFi001",
+          "createdAt": "2026-11-17 18:21（Asia/Shanghai）"
+        },
+        {
+          "id": "2122673597496148070",
+          "author": "RichieRich_xyz",
+          "createdAt": "2026-11-17 20:49（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T21:16:05+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有名称、链、供应量和免费铸造规则，但关键细节不全，且声量偏赠送转发，先观察。",
+      "volume": "本轮可见 @LunaFi001（约 1,600 粉，27 赞 / 23 转）的白名单赠送、@omea_x（约 2,600 粉，6 赞）的规则介绍，以及 @RichieRich_xyz 的联合赠送帖。"
+    },
+    {
+      "name": "Agent Oracle",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T18:28:00+08:00",
+      "latestAt": "2026-11-17T18:28:00+08:00",
+      "keywords": [
+        "Agent Oracle",
+        "铸造",
+        "Agent ID",
+        "BNB",
+        "fair mint"
+      ],
+      "summary": "有帖称 Binance Agent ID 专属的 BSC ERC-721「Agent Oracle」正在免费铸造，每钱包限 1 个，总量 20,000，当时已铸 9,145。给出的合约为 0xcBe2DBBFF4264Dc67Bf557c64e29997B82439354。仅见到 @Sumingbt 一条说明，本看板未上链核对。",
+      "keyTweets": [
+        {
+          "id": "2122637872394391853",
+          "author": "Sumingbt",
+          "createdAt": "2026-11-17 18:28（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T21:16:05+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有名称、合约、供应量和当时进度，但只有单一来源，先观察。",
+      "volume": "目前只看到 @Sumingbt（约 2,600 粉，2 赞）一条说明。"
+    },
+    {
+      "name": "PunchIn Mine Card",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T17:27:31+08:00",
+      "latestAt": "2026-11-17T20:43:00+08:00",
+      "keywords": [
+        "PunchIn",
+        "Mine Card",
+        "PUNCHIN",
+        "铸造",
+        "Agent ID",
+        "BNB"
+      ],
+      "summary": "BNB 链上的 Agent ID 矿卡铸造，项目方账号称为 @PunchInBNB。规则口径仍是总量 8,888，每钱包第一张免费（只付 gas），揭开后按等级挖 $PUNCHIN；合约 0xF8A72C4538Cd9d570B2C771f01A0d561a90A64Eb。本轮官号更新：Mine Card 已铸 812/8,888（约 9.1%），已揭开 96 张，并称挖矿已开，基金池 1,999,151 枚 $PUNCHIN、已领取 842 枚。同一帖还提到 Punch Card 已铸 1,110/5,555。有越南语帖把代币写成 $MINE，与 $PUNCHIN 口径不完全一致。",
+      "keyTweets": [
+        {
+          "id": "2122645575053234199",
+          "author": "PunchInBNB",
+          "createdAt": "2026-11-17 18:58（Asia/Shanghai）"
+        },
+        {
+          "id": "2122632491513393657",
+          "author": "PhKaa168",
+          "createdAt": "2026-11-17 18:06（Asia/Shanghai）"
+        },
+        {
+          "id": "2122622651906867380",
+          "author": "PhKaa168",
+          "createdAt": "2026-11-17 17:27（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T18:22:29+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有名称、合约、供应量和官号进度，且写明挖矿已开；但同属 Agent ID 流水盘，先观察。",
+      "volume": "本轮关键是官号 @PunchInBNB（约 160 粉）的进度帖，以及 @ying12940 在核验清单里提到已铸到 Mine Card。更早有 @PhKaa168、@mrchrismast_ 的规则介绍。"
+    },
+    {
+      "name": "RBH Heroes（$RBHH）",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T13:02:53+08:00",
+      "latestAt": "2026-11-18T14:37:00+08:00",
+      "keywords": [
+        "RBH Heroes",
+        "RBHH",
+        "RBHHeroes",
+        "Sherwood",
+        "fair launch",
+        "铸造",
+        "whitelist"
+      ],
+      "summary": "英文区多帖介绍 @RBHHeroes：Genesis NFT（有帖写 3,333 份，职业含 Knight / Archer / Cleric / Rogue），白名单铸造为 11 月 18 日、0.001 ETH，公开铸造 11 月 19 日、0.002 ETH，代币 $RBHH 计划于 11 月 20 日公平发射。有帖称铸造页已上线，并把它放在 Sherwood 叙事里。未见本看板核验过的独立官网地址。",
+      "keyTweets": [
+        {
+          "id": "2122942291891343471",
+          "author": "MooNah7425",
+          "createdAt": "2026-11-18 14:37（Asia/Shanghai）"
+        },
+        {
+          "id": "2122616485591855346",
+          "author": "Cryptocore001",
+          "createdAt": "2026-11-17 17:03（Asia/Shanghai）"
+        },
+        {
+          "id": "2122556054923788628",
+          "author": "bigse7en02",
+          "createdAt": "2026-11-17 13:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2122565233868714268",
+          "author": "Web3_Nona",
+          "createdAt": "2026-11-17 13:39（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T18:22:29+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "给出了官方账号、供应量和连续三天的铸造 / 公平发射时间表，是本轮增量里较完整的新公平铸造信号。",
+      "volume": "24 小时定向检索里可见多条介绍：@bigse7en02（约 3,200 粉，150 赞 / 130 回复 / 25 转）讨论 Genesis 在游戏中的位置，@Cryptocore001（约 9,200 粉，50 赞 / 18 回复）列出三天节点，@Web3_Nona 发了铸造页已上线的说明。互动不低，但不能排除协作传播。"
+    },
+    {
+      "name": "Chaotic Order",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T16:24:57+08:00",
+      "latestAt": "2026-11-17T23:49:00+08:00",
+      "keywords": [
+        "Chaotic Order",
+        "ChaoticorderNFT",
+        "Robinhood",
+        "fair mint",
+        "铸造",
+        "白名单"
+      ],
+      "summary": "Robinhood 链上的浏览器合作做饭游戏 @ChaoticorderNFT。多帖口径仍是：1,111 个 Head Chef License，免费铸造（只付 gas）、每钱包 1 个，白名单已开，Sky Kitchen 演示可在浏览器里玩，持有后可赚 $CHAOTIC。本轮继续以白名单赠送、协作转发和清单式 alpha 为主，未见新的官方机制或开铸时间表。",
+      "keyTweets": [
+        {
+          "id": "2122705770189869258",
+          "author": "Jife790",
+          "createdAt": "2026-11-17 22:57（Asia/Shanghai）"
+        },
+        {
+          "id": "2122708580461601177",
+          "author": "DomainGenius2",
+          "createdAt": "2026-11-17 23:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2122710788389617789",
+          "author": "timliu92",
+          "createdAt": "2026-11-17 23:17（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体供应量、链、免费铸造和可玩演示，但声量仍偏白名单和转发，先观察。",
+      "volume": "本轮约 15 个独立账号提及，互动较高的包括 @Jife790（约 1.0 万粉，25 赞，送 GTD/FCFS 名额）、@konigthegreit（19 赞，协作宣布）和 @DomainGenius2。@timliu92 也把它写进一份早期清单。整体仍偏赠送和协作。"
+    },
+    {
+      "name": "ZENITH AGENT",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T16:40:16+08:00",
+      "latestAt": "2026-11-17T20:43:00+08:00",
+      "keywords": [
+        "ZENITH AGENT",
+        "ZENITH",
+        "fair mint",
+        "铸造",
+        "BSC",
+        "Agent ID"
+      ],
+      "summary": "BSC 上的 NFT AI Agent 铸造，名称为 ZENITH AGENT。规则仍是总量 2,222，前 1,111 张免费（每钱包最多 2 张，自付 gas），其后 0.0005 BNB / 张，均需 .ai Agent ID。合约 0x15607e82ca311baeba63e0f0844cc8d1aa18a30c，官网页为 zenith-agent.surge.sh。本轮 @PhKaa168 称自己已铸到，并写 16:58 时免费额度还剩 128/1,111。此前打开官网时页面写过 “Mint closed — opening soon”，与铸造成交描述仍不一致。",
+      "keyTweets": [
+        {
+          "id": "2122672069741846913",
+          "author": "ying12940",
+          "createdAt": "2026-11-17 20:43（Asia/Shanghai）"
+        },
+        {
+          "id": "2122632602247106675",
+          "author": "PhKaa168",
+          "createdAt": "2026-11-17 18:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2122626475404976262",
+          "author": "PhKaa168",
+          "createdAt": "2026-11-17 17:42（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "已有具体名称、合约、官网和供应量，本轮又出现「已经铸到、免费额度在下降」的进度更新，值得继续核对官网与链上是否一致。",
+      "volume": "上一轮主要是 @PhKaa168 的进度帖。本轮 @ying12940（约 1,200 粉）在一份 Agent 铸造核验里写自己已免铸到 ZENITH AGENT。独立声源仍然不多。"
+    },
+    {
+      "name": "Enter the Anime（E.T.A）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T16:30:34+08:00",
+      "latestAt": "2026-11-17T20:31:00+08:00",
+      "keywords": [
+        "Enter the Anime",
+        "entertheanime",
+        "E.T.A",
+        "fair mint",
+        "铸造",
+        "Robinhood"
+      ],
+      "summary": "Robinhood Chain 上的街头动漫 NFT，官号 @entertheanime，建设方称为 @etalabshq。多帖口径一致：免费铸造、供应量 5,000，铸造日 11 月 20 日，并称将做 P2P NFT 交易。本轮出现一批「alpha」介绍帖，其中有帖直接写明合作对接人。",
+      "keyTweets": [
+        {
+          "id": "2122662754318168167",
+          "author": "Fayyonchain",
+          "createdAt": "2026-11-17 20:06（Asia/Shanghai）"
+        },
+        {
+          "id": "2122622711302119638",
+          "author": "Cyberworld001",
+          "createdAt": "2026-11-17 17:27（Asia/Shanghai）"
+        },
+        {
+          "id": "2122624344018866345",
+          "author": "MARVY_NFTs",
+          "createdAt": "2026-11-17 17:34（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "名称、链、供应量和日期都具体，声量比上一轮明显上升；但传播方式仍像协作转发，先留在观察，不升级。",
+      "volume": "本轮仍有一批介绍和回复。@Fayyonchain（约 4,900 粉，77 赞 / 13 转）写了较完整的介绍，下面还有多条句式相近的短回复。传播方式仍像协作转发，不升级。"
+    }
+  ],
+  "nftFilter": {
+    "updatedAt": "2026-12-02T06:18:00+08:00",
+    "dataCutoffAt": "2026-12-02T06:18:00+08:00",
+    "maxRatio": 0.2,
+    "formula": "K <= floor(nonNftCount / 4)",
+    "scope": "NFT发行、图片收藏、以白名单为核心的项目",
+    "notInScope": [
+      "普通代币公平铸造",
+      "fair mint（代币）",
+      "铭文",
+      "新资产发行"
+    ],
+    "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
+    "canBeBelowCap": true,
+    "doNotPadWithLowQuality": true,
+    "activeNonNft": 83,
+    "activeNft": 4,
+    "archivedNft": 22,
+    "keptNft": [
+      "Forever Mint（@ForeverMintHQ / SentX）",
+      "Hooja（@hoojafun）",
+      "PXIO",
+      "Thinkers Club"
+    ]
+  }
+}

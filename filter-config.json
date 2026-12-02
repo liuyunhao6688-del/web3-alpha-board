@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-02T06:18:00+08:00",
+  "dataCutoffAt": "2026-12-02T06:18:00+08:00",
+  "nftQuota": {
+    "updatedAt": "2026-12-02T06:18:00+08:00",
+    "dataCutoffAt": "2026-12-02T06:18:00+08:00",
+    "maxRatio": 0.2,
+    "formula": "K <= floor(nonNftCount / 4)",
+    "scope": "NFT发行、图片收藏、以白名单为核心的项目",
+    "notInScope": [
+      "普通代币公平铸造",
+      "fair mint（代币）",
+      "铭文",
+      "新资产发行"
+    ],
+    "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
+    "canBeBelowCap": true,
+    "doNotPadWithLowQuality": true,
+    "activeNonNft": 83,
+    "activeNft": 4,
+    "archivedNft": 22,
+    "keptNft": [
+      "Forever Mint（@ForeverMintHQ / SentX）",
+      "Hooja（@hoojafun）",
+      "PXIO",
+      "Thinkers Club"
+    ]
+  },
+  "notes": "后续例行刷新应先按原标准收录非NFT条目，再对NFT/白名单类按优先级降权精选，使活跃集满足 K/(非NFT+K)<=20%。归档进 archivedSignals，保留 addedAt 与去重记录（reportedNames / reportedTweetIds）。不要把代币公平铸造、fair mint、铭文算进配额。不要改 kolScore 来表示降权。默认展示仍按 addedAt 倒序。",
+  "priorityKols": {
+    "updatedAt": "2026-11-27T22:08:00+08:00",
+    "scoreEach": 10,
+    "label": "用户重点关注",
+    "directTimelineScan": true,
+    "accounts": [
+      {
+        "username": "AKAKAY04",
+        "note": "用户指定重点关注，分享的一线新东西优先抓取与加权"
+      },
+      {
+        "username": "CG_BRC20",
+        "note": "用户指定重点关注，分享的一线新东西优先抓取与加权"
+      }
+    ],
+    "rule": "每次运行主动抓取上述账号自上次检查以来的新推文，并纳入标的名定向检索；命中任一位按 +10 计入 KOL 加权（与 XHunt 榜内分数累加，不在刷新 kol-boards.json 时丢失），在关键介绍靠前展示并标注「用户重点关注」。"
+  }
+}

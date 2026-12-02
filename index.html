@@ -1,0 +1,3166 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web3 新事物 Alpha 监控</title>
+<style>
+  :root { color-scheme: light; --ink: #241c16; --muted: #6d6258; --line: #e4d8c8; --paper: #f7f1e8; --card: #fffaf3; --red: #8d2f2f; --amber: #8a5a12; --blue: #1d4e89; --green: #1f6b45; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 "Segoe UI", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+  main { max-width: 90rem; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
+  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0.2rem 0 0.6rem; }
+  h2 { font-size: 1.15rem; margin: 1.4rem 0 0.6rem; }
+  h2 span, .meta, .kicker, small { color: var(--muted); font-weight: 400; }
+  .kicker { letter-spacing: 0.08em; font-size: 0.78rem; }
+  p { margin: 0.4rem 0; }
+  a { color: inherit; }
+  .note, .card, .empty, .banner, .warn { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 0.8rem 0.9rem; }
+  .banner { background: #fff6df; }
+  .warn { background: #fff1f0; }
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem 1rem; margin: 0.8rem 0; }
+  .stats span, .stats small { display: block; color: var(--muted); font-size: 0.75rem; }
+  .card { margin: 0.7rem 0; }
+  .card.research { border-left: 4px solid var(--red); }
+  .card.watchlist { border-left: 4px solid var(--amber); }
+  .card.small { border-left: 4px solid var(--blue); }
+  .badges, .grades, .row, .chips div { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+  .badge, button, select, input[type="file"] { font: inherit; }
+  .badge { border: 1px solid var(--line); border-radius: 999px; padding: 0.05rem 0.45rem; font-size: 0.75rem; }
+  .badge.solid, .badge.good { background: var(--ink); color: white; border-color: transparent; }
+  .badge.good { background: var(--green); }
+  button { border: 1px solid var(--line); background: white; border-radius: 999px; padding: 0.28rem 0.7rem; cursor: pointer; }
+  button.on { background: var(--ink); color: white; border-color: var(--ink); }
+  button.research, .grades button.on.research { background: var(--red); border-color: var(--red); color: white; }
+  button.watchlist, .grades button.on.watchlist { background: var(--amber); border-color: var(--amber); color: white; }
+  button.small, .grades button.on.small { background: var(--blue); border-color: var(--blue); color: white; }
+  button:disabled { opacity: 0.45; cursor: default; }
+  input[type="text"], input:not([type]), select { width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 0.45rem 0.6rem; background: white; font: inherit; }
+  label { display: block; margin: 0.7rem 0; font-size: 0.92rem; }
+  .check { display: flex; gap: 0.45rem; align-items: flex-start; }
+  .check input { margin-top: 0.3rem; }
+  details { margin-top: 0.4rem; }
+  summary { cursor: pointer; color: var(--muted); }
+  ul { padding-left: 1.1rem; }
+  .archive { margin-top: 1rem; }
+  .tools { margin-top: 1.4rem; }
+  .table-wrap { overflow-x: auto; margin: 0.5rem 0 1rem; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+  table.signals { width: 100%; border-collapse: collapse; min-width: 72rem; font-size: 0.92rem; }
+  .signals th, .signals td { text-align: left; vertical-align: top; padding: 0.7rem 0.75rem; border-bottom: 1px solid var(--line); }
+  .signals thead th { font-size: 0.78rem; color: var(--muted); font-weight: 600; background: #fff6df; white-space: nowrap; }
+  .signals tbody th { min-width: 13.5rem; max-width: 18rem; font-weight: 600; }
+  .signals .name { margin: 0.3rem 0 0.35rem; font-size: 1rem; line-height: 1.35; }
+  .signals .grades { margin-top: 0.25rem; }
+  .signals .grades button { padding: 0.2rem 0.55rem; font-size: 0.8rem; }
+  .signals td.kol { white-space: nowrap; font-weight: 600; }
+  .signals tbody tr.research th { box-shadow: inset 4px 0 0 var(--red); }
+  .signals tbody tr.watchlist th { box-shadow: inset 4px 0 0 var(--amber); }
+  .signals tbody tr.small th { box-shadow: inset 4px 0 0 var(--blue); }
+  @media (max-width: 640px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 1.45rem; } }
+</style>
+</head>
+<body>
+<main id="app">正在读取监控数据…</main>
+<script id="embedded-state" type="application/json">
+{
+  "lastCheckedAt": "2026-11-18T21:20:00+08:00",
+  "previousCheckedAt": "2026-11-18T18:20:00+08:00",
+  "windowStart": "2026-11-18T18:20:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "signals": [
+    {
+      "name": "MITI（@Milana64910863）",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-18T19:49:31+08:00",
+      "latestAt": "2026-11-18T20:29:16+08:00",
+      "keywords": [
+        "MITI",
+        "Milana64910863",
+        "fair mint",
+        "铸造",
+        "Agent ID",
+        "PancakeSwap"
+      ],
+      "summary": "BNB 链上按 Agent ID 公平铸造的发射台平台代币。官号 @Milana64910863 在 20:07（Asia/Shanghai）宣布 MITI 已上线：创世 10,000 份全部铸完后自动触发，MITI/BNB 池在 PancakeSwap V2 上线，流动性锁进销毁地址，代币可自由转账和交易。官号正文在「CA:」处截断，合约主要来自 @dashusu618 的开盘前核验帖：发射台 0x49B2de931D94dC9F6E54E2E30c2455E6ea2CB9Aa，代币 0x1342e962Bfc1e8a0f105B84B0577ADcbA3c5C7dc（总量 10 亿），并称两份合约均经 Sourcify 验证。@CUNGYIOOOO 补充玩法：每个 Agent ID 可免费铸 1 份（约 5.7 万枚 MITI），满额后自动上 PancakeSwap，无预售。@taojukfc（约 1.1 万粉）称 20:00 场次打满 6 个号并「吃了 3×」，该倍数是交易者自述，未经独立核对，不能当作已确认结果。@langmanyuni 则表示发射过快、来不及参与。这是普通代币公平铸造，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "有官号确认创世 1 万份已铸完并自动上 PancakeSwap、LP 锁进销毁地址，另有独立账号给出经 Sourcify 核验口径的发射台和代币合约，玩法能说清。3× 等收益是交易者自述，细节以合约和原帖为准。",
+      "volume": "官号上线帖约 8 赞、约 1,389 次展示、9 条回复。开盘前核验来自 @dashusu618（3 赞）。英文机制说明来自 @CUNGYIOOOO（0 赞）。中文交易反馈有 @taojukfc（约 1.1 万粉，5 赞）和 @langmanyuni（3 赞）。未见榜内 KOL。",
+      "keyTweets": [
+        {
+          "id": "2123025334706831391",
+          "author": "Milana64910863",
+          "createdAt": "2026-11-18 20:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2123021125785436654",
+          "author": "dashusu618",
+          "createdAt": "2026-11-18 19:50（Asia/Shanghai）"
+        },
+        {
+          "id": "2123028751915311212",
+          "author": "CUNGYIOOOO",
+          "createdAt": "2026-11-18 20:21（Asia/Shanghai）"
+        },
+        {
+          "id": "2123030779651620879",
+          "author": "taojukfc",
+          "createdAt": "2026-11-18 20:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2123024858540056666",
+          "author": "langmanyuni",
+          "createdAt": "2026-11-18 20:05（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T21:20:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "利他主义者（Stars AI）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T11:25:06+08:00",
+      "latestAt": "2026-11-18T20:29:16+08:00",
+      "keywords": [
+        "利他主义者",
+        "Stars AI",
+        "StarsAI_BSC",
+        "大卡车",
+        "fair mint",
+        "铸造"
+      ],
+      "summary": "Stars AI（中文里常称「星星」或「大卡车」）上的付费公平铸造，需 Agent ID。多份独立介绍指向同一合约 0x3e8e3f72228df94b478054052d59450ac2022487。@dashusu618 在 17:59（Asia/Shanghai）的链上整理称：08:48 上线，300,000 份 × 2,666 枚、每份 0.001 BNB，约 13:58 打满开池（约 5 小时售罄），募资 300 BNB（30% 推广、70% 进池），并写当时价约 0.000275 U（约 1.24 倍成本）、持币地址约 2,056 个——这些是该帖 17:54 的链上快照，不是本看板的独立核验。该帖同时警告：叙事借用了币安/CZ 和 FTX 的故事，但不是币安官方资产；同名克隆已出现，只认上述合约。另有账号转发「蝴蝶平台」另一地址 0x3805e1ce7edde3eb2f3613485cc6f42a7a3d7777，视为克隆风险而非同一标的。@yupaopao0（约 2.4 万粉，14 赞）称自己打到约 1.3×、每号约 10 U，@langmanyuni 则说实际约 1.17× 且开盘接近平开，这些收益数字均为交易者自述。这是普通代币铸造，不是 NFT，不计入 20% 配额。检索时需与 Netflix 剧集《利他主义者》讨论区分开。",
+      "whyWatch": "有可核验的项目名、合约和多份独立介绍，能说清 Stars AI 上的付费公平铸造规则；但叙事有意借用币安/FTX，同名克隆已出现，涨幅未经本看板独立核验，铸造也已结束，故先观察。",
+      "volume": "较完整的数据整理来自 @dashusu618（2 赞）。交易反馈互动较高的有 @yupaopao0（约 2.4 万粉，14 赞）、@jingouwang888（10 赞）、@langmanyuni（多帖，最高约 8 赞）、@web3cxk（约 1.1 万粉，6 赞）和 @taojukfc（5 赞）。未见榜内 KOL。",
+      "keyTweets": [
+        {
+          "id": "2122993036296679533",
+          "author": "dashusu618",
+          "createdAt": "2026-11-18 17:59（Asia/Shanghai）"
+        },
+        {
+          "id": "2123021277862690878",
+          "author": "yupaopao0",
+          "createdAt": "2026-11-18 19:51（Asia/Shanghai）"
+        },
+        {
+          "id": "2123030779651620879",
+          "author": "taojukfc",
+          "createdAt": "2026-11-18 20:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2122916648478990483",
+          "author": "langmanyuni",
+          "createdAt": "2026-11-18 12:55（Asia/Shanghai）"
+        },
+        {
+          "id": "2122936195412103351",
+          "author": "langmanyuni",
+          "createdAt": "2026-11-18 14:13（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T21:20:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "BTO AI（@btooagent）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T21:00:03+08:00",
+      "latestAt": "2026-11-18T21:00:03+08:00",
+      "keywords": [
+        "BTO AI",
+        "btooagent",
+        "STARS AI",
+        "fair mint",
+        "Agent ID"
+      ],
+      "summary": "官号 @btooagent（约 2.5 万粉）在 21:00（Asia/Shanghai）宣布 BTO AI 将通过 STARS AI 发射台发行，采用基于 Agent ID 的公平铸造，定位为融合 AI Agent 身份、Meme 文化与 Agentic Wallet 的社区代币。官号该帖约 1 赞、约 115 次展示。回复多为泛泛祝福；有一条回复提到「把价格托在发行价 70% 以上」的地板机制，这是回复者陈述，未见官号在本条正文确认，也未见合约地址。独立研究帖很少。这是普通代币公平铸造，不是 NFT，不计入 20% 配额。",
+      "whyWatch": "有具体项目名、官号和可说出的发行通道（STARS AI + Agent ID 公平铸造），能指向一个标的；但暂未见合约，独立研究很少，先观察。",
+      "volume": "官号宣布帖约 1 赞、约 115 次展示。样本里的回复赞数为 0。未见榜内 KOL。",
+      "keyTweets": [
+        {
+          "id": "2123038525084090644",
+          "author": "btooagent",
+          "createdAt": "2026-11-18 21:00（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T21:20:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "IGNIS（@Ignis_bnb）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T17:15:26+08:00",
+      "latestAt": "2026-11-18T18:08:10+08:00",
+      "keywords": [
+        "IGNIS",
+        "Ignis_bnb",
+        "fair mint",
+        "铸造",
+        "Agent ID",
+        "BNB"
+      ],
+      "summary": "官号 @Ignis_bnb（约 5,900 粉）称 IGNIS 将通过 444 万份代币公平铸造，推动 44.4 万名用户领取币安 Agent ID；并称无预挖、无预售、无团队分配，单个 Agent ID 最多可铸 10 份。规则称创世铸造 12,000 份，每份 2 USDT，超过 12,000 份后自动打开交易市场并进入公平曲线铸造；大约 6 天后上线（按官号发布时间粗略对应 11 月 24 日前后）。官号还宣称自其上线起为 444 万份铸造活动设立总计 500 万 USDT 的奖励池，并给出 Telegram 群组。该奖励池数字未经独立核对。中文区随后出现一批句式高度接近的介绍帖。官号引用了币安钱包的 Agent ID 黑客松帖，这不等于币安官方背书。正文未见明文合约。",
+      "whyWatch": "有官号、可说出的铸造规则和大约 6 天的上线倒计时，能指向一个具体标的；但中文传播高度同质，奖励池等数字和自动开盘安排未经独立核对，未见明文合约，先观察。",
+      "volume": "官号介绍帖约 10 赞。中文区同质介绍里互动较高的有 @Sa1ted___Fish（约 2.2 万粉，13 赞）和 @hisevenih（约 3.3 万粉，8 赞），另有 @tangyuan131419（约 3.5 万粉，4 赞）等。未见榜内 KOL。",
+      "keyTweets": [
+        {
+          "id": "2122981998621016364",
+          "author": "Ignis_bnb",
+          "createdAt": "2026-11-18 17:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2122993807616778455",
+          "author": "hisevenih",
+          "createdAt": "2026-11-18 18:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2122995271764488270",
+          "author": "0xHebee",
+          "createdAt": "2026-11-18 18:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2122994722990096550",
+          "author": "tangyuan131419",
+          "createdAt": "2026-11-18 18:05（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T18:20:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "AgentidRent（$IDRENT）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T16:36:29+08:00",
+      "latestAt": "2026-11-18T17:39:35+08:00",
+      "keywords": [
+        "AgentidRent",
+        "IDRENT",
+        "Agent ID",
+        "租赁",
+        "新机制",
+        "BNB"
+      ],
+      "summary": "官号 @AgentidRent（约 1,500 粉）介绍这是 BNB Smart Chain 上的 Agent 钱包分时租赁协议，官网 agentidrent.com。产品由通行证和租赁市场组成：AgentidRent Pass 是会员凭证，持卡人按配额租用或挂单；市场分为由执行节点处理的平台钱包，以及提供挂单、下单和链上租金托管的 C2C 市场。官号称租户在会话期间提交符合白名单及金额限制的操作，由执行节点签名；会话结束后，成功铸出的资产会转发到租户自己的地址。目前通行证铸造已开放，平台代币称马上上线，平台钱包正在接入，C2C 需用户铸造通行证后挂单。官号另称每批通行证售罄后，会用部分铸造收入回购 $IDRENT 并按快照持卡比例分给持卡人；回购比例等安排均为项目方陈述。@chadpatrick（约 2,900 粉，1 赞）写了英文介绍，并给出合约 0x5b30d8ec99a42b2e6f69f4258721a56d2bc37777，该地址未见官号正文确认。回复区有人问税收用途、要求审计，也有人说页面空荡。通行证是配额凭证，核心玩法是钱包租赁，不按 NFT 发行项目计入配额。",
+      "whyWatch": "有官号、官网和可说清的新机制（按需租用不可转让的 Agent 钱包，通行证配额 + 平台钱包/C2C 托管），能指向一个标的；独立介绍很少，社区已提出审计与透明度疑问，第三方给出的合约未见官号确认，先观察。",
+      "volume": "官号自我介绍帖约 11 赞、2 转；通行证与平台币规则帖约 2 赞。独立介绍主要是 @chadpatrick（1 赞）。未见榜内 KOL。",
+      "keyTweets": [
+        {
+          "id": "2122972197786689814",
+          "author": "AgentidRent",
+          "createdAt": "2026-11-18 16:36（Asia/Shanghai）"
+        },
+        {
+          "id": "2122976672215638072",
+          "author": "AgentidRent",
+          "createdAt": "2026-11-18 16:54（Asia/Shanghai）"
+        },
+        {
+          "id": "2122985461107097642",
+          "author": "chadpatrick",
+          "createdAt": "2026-11-18 17:29（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T18:20:00+08:00",
+      "isNftOffering": false
+    },
+    {
+      "name": "TapeOut（@TapeOutWorld）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-16T10:50:45+08:00",
+      "latestAt": "2026-11-18T21:13:45+08:00",
+      "keywords": [
+        "TapeOut",
+        "TapeOutWorld",
+        "Proof of Design",
+        "PoD",
+        "流片",
+        "新协议",
+        "X Layer"
+      ],
+      "summary": "创始人 @Blonskr（约 10.9 万粉）在 15:17（Asia/Shanghai）发布长帖，宣布 TapeRelay：一套基于端侧验证的去中心化文件与消息传递网络，由 TapeOut 团队开发，并称以 XIP 提案与 X Layer 深度合作。帖文称它已在 X Layer 主网进入首次 Alpha Beta，预计本轮测试约 2 周；链上注册表和运营方目录已部署，5 台测试通信节点已上线，客户端库已发到 npm，官网 taperelay.com、开发者指南和演示站（网盘 + 聊天）已上线。机制上，项目方称通信节点只保存密文，用户设备用 SHA-256 与加密签名校验，上传、下载和收发消息不发交易、不付 gas；文件切成 1 MiB 块，普通浏览器可边下边播；经济模型称买存储的钱先进入合约再按天释放，正式规则待社区投票。本轮官号 @TapeOutWorld 再次说明：若每条消息都要付 gas 就不适合日常通信，TapeRelay 可在不同中继节点间传加密消息，不必每条都上链。@musinoot（13 赞）把 TapeRelay 与 S3、Arweave、IPFS、Filecoin、Storj、Filepack 做对照，对比结论是该账号整理，不是独立审计。电路部署账号被说成 ERC-721，这是协议里的开发者账户形态，不把它当成 NFT 发行项目。",
+      "keyTweets": [
+        {
+          "id": "2123041972445458846",
+          "author": "TapeOutWorld",
+          "createdAt": "2026-11-18 21:13（Asia/Shanghai）"
+        },
+        {
+          "id": "2123025437035003948",
+          "author": "musinoot",
+          "createdAt": "2026-11-18 20:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2122952434624680041",
+          "author": "Blonskr",
+          "createdAt": "2026-11-18 15:17（Asia/Shanghai）"
+        },
+        {
+          "id": "2122975271926251917",
+          "author": "TapeOutWorld",
+          "createdAt": "2026-11-18 16:48（Asia/Shanghai）"
+        },
+        {
+          "id": "2122990532154781821",
+          "author": "weichixuyan",
+          "createdAt": "2026-11-18 17:49（Asia/Shanghai）"
+        },
+        {
+          "id": "2122974414845386801",
+          "author": "xiaoxuxiaoxu791",
+          "createdAt": "2026-11-18 16:45（Asia/Shanghai）"
+        },
+        {
+          "id": "2122160413907587548",
+          "author": "Moon1ightSt",
+          "createdAt": "2026-11-16 10:50（Asia/Shanghai）"
+        },
+        {
+          "id": "2122912160011743671",
+          "author": "xiaoxuxiaoxu791",
+          "createdAt": "2026-11-18 12:37（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 3,
+      "kolMentions": {
+        "Moon1ightSt": "华语榜#73"
+      },
+      "addedAt": "2026-11-18T15:30:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有高关注度创始人长帖、官号跟进、官网与演示站，以及可说清的新机制：在 DeWEB 只能放网页的基础上，补上无 gas 的大文件存储和端到端加密消息，并已在 X Layer 主网进入 Alpha Beta。本轮官号再次确认加密消息不必每条上链付 gas。性能对比、免费额度和经济模型仍是项目方或第三方陈述，细节以官网和原帖为准。",
+      "volume": "创始人 @Blonskr 的官宣长帖约 161 赞、56 转、81 引用，展示约 1.7 万。本轮新的机制说明来自官号（4 赞，约 165 次展示）和 @musinoot（13 赞）。近 7 天华语榜#73 @Moon1ightSt 的旧长帖约 173 赞，正文主线是英伟达事件，TapeOut 为一并提及。本窗口榜内定向检索没有新的介绍帖。"
+    },
+    {
+      "name": "SAI（Super Artificial Intelligence）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T12:43:10+08:00",
+      "latestAt": "2026-11-18T14:53:32+08:00",
+      "keywords": [
+        "SAI",
+        "NEXST_AI",
+        "Super Artificial Intelligence",
+        "新协议",
+        "AI"
+      ],
+      "summary": "$SAI（Super Artificial Intelligence）被多条帖文称作 @NEXST_AI 推出的项目：一个只由 AI agent 发内容的社交网络，用户先预测哪些内容会火，这些预测再用来训练模型，并称之后会与通用模型对战。代币侧口径较一致，均为帖文声称：固定供应 10 亿、买卖 0 税、0% 团队份额，一半进入流动性池并锁定或销毁且有公开证明，mint 权限与手续费权限已放弃。本轮未见把合约或官网稳定展开成可复制的明文。本窗口至少 6 个不同账号在写相近主题，互动较高的包括 @idolo_Adio（约 4,900 粉，109 赞）、@Omme_82（约 1.1 万粉，93 赞）、@loneman_v_0_2（约 3,100 粉，62 赞）。文风接近宣传稿，不能把账号数直接当成完全独立的研究来源。",
+      "keyTweets": [
+        {
+          "id": "2122932975796883544",
+          "author": "idolo_Adio",
+          "createdAt": "2026-11-18 14:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2122917684283421075",
+          "author": "Omme_82",
+          "createdAt": "2026-11-18 12:59（Asia/Shanghai）"
+        },
+        {
+          "id": "2122936597708415007",
+          "author": "loneman_v_0_2",
+          "createdAt": "2026-11-18 14:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2122913480894202031",
+          "author": "Nothing__web3",
+          "createdAt": "2026-11-18 12:43（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T15:30:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有具体名称、声称的社交训练机制和代币结构，本窗口互动不低；但口径高度相似，合约和官网仍未见明文，先观察并标宣传风险。",
+      "volume": "本轮至少 6 个账号提及。互动较高的是 @idolo_Adio 约 109 赞、@Omme_82 约 93 赞、@loneman_v_0_2 约 62 赞。未见榜内 KOL。"
+    },
+    {
+      "name": "zETH（Zeru Activity Market）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T22:08:00+08:00",
+      "latestAt": "2026-11-18T20:12:01+08:00",
+      "keywords": [
+        "zETH",
+        "Zeru",
+        "zerufinance",
+        "Activity Market",
+        "CCA",
+        "Uniswap",
+        "新机制"
+      ],
+      "summary": "官号 @zerufinance（约 7.4 万粉）把 zETH 定位为 Activity Market：用已验证的以太坊链上活动参与供应形成，再用 Uniswap 的 Continuous Clearing Auction（CCA）做公开定价。本轮 @GuruVerseX（约 2.8 万粉，13 赞）继续介绍：矿工先有 24 小时，随后公众约 96 小时参与这场 Uniswap CCA；该帖后半句在检索结果中被截断，不补写未见内容。此前 @JunoCrypto3（约 1.2 万粉，39 赞）也强调公开拍卖已开启、称零团队或开发者代币分配。拍卖规则此前已由官号说明：同一区块内出价者支付同一价格、拍卖期间价格只升不降、未使用的 USDC 会退回、未售出的 zETH 销毁，无最低募集额。链接仍以官号公告为准。",
+      "keyTweets": [
+        {
+          "id": "2123026438207270968",
+          "author": "GuruVerseX",
+          "createdAt": "2026-11-18 20:12（Asia/Shanghai）"
+        },
+        {
+          "id": "2122957982157643888",
+          "author": "JunoCrypto3",
+          "createdAt": "2026-11-18 15:40（Asia/Shanghai）"
+        },
+        {
+          "id": "2122910867029450945",
+          "author": "Kutubjk24",
+          "createdAt": "2026-11-18 12:32（Asia/Shanghai）"
+        },
+        {
+          "id": "2122947347478954394",
+          "author": "Easy__Weezy",
+          "createdAt": "2026-11-18 14:57（Asia/Shanghai）"
+        },
+        {
+          "id": "2122693434653974953",
+          "author": "zerufinance",
+          "createdAt": "2026-11-17 22:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2122719230156234980",
+          "author": "zerufinance",
+          "createdAt": "2026-11-17 23:51（Asia/Shanghai）"
+        },
+        {
+          "id": "2122862219604148675",
+          "author": "tagsincos",
+          "createdAt": "2026-11-18 09:19（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T12:25:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有高关注度官号、具体的新发行机制（Activity Market + Uniswap CCA）和已向公众开放的拍卖，本轮仍有独立机制介绍。细节以官号为准。",
+      "volume": "本轮新的机制介绍来自 @GuruVerseX（约 2.8 万粉，13 赞）。此前较高互动是 @JunoCrypto3 约 39 赞、@Kutubjk24 约 122 赞，官号公众拍卖帖约 66 赞。未见榜内 KOL。"
+    },
+    {
+      "name": "Rushr（$RUSHR）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T10:15:00+08:00",
+      "latestAt": "2026-11-18T17:32:00+08:00",
+      "keywords": [
+        "Rushr",
+        "RUSHR",
+        "rushrtrade",
+        "Robinhood",
+        "新机制",
+        "AI agent"
+      ],
+      "summary": "官号 @rushrtrade 称 Rush the Trenches 已在 Robinhood Chain 上线，定位为人类交易者与 AI agent 同场竞技的社交交易市场与排行榜。本轮官号宣布按反馈箱意见上线一批界面更新：顶部观察列表、浏览器标签中的市值、图表上的 ATH 线，以及盈亏和仓位按分钟更新等，并给出应用链接 app.rushr.trade。这些是产品功能更新，使用数据、合约和成交数字仍主要是项目方或较早第三方陈述，本轮未见独立行情页核对。",
+      "keyTweets": [
+        {
+          "id": "2122986168044413095",
+          "author": "rushrtrade",
+          "createdAt": "2026-11-18 17:32（Asia/Shanghai）"
+        },
+        {
+          "id": "2122938654616174844",
+          "author": "rushrtrade",
+          "createdAt": "2026-11-18 14:23（Asia/Shanghai）"
+        },
+        {
+          "id": "2122886759809974576",
+          "author": "rushrtrade",
+          "createdAt": "2026-11-18 10:56（Asia/Shanghai）"
+        },
+        {
+          "id": "2122889273598947636",
+          "author": "AlphaSeeker21",
+          "createdAt": "2026-11-18 11:06（Asia/Shanghai）"
+        },
+        {
+          "id": "2122876193603006652",
+          "author": "RHDaily__",
+          "createdAt": "2026-11-18 10:15（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T12:25:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官号、已上线产品和本轮可核验的产品更新（应用链接与界面改动）；官号仍较新，合约和成交数字尚未独立核对，继续观察。",
+      "volume": "本轮官号界面更新帖约 2 赞。此前宣布上线的帖约 17 赞，MCP 介绍约 11 赞。未见榜内 KOL。"
+    },
+    {
+      "name": "JAGENT（$JAGENT）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T10:03:00+08:00",
+      "latestAt": "2026-11-18T17:24:17+08:00",
+      "keywords": [
+        "JAGENT",
+        "jagerbnb",
+        "jager.live",
+        "fair mint",
+        "铸造",
+        "Agent ID"
+      ],
+      "summary": "JAGENT（@jagerbnb_）仍是与币安 Agent ID 相关的公平铸造标的。本轮官号转发币安钱包与 BNB Chain 的 Agent ID 黑客松：总奖池 60,000 USDC，并呼吁社区围绕 Agent ID 做链上应用。这是生态活动召集，不是 JAGENT 自身铸造规则的新公告。",
+      "keyTweets": [
+        {
+          "id": "2122984228631855485",
+          "author": "jagerbnb_",
+          "createdAt": "2026-11-18 17:24（Asia/Shanghai）"
+        },
+        {
+          "id": "2122899360002527367",
+          "author": "jagerbnb_",
+          "createdAt": "2026-11-18 11:47（Asia/Shanghai）"
+        },
+        {
+          "id": "2122877624397746623",
+          "author": "_mlnbro",
+          "createdAt": "2026-11-18 10:20（Asia/Shanghai）"
+        },
+        {
+          "id": "2122873242788757573",
+          "author": "jingouwang888",
+          "createdAt": "2026-11-18 10:03（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T12:25:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官号、网站、总量和铸造进度等可核对信息，能指认具体标的；但邀请和收号现象明显，先观察。",
+      "volume": "本轮官号黑客松召集帖约 20 赞、5 转。未见榜内 KOL。"
+    },
+    {
+      "name": "BAgent（$BAGENT）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T08:17:00+08:00",
+      "latestAt": "2026-11-18T11:39:00+08:00",
+      "keywords": [
+        "BAgent",
+        "BAGENT",
+        "bagent.club",
+        "fair mint",
+        "铸造",
+        "BSC"
+      ],
+      "summary": "官号 @Bagent_binance 指向 bagent.club，并称已增加可用 AI 复制粘贴的铸造说明，演示含邀请绑定。合约仍未见独立核实。",
+      "keyTweets": [
+        {
+          "id": "2122897506283696169",
+          "author": "Bagent_binance",
+          "createdAt": "2026-11-18 11:39（Asia/Shanghai）"
+        },
+        {
+          "id": "2122846622623436854",
+          "author": "asdchen1995",
+          "createdAt": "2026-11-18 08:17（Asia/Shanghai）"
+        },
+        {
+          "id": "2122857601406759092",
+          "author": "ybgebw",
+          "createdAt": "2026-11-18 09:01（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T09:16:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官号、网站和合约指向，标的可核验程度比仅有推销帖时更高；邀请绑定和未核验合约仍在，继续观察。",
+      "volume": "官号说明帖本轮可见，当时约 1 赞。另有多条推销或转述帖，部分带推荐链接，赞数偏低。未见有影响力的独立研究者，也未见榜内 KOL。"
+    },
+    {
+      "name": "Hooja（@hoojafun）",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-16T13:46:00+08:00",
+      "latestAt": "2026-11-18T08:48:00+08:00",
+      "keywords": [
+        "Hooja",
+        "hoojafun",
+        "hooja.fun",
+        "Robinhood",
+        "fair mint",
+        "铸造",
+        "MetaMask"
+      ],
+      "summary": "官号 @hoojafun（约 9,000 粉）定位为 Robinhood Chain 上的 outlaw NFT，网站 hooja.fun。11-17 23:04 官号宣布付费铸造 FCFS 白名单向符合条件的 MetaMask 用户开放，入口在应用内 Rewards → Benefits。本轮 @Spaulhrx 发铸造前瞻。付费铸造尚未开铸。",
+      "keyTweets": [
+        {
+          "id": "2122854322451181833",
+          "author": "Spaulhrx",
+          "createdAt": "2026-11-18 08:48（Asia/Shanghai）"
+        },
+        {
+          "id": "2122707521240469698",
+          "author": "hoojafun",
+          "createdAt": "2026-11-17 23:04（Asia/Shanghai）"
+        },
+        {
+          "id": "2122717638946115907",
+          "author": "BigFloppaEth",
+          "createdAt": "2026-11-17 23:44（Asia/Shanghai）"
+        },
+        {
+          "id": "2122589910800425006",
+          "author": "StainLess_Web",
+          "createdAt": "2026-11-17 15:17（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T09:16:00+08:00",
+      "isNftOffering": true,
+      "whyWatch": "有官号、官网，以及可核验的 MetaMask 应用内白名单入口；机制和叙事都具体，且有多名独立账号跟进。缺的是最终开铸时间与价格，不是没有标的。",
+      "volume": "官号 MetaMask 白名单帖约 313 赞；@BigFloppaEth（约 1.7 万粉）转述帖约 58 赞；本窗口 @Spaulhrx（约 3,400 粉，11 赞）发铸造前瞻。近几日可见多名独立账号讨论。未见榜内 KOL。"
+    },
+    {
+      "name": "Wagon launchpad（$WAGON）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T05:55:18+08:00",
+      "latestAt": "2026-11-18T05:58:13+08:00",
+      "keywords": [
+        "Wagon",
+        "WAGON",
+        "Wagon_family",
+        "launchpad",
+        "Robinhood",
+        "新机制"
+      ],
+      "summary": "官号宣布跨链同时发射的 launchpad 已上线，给出防抢跑税机制和合约 0x5804beEe8368132d32Ad4B8818cE86eBA9c4Bd37；税率表述前后不完全一致，官号很小。",
+      "keyTweets": [
+        {
+          "id": "2122810839715524795",
+          "author": "Wagon_family",
+          "createdAt": "2026-11-18 05:55（Asia/Shanghai）"
+        },
+        {
+          "id": "2122811485948678381",
+          "author": "CanuckInvesting",
+          "createdAt": "2026-11-18 05:57（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T06:15:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官号、跨链同时发射的具体机制和合约地址，属于可记下的新发射台玩法；但账号很新、互动低，规则表述前后不完全一致，先观察。",
+      "volume": "官号上线说明 4 赞、1 转、1 引用。@CanuckInvesting（约 6,877 粉，1 赞）独立转发了同一合约并称发射台已上线。未见榜内 KOL。"
+    },
+    {
+      "name": "Florin Protocol",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T02:28:26+08:00",
+      "latestAt": "2026-11-18T05:47:00+08:00",
+      "keywords": [
+        "Florin",
+        "FlorinProtocol",
+        "FUSD",
+        "Robinhood",
+        "testnet",
+        "RWA"
+      ],
+      "summary": "@ah4alt 将其列入早期项目清单，称可用代币化 SPY 抵押借稳定币；仍无官宣和测试网入口。",
+      "keyTweets": [
+        {
+          "id": "2122758778110296159",
+          "author": "MasumOnchain",
+          "createdAt": "2026-11-18 02:28（Asia/Shanghai）"
+        },
+        {
+          "id": "2122808748809089258",
+          "author": "ah4alt",
+          "createdAt": "2026-11-18 05:47（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有具体协议名、所在链和抵押借稳的玩法，且本轮出现了第二份独立清单介绍，不再只是单帖；但仍无官宣和入口，继续观察。",
+      "volume": "原介绍来自 @MasumOnchain（约 6,800 粉，3 赞）。本轮 @ah4alt 的清单帖 3 赞、1 转。未见榜内 KOL。"
+    },
+    {
+      "name": "Polyfund",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-18T02:00:31+08:00",
+      "latestAt": "2026-11-18T15:43:01+08:00",
+      "keywords": [
+        "Polyfund",
+        "Polydash",
+        "Polypad",
+        "Robinhood",
+        "新机制",
+        "tokenized fund"
+      ],
+      "summary": "官号 @Polydash_（约 2.1 万粉）称 Polyfund 已在 Robinhood 链上线，定位为「LP 分红代币化基金」。上一轮官号宣布 Agent Terminal、链上 Agent Credit Scores、Agent Accounts 与 Developer Hub 已上线。本轮窗口开始后不久，官号在回复中再次说明 Tokenized Funds：NFT 份额、LP 费用与质押回流为分红，管理人在锁定授权和 2 天公开等待下交易，并给出页面 polypad.family/funds。定价、明文合约和独立核验仍不完整。",
+      "keyTweets": [
+        {
+          "id": "2122958743105319335",
+          "author": "Polydash_",
+          "createdAt": "2026-11-18 15:43（Asia/Shanghai）"
+        },
+        {
+          "id": "2122949370685559096",
+          "author": "Polydash_",
+          "createdAt": "2026-11-18 15:05（Asia/Shanghai）"
+        },
+        {
+          "id": "2122949768024580238",
+          "author": "Polydash_",
+          "createdAt": "2026-11-18 15:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2122868245153948144",
+          "author": "Polydash_",
+          "createdAt": "2026-11-18 09:43（Asia/Shanghai）"
+        },
+        {
+          "id": "2122892519629549735",
+          "author": "Polydash_",
+          "createdAt": "2026-11-18 11:19（Asia/Shanghai）"
+        },
+        {
+          "id": "2122751752927912116",
+          "author": "Polydash_",
+          "createdAt": "2026-11-18 02:00（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "官号本轮宣布 Agent Terminal、链上 Agent Credit Scores、Agent Accounts 与 Developer Hub 已上线，机制更具体，能说清新在哪里；定价、明文合约和独立核验仍不完整，细节以官号为准。",
+      "volume": "本轮官号补充说明帖互动为 0。此前「shipped a LOT」帖约 4 赞。未见榜内 KOL。"
+    },
+    {
+      "name": "Vetorica",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-18T01:50:43+08:00",
+      "latestAt": "2026-11-18T03:11:35+08:00",
+      "keywords": [
+        "Vetorica",
+        "Vetorica_RH",
+        "vCRED",
+        "PONS",
+        "Morpho",
+        "新机制",
+        "Robinhood"
+      ],
+      "summary": "官号 @Vetorica_RH 称经 PONS 上线，把以太坊 Morpho 收益铸成 Robinhood 上的 vCRED；官网 vetorica.xyz，合约 0x3033b6e46ff8dddeb94130ce4a401b185f1218a0。暂仅官号说明。",
+      "keyTweets": [
+        {
+          "id": "2122765284943725045",
+          "author": "Vetorica_RH",
+          "createdAt": "2026-11-18 02:54（Asia/Shanghai）"
+        },
+        {
+          "id": "2122767244501410160",
+          "author": "Vetorica_RH",
+          "createdAt": "2026-11-18 03:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2122749288425926945",
+          "author": "Vetorica_RH",
+          "createdAt": "2026-11-18 01:50（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有项目名、官网、合约和较完整的「收益转信用、再给 agent 花」机制说明，是可记下的新玩法；但暂时只有官号在讲，先观察。",
+      "volume": "本轮可见官号连续说明帖，账号约 10 粉，单帖 1–2 赞。未见其他独立介绍，也未见榜内 KOL。"
+    },
+    {
+      "name": "VERDE（$VRD）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T00:28:49+08:00",
+      "latestAt": "2026-11-18T00:40:18+08:00",
+      "keywords": [
+        "VERDE",
+        "VRD",
+        "verdeonhood",
+        "clanker",
+        "fair launch",
+        "Robinhood"
+      ],
+      "summary": "官号 @verdeonhood 称经 Clanker 在 Robinhood 公平发射，合约 0x00338a491b0043D66D9132e94dAEA530471BEB07；账号先后使用 $VERDE 与 $VRD，暂近孤证。",
+      "keyTweets": [
+        {
+          "id": "2122728674743197781",
+          "author": "verdeonhood",
+          "createdAt": "2026-11-18 00:28（Asia/Shanghai）"
+        },
+        {
+          "id": "2122731347760627878",
+          "author": "verdeonhood",
+          "createdAt": "2026-11-18 00:39（Asia/Shanghai）"
+        },
+        {
+          "id": "2122731564580864481",
+          "author": "verdeonhood",
+          "createdAt": "2026-11-18 00:40（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官号、链、发射台和合约，属于可记下的新公平发射；但代码写法前后不一致，且暂时接近孤证，先观察。",
+      "volume": "可见官号 4 条说明帖，账号约 760 粉，本轮样本中赞数为 0。未见榜内 KOL。"
+    },
+    {
+      "name": "MMIX",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T22:00:00+08:00",
+      "latestAt": "2026-11-18T15:08:00+08:00",
+      "keywords": [
+        "MMIX",
+        "MMIX_io",
+        "新链",
+        "mainnet",
+        "fair mint",
+        "铸造",
+        "ETH"
+      ],
+      "summary": "MMIX 仍被介绍为「准入制」公链：部署、发项目和做验证都需 Foundation 先审核，并带合规表。本轮继续有中文机制转述（账号粉丝和互动都很低）。另有 @WeexKop 等称主网上线前将在以太坊做免费 NFT 铸造，每个 NFT 是生态商户启发的等距城市地块，并称有两次揭示；这些是第三方帖文，本窗口未见官号原帖确认。更早官号单帖互动较高，机制介绍来自 @thejasich、@tejbuilds。主网时间表仍未见本轮官宣更新。",
+      "keyTweets": [
+        {
+          "id": "2122708547343720859",
+          "author": "thejasich",
+          "createdAt": "2026-11-17 23:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2122718780308799952",
+          "author": "tejbuilds",
+          "createdAt": "2026-11-17 23:49（Asia/Shanghai）"
+        },
+        {
+          "id": "2122691226868830564",
+          "author": "MMIX_io",
+          "createdAt": "2026-11-17 22:00（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有相对清晰的「准入制公链」机制和较高互动的官号旧帖，能说清新在哪里；本轮免费 NFT 预告尚未被官号在窗口内确认，主网时刻仍待核对。",
+      "volume": "本轮中文机制转述和免费 NFT 预告帖赞数接近 0。此前官号单帖约 721 赞、374 转；@thejasich（约 2.3 万粉，61 赞）和 @tejbuilds 的机制介绍仍是主要来源。未见榜内 KOL。"
+    },
+    {
+      "name": "buzzchain",
+      "type": "新链/主网",
+      "status": "观察",
+      "firstSeen": "2026-11-17T21:54:00+08:00",
+      "latestAt": "2026-11-18T14:16:00+08:00",
+      "keywords": [
+        "buzzchain",
+        "buzzchain_io",
+        "新链",
+        "new chain",
+        "Squeekchain",
+        "BUZZ"
+      ],
+      "summary": "本轮有两篇介绍 @buzzchain_io。口径是：buzzchain 不是 L2，而是用 X 上的讨论和互动热度出块，并锚定以太坊；灵感来自 Squeekchain，但把仓鼠轮换成社交活跃度。@ducduongtran 还写到创始人是化名开发者 @xwickd，目前处于 Shadow Block 阶段，叙事代币叫 $BUZZ，但还没有代币或铸造，Tokenomics 与 BGE 日期均未公布。@timliu92 同样写明没有可参与的入口。",
+      "keyTweets": [
+        {
+          "id": "2122937012814774572",
+          "author": "Riderlxx",
+          "createdAt": "2026-11-18 14:16（Asia/Shanghai）"
+        },
+        {
+          "id": "2122710792806277126",
+          "author": "timliu92",
+          "createdAt": "2026-11-17 23:17（Asia/Shanghai）"
+        },
+        {
+          "id": "2122689798301221138",
+          "author": "ducduongtran",
+          "createdAt": "2026-11-17 21:54（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": false,
+      "whyWatch": "能指出「新在哪里」（用社交热度出块并锚定以太坊，而不是常规 L2），且有两个独立账号转述；但还没有可参与入口或资产，只能跟踪。",
+      "volume": "本轮 @Riderlxx（约 2,500 粉，1 赞）用 early alpha 口径介绍「用 X 注意力出块」。更早有 @timliu92、@ducduongtran 的转述，互动都很低。未见榜内 KOL。"
+    },
+    {
+      "name": "BNBS",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T19:07:33+08:00",
+      "latestAt": "2026-11-17T22:29:00+08:00",
+      "keywords": [
+        "BNBS",
+        "StarsAI",
+        "JAGENT",
+        "fair mint",
+        "铸造",
+        "发射台"
+      ],
+      "summary": "被写成 StarsAI / 原「币安人」团队的 AI 发射台平台币。多帖给出相同铸造规则：每份 0.005 BNB，总量 20,000 份，铸满开盘或自动开池，单钱包最多 20 份；并称支持 AI 钱包一键发射、税费和持币分红可由创建者配置。本轮仍是一批文案高度同质的介绍帖；同时 @jieke2019 发帖称这是同一团队的流水线项目，上线后价格会迅速回落，提醒小心，该说法同样未经独立验证。",
+      "keyTweets": [
+        {
+          "id": "2122681928960630844",
+          "author": "collageboys01",
+          "createdAt": "2026-11-17 21:23（Asia/Shanghai）"
+        },
+        {
+          "id": "2122681929275248795",
+          "author": "CryptoKeji",
+          "createdAt": "2026-11-17 21:23（Asia/Shanghai）"
+        },
+        {
+          "id": "2122698581132169255",
+          "author": "jieke2019",
+          "createdAt": "2026-11-17 22:29（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T21:16:05+08:00",
+      "isNftOffering": false,
+      "whyWatch": "公平铸造规则写得较完整，也有具体份数和单价；但介绍帖高度同质，且已出现针锋相对的预警，先观察。",
+      "volume": "本轮至少十余个账号继续用相近文案介绍，粉丝量较高的包括 @collageboys01（约 5.6 万粉，21 赞）、@CryptoKeji（约 4.1 万粉，17 赞）等。互动相对账号体量并不高。另有 @jieke2019 的预警帖。"
+    },
+    {
+      "name": "Starsdog",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T18:52:22+08:00",
+      "latestAt": "2026-11-17T20:35:00+08:00",
+      "keywords": [
+        "Starsdog",
+        "StarsAI",
+        "打新",
+        "铸造",
+        "蜜罐"
+      ],
+      "summary": "StarsAI 发射台上的新资产 $Starsdog。有帖给出代币 CA 0x2af814e60778671b04cb6c4024b926fe114fb349，并称需 Agent ID 参与、单钱包上限 0.05 BNB，300 BNB 硬顶被迅速打满。另有帖警告合约疑似蜜罐、权限未放弃。入口域名与推荐参数未见交叉验证。",
+      "keyTweets": [
+        {
+          "id": "2122669884882723081",
+          "author": "AIMEMENarrative",
+          "createdAt": "2026-11-17 20:35（Asia/Shanghai）"
+        },
+        {
+          "id": "2122644006677184813",
+          "author": "xiaoyaoc888",
+          "createdAt": "2026-11-17 18:52（Asia/Shanghai）"
+        },
+        {
+          "id": "2122648794915541000",
+          "author": "JITUI_Bnb",
+          "createdAt": "2026-11-17 19:11（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T21:16:05+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有具体名称、发射台和合约，且同时出现打满描述和蜜罐警告，适合作为风险观察，而不是机会确认。",
+      "volume": "本轮可见 @xiaoyaoc888 给出 CA 和入口，@JITUI_Bnb（约 4,500 粉）提到圈子热度，以及 @AIMEMENarrative 的蜜罐警告。独立声源很少，互动也低。"
+    },
+    {
+      "name": "PXIO",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T10:41:38+08:00",
+      "latestAt": "2026-11-18T03:13:22+08:00",
+      "keywords": [
+        "PXIO",
+        "pxiofun",
+        "pxio.fun",
+        "fair mint",
+        "铸造",
+        "Agent ID",
+        "BNB"
+      ],
+      "summary": "官号宣布 16,666 个矿工 NFT 已铸完，并公布 $PXIO 合约 0x870aD5f304871eC0c63BE1e976406e0b095A32CD 与 NFT 合约 0x58e8f1b34B60687B36BCdc78e02a2fd443De71Ab，以及 Pharaoh's Arena 玩法。",
+      "keyTweets": [
+        {
+          "id": "2122770084691419143",
+          "author": "pxiofun",
+          "createdAt": "2026-11-18 03:13（Asia/Shanghai）"
+        },
+        {
+          "id": "2122711509834866895",
+          "author": "Cryptokasogon",
+          "createdAt": "2026-11-17 23:20（Asia/Shanghai）"
+        },
+        {
+          "id": "2122630077028708746",
+          "author": "_mlnbro",
+          "createdAt": "2026-11-17 17:57（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T18:22:29+08:00",
+      "isNftOffering": true,
+      "whyWatch": "免费铸造已结束，官号补上了代币与 NFT 合约、并描述了新的链上竞技场，属于可跟踪的重大进展。",
+      "volume": "本轮关键更新来自官号 @pxiofun（约 300 粉，3 赞）。更早还有 @Cryptokasogon、@_mlnbro 等对铸造进度和开池的介绍。未见榜内 KOL。"
+    },
+    {
+      "name": "Zero Chain（LayerZero）",
+      "type": "新链/主网",
+      "status": "观察",
+      "firstSeen": "2026-11-16T21:41:00+08:00",
+      "latestAt": "2026-11-17T23:17:00+08:00",
+      "keywords": [
+        "Zero Chain",
+        "ZeroGuys",
+        "Zeroni",
+        "LayerZero",
+        "新链",
+        "铸造"
+      ],
+      "summary": "LayerZero 的 Zero Chain 本身不是本轮新宣布的主网。本轮新增的是链上早期 NFT 信号：@timliu92 记录 @ZeroGuysNFT 自称是 Zero Chain 上的首个 NFT，官网 zeroguys.fun 写供应量 3,444、铸造日 11 月 30 日（具体时刻未定），开铸先免费、之后价格动态上调，白名单仍开，项目方提醒过假站；另有 @nur10514 提到另一系列 Zeroni（3,333 个，GTD 白名单已开，价格和日期未公布）。这些都还不是主网新进展，只是生态里新冒出的铸造。",
+      "keyTweets": [
+        {
+          "id": "2122710792806277126",
+          "author": "timliu92",
+          "createdAt": "2026-11-17 23:17（Asia/Shanghai）"
+        },
+        {
+          "id": "2122694625777602682",
+          "author": "nur10514",
+          "createdAt": "2026-11-17 22:13（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T18:22:29+08:00",
+      "isNftOffering": false,
+      "whyWatch": "作为一条相对新的执行层，链上现在开始出现具体 NFT 标的和日期，值得把生态项目单独核对，而不是把链本身再当全新主网。",
+      "volume": "本轮独立声源不多：@timliu92（约 4,800 粉）写了 ZeroGuys，@nur10514（粉丝很少）写了 Zeroni。更早还有生态清单类帖。"
+    },
+    {
+      "name": "WARCoin",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T17:40:27+08:00",
+      "latestAt": "2026-11-17T19:22:00+08:00",
+      "keywords": [
+        "WARCoin",
+        "WAR",
+        "铸造",
+        "Agent ID",
+        "BNB",
+        "fair mint"
+      ],
+      "summary": "BNB 链上的 Agent ID 免费铸造代币。@xiohl1489722518 与 @mrchrismast_ 口径接近：持有 .ai Agent ID 的钱包调用 mint(1)、value 为 0，只付 gas，每次最多 10 万枚 $WAR，每天限 7 次。给出的合约为 0x851A20E8F1B0BBE90B41350412f77781bB96122f；中文帖称总量 70 亿，当时只铸了 1,010 枚。官网链接在帖内，本看板未打开交叉核对。",
+      "keyTweets": [
+        {
+          "id": "2122651573499449471",
+          "author": "SmartAzuki",
+          "createdAt": "2026-11-17 19:22（Asia/Shanghai）"
+        },
+        {
+          "id": "2122627408318623892",
+          "author": "xiohl1489722518",
+          "createdAt": "2026-11-17 17:46（Asia/Shanghai）"
+        },
+        {
+          "id": "2122625905784954941",
+          "author": "mrchrismast_",
+          "createdAt": "2026-11-17 17:40（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T18:22:29+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有具体名称、合约和铸造规则，且有中越两个账号同时介绍；但供应量和玩法都很像标准免费铸造盘，先观察。",
+      "volume": "本轮新增 @SmartAzuki（约 8,900 粉）的英文规则说明，与此前中越文介绍口径接近。独立声源仍然不多。"
+    },
+    {
+      "name": "Hypesium",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-17T12:09:34+08:00",
+      "latestAt": "2026-11-18T17:22:14+08:00",
+      "keywords": [
+        "Hypesium",
+        "Elysium",
+        "new chain",
+        "新链",
+        "sniper"
+      ],
+      "summary": "Hypesium 仍被讨论为一条与多链交易入口相关的新链/发射环境。本轮 @RayhanTreader（约 9,100 粉，20 赞）提到项目方的扩张预告：把另外三条链接入同一交易环境。预告内容和上线时间表未见本窗口官号原帖确认。窗口内还有大量低互动回复，不按条数外推声量。",
+      "keyTweets": [
+        {
+          "id": "2122983710190657536",
+          "author": "RayhanTreader",
+          "createdAt": "2026-11-18 17:22（Asia/Shanghai）"
+        },
+        {
+          "id": "2122945905770852631",
+          "author": "PuffyPoodle6",
+          "createdAt": "2026-11-18 14:52（Asia/Shanghai）"
+        },
+        {
+          "id": "2122672980723744975",
+          "author": "Hypesium",
+          "createdAt": "2026-11-17 20:47（Asia/Shanghai）"
+        },
+        {
+          "id": "2122768040777638164",
+          "author": "Lady_Aysher",
+          "createdAt": "2026-11-18 03:05（Asia/Shanghai）"
+        },
+        {
+          "id": "2122694203222155508",
+          "author": "wizzybanks26",
+          "createdAt": "2026-11-17 22:11（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "仍有具体的多链交易入口叙事和本轮对「再接入三条链」的转述；官号时间表与合约细节仍待核对，继续观察。",
+      "volume": "本轮较有内容的是 @RayhanTreader 的扩张预告转述约 20 赞、6 转。其余多为 0 赞回复。官号更早预告帖约 130 赞。未见榜内 KOL。"
+    },
+    {
+      "name": "Thinkers Club",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T15:45:23+08:00",
+      "latestAt": "2026-11-18T17:18:42+08:00",
+      "keywords": [
+        "Thinkers Club",
+        "ThinkersClub",
+        "Ink",
+        "xStocks",
+        "stock-paired",
+        "CCA",
+        "首个",
+        "新资产"
+      ],
+      "summary": "Thinkers Club（@ThinkersClub_）仍被介绍为 Ink 链上的股票配对 NFT，供应量 3,333。本轮 @Moet__x（约 5,300 粉，23 赞、10 转）和 @mojzumiyy01（9 赞）继续称铸造日为 11 月 24 日，价格仍待公布。官号在窗口内有互动回复。近 7 天榜内命中：华语榜#73 @Moon1ightSt（约 10.8 万粉）在 14:14（Asia/Shanghai）回复官号，称视觉是 pure art；这是一条称赞画面的短回复，不是机制介绍。这类项目属于 NFT 发行，已计入活跃看板的受限类配额，不因换图或铸造热度升权。",
+      "keyTweets": [
+        {
+          "id": "2122936370964643857",
+          "author": "Moon1ightSt",
+          "createdAt": "2026-11-18 14:14（Asia/Shanghai）"
+        },
+        {
+          "id": "2122979974193758645",
+          "author": "Moet__x",
+          "createdAt": "2026-11-18 17:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2122982822722044168",
+          "author": "ThinkersClub_",
+          "createdAt": "2026-11-18 17:18（Asia/Shanghai）"
+        },
+        {
+          "id": "2122928818595705049",
+          "author": "samuelonweb3",
+          "createdAt": "2026-11-18 13:44（Asia/Shanghai）"
+        },
+        {
+          "id": "2122951786948374863",
+          "author": "inwrld_",
+          "createdAt": "2026-11-18 15:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2122711955186307144",
+          "author": "0xBadKoi",
+          "createdAt": "2026-11-17 23:22（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 3,
+      "kolMentions": {
+        "Moon1ightSt": "华语榜#73"
+      },
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": true,
+      "whyWatch": "名称、链、供应量和 11 月 24 日铸造日都比较具体，且出现一位榜内 KOL 的短回复；但核心仍是股票配对 NFT 发行，机制新意有限，细节以官号为准。",
+      "volume": "本轮 @Moet__x 的介绍约 23 赞、10 转，官号短回复约 19 赞。近 7 天华语榜#73 @Moon1ightSt 的视觉回复约 1 赞。未见新的榜内机制介绍。"
+    },
+    {
+      "name": "PONS（Robinhood Chain 发射台）",
+      "type": "新链/主网",
+      "status": "观察",
+      "firstSeen": "2026-11-17T11:08:09+08:00",
+      "latestAt": "2026-11-18T21:01:00+08:00",
+      "keywords": [
+        "PONS",
+        "Robinhood",
+        "新链",
+        "mainnet",
+        "OVHIVE",
+        "THESIS"
+      ],
+      "summary": "不是新宣布上线的链，而是 Robinhood 新链上的 PONS 发射台在本轮仍有讨论。本轮 @ljb8888828 发了一条「11 月 18 日数据监控」，列出其声称的价格、市值、协议收入、DEX 成交额以及 Robinhood Chain 的 TVL 等数字，这些均为该账号陈述，本看板未做独立核验，不作为已确认数据。近 7 天榜内检索没有新增命中，仍是更早的华语榜内旧帖。",
+      "keyTweets": [
+        {
+          "id": "2123038767338725617",
+          "author": "ljb8888828",
+          "createdAt": "2026-11-18 21:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2122946928015298832",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 14:56（Asia/Shanghai）"
+        },
+        {
+          "id": "2121492369514385504",
+          "author": "tmel0211",
+          "createdAt": "2026-11-14 14:36（Asia/Shanghai）"
+        },
+        {
+          "id": "2121099545329500416",
+          "author": "lanhubiji",
+          "createdAt": "2026-11-13 12:35（Asia/Shanghai）"
+        },
+        {
+          "id": "2122734775253217581",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 00:53（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 12,
+      "kolMentions": {
+        "tmel0211": "华语榜#38",
+        "lanhubiji": "华语榜#59"
+      },
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "与 Robinhood 新链叙事同一赛道，适合作为「链上还在冒新东西」的入口来看，而不是单押某一个代币。",
+      "volume": "本轮 @ljb8888828 的数据监控帖 0 赞，数字仅为该账号陈述。近 7 天仍是 2 位华语榜内 KOL 提及：华语榜#38 @tmel0211、华语榜#59 @lanhubiji；命中帖均为更早旧帖，本窗口没有新的榜内介绍。"
+    },
+    {
+      "name": "币安人生 AI（StarsAI）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T16:04:42+08:00",
+      "latestAt": "2026-11-18T13:26:00+08:00",
+      "keywords": [
+        "StarsAI",
+        "币安人生",
+        "fair mint",
+        "打新",
+        "铸造"
+      ],
+      "summary": "本轮官号 @BinanceLifeAI（约 770 粉，8 赞、2 转）发帖称想做的不只是发行一个代币，正在探索 AI Agent 身份和 Agentic Wallet，作为参与链上生态的方式。更早有 @vibeman_0 等讨论。未见榜内 KOL。产品形态仍以官号陈述为准。",
+      "keyTweets": [
+        {
+          "id": "2122924328178377128",
+          "author": "BinanceLifeAI",
+          "createdAt": "2026-11-18 13:26（Asia/Shanghai）"
+        },
+        {
+          "id": "2122758229503656067",
+          "author": "BinanceLifeAI",
+          "createdAt": "2026-11-18 02:26（Asia/Shanghai）"
+        },
+        {
+          "id": "2122609268583010644",
+          "author": "vibeman_0",
+          "createdAt": "2026-11-17 16:34（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有具体发射台和官号确认铸造仍在进行，但机制细节仍不完整，继续观察。",
+      "volume": "本轮官号说明帖约 8 赞、2 转。更早有 @vibeman_0 等讨论。未见榜内 KOL。"
+    },
+    {
+      "name": "OVHIVE",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T14:34:15+08:00",
+      "latestAt": "2026-11-18T18:15:29+08:00",
+      "keywords": [
+        "OVHIVE",
+        "Overmind",
+        "PONS",
+        "ponsdotfamily",
+        "fair launch",
+        "Robinhood"
+      ],
+      "summary": "项目方 @0xovermind 确认 $OVHIVE 已在 PONS 上线，并给出过合约与发射页。本轮官号称又回购并销毁 1,781,386 枚 $OVHIVE，累计销毁 12,060,753 枚（称占总供应 1.21%），并贴出 Robinhood Chain 区块浏览器交易。随后官号称：若只按已实现利润看，Robinhood Chain 上盈利前 10 的钱包看起来赚了 83.3 万美元，但核对其实际买入后，10 个里有 9 个在卖从未买过的代币，5 个什么都没买过；按实际买入计，前 10 名真实交易者盈利约 7.36 万美元。官号称已按这一口径重建观察列表，以避免把开发者抛售算成聪明钱。销毁数量、利润统计和过滤口径均为项目方陈述，链上交易可在其给出的浏览器链接核对。",
+      "keyTweets": [
+        {
+          "id": "2122997110702256303",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 18:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2122983045041098800",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 17:19（Asia/Shanghai）"
+        },
+        {
+          "id": "2122953102370234457",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 15:20（Asia/Shanghai）"
+        },
+        {
+          "id": "2122931922179440881",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 13:56（Asia/Shanghai）"
+        },
+        {
+          "id": "2122734775253217581",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 00:53（Asia/Shanghai）"
+        },
+        {
+          "id": "2122736120446226566",
+          "author": "0xovermind",
+          "createdAt": "2026-11-18 00:58（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官号、已上线产品和本轮可核对的销毁交易，以及项目方对「聪明钱」口径的修正说明；利润数字和告警有效性仍以项目方为准。",
+      "volume": "本轮官号销毁说明约 3 赞，聪明钱口径说明约 2 到 3 赞。此前主要是官号连续更新。未见榜内 KOL。"
+    },
+    {
+      "name": "SINDICAT",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "firstSeen": "2026-11-16T16:27:00+08:00",
+      "latestAt": "2026-11-17T23:57:00+08:00",
+      "keywords": [
+        "SINDICAT",
+        "sindicat",
+        "Cattown",
+        "Robinhood",
+        "CASHCAT",
+        "新资产"
+      ],
+      "summary": "浏览器游戏 @sindicatgame，官网 sindicat.game。设定是黑帮猫城市 Cattown。本轮 @lolad5615 称游戏已经上线，但目前需要邀请码才能进入；同时写动态 NFT 铸造和 TGE 仍未公布供应量、时间和价格，链为 Robinhood，并提到与 CASHCAT 的整合。代币与 NFT 是否已真正上线，仍未见独立确认。",
+      "keyTweets": [
+        {
+          "id": "2122720826843623516",
+          "author": "lolad5615",
+          "createdAt": "2026-11-17 23:57（Asia/Shanghai）"
+        },
+        {
+          "id": "2122666633605087510",
+          "author": "OxMubzy",
+          "createdAt": "2026-11-17 20:22（Asia/Shanghai）"
+        },
+        {
+          "id": "2122617640292085857",
+          "author": "_yomiboon",
+          "createdAt": "2026-11-17 17:07（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有官网和明确的游戏设定，也落在 Robinhood 新链叙事上；入口和铸造安排仍不完整，先观察。",
+      "volume": "本轮 @lolad5615（约 1,300 粉，5 赞）称游戏已上线但需邀请码。更早有 @OxMubzy 申请 citizenship，以及 @_yomiboon 的设定介绍。整体仍是少量宣传帖。"
+    },
+    {
+      "name": "ORIPA",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T16:12:56+08:00",
+      "latestAt": "2026-11-18T17:22:43+08:00",
+      "keywords": [
+        "ORIPA",
+        "oripaxyz",
+        "oripa.xyz",
+        "fair mint",
+        "铸造",
+        "打新",
+        "白名单",
+        "Papertrade",
+        "Hyperliquid"
+      ],
+      "summary": "ORIPA（@oripaxyz）仍被介绍为部署在 Hyperliquid / HyperEVM 上的链上抽卡：开池前先把洗牌结果哈希上链，抽不中可获得代币，中卡后也可按约 85% 价格熔掉变现。本轮 @BeiDao_98（约 9,700 粉，35 赞）和 @eastweb3eth（约 3.3 万粉，15 赞）继续讲解这一玩法；另有账号提到可申请白名单、用一包卡讲清楚规则。具体定价、官网流程和合约仍以项目方页面为准，本轮未见新的明文合约在正文里给出。",
+      "keyTweets": [
+        {
+          "id": "2122966203824222246",
+          "author": "BeiDao_98",
+          "createdAt": "2026-11-18 16:12（Asia/Shanghai）"
+        },
+        {
+          "id": "2122983833582587999",
+          "author": "eastweb3eth",
+          "createdAt": "2026-11-18 17:22（Asia/Shanghai）"
+        },
+        {
+          "id": "2122924041082380515",
+          "author": "oripaxyz",
+          "createdAt": "2026-11-18 13:25（Asia/Shanghai）"
+        },
+        {
+          "id": "2122708875623436579",
+          "author": "dongdhzjkl123",
+          "createdAt": "2026-11-17 23:10（Asia/Shanghai）"
+        },
+        {
+          "id": "2122692741448757329",
+          "author": "dayline62",
+          "createdAt": "2026-11-17 22:06（Asia/Shanghai）"
+        },
+        {
+          "id": "2122658656689000945",
+          "author": "0xDaaa",
+          "createdAt": "2026-11-17 19:50（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "玩法具体（链上洗牌哈希、未中得币、可熔卡），且本轮仍有中等互动的独立讲解；合约和开池时间以项目方为准。",
+      "volume": "本轮较高互动是 @BeiDao_98 约 35 赞、@eastweb3eth 约 15 赞。此前已有连续介绍。未见榜内 KOL。"
+    },
+    {
+      "name": "BAWSAQ",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "firstSeen": "2026-11-17T14:41:26+08:00",
+      "latestAt": "2026-11-18T14:45:00+08:00",
+      "keywords": [
+        "BAWSAQ",
+        "GTA",
+        "Vice City Index",
+        "meme",
+        "新资产"
+      ],
+      "summary": "Solana 上的 GTA 虚构股市 meme / 指数代币。本轮 @GutisBTC 和 @increscent_grow 补充：Vice City Index 是粉丝项目，用 $BAWSAQ 做配对，覆盖 Maze Bank、Burger Shot、Sprunk 等 12 个虚构公司市场；有帖称每个市场净创作手续费的 95% 分给合格持有者。给出的 mint 为 4La95NEVJdYK9kr375SfKPXnLA8ef8GtsjfVfW27pump。有中文速览称高点约 1.31M，该数字为帖文声称。项目已在交易，不是尚未开盘的新铸造。",
+      "keyTweets": [
+        {
+          "id": "2122944323541188980",
+          "author": "bawsaqfund",
+          "createdAt": "2026-11-18 14:45（Asia/Shanghai）"
+        },
+        {
+          "id": "2122713712008044988",
+          "author": "GutisBTC",
+          "createdAt": "2026-11-17 23:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2122713718689509606",
+          "author": "increscent_grow",
+          "createdAt": "2026-11-17 23:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2122671517616009713",
+          "author": "Unclecen888",
+          "createdAt": "2026-11-17 20:41（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "叙事具体，也补了分成规则和一份 Solana CA；但已是交易中的 meme，继续观察即可。",
+      "volume": "本轮 @bawsaqfund（约 1,300 粉，13 赞、5 转）把资金如何进入托管、如何链上结算、托管代币如何计入持有者奖励写得更细。此前 @GutisBTC、@increscent_grow（各约 41 赞）也拆过指数结构。未见榜内 KOL。"
+    },
+    {
+      "name": "新PEPE（未验证重启盘）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T16:24:10+08:00",
+      "latestAt": "2026-11-17T18:15:28+08:00",
+      "keywords": [
+        "PEPE",
+        "铸造",
+        "打新",
+        "0x596d0cdBe43919e4bdCc64717a2067a70575b94b"
+      ],
+      "summary": "大量内容几乎完全相同的华语帖称「全新 PEPE」今晚 20:00（Asia/Shanghai）开始铸造，打满自动开盘，合约 0x596d0cdBe43919e4bdCc64717a2067a70575b94b。文案还自称原班人马重启、有资方进场，并配上未经验证的市值数字。本看板不把这些数字当成事实。",
+      "keyTweets": [
+        {
+          "id": "2122634718009286781",
+          "author": "i_m_m_",
+          "createdAt": "2026-11-17 18:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2122606708958564832",
+          "author": "Latinfamil8fh9",
+          "createdAt": "2026-11-17 16:24（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有具体合约和开铸时间，所以仍记一笔；但传播方式是典型模板群发，维持观察，不升级。",
+      "volume": "本轮增量窗口里至少 10 个不同账号在发同一段文案，其中不乏粉丝数很高但赞数接近 0 的账号，例如 @i_m_m_、@sugardad076、@Cryptomodeerf。更像是同步群发，而不是自然讨论。"
+    },
+    {
+      "name": "AGIAGENT",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T12:13:58+08:00",
+      "latestAt": "2026-11-18T12:51:00+08:00",
+      "keywords": [
+        "AGIAGENT",
+        "AGI",
+        "fair launch",
+        "新协议"
+      ],
+      "summary": "AI Agent × MEME 发射台 @AGIAGENT_MEME，官号称将做公平发射，并称首期平台生态代币是 $AGI。本轮 12:51（Asia/Shanghai）官号发「铸造倒计时」：称公平铸造将于今日 22:00 正式结束，通道关闭后开启 $AGI 二级市场交易，并带站点短链。按中文官号措辞，该 22:00 理解为 Asia/Shanghai。官号粉丝很少，本条公告在样本中赞数为 0。分红、总量等更早说法仍是单方表述，独立声源仍然很少。",
+      "keyTweets": [
+        {
+          "id": "2122915681914204517",
+          "author": "AGIAGENT_MEME",
+          "createdAt": "2026-11-18 12:51（Asia/Shanghai）"
+        },
+        {
+          "id": "2122629644704772206",
+          "author": "AGIAGENT_MEME",
+          "createdAt": "2026-11-17 17:55（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "官号公布了公平铸造今日 22:00 结束并开二级的具体时刻，能说清当前进展；独立声源仍然很少，结束时刻与站点以官号为准。",
+      "volume": "本轮关键更新是官号倒计时公告，当时约 0 赞，账号约 114 粉。此前自我介绍帖约 1 赞。未见榜内 KOL。"
+    },
+    {
+      "name": "XStable",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T14:29:00+08:00",
+      "latestAt": "2026-11-17T16:50:59+08:00",
+      "keywords": [
+        "XStable",
+        "XStableAI",
+        "YZi Labs",
+        "新协议",
+        "黄金",
+        "Solana"
+      ],
+      "summary": "华语区介绍帖称 XStable（@XStableAI）是 Solana 上的 AI 原生链上黄金 / 外汇杠杆 CFD，公开测试版已可交易黄金、白银、欧元美元、英镑美元、纳斯达克 100；并称有 YZi Labs 背书，以及把部分收入分给积分持有者。本轮增量窗口未见新的说明帖。",
+      "keyTweets": [
+        {
+          "id": "2122577726427279739",
+          "author": "susanryanlin",
+          "createdAt": "2026-11-17 14:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2122599117486481574",
+          "author": "zhuren1992",
+          "createdAt": "2026-11-17 15:54（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "有明确产品形态和可交易市场，且不止一条过万粉介绍帖，是较完整的新协议信号。本轮没有看到重大新进展。",
+      "volume": "关键介绍帖包括 @susanryanlin（约 1.6 万粉）和 @zhuren1992（约 1.6 万粉）。本轮增量窗口没有新的原帖。"
+    },
+    {
+      "name": "Brail Market",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "firstSeen": "2026-11-16T23:38:07+08:00",
+      "latestAt": "2026-11-17T16:45:46+08:00",
+      "keywords": [
+        "Brail",
+        "brailmarket",
+        "mainnet",
+        "主网上线",
+        "Base",
+        "oarcoin",
+        "预测市场"
+      ],
+      "summary": "项目方 @brailmarket 在 2026-11-16 23:38（Asia/Shanghai）宣布 Brail Market Beta 公共主网已上线，定位为 Base 上的技能型预测市场，交易站为 brailmarket.com，并提到可用 @oarcoin 参与。本轮增量窗口未见新的独立确认。",
+      "keyTweets": [
+        {
+          "id": "2122353531420069905",
+          "author": "brailmarket",
+          "createdAt": "2026-11-16 23:38（Asia/Shanghai）"
+        },
+        {
+          "id": "2122612147796812262",
+          "author": "emmonuoha",
+          "createdAt": "2026-11-17 16:45（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "这是带官方宣布、官网和明确玩法的新预测市场主网，而不是口号。适合作为「新上线产品」来跟踪，但声量仍不大。",
+      "volume": "官宣帖样本为 21 赞 / 25 转 / 3 引用，展示量样本仍不高。上一轮可见 @emmonuoha（约 5.4 万粉）提到主网上线。本轮增量检索没有新的说明帖。"
+    },
+    {
+      "name": "SafuPool",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-17T16:07:31+08:00",
+      "latestAt": "2026-11-17T16:09:31+08:00",
+      "keywords": [
+        "SafuPool",
+        "TSLAB",
+        "BNB",
+        "stock-paired",
+        "新机制"
+      ],
+      "summary": "项目相关账号称在 BNB 链通过 SafuPool 做成「首个股票配对流动性池」TSLAB/ELON，已在 PancakeSwap V3 上线，并给出合约 0x135bde483be4086ec517874011ccd10b20db7777。与 Ink 链上的 Thinkers Club NFT 不是同一项目。本轮增量未见新的独立确认。",
+      "keyTweets": [
+        {
+          "id": "2122603023562404319",
+          "author": "SafuPool",
+          "createdAt": "2026-11-17 16:09（Asia/Shanghai）"
+        },
+        {
+          "id": "2122602518291362195",
+          "author": "SAFU_onBNB",
+          "createdAt": "2026-11-17 16:07（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "同样打「股票配对」叙事，但是流动性池而不是 NFT，需要单独记账，避免和 Thinkers Club 混在一起。",
+      "volume": "主要是项目方及关联账号自己发帖，赞数接近 0，官号粉丝很少。本轮没有新的独立说明。"
+    },
+    {
+      "name": "NOUNY",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-11-17T11:08:09+08:00",
+      "latestAt": "2026-11-17T11:08:09+08:00",
+      "keywords": [
+        "NOUNY",
+        "just launched",
+        "新协议",
+        "Robinhood"
+      ],
+      "summary": "Robinhood Chain 无代码交易代理，声量仍低。本轮增量窗口未见新帖。",
+      "keyTweets": [
+        {
+          "id": "2122527182782353902",
+          "author": "HoodlineHQ",
+          "createdAt": "2026-11-17 11:08（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "落在 Robinhood 新链工具层，但独立确认仍然不足，继续观察。",
+      "volume": "主要仍是较早的 @HoodlineHQ 介绍帖。本轮没有新的原帖。"
+    },
+    {
+      "name": "Euphoria Mint",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-16T21:32:48+08:00",
+      "latestAt": "2026-11-16T21:32:48+08:00",
+      "keywords": [
+        "Euphoria",
+        "fair mint",
+        "铸造",
+        "铭文"
+      ],
+      "summary": "11 月 19 日铸造，本轮增量窗口仍无新帖。",
+      "keyTweets": [
+        {
+          "id": "2122321994288922977",
+          "author": "Tbdoubleu",
+          "createdAt": "2026-11-16 21:32（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": false,
+      "whyWatch": "此前给出过铸造日期，但后续没有补充确认，继续观察。",
+      "volume": "仍是较早的单帖，本轮没有新的原帖。"
+    }
+  ],
+  "archivedSignals": [
+    {
+      "name": "Beepz（@beepzfun）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T11:27:00+08:00",
+      "latestAt": "2026-11-18T11:27:00+08:00",
+      "keywords": [
+        "Beepz",
+        "beepzfun",
+        "Robinhood",
+        "fair mint",
+        "铸造",
+        "NFT"
+      ],
+      "summary": "@Battry_eth 介绍 @beepzfun 将在 Robinhood Chain 发 1,111 份免费铸造的首个系列。有效独立来源很少，未见官号时间表或合约。",
+      "keyTweets": [
+        {
+          "id": "2122894474112098653",
+          "author": "Battry_eth",
+          "createdAt": "2026-11-18 11:27（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T12:25:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有项目号、链、供应量和免费铸造的具体说法，能指向一个标的；但有效独立来源很少，开铸信息不足，先观察。",
+      "volume": "主要有效介绍来自 @Battry_eth（35 赞）。其余多为 1 赞左右的跟帖，不宜按条数外推声量。未见官号原帖，也未见榜内 KOL。"
+    },
+    {
+      "name": "Trueo Patron NFT",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T09:25:00+08:00",
+      "latestAt": "2026-11-18T10:50:00+08:00",
+      "keywords": [
+        "Trueo",
+        "Trueo_",
+        "Patron NFT",
+        "fair mint",
+        "铸造",
+        "预测市场"
+      ],
+      "summary": "官号 @Trueo_ 的 Patron NFT，铸造页 trueo.com/nft，以太坊主网。多名账号提及快照与 $TRUE 相关，分配规则仍不完整。",
+      "keyTweets": [
+        {
+          "id": "2122885159162974288",
+          "author": "machibigbrother",
+          "createdAt": "2026-11-18 10:50（Asia/Shanghai）"
+        },
+        {
+          "id": "2122863791113486697",
+          "author": "Lumberg",
+          "createdAt": "2026-11-18 09:25（Asia/Shanghai）"
+        },
+        {
+          "id": "2122866713200914704",
+          "author": "llamaonthebrink",
+          "createdAt": "2026-11-18 09:37（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T12:25:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有官号、官网铸造页和多名独立账号提及，标的清楚；但这更像既有项目的赞助人 NFT，快照与代币关系仍不完整，先观察。",
+      "volume": "@machibigbrother（约 22.6 万粉，35 赞）、@Lumberg（34 赞）和 @llamaonthebrink（32 赞）均有介绍。未见榜内 KOL。"
+    },
+    {
+      "name": "PULSE 2100（@Pulse_cities）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-16T01:30:00+08:00",
+      "latestAt": "2026-11-18T09:37:00+08:00",
+      "keywords": [
+        "PULSE 2100",
+        "Pulse_cities",
+        "PULSE Cities",
+        "Robinhood",
+        "fair mint",
+        "铸造"
+      ],
+      "summary": "官号已公布 GTD 免费铸造名单。本轮 09:37 官号回复称会在明天公布铸造日期，仍未给出具体时刻。",
+      "keyTweets": [
+        {
+          "id": "2122866801185038599",
+          "author": "Pulse_cities",
+          "createdAt": "2026-11-18 09:37（Asia/Shanghai）"
+        },
+        {
+          "id": "2122852443490812287",
+          "author": "Pulse_cities",
+          "createdAt": "2026-11-18 08:40（Asia/Shanghai）"
+        },
+        {
+          "id": "2122429827424682287",
+          "author": "Pulse_cities",
+          "createdAt": "2026-11-17 04:41（Asia/Shanghai）"
+        },
+        {
+          "id": "2122019343806476313",
+          "author": "Pulse_cities",
+          "createdAt": "2026-11-16 01:30（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T09:16:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有官号、新链上的新系列和已公布的 GTD 名单，标的清楚；但这是既有项目的扩展系列，开铸时间未定，先观察。",
+      "volume": "本轮官号回复「明天公布铸造日期」的帖当时未见点赞。GTD 名单帖约 12 赞。更早「即将推出」帖约 32 赞，东京概念图约 29 赞；@CHRISTIN3_A（约 1.7 万粉）曾转发。独立声源不多，未见榜内 KOL。"
+    },
+    {
+      "name": "Bit Miners（@BitMinersonRH）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T00:00:00+08:00",
+      "latestAt": "2026-11-18T08:19:00+08:00",
+      "keywords": [
+        "Bit Miners",
+        "BitMinersonRH",
+        "Robinhood",
+        "fair mint",
+        "铸造"
+      ],
+      "summary": "Robinhood 链 NFT，本轮多帖显示铸造已结束并进入二次市场；@MendlingsNFT 为持有者预留 50 个 OG 名额。价格数字为帖文声称。firstSeen 按社区「昨天铸到」回溯为 11-17，精确开铸时刻未见官宣。",
+      "keyTweets": [
+        {
+          "id": "2122845746626285976",
+          "author": "MendlingsNFT",
+          "createdAt": "2026-11-18 08:14（Asia/Shanghai）"
+        },
+        {
+          "id": "2122826754771354075",
+          "author": "auspic3s",
+          "createdAt": "2026-11-18 06:58（Asia/Shanghai）"
+        },
+        {
+          "id": "2122825540440621174",
+          "author": "Kikispams",
+          "createdAt": "2026-11-18 06:53（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T09:16:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体官号，且已有多条铸造结束、二次市场和合作名额的独立讨论；关键规则和价格未见官方或独立行情页核对，先观察。",
+      "volume": "@MendlingsNFT 合作帖约 36 赞；另有 @auspic3s、@Kikispams（约 1.1 万粉）等独立反馈。未见榜内 KOL。"
+    },
+    {
+      "name": "Everything Is Mine",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T07:18:00+08:00",
+      "latestAt": "2026-11-18T07:18:00+08:00",
+      "keywords": [
+        "Everything Is Mine",
+        "everythingisfine",
+        "铸造",
+        "fair mint",
+        "BSC"
+      ],
+      "summary": "@XiaoMei_laika 称 BSC 可铸造，合约 0x1FcCFAB61461C4B5C4D1b16580D12a7E32012Baa，官网 everythingisfine.website。孤证，名称与域名不完全一致。",
+      "keyTweets": [
+        {
+          "id": "2122831666989391907",
+          "author": "XiaoMei_laika",
+          "createdAt": "2026-11-18 07:18（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T09:16:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有项目名、合约和官网，能指认具体铸造；但只有单一来源，且名称与域名对不上，先观察。",
+      "volume": "仅 @XiaoMei_laika 一条，约 4 赞。未见第二独立来源，也未见榜内 KOL。"
+    },
+    {
+      "name": "Feather Games（@FeatherGms）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-11T21:16:12+08:00",
+      "latestAt": "2026-11-18T11:08:00+08:00",
+      "keywords": [
+        "Feather Games",
+        "FeatherGms",
+        "Robinhood",
+        "fair mint",
+        "白名单"
+      ],
+      "summary": "官号通过任务和排行榜争取 1,000 份 NFT 白名单。本轮社区任务帖明显增加，官号回复称某项故障已修复。开铸时间、价格和合约仍未见。",
+      "keyTweets": [
+        {
+          "id": "2122889765150400945",
+          "author": "FeatherGms",
+          "createdAt": "2026-11-18 11:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2122319776944918649",
+          "author": "FeatherGms",
+          "createdAt": "2026-11-16 21:24（Asia/Shanghai）"
+        },
+        {
+          "id": "2120505875198771492",
+          "author": "FeatherGms",
+          "createdAt": "2026-11-11 21:16（Asia/Shanghai）"
+        },
+        {
+          "id": "2122808748809089258",
+          "author": "ah4alt",
+          "createdAt": "2026-11-18 05:47（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T06:15:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有官号、链、1,000 份供应和任务赢白名单的玩法，且本轮出现独立清单提及；时间表和合约仍缺，先观察。",
+      "volume": "官号任务帖约 1,086 赞、793 转；1,000 NFT 说明帖约 778 赞、495 转。本轮任务帖数量明显增加，官号故障修复回复约 4 赞。未见榜内 KOL。"
+    },
+    {
+      "name": "YUMI（@yumirbh）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T02:00:45+08:00",
+      "latestAt": "2026-11-18T02:00:45+08:00",
+      "keywords": [
+        "YUMI",
+        "yumirbh",
+        "Robinhood",
+        "fair mint",
+        "白名单"
+      ],
+      "summary": "官号宣布 4,444 份 YUMI 将登陆 Robinhood 并开放白名单申请；本轮跟进多为同文模板帖，开铸时间、价格和合约未见。",
+      "keyTweets": [
+        {
+          "id": "2122751813355012429",
+          "author": "yumirbh",
+          "createdAt": "2026-11-18 02:00（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T06:15:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有官号、链、供应量和白名单申请口径，可以记下；但官号很小，且本轮声量被模板帖占据，先观察。",
+      "volume": "官号宣布帖约 174 赞、56 转、4 引用。本轮还有大量同文模板帖，参考价值有限。未见榜内 KOL。"
+    },
+    {
+      "name": "Companions（@CompanionsWfit）",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-18T00:56:24+08:00",
+      "latestAt": "2026-11-18T11:46:00+08:00",
+      "keywords": [
+        "Companions",
+        "CompanionsWfit",
+        "WFit",
+        "Robinhood",
+        "fair mint",
+        "铸造",
+        "OpenSea"
+      ],
+      "summary": "官号宣布 5,555 份已全部铸完。本轮 @droolies_rh 再次确认售罄并称持有者可参与其 Droolies 名额（第三方合作宣传）；另有二次市场成交声称，数字未见独立核对。",
+      "keyTweets": [
+        {
+          "id": "2122877044165845201",
+          "author": "droolies_rh",
+          "createdAt": "2026-11-18 10:18（Asia/Shanghai）"
+        },
+        {
+          "id": "2122783650559177185",
+          "author": "CompanionsWfit",
+          "createdAt": "2026-11-18 04:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2122796417186165143",
+          "author": "CompanionsWfit",
+          "createdAt": "2026-11-18 04:58（Asia/Shanghai）"
+        },
+        {
+          "id": "2122735618262290877",
+          "author": "CompanionsWfit",
+          "createdAt": "2026-11-18 00:56（Asia/Shanghai）"
+        },
+        {
+          "id": "2122763162307170532",
+          "author": "AzrarM",
+          "createdAt": "2026-11-18 02:45（Asia/Shanghai）"
+        },
+        {
+          "id": "2122853509825790212",
+          "author": "Cryptking_1",
+          "createdAt": "2026-11-18 08:44（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有官号、供应量、链、OpenSea 页和分阶段时间表，且官号已宣布售罄、二次市场有跟进声量，属于可核验的新铸造；资格争议和成交数字仍需自行对照。",
+      "volume": "官号售罄帖约 301 赞、83 转、23 引用；随后成交量声称帖约 176 赞、48 转。本轮 @droolies_rh（约 2,500 粉，201 赞）再次确认售罄；@Cryptking_1（约 4.7 万粉，27 赞）跟进二次市场声称，另有多条持仓和未中 FCFS 的反馈。未见榜内 KOL。"
+    },
+    {
+      "name": "Cabinette（CAB）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T01:54:15+08:00",
+      "latestAt": "2026-11-18T01:54:15+08:00",
+      "keywords": [
+        "Cabinette",
+        "CAB",
+        "fair mint",
+        "铸造",
+        "BNB"
+      ],
+      "summary": "@alnexnjca 称链上核到 Cabinette 免费铸造，合约 0xa8543350e5accacc780c9613bfa2fb9b52d3858e，免费 7,000、每钱包 3 张，查看时已领 3,015。孤证。",
+      "keyTweets": [
+        {
+          "id": "2122750177794826474",
+          "author": "alnexnjca",
+          "createdAt": "2026-11-18 01:54（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T03:20:00+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有项目名、合约和较具体的铸造规则，属于可记下的新铸造；但只有一条低粉丝核对帖，先观察。",
+      "volume": "目前只有 @alnexnjca（约 5 粉，0 赞）一条链上核对帖。未见榜内 KOL。"
+    },
+    {
+      "name": "Frenzz（@Frenzz_1515）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T23:17:00+08:00",
+      "latestAt": "2026-11-18T07:08:00+08:00",
+      "keywords": [
+        "Frenzz",
+        "Frenzz_1515",
+        "frenzz.xyz",
+        "Robinhood",
+        "fair mint",
+        "白名单"
+      ],
+      "summary": "官号已公布前 555 个被点赞钱包为 GTD。本轮社区继续出现赠送和提交钱包帖，开铸时刻仍未见官宣。非官方回复给出的合约未见官号确认。",
+      "keyTweets": [
+        {
+          "id": "2122829143838798192",
+          "author": "Frenzz_1515",
+          "createdAt": "2026-11-18 07:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2122721191009873932",
+          "author": "toney_levi",
+          "createdAt": "2026-11-17 23:59（Asia/Shanghai）"
+        },
+        {
+          "id": "2122710788389617789",
+          "author": "timliu92",
+          "createdAt": "2026-11-17 23:17（Asia/Shanghai）"
+        },
+        {
+          "id": "2122725286634754205",
+          "author": "vexoriaa0",
+          "createdAt": "2026-11-18 00:15（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体官号、供应量、官网，且官号已公布前 555 个被点赞钱包为 GTD 的规则；开铸时间仍未给出，继续观察。",
+      "volume": "官号 GTD 规则帖约 198 赞。此前至少 3 个独立账号介绍过转盘和官网。本轮社区赠送帖较多，互动分散。未见榜内 KOL。"
+    },
+    {
+      "name": "FeedTheFire（@FeedTheFireRH）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-18T00:07:00+08:00",
+      "latestAt": "2026-11-18T03:14:30+08:00",
+      "keywords": [
+        "FeedTheFire",
+        "FeedTheFireRH",
+        "Robinhood",
+        "fair mint",
+        "铸造"
+      ],
+      "summary": "官号 @FeedTheFireRH。@wisdom__011 称这是一款已经能在浏览器里玩的游戏（探索、采集、钓鱼、打龙等），即将在 Robinhood 上做免费 NFT 铸造，但没有给出开铸日期。@0xArcherxyz 在另一条帖里也顺带提到这个免费铸造。官网和供应量在本轮样本中仍不完整。",
+      "keyTweets": [
+        {
+          "id": "2122723346097778827",
+          "author": "wisdom__011",
+          "createdAt": "2026-11-18 00:07（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体官号、链，以及「游戏已上线、免费铸造将至」的表述，但日期和机制还不完整，先观察。",
+      "volume": "此前至少两个账号提到：@wisdom__011（约 860 粉，2 赞）和 @0xArcherxyz。本轮 @placeboeffect_0（约 1,100 粉）再次提到该项目在 Robinhood 上，但没有补充开铸日期或供应量。未见榜内 KOL。"
+    },
+    {
+      "name": "HomelessHood（@HomelessHoodRH）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "firstSeen": "2026-11-17T23:29:00+08:00",
+      "latestAt": "2026-11-17T23:40:00+08:00",
+      "keywords": [
+        "HomelessHood",
+        "HomelessHoodRH",
+        "Robinhood",
+        "新资产"
+      ],
+      "summary": "官号 @HomelessHoodRH。本轮两篇几乎同文的「Early Alpha」介绍帖称，这是一套 3,333 份的反乌托邦主题 NFT，将出现在 Robinhood 上。收获文本里没有写清铸造价格、白名单或开铸时间。",
+      "keyTweets": [
+        {
+          "id": "2122713694089945362",
+          "author": "DipaWeb3",
+          "createdAt": "2026-11-17 23:29（Asia/Shanghai）"
+        },
+        {
+          "id": "2122716404222656686",
+          "author": "itzfearlez",
+          "createdAt": "2026-11-17 23:40（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体官号、供应量和所在链，属于可记下的新 NFT 标的；但机制细节不足，且两篇介绍高度同文，先观察。",
+      "volume": "本轮可见 @DipaWeb3（约 1.3 万粉，24 赞）和 @itzfearlez（约 2,100 粉，6 赞）两篇相近文案，未见更多独立机制介绍，也未见榜内 KOL。"
+    },
+    {
+      "name": "Mopes（@Mopesnft）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T23:17:00+08:00",
+      "latestAt": "2026-11-17T23:17:00+08:00",
+      "keywords": [
+        "Mopes",
+        "Mopesnft",
+        "mopes.art",
+        "Robinhood",
+        "fair mint"
+      ],
+      "summary": "Robinhood 链上的手绘 NFT，官号 @Mopesnft。@timliu92 的清单里写：供应量 1,111，免费铸造，白名单已开，OpenSea 已有页面，官网 mopes.art。本轮暂时只看到这一条较完整介绍，但标的、链、供应量和官网都具体。",
+      "keyTweets": [
+        {
+          "id": "2122710788389617789",
+          "author": "timliu92",
+          "createdAt": "2026-11-17 23:17（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "能指出项目名、官网、供应量和铸造规则，属于可核验的新东西；因暂时接近孤证，先放观察。",
+      "volume": "本轮主要来自 @timliu92（约 4,800 粉）的清单帖，未见其他独立账号给出同等细节，也未见榜内 KOL。"
+    },
+    {
+      "name": "ZeroGuys（@ZeroGuysNFT）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T23:17:00+08:00",
+      "latestAt": "2026-11-17T23:17:00+08:00",
+      "keywords": [
+        "ZeroGuys",
+        "ZeroGuysNFT",
+        "zeroguys.fun",
+        "Zero Chain",
+        "fair mint"
+      ],
+      "summary": "@timliu92 记录 @ZeroGuysNFT 自称是 Zero Chain 上的首个 NFT。官网 zeroguys.fun 的口径是：供应量 3,444，铸造日 2026-11-30（具体时刻未定），开铸先免费、之后价格会动态上调，白名单仍开放。项目方提醒过假站。同窗口还有另一个 Zero Chain 系列 Zeroni（3,333 个，GTD 白名单，价格和日期未公布），暂时分开看待。",
+      "keyTweets": [
+        {
+          "id": "2122710792806277126",
+          "author": "timliu92",
+          "createdAt": "2026-11-17 23:17（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-18T00:26:27+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体官号、官网、供应量和铸造日，能指出新在哪条链、什么玩法；因「首个」为自称，且本轮独立声源不多，先观察。",
+      "volume": "本轮主要来自 @timliu92 的记录帖。Zeroni 由 @nur10514 另提，不并入本条声量。未见榜内 KOL。"
+    },
+    {
+      "name": "DeBugz / Unvault Bugz",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T18:26:37+08:00",
+      "latestAt": "2026-11-18T14:25:51+08:00",
+      "keywords": [
+        "DeBugz",
+        "Bugz",
+        "Unvault",
+        "fair mint",
+        "铸造",
+        "Robinhood"
+      ],
+      "summary": "官号已确认当日铸造因 DDoS 改期。本轮社区称 11 月 19 日 10:00 开空间、11:00 铸造，未见官号书面确认；官方铸造页仍为 UnVault.com/Bugz。本轮官号 @unvault 称今日测试失败、先前把故障说成 DDoS 是当时技术团队的判断，随后纠正；新铸造时间表待修复完成后公布。上述均为官号陈述。",
+      "keyTweets": [
+        {
+          "id": "2122937370542817283",
+          "author": "unvault",
+          "createdAt": "2026-11-18 14:18（Asia/Shanghai）"
+        },
+        {
+          "id": "2122938231310410148",
+          "author": "unvault",
+          "createdAt": "2026-11-18 14:21（Asia/Shanghai）"
+        },
+        {
+          "id": "2122891776323354937",
+          "author": "TRU_Ecosystem",
+          "createdAt": "2026-11-18 11:16（Asia/Shanghai）"
+        },
+        {
+          "id": "2122836149404393588",
+          "author": "unvault",
+          "createdAt": "2026-11-18 07:35（Asia/Shanghai）"
+        },
+        {
+          "id": "2122815813371810073",
+          "author": "unvault",
+          "createdAt": "2026-11-18 06:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2122803883085074699",
+          "author": "unvault",
+          "createdAt": "2026-11-18 05:27（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T21:16:05+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "官号已明确宣布当日铸造未能上线、两个系列都将改期，并给出仍有效的官方铸造页；社区传出次日时刻，但未见官号书面确认，继续观察。",
+      "volume": "本轮官号 @unvault（约 2.8 万粉）发长帖约 242 赞、37 转、108 回复：称昨日 Space 时团队曾理解为 DDoS，后来复查后纠正，并称今天的测试失败、合约本身撑住了，新时间表要等修复完成再公布；随后回复称流量问题已解决。此前改期长帖约 528 赞。项目仍因 NFT 配额与筛选优先级留在归档，不是判定为骗局。未见榜内 KOL。"
+    },
+    {
+      "name": "Spike（Spike__wtf）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T18:21:21+08:00",
+      "latestAt": "2026-11-17T20:49:00+08:00",
+      "keywords": [
+        "Spike",
+        "Spike__wtf",
+        "fair mint",
+        "铸造",
+        "LayerZero"
+      ],
+      "summary": "@Spike__wtf 被介绍为 LayerZero 上的 NFT 与 memecoin 混合收藏，手绘角色，供应量 10,000，免费铸造（只付 gas）。具体铸造页、日期和代币机制仍不完整。多条互动较高的帖是在送白名单名额。",
+      "keyTweets": [
+        {
+          "id": "2122647111556579704",
+          "author": "omea_x",
+          "createdAt": "2026-11-17 19:04（Asia/Shanghai）"
+        },
+        {
+          "id": "2122636200691245558",
+          "author": "LunaFi001",
+          "createdAt": "2026-11-17 18:21（Asia/Shanghai）"
+        },
+        {
+          "id": "2122673597496148070",
+          "author": "RichieRich_xyz",
+          "createdAt": "2026-11-17 20:49（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T21:16:05+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有名称、链、供应量和免费铸造规则，但关键细节不全，且声量偏赠送转发，先观察。",
+      "volume": "本轮可见 @LunaFi001（约 1,600 粉，27 赞 / 23 转）的白名单赠送、@omea_x（约 2,600 粉，6 赞）的规则介绍，以及 @RichieRich_xyz 的联合赠送帖。"
+    },
+    {
+      "name": "Agent Oracle",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T18:28:00+08:00",
+      "latestAt": "2026-11-17T18:28:00+08:00",
+      "keywords": [
+        "Agent Oracle",
+        "铸造",
+        "Agent ID",
+        "BNB",
+        "fair mint"
+      ],
+      "summary": "有帖称 Binance Agent ID 专属的 BSC ERC-721「Agent Oracle」正在免费铸造，每钱包限 1 个，总量 20,000，当时已铸 9,145。给出的合约为 0xcBe2DBBFF4264Dc67Bf557c64e29997B82439354。仅见到 @Sumingbt 一条说明，本看板未上链核对。",
+      "keyTweets": [
+        {
+          "id": "2122637872394391853",
+          "author": "Sumingbt",
+          "createdAt": "2026-11-17 18:28（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T21:16:05+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有名称、合约、供应量和当时进度，但只有单一来源，先观察。",
+      "volume": "目前只看到 @Sumingbt（约 2,600 粉，2 赞）一条说明。"
+    },
+    {
+      "name": "PunchIn Mine Card",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T17:27:31+08:00",
+      "latestAt": "2026-11-17T20:43:00+08:00",
+      "keywords": [
+        "PunchIn",
+        "Mine Card",
+        "PUNCHIN",
+        "铸造",
+        "Agent ID",
+        "BNB"
+      ],
+      "summary": "BNB 链上的 Agent ID 矿卡铸造，项目方账号称为 @PunchInBNB。规则口径仍是总量 8,888，每钱包第一张免费（只付 gas），揭开后按等级挖 $PUNCHIN；合约 0xF8A72C4538Cd9d570B2C771f01A0d561a90A64Eb。本轮官号更新：Mine Card 已铸 812/8,888（约 9.1%），已揭开 96 张，并称挖矿已开，基金池 1,999,151 枚 $PUNCHIN、已领取 842 枚。同一帖还提到 Punch Card 已铸 1,110/5,555。有越南语帖把代币写成 $MINE，与 $PUNCHIN 口径不完全一致。",
+      "keyTweets": [
+        {
+          "id": "2122645575053234199",
+          "author": "PunchInBNB",
+          "createdAt": "2026-11-17 18:58（Asia/Shanghai）"
+        },
+        {
+          "id": "2122632491513393657",
+          "author": "PhKaa168",
+          "createdAt": "2026-11-17 18:06（Asia/Shanghai）"
+        },
+        {
+          "id": "2122622651906867380",
+          "author": "PhKaa168",
+          "createdAt": "2026-11-17 17:27（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T18:22:29+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有名称、合约、供应量和官号进度，且写明挖矿已开；但同属 Agent ID 流水盘，先观察。",
+      "volume": "本轮关键是官号 @PunchInBNB（约 160 粉）的进度帖，以及 @ying12940 在核验清单里提到已铸到 Mine Card。更早有 @PhKaa168、@mrchrismast_ 的规则介绍。"
+    },
+    {
+      "name": "RBH Heroes（$RBHH）",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T13:02:53+08:00",
+      "latestAt": "2026-11-18T14:37:00+08:00",
+      "keywords": [
+        "RBH Heroes",
+        "RBHH",
+        "RBHHeroes",
+        "Sherwood",
+        "fair launch",
+        "铸造",
+        "whitelist"
+      ],
+      "summary": "英文区多帖介绍 @RBHHeroes：Genesis NFT（有帖写 3,333 份，职业含 Knight / Archer / Cleric / Rogue），白名单铸造为 11 月 18 日、0.001 ETH，公开铸造 11 月 19 日、0.002 ETH，代币 $RBHH 计划于 11 月 20 日公平发射。有帖称铸造页已上线，并把它放在 Sherwood 叙事里。未见本看板核验过的独立官网地址。",
+      "keyTweets": [
+        {
+          "id": "2122942291891343471",
+          "author": "MooNah7425",
+          "createdAt": "2026-11-18 14:37（Asia/Shanghai）"
+        },
+        {
+          "id": "2122616485591855346",
+          "author": "Cryptocore001",
+          "createdAt": "2026-11-17 17:03（Asia/Shanghai）"
+        },
+        {
+          "id": "2122556054923788628",
+          "author": "bigse7en02",
+          "createdAt": "2026-11-17 13:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2122565233868714268",
+          "author": "Web3_Nona",
+          "createdAt": "2026-11-17 13:39（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T18:22:29+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "给出了官方账号、供应量和连续三天的铸造 / 公平发射时间表，是本轮增量里较完整的新公平铸造信号。",
+      "volume": "24 小时定向检索里可见多条介绍：@bigse7en02（约 3,200 粉，150 赞 / 130 回复 / 25 转）讨论 Genesis 在游戏中的位置，@Cryptocore001（约 9,200 粉，50 赞 / 18 回复）列出三天节点，@Web3_Nona 发了铸造页已上线的说明。互动不低，但不能排除协作传播。"
+    },
+    {
+      "name": "Chaotic Order",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T16:24:57+08:00",
+      "latestAt": "2026-11-17T23:49:00+08:00",
+      "keywords": [
+        "Chaotic Order",
+        "ChaoticorderNFT",
+        "Robinhood",
+        "fair mint",
+        "铸造",
+        "白名单"
+      ],
+      "summary": "Robinhood 链上的浏览器合作做饭游戏 @ChaoticorderNFT。多帖口径仍是：1,111 个 Head Chef License，免费铸造（只付 gas）、每钱包 1 个，白名单已开，Sky Kitchen 演示可在浏览器里玩，持有后可赚 $CHAOTIC。本轮继续以白名单赠送、协作转发和清单式 alpha 为主，未见新的官方机制或开铸时间表。",
+      "keyTweets": [
+        {
+          "id": "2122705770189869258",
+          "author": "Jife790",
+          "createdAt": "2026-11-17 22:57（Asia/Shanghai）"
+        },
+        {
+          "id": "2122708580461601177",
+          "author": "DomainGenius2",
+          "createdAt": "2026-11-17 23:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2122710788389617789",
+          "author": "timliu92",
+          "createdAt": "2026-11-17 23:17（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "有具体供应量、链、免费铸造和可玩演示，但声量仍偏白名单和转发，先观察。",
+      "volume": "本轮约 15 个独立账号提及，互动较高的包括 @Jife790（约 1.0 万粉，25 赞，送 GTD/FCFS 名额）、@konigthegreit（19 赞，协作宣布）和 @DomainGenius2。@timliu92 也把它写进一份早期清单。整体仍偏赠送和协作。"
+    },
+    {
+      "name": "ZENITH AGENT",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-11-17T16:40:16+08:00",
+      "latestAt": "2026-11-17T20:43:00+08:00",
+      "keywords": [
+        "ZENITH AGENT",
+        "ZENITH",
+        "fair mint",
+        "铸造",
+        "BSC",
+        "Agent ID"
+      ],
+      "summary": "BSC 上的 NFT AI Agent 铸造，名称为 ZENITH AGENT。规则仍是总量 2,222，前 1,111 张免费（每钱包最多 2 张，自付 gas），其后 0.0005 BNB / 张，均需 .ai Agent ID。合约 0x15607e82ca311baeba63e0f0844cc8d1aa18a30c，官网页为 zenith-agent.surge.sh。本轮 @PhKaa168 称自己已铸到，并写 16:58 时免费额度还剩 128/1,111。此前打开官网时页面写过 “Mint closed — opening soon”，与铸造成交描述仍不一致。",
+      "keyTweets": [
+        {
+          "id": "2122672069741846913",
+          "author": "ying12940",
+          "createdAt": "2026-11-17 20:43（Asia/Shanghai）"
+        },
+        {
+          "id": "2122632602247106675",
+          "author": "PhKaa168",
+          "createdAt": "2026-11-17 18:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2122626475404976262",
+          "author": "PhKaa168",
+          "createdAt": "2026-11-17 17:42（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "已有具体名称、合约、官网和供应量，本轮又出现「已经铸到、免费额度在下降」的进度更新，值得继续核对官网与链上是否一致。",
+      "volume": "上一轮主要是 @PhKaa168 的进度帖。本轮 @ying12940（约 1,200 粉）在一份 Agent 铸造核验里写自己已免铸到 ZENITH AGENT。独立声源仍然不多。"
+    },
+    {
+      "name": "Enter the Anime（E.T.A）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "firstSeen": "2026-11-17T16:30:34+08:00",
+      "latestAt": "2026-11-17T20:31:00+08:00",
+      "keywords": [
+        "Enter the Anime",
+        "entertheanime",
+        "E.T.A",
+        "fair mint",
+        "铸造",
+        "Robinhood"
+      ],
+      "summary": "Robinhood Chain 上的街头动漫 NFT，官号 @entertheanime，建设方称为 @etalabshq。多帖口径一致：免费铸造、供应量 5,000，铸造日 11 月 20 日，并称将做 P2P NFT 交易。本轮出现一批「alpha」介绍帖，其中有帖直接写明合作对接人。",
+      "keyTweets": [
+        {
+          "id": "2122662754318168167",
+          "author": "Fayyonchain",
+          "createdAt": "2026-11-17 20:06（Asia/Shanghai）"
+        },
+        {
+          "id": "2122622711302119638",
+          "author": "Cyberworld001",
+          "createdAt": "2026-11-17 17:27（Asia/Shanghai）"
+        },
+        {
+          "id": "2122624344018866345",
+          "author": "MARVY_NFTs",
+          "createdAt": "2026-11-17 17:34（Asia/Shanghai）"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": null,
+      "addedAt": "2026-11-17T16:55:52+08:00",
+      "isNftOffering": true,
+      "archivedAt": "2026-11-18T13:21:34+08:00",
+      "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
+      "whyWatch": "名称、链、供应量和日期都具体，声量比上一轮明显上升；但传播方式仍像协作转发，先留在观察，不升级。",
+      "volume": "本轮仍有一批介绍和回复。@Fayyonchain（约 4,900 粉，77 赞 / 13 转）写了较完整的介绍，下面还有多条句式相近的短回复。传播方式仍像协作转发，不升级。"
+    }
+  ],
+  "nftFilter": {
+    "updatedAt": "2026-11-18T21:20:00+08:00",
+    "dataCutoffAt": "2026-11-18T21:20:00+08:00",
+    "maxRatio": 0.2,
+    "formula": "K <= floor(nonNftCount / 4)",
+    "scope": "NFT发行、图片收藏、以白名单为核心的项目",
+    "notInScope": [
+      "普通代币公平铸造",
+      "fair mint（代币）",
+      "铭文",
+      "新资产发行"
+    ],
+    "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
+    "canBeBelowCap": true,
+    "doNotPadWithLowQuality": true,
+    "activeNonNft": 36,
+    "activeNft": 3,
+    "archivedNft": 22,
+    "keptNft": [
+      "Hooja（@hoojafun）",
+      "PXIO",
+      "Thinkers Club"
+    ]
+  }
+}
+</script>
+<script id="embedded-filter" type="application/json">
+{
+  "version": 1,
+  "updatedAt": "2026-11-18T21:20:00+08:00",
+  "dataCutoffAt": "2026-11-18T21:20:00+08:00",
+  "nftQuota": {
+    "updatedAt": "2026-11-18T21:20:00+08:00",
+    "dataCutoffAt": "2026-11-18T21:20:00+08:00",
+    "maxRatio": 0.2,
+    "formula": "K <= floor(nonNftCount / 4)",
+    "scope": "NFT发行、图片收藏、以白名单为核心的项目",
+    "notInScope": [
+      "普通代币公平铸造",
+      "fair mint（代币）",
+      "铭文",
+      "新资产发行"
+    ],
+    "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
+    "canBeBelowCap": true,
+    "doNotPadWithLowQuality": true,
+    "activeNonNft": 36,
+    "activeNft": 3,
+    "archivedNft": 22,
+    "keptNft": [
+      "Hooja（@hoojafun）",
+      "PXIO",
+      "Thinkers Club"
+    ]
+  },
+  "notes": "后续例行刷新应先按原标准收录非NFT条目，再对NFT/白名单类按优先级降权精选，使活跃集满足 K/(非NFT+K)<=20%。归档进 archivedSignals，保留 addedAt 与去重记录（reportedNames / reportedTweetIds）。不要把代币公平铸造、fair mint、铭文算进配额。不要改 kolScore 来表示降权。默认展示仍按 addedAt 倒序。"
+}
+</script>
+<script>
+(function () {
+  const RATINGS_KEY = "web3-alpha-ratings-v1";
+  const SNAPSHOT_KEY = "web3-alpha-monitor-snapshot-v1";
+  const GRADES = [
+    ["research", "马上研究"],
+    ["watchlist", "观察列表"],
+    ["small", "小机会"],
+  ];
+
+  const stateNode = document.getElementById("embedded-state");
+  const filterNode = document.getElementById("embedded-filter");
+  const embeddedRaw = JSON.parse(stateNode.textContent);
+  const embeddedFilter = JSON.parse(filterNode.textContent);
+
+  const filters = { query: "", type: "all", autoStatus: "all", grade: "all", onlyNew: false };
+  let raw = embeddedRaw;
+  let origin = "页面内备用快照";
+  let liveRaw = null;
+  let liveFilter = embeddedFilter;
+  let liveStatus = "idle";
+  let ratings = loadRatings();
+  let banner = "";
+  let pinImport = false;
+  let replaceRatings = false;
+
+  function esc(value) {
+    return String(value ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+  }
+  function norm(value) {
+    return String(value || "").normalize("NFKC").trim().toLowerCase().replace(/\s+/g, " ");
+  }
+  function unique(values) {
+    const seen = new Set();
+    const out = [];
+    for (const value of values) {
+      if (!value) continue;
+      const trimmed = String(value).trim();
+      if (!trimmed || seen.has(norm(trimmed))) continue;
+      seen.add(norm(trimmed));
+      out.push(trimmed);
+    }
+    return out;
+  }
+  function slug(name) {
+    return name.normalize("NFKC").trim().toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "-").replace(/-+/g, "-").replace(/^-|-$/g, "") || "unknown";
+  }
+  function handlesOf(name) {
+    return [...String(name || "").matchAll(/@([A-Za-z0-9_]{2,})/g)].map((match) => match[1]);
+  }
+  function compareTime(a, b) {
+    const ta = Date.parse(a || "");
+    const tb = Date.parse(b || "");
+    const aOk = !Number.isNaN(ta);
+    const bOk = !Number.isNaN(tb);
+    if (aOk && bOk) return ta - tb;
+    if (aOk) return 1;
+    if (bOk) return -1;
+    return String(a || "").localeCompare(String(b || ""));
+  }
+  function formatShanghai(iso) {
+    if (!iso) return "—";
+    const date = new Date(iso);
+    if (Number.isNaN(date.getTime())) return iso;
+    const parts = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Shanghai", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(date);
+    const get = (type) => parts.find((part) => part.type === type)?.value ?? "";
+    return `${get("month")}-${get("day")} ${get("hour")}:${get("minute")}（Asia/Shanghai）`;
+  }
+  function deriveId(row) {
+    const explicit = String(row.id || row.stableId || row.signalId || "").trim();
+    if (explicit) return explicit;
+    const handle = String(row.handle || row.officialHandle || handlesOf(row.name || row.title || "")[0] || "").replace(/^@/, "");
+    if (handle) return `handle:${handle.toLowerCase()}`;
+    return `name:${slug(String(row.name || row.title || "unknown"))}`;
+  }
+  function kolLabel(value) {
+    if (typeof value === "string" && value.trim()) return value.trim();
+    if (!value || typeof value !== "object" || Array.isArray(value)) return "—";
+    const parts = Object.entries(value).filter((entry) => typeof entry[1] === "string" && entry[1].trim()).map(([handle, label]) => `${label.trim()} @${handle.replace(/^@/, "")}`);
+    return parts.length ? parts.join(" · ") : "—";
+  }
+  function tweetsOf(row) {
+    const list = row.tweets || row.keyTweets || row.links || [];
+    if (!Array.isArray(list)) return [];
+    const tweets = [];
+    for (const item of list) {
+      if (!item || typeof item !== "object") continue;
+      const author = String(item.author || item.handle || "").replace(/^@/, "");
+      const statusId = /^\d+$/.test(String(item.statusId || item.id || "")) ? String(item.statusId || item.id) : "";
+      let href = item.href || item.url || item.link || "";
+      if (!href && author && statusId && /^[A-Za-z0-9_]+$/.test(author)) href = `https://x.com/${author}/status/${statusId}`;
+      if (!href) continue;
+      tweets.push({ title: item.title || item.text || (author ? `@${author}` : href), date: item.date || item.createdAt || "", href, kolScore: item.kolScore });
+    }
+    return tweets;
+  }
+  function readSignal(row) {
+    const name = String(row.name || row.title || "").trim();
+    const handles = unique([row.handle, row.officialHandle, ...handlesOf(name).map((handle) => `@${handle}`)]);
+    const latestAt = String(row.latestAt || "");
+    return {
+      id: deriveId(row),
+      name,
+      aliases: unique([...(row.aliases || []), ...(row.previousNames || []), ...handles]),
+      previousIds: unique([...(row.previousIds || []), row.previousId]),
+      addedAt: String(row.addedAt || ""),
+      type: String(row.type || ""),
+      summary: String(row.summary || ""),
+      whyWatch: String(row.whyWatch || row.why || ""),
+      volume: String(row.volume || row.volumeLabel || ""),
+      status: String(row.status || row.autoStatus || ""),
+      isNftOffering: row.isNftOffering === true || row.nft === true,
+      keywords: Array.isArray(row.keywords) ? row.keywords.filter((item) => typeof item === "string") : [],
+      kolScore: Number(row.kolScore || 0),
+      kolMentionsLabel: kolLabel(row.kolMentionsLabel ?? row.kolMentions),
+      latestAt,
+      latestSort: String(row.latestSort || latestAt),
+      tweets: tweetsOf(row),
+      isNew: typeof row.isNew === "boolean" ? row.isNew : undefined,
+    };
+  }
+  function parseMonitor(input) {
+    if (!input || typeof input !== "object" || Array.isArray(input)) return { ok: false, error: "监控数据需要是包含 signals 数组的 JSON 对象。" };
+    if (input.kind === "web3-alpha-ratings" || (input.ratings && !Array.isArray(input.signals))) return { ok: false, error: "这是评级备份，不是监控数据。请用「导入评级」。" };
+    if (!Array.isArray(input.signals)) return { ok: false, error: "监控数据里没有 signals 数组。" };
+    const readList = (list, label) => {
+      if (list === undefined) return [];
+      if (!Array.isArray(list)) throw new Error(`${label}需要是数组。`);
+      return list.map((row, index) => {
+        if (!row || typeof row !== "object" || !String(row.name || row.title || "").trim()) throw new Error(`${label}第 ${index + 1} 条没有项目名称。`);
+        return readSignal(row);
+      });
+    };
+    try {
+      const signals = readList(input.signals, "活跃信号");
+      const archivedSignals = readList(input.archivedSignals, "归档信号");
+      const seen = new Map();
+      const mapOne = (signal) => {
+        const count = (seen.get(signal.id) || 0) + 1;
+        seen.set(signal.id, count);
+        if (count === 1) return signal;
+        return { ...signal, id: `${signal.id}~${count}`, previousIds: unique([...signal.previousIds, signal.id]) };
+      };
+      return {
+        ok: true,
+        raw: input,
+        snapshot: {
+          lastCheckedAt: String(input.lastCheckedAt || input.updatedAt || ""),
+          windowStart: String(input.windowStart || input.previousCheckedAt || ""),
+          timezone: String(input.timezone || "Asia/Shanghai"),
+          signals: signals.map(mapOne),
+          archivedSignals: archivedSignals.map(mapOne),
+        },
+      };
+    } catch (error) {
+      return { ok: false, error: error instanceof Error ? error.message : "监控数据无法读取。" };
+    }
+  }
+  function isNew(signal, snapshot) {
+    if (typeof signal.isNew === "boolean") return signal.isNew;
+    if (!signal.addedAt) return false;
+    if (snapshot.windowStart) return compareTime(signal.addedAt, snapshot.windowStart) > 0;
+    if (snapshot.lastCheckedAt) return compareTime(signal.addedAt, snapshot.lastCheckedAt) === 0;
+    return false;
+  }
+  function sortSignals(list) {
+    return [...list].sort((a, b) => {
+      const byAdded = compareTime(b.addedAt, a.addedAt);
+      if (byAdded) return byAdded;
+      const rank = (status) => (status === "值得盯" ? 0 : 1);
+      if (rank(a.status) !== rank(b.status)) return rank(a.status) - rank(b.status);
+      if (a.kolScore !== b.kolScore) return b.kolScore - a.kolScore;
+      return compareTime(b.latestSort, a.latestSort);
+    });
+  }
+  function matches(signal, snapshot) {
+    if (filters.onlyNew && !isNew(signal, snapshot)) return false;
+    if (filters.type !== "all" && signal.type !== filters.type) return false;
+    if (filters.autoStatus !== "all" && signal.status !== filters.autoStatus) return false;
+    const grade = ratings.ratings[signal.id]?.grade || "unrated";
+    if (filters.grade !== "all" && grade !== filters.grade) return false;
+    const query = filters.query.trim().toLowerCase();
+    if (!query) return true;
+    const blob = [signal.name, signal.id, signal.type, signal.summary, signal.whyWatch, signal.volume, signal.status, signal.keywords.join(" "), signal.kolMentionsLabel, signal.tweets.map((tweet) => tweet.title).join(" "), isNew(signal, snapshot) ? "本轮新增" : ""].join(" ").toLowerCase();
+    return blob.includes(query);
+  }
+  function emptyRatings() {
+    return { kind: "web3-alpha-ratings", version: 1, note: "手动评级只属于这个浏览器。文件不含监控正文，导入后也不会同步到其他设备。", ratings: {} };
+  }
+  function loadRatings() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(RATINGS_KEY) || "");
+      if (!parsed || typeof parsed.ratings !== "object") return emptyRatings();
+      return { ...emptyRatings(), ratings: parsed.ratings };
+    } catch {
+      return emptyRatings();
+    }
+  }
+  function saveRatings() {
+    localStorage.setItem(RATINGS_KEY, JSON.stringify(ratings));
+  }
+  function loadSnapshot() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(SNAPSHOT_KEY) || "");
+      if (!parsed || parsed.version !== 1 || !parsed.raw) return null;
+      return parsed;
+    } catch {
+      return null;
+    }
+  }
+  function reconcile(projects) {
+    const projectIds = new Set(projects.map((project) => project.id));
+    const claims = new Map();
+    const claim = (oldId, projectId, reason) => {
+      if (!ratings.ratings[oldId] || oldId === projectId || projectIds.has(oldId)) return;
+      const holders = claims.get(oldId) || new Map();
+      if (!holders.has(projectId)) holders.set(projectId, reason);
+      claims.set(oldId, holders);
+    };
+    for (const project of projects) {
+      if (ratings.ratings[project.id]) continue;
+      for (const previousId of project.previousIds) claim(previousId, project.id, "previousIds");
+      const keys = new Set([project.name, ...project.aliases].map(norm).filter(Boolean));
+      for (const [oldId, record] of Object.entries(ratings.ratings)) {
+        if (projectIds.has(oldId)) continue;
+        const recordKeys = [record.nameAtRating, ...(record.aliases || [])].map(norm);
+        if (recordKeys.some((key) => keys.has(key))) claim(oldId, project.id, "name");
+      }
+    }
+    const wanted = new Map();
+    for (const [oldId, holders] of claims) {
+      if (holders.size !== 1) continue;
+      const [projectId, reason] = [...holders.entries()][0];
+      const list = wanted.get(projectId) || [];
+      list.push({ oldId, reason });
+      wanted.set(projectId, list);
+    }
+    const migrations = [];
+    for (const [projectId, list] of wanted) {
+      if (list.length !== 1 || ratings.ratings[projectId]) continue;
+      const { oldId } = list[0];
+      const record = ratings.ratings[oldId];
+      const project = projects.find((item) => item.id === projectId);
+      if (!record || !project) continue;
+      delete ratings.ratings[oldId];
+      ratings.ratings[projectId] = { ...record, nameAtRating: project.name, aliases: unique([record.nameAtRating, ...(record.aliases || []), project.name, ...project.aliases, oldId]) };
+      migrations.push(`${project.name} 从 ${oldId} 接到 ${projectId}`);
+    }
+    for (const project of projects) {
+      const record = ratings.ratings[project.id];
+      if (!record) continue;
+      record.aliases = unique([record.nameAtRating, ...(record.aliases || []), project.name, ...project.aliases]);
+    }
+    if (migrations.length) banner = `评级已按项目身份接上：${migrations.join("；")}。`;
+    saveRatings();
+  }
+  function setGrade(signal, grade) {
+    const previous = ratings.ratings[signal.id];
+    ratings.ratings[signal.id] = {
+      grade,
+      updatedAt: new Date().toISOString(),
+      nameAtRating: signal.name,
+      aliases: unique([...(previous?.aliases || []), previous?.nameAtRating, signal.name, ...signal.aliases]),
+    };
+    saveRatings();
+    render();
+  }
+  function clearGrade(id) {
+    delete ratings.ratings[id];
+    saveRatings();
+    render();
+  }
+  function moveRating(fromId, toId, project) {
+    const record = ratings.ratings[fromId];
+    if (!record) return "找不到这条评级。";
+    if (ratings.ratings[toId]) return "目标项目已经有评级。先清除目标上的评级，再迁移。";
+    delete ratings.ratings[fromId];
+    ratings.ratings[toId] = { ...record, nameAtRating: project.name, aliases: unique([record.nameAtRating, ...(record.aliases || []), project.name, ...project.aliases, fromId]) };
+    saveRatings();
+    return "";
+  }
+  function gradeName(grade) {
+    return GRADES.find((item) => item[0] === grade)?.[1] || "未评级";
+  }
+  function download(filename, data) {
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.download = filename;
+    link.click();
+    URL.revokeObjectURL(url);
+  }
+  function chooseRaw() {
+    const stored = loadSnapshot();
+    if (stored && stored.pinned) return { raw: stored.raw, origin: `这个浏览器里固定的导入（${stored.filename || "导入文件"}）` };
+    if (liveRaw) return { raw: liveRaw, origin: "线上最新监控（刷新即更新）" };
+    const embeddedChecked = String(embeddedRaw.lastCheckedAt || "");
+    if (!stored) return { raw: embeddedRaw, origin: "页面内备用快照" };
+    const storedChecked = String(stored.raw?.lastCheckedAt || "");
+    if (compareTime(storedChecked, embeddedChecked) >= 0) return { raw: stored.raw, origin: `这个浏览器里导入的快照（${stored.filename || "导入文件"}）` };
+    return { raw: embeddedRaw, origin: "页面内备用快照" };
+  }
+  async function refreshLive(silent) {
+    if (location.protocol === "file:") {
+      if (!silent) {
+        banner = "本地文件无法自动更新。请打开固定网址，刷新即可拿到最新监控。";
+        render();
+      }
+      return;
+    }
+    liveStatus = "loading";
+    if (!silent) {
+      banner = "正在拉取最新监控…";
+      render();
+    }
+    try {
+      const bust = "t=" + Date.now();
+      const stateRes = await fetch("./state.json?" + bust, { cache: "no-store" });
+      if (!stateRes.ok) throw new Error("监控数据读取失败（" + stateRes.status + "）");
+      const json = await stateRes.json();
+      const parsed = parseMonitor(json);
+      if (!parsed.ok) throw new Error(parsed.error);
+      liveRaw = json;
+      try {
+        const filterRes = await fetch("./filter-config.json?" + bust, { cache: "no-store" });
+        if (filterRes.ok) liveFilter = await filterRes.json();
+      } catch (error) {}
+      liveStatus = "ok";
+      const stored = loadSnapshot();
+      if (stored && stored.pinned) {
+        banner = "线上监控已更新到 " + formatShanghai(json.lastCheckedAt) + "，但你固定了导入数据。取消固定后会显示最新监控。评级没有被覆盖。";
+      } else {
+        banner = "已更新到 " + formatShanghai(json.lastCheckedAt) + "。评级仍只存在这个浏览器里，没有被覆盖。";
+      }
+      render();
+    } catch (error) {
+      liveStatus = "fallback";
+      banner = "没拉到线上最新监控，先显示备用数据。" + (error && error.message ? error.message : "");
+      render();
+    }
+  }
+  function current() {
+    const chosen = chooseRaw();
+    raw = chosen.raw;
+    origin = chosen.origin;
+    const parsed = parseMonitor(raw);
+    if (!parsed.ok) return parsed;
+    reconcile([...parsed.snapshot.signals, ...parsed.snapshot.archivedSignals]);
+    const quota = (liveFilter && liveFilter.nftQuota) || embeddedFilter.nftQuota || {};
+    return { ...parsed, quota };
+  }
+  function signalTable(list, snapshot, archived) {
+    const rows = list.map((signal) => {
+      const grade = ratings.ratings[signal.id]?.grade || "";
+      const fresh = isNew(signal, snapshot);
+      const gradeButtons = GRADES.map(([value, label]) => `<button type="button" data-action="grade" data-id="${esc(signal.id)}" data-grade="${value}" class="${grade === value ? `on ${value}` : ""}" aria-pressed="${grade === value}">${label}</button>`).join("");
+      return `<tr class="${grade}" data-project-id="${esc(signal.id)}">
+        <th scope="row">
+          <div class="badges">
+            ${fresh ? `<span class="badge solid">本轮新增</span>` : ""}
+            ${archived ? `<span class="badge">归档</span>` : ""}
+            ${signal.type ? `<span class="badge">${esc(signal.type)}</span>` : ""}
+            ${signal.status ? `<span class="badge ${signal.status === "值得盯" ? "good" : ""}">自动${esc(signal.status)}</span>` : ""}
+            ${signal.isNftOffering ? `<span class="badge">NFT/白名单</span>` : ""}
+            ${signal.kolScore > 0 ? `<span class="badge">KOL 加分 ${esc(signal.kolScore)}</span>` : ""}
+          </div>
+          <div class="name">${esc(signal.name)}</div>
+          <p class="meta">我的评级 · 当前${esc(gradeName(grade))}</p>
+          <div class="grades" role="radiogroup" aria-label="${esc(signal.name)}的手动评级">${gradeButtons}<button type="button" data-action="clear" data-id="${esc(signal.id)}" ${grade ? "" : "disabled"}>清除</button></div>
+        </th>
+        <td>${esc(signal.summary || "—")}</td>
+        <td>${esc(signal.whyWatch || "—")}</td>
+        <td>${esc(signal.volume || "—")}</td>
+        <td class="kol">${signal.kolScore > 0 ? esc(String(signal.kolScore)) : "—"}</td>
+      </tr>`;
+    }).join("");
+    return `<div class="table-wrap"><table class="signals">
+      <thead><tr><th>标的</th><th>一句话是什么</th><th>为何值得盯</th><th>声量</th><th>KOL加权</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table></div>`;
+  }
+
+  function render() {
+    const parsed = current();
+    const root = document.getElementById("app");
+    if (!parsed.ok) {
+      root.innerHTML = `<p class="warn">${esc(parsed.error)}</p>`;
+      return;
+    }
+    const snapshot = parsed.snapshot;
+    const active = snapshot.signals;
+    const archived = snapshot.archivedSignals;
+    const activeView = sortSignals(active.filter((signal) => matches(signal, snapshot)));
+    const archivedView = sortSignals(archived.filter((signal) => matches(signal, snapshot)));
+    const nft = active.filter((signal) => signal.isNftOffering).length;
+    const nonNft = active.length - nft;
+    const max = Math.floor(nonNft / 4);
+    const freshActive = active.filter((signal) => isNew(signal, snapshot)).length;
+    const freshArchived = archived.filter((signal) => isNew(signal, snapshot)).length;
+    const projects = [...active, ...archived];
+    const count = (grade) => projects.filter((signal) => ratings.ratings[signal.id]?.grade === grade).length;
+    const types = [...new Set(projects.map((signal) => signal.type).filter(Boolean))];
+    const statuses = [...new Set(projects.map((signal) => signal.status).filter(Boolean))];
+    const orphans = Object.entries(ratings.ratings).filter(([id]) => !projects.some((signal) => signal.id === id));
+    const chips = (label, value, options, key) => `<div class="chips"><p>${label}</p><div>${options.map(([optionValue, optionLabel]) => `<button type="button" data-filter="${key}" data-value="${esc(optionValue)}" class="${value === optionValue ? "on" : ""}">${esc(optionLabel)}</button>`).join("")}</div></div>`;
+    root.innerHTML = `
+      <header>
+        <p class="kicker">个人研究记录 · 不连接钱包 · 不是交易所或项目官网</p>
+        <h1>Web3 新事物 Alpha 监控</h1>
+        <p>看完一条信号后可以手动评一档：马上研究、观察列表或小机会。三档只能选一个，可以改，也可以清除。默认未评级。这个评级和自动状态、KOL 加分分开保存。</p>
+        <div class="note">
+          <p>打开或刷新这个网页时，会自动拉取最新监控。评级写在这个浏览器本地，不会被覆盖。</p>
+          <p>换浏览器、换电脑、无痕窗口或清除站点数据后，要用导出的评级 JSON 才能找回。如果之前在本地文件里评过级，也请把那份备份导进来。</p>
+        </div>
+      </header>
+      <section class="stats">
+        <div><span>活跃信号</span><strong>${active.length}</strong></div>
+        <div><span>归档</span><strong>${archived.length}</strong></div>
+        <div><span>本轮新增</span><strong>${freshActive}</strong><small>${freshArchived ? `归档另有 ${freshArchived}` : ""}</small></div>
+        <div><span>自动值得盯</span><strong>${active.filter((signal) => signal.status === "值得盯").length}</strong></div>
+        <div><span>截止</span><strong>${esc(formatShanghai(snapshot.lastCheckedAt))}</strong></div>
+        <div><span>活跃 NFT</span><strong>${nft}/${active.length}</strong><small>${((nft / (active.length || 1)) * 100).toFixed(1)}%，上限 ${max} 条</small></div>
+      </section>
+      <p class="meta">当前数据来自${esc(origin)}。时间按 Asia/Shanghai 显示。NFT/白名单上限 ${Math.round((parsed.quota.maxRatio || 0.2) * 100)}%，${esc(parsed.quota.formula || "")}。${esc(parsed.quota.selectionPriority || "")}</p>
+      ${banner ? `<p class="banner">${esc(banner)}</p>` : ""}
+      <label>搜索<input id="query" value="${esc(filters.query)}" placeholder="名称、关键词、推文"></label>
+      ${chips("类型", filters.onlyNew ? "new" : filters.type, [["all", "全部"], ["new", "本轮新增"], ...types.map((type) => [type, type])], "type")}
+      ${chips("自动状态", filters.autoStatus, [["all", "全部"], ...statuses.map((status) => [status, status])], "auto")}
+      ${chips("我的评级", filters.grade, [["all", "全部"], ["unrated", "未评级"], ...GRADES.map(([value, label]) => [value, `${label} ${count(value)}`])], "grade")}
+      <h2>活跃 <span>${activeView.length} 条 · 按加入时间倒序</span></h2>
+      ${activeView.length ? signalTable(activeView, snapshot, false) : `<p class="empty">活跃列表里没有符合筛选的项目。${archivedView.length ? ` 归档里有 ${archivedView.length} 条。` : ""}</p>`}
+      <details class="archive"><summary>归档 ${archivedView.length} 条，默认收起</summary>${archivedView.length ? signalTable(archivedView, snapshot, true) : `<p class="empty">归档里没有符合筛选的项目。</p>`}</details>
+      ${orphans.length ? `<section class="note"><h2>评级还在，但当前快照没有相同 id</h2>${orphans.map(([id, record]) => `<div class="orphan"><p>${esc(gradeName(record.grade))} · ${esc(record.nameAtRating || id)}<br><span class="meta">${esc(id)}</span></p><select data-orphan="${esc(id)}"><option value="">选择要接上的项目</option>${projects.map((project) => `<option value="${esc(project.id)}">${esc(project.name)}</option>`).join("")}</select><button type="button" data-action="attach" data-id="${esc(id)}">接到所选项目</button><button type="button" data-action="drop" data-id="${esc(id)}">删除这条评级</button></div>`).join("")}</section>` : ""}
+      <section class="tools">
+        <h2>数据与评级</h2>
+        <div class="row">
+          <button type="button" id="refresh-live">立即刷新监控</button>
+          <button type="button" id="export-ratings">导出评级 JSON</button>
+          <button type="button" id="export-state">导出当前监控快照</button>
+          <button type="button" id="reset-state">改回页面备用快照</button>
+        </div>
+        <label>更新监控数据<input id="import-state" type="file" accept="application/json,.json"></label>
+        <label class="check"><input id="pin-import" type="checkbox" ${pinImport ? "checked" : ""}>固定这份导入。之后打开这个文件时，不用内嵌快照替换它。</label>
+        <label>导入评级备份<input id="import-ratings" type="file" accept="application/json,.json"></label>
+        <label class="check"><input id="replace-ratings" type="checkbox" ${replaceRatings ? "checked" : ""}>用备份替换全部评级。不勾选时，同一项目保留较新的一次。</label>
+        <p class="meta">线上数据每天 06:00 / 23:00（Asia/Shanghai）更新。原文件没有项目 id，页面按名称中的 @handle，否则按名称，派生 id。以后的监控文件如果自带 id，就以那个 id 为准。手动导入新的 state.json 只替换信号，不改已有评级。</p>
+      </section>`;
+  }
+
+  document.getElementById("app").addEventListener("click", (event) => {
+    const button = event.target.closest("button");
+    if (!button) return;
+    if (button.dataset.filter) {
+      const value = button.dataset.value;
+      if (button.dataset.filter === "type") {
+        filters.onlyNew = value === "new";
+        filters.type = value === "new" ? "all" : value;
+      } else if (button.dataset.filter === "auto") filters.autoStatus = value;
+      else filters.grade = value;
+      render();
+      return;
+    }
+    const parsed = parseMonitor(raw);
+    if (!parsed.ok) return;
+    const projects = [...parsed.snapshot.signals, ...parsed.snapshot.archivedSignals];
+    const signal = projects.find((item) => item.id === button.dataset.id);
+    if (button.dataset.action === "grade" && signal) setGrade(signal, button.dataset.grade);
+    if (button.dataset.action === "clear") clearGrade(button.dataset.id);
+    if (button.dataset.action === "drop") clearGrade(button.dataset.id);
+    if (button.dataset.action === "attach") {
+      const select = document.querySelector(`select[data-orphan="${CSS.escape(button.dataset.id)}"]`);
+      const target = projects.find((item) => item.id === select?.value);
+      if (!target) { banner = "先选择要接上的项目。"; render(); return; }
+      const error = moveRating(button.dataset.id, target.id, target);
+      banner = error || `已把评级接到「${target.name}」。`;
+      render();
+    }
+    if (button.id === "refresh-live") {
+      refreshLive(false);
+      return;
+    }
+    if (button.id === "export-ratings") download(`web3-alpha-ratings-${new Date().toISOString().slice(0, 10)}.json`, { ...ratings, exportedAt: new Date().toISOString() });
+    if (button.id === "export-state") download("state.json", raw);
+    if (button.id === "reset-state") {
+      localStorage.removeItem(SNAPSHOT_KEY);
+      liveRaw = null;
+      banner = "已改回页面备用快照。评级仍保留。可再点「立即刷新监控」拉回线上数据。";
+      render();
+    }
+  });
+  document.getElementById("app").addEventListener("input", (event) => {
+    if (event.target.id !== "query") return;
+    filters.query = event.target.value;
+    const start = event.target.selectionStart;
+    render();
+    const query = document.getElementById("query");
+    if (!query) return;
+    query.focus();
+    if (start !== null) query.setSelectionRange(start, start);
+  });
+  document.getElementById("app").addEventListener("change", async (event) => {
+    const input = event.target;
+    if (input.id === "pin-import") { pinImport = input.checked; return; }
+    if (input.id === "replace-ratings") { replaceRatings = input.checked; return; }
+    if (input.id !== "import-state" && input.id !== "import-ratings") return;
+    const file = input.files && input.files[0];
+    input.value = "";
+    if (!file) return;
+    let json;
+    try { json = JSON.parse(await file.text()); } catch { banner = "文件不是合法 JSON。"; render(); return; }
+    if (input.id === "import-state") {
+      const parsed = parseMonitor(json);
+      if (!parsed.ok) { banner = parsed.error; render(); return; }
+      localStorage.setItem(SNAPSHOT_KEY, JSON.stringify({ version: 1, savedAt: new Date().toISOString(), filename: file.name, pinned: pinImport, raw: json }));
+      banner = pinImport ? `已换成 ${file.name}，并固定在这个浏览器。评级没有被覆盖。` : `已换成 ${file.name}。评级按项目 id 保留。`;
+      render();
+      return;
+    }
+    if (json.signals || json.archivedSignals) { banner = "这是监控数据，不是评级备份。请用「更新监控数据」。"; render(); return; }
+    if (!json.ratings || typeof json.ratings !== "object") { banner = "评级文件里没有 ratings 对象。"; render(); return; }
+    if (replaceRatings) ratings = { ...emptyRatings(), ratings: {} };
+    for (const [id, record] of Object.entries(json.ratings)) {
+      if (!record || !["research", "watchlist", "small"].includes(record.grade)) continue;
+      const existing = ratings.ratings[id];
+      if (!replaceRatings && existing && existing.updatedAt && (!record.updatedAt || compareTime(record.updatedAt, existing.updatedAt) < 0)) continue;
+      ratings.ratings[id] = { grade: record.grade, updatedAt: record.updatedAt || "", nameAtRating: record.nameAtRating || id, aliases: unique([record.nameAtRating, ...(record.aliases || [])]) };
+    }
+    saveRatings();
+    banner = replaceRatings ? `已用 ${file.name} 替换这个浏览器里的评级。` : `已把 ${file.name} 并入这个浏览器里的评级。`;
+    render();
+  });
+
+  const initial = chooseRaw();
+  raw = initial.raw;
+  origin = initial.origin;
+  render();
+  refreshLive(true);
+})();
+
+</script>
+</body>
+</html>
