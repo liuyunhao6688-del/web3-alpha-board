@@ -1,9 +1,60 @@
 {
-  "lastCheckedAt": "2026-12-03T23:20:00+08:00",
-  "previousCheckedAt": "2026-12-03T06:50:00+08:00",
-  "windowStart": "2026-12-03T06:50:00+08:00",
+  "lastCheckedAt": "2026-12-04T06:22:00+08:00",
+  "previousCheckedAt": "2026-12-03T23:20:00+08:00",
+  "windowStart": "2026-12-03T23:20:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Starknet L1（@Starknet / 抗量子结算层）",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-04T06:22:00+08:00",
+      "firstSeen": "2026-12-04T01:49:55+08:00",
+      "latestAt": "2026-12-04T06:11:11+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Starknet L1",
+        "Starknet",
+        "StarkWare",
+        "EliBenSasson",
+        "STRK",
+        "抗量子",
+        "新链",
+        "主网"
+      ],
+      "volume": "官号 @Starknet（约 35.3 万粉）与 @StarkWareLtd（约 23.1 万粉）同步发帖，官号样本约 198 赞 / 48 转。独立报道包括 @BSCNews（约 137 万粉，77 赞 / 12 转）、@WuBlockchain（约 55.8 万粉）和华语 @wublockchain12（约 18.3 万粉），以及 @CryptoBullet1（约 18.2 万粉，118 赞）等。窗口内多条中英文独立说明帖。未见榜内或用户重点关注账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的新链名称和官方宣布：StarkWare / Starknet 官号把 Starknet L1 写成一条独立的抗量子、抗 AI 攻击结算层，测试网目标为约 45 天内，主网目标为 2027 年第一季度。设计口径是 L1 只负责资产存放与转移，现有 Starknet 作为其 L2 继续跑应用并用 ZK-STARK 向这条新 L1 提交证明；STRK 仍为原生代币、不另发新币，最终方案还需代币持有人投票。这是老项目要发的新链/新机制，不是常规行情。测试网尚未上线，不要写成已经可参与或已经切换完成的确认机会。",
+      "summary": "StarkWare 联创兼 CEO @EliBenSasson、官号 @Starknet 与 @StarkWareLtd 在 12 月 4 日 01:49（Asia/Shanghai）同步发布「Starknet L1: Post-Quantum Money」。按官号和 @wublockchain12、@WuBlockchain、@BSCNews 等独立报道的转述：团队要新做一条基于 ZK-STARK、以哈希签名为主的独立 Layer 1，用来取代目前把结算挂在以太坊上的做法；L1 被写成只存放和转移资产（先从 STRK 开始）的「vault」，可编程性、隐私和扩容留在现有 Starknet（变为这条新 L1 的 L2）；用户可自设转账延迟以便拦截盗转，也可选择信任的安全团队进一步延迟。时间表为约 45 天内上测试网、2027 年第一季度冲主网。报道还写到不另发新代币、STRK 将设硬顶，且最终设计需经 STRK 持有人投票；代码、共识和跨层桥细节当时仍待公布。此前 2026 年 10 月的非约束投票只批准了「开展 L1 研究」，与本轮给出的测试网/主网日期不是同一件事。本看板未打开官方论文全文或核验链上代码。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是新链/主网跟踪，不是 NFT 发行，不计入 20% 配额。",
+      "keyTweets": [
+        {
+          "id": "2128547290436505805",
+          "author": "Starknet",
+          "createdAt": "2026-12-04 01:49（Asia/Shanghai）"
+        },
+        {
+          "id": "2128547290398736771",
+          "author": "StarkWareLtd",
+          "createdAt": "2026-12-04 01:49（Asia/Shanghai）"
+        },
+        {
+          "id": "2128560426552287625",
+          "author": "wublockchain12",
+          "createdAt": "2026-12-04 02:42（Asia/Shanghai）"
+        },
+        {
+          "id": "2128560958528499888",
+          "author": "WuBlockchain",
+          "createdAt": "2026-12-04 02:44（Asia/Shanghai）"
+        },
+        {
+          "id": "2128557629844631952",
+          "author": "BSCNews",
+          "createdAt": "2026-12-04 02:31（Asia/Shanghai）"
+        }
+      ]
+    },
     {
       "name": "◉RD（@lifofifo / 铭文荷兰拍卖）",
       "type": "新协议/新机制",
@@ -161,7 +212,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-03T06:50:00+08:00",
       "firstSeen": "2026-12-02T23:30:01+08:00",
-      "latestAt": "2026-12-03T21:00:00+08:00",
+      "latestAt": "2026-12-04T05:37:56+08:00",
       "kolScore": 0,
       "keywords": [
         "Note Systems",
@@ -174,6 +225,16 @@
       ],
       "kolMentions": [],
       "keyTweets": [
+        {
+          "id": "2128587778443161800",
+          "author": "notesystems",
+          "createdAt": "2026-12-04 04:30（Asia/Shanghai）"
+        },
+        {
+          "id": "2128587782805201248",
+          "author": "notesystems",
+          "createdAt": "2026-12-04 04:30（Asia/Shanghai）"
+        },
         {
           "id": "2128474331642794398",
           "author": "notesystems",
@@ -188,21 +249,11 @@
           "id": "2128187443736113506",
           "author": "notesystems",
           "createdAt": "2026-12-03 02:00（Asia/Shanghai）"
-        },
-        {
-          "id": "2128149697244373096",
-          "author": "notesystems",
-          "createdAt": "2026-12-02 23:30（Asia/Shanghai）"
-        },
-        {
-          "id": "2128196556465827907",
-          "author": "HOODdailyTK",
-          "createdAt": "2026-12-03 02:36（Asia/Shanghai）"
         }
       ],
-      "summary": "Note Systems（官号 @notesystems，样本约 3,654 粉）上一轮已记录为计划把自动赎回结构票据做到 Robinhood Chain，并按其「tomorrow」口径对应 12 月 3 日主网上线。本窗口 @PrincipiaRes（约 1.02 万粉）在 12 月 3 日 20:00（Asia/Shanghai）的早期项目日报里写到，主网上线原定 12 月 3 日，因项目自己的 48 小时合约时间锁推迟一天。官号在 21:00 发帖（约 31 赞）仍在说明 Stock Token 可以做价格保护、每周票息和抵押借贷，并写 That's what we're building on Robinhood Chain，没有在本窗口发出「主网已经开放」的明确公告。本看板未打开官方应用或核对成交。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是结构化票据/新协议跟踪，不是 NFT 发行，不计入 20% 配额。",
-      "whyWatch": "官号仍在说明链上自动赎回票据和 Robinhood Chain 上的 Stock Tokens 玩法，但本窗口没有核验到「主网已经开放」的官号确认。第三方日报称原计划 12 月 3 日上线，因项目自己的 48 小时合约时间锁推迟一天。规则、风险和入口以官方页面为准，不要写成已经可交易的确认机会，也不要发明票息或规模。",
-      "volume": "本窗口官号 @notesystems（约 3,654 粉）说明帖样本约 31 赞；@PrincipiaRes（约 1.02 万粉）的早期项目日报约 25 赞，写到主网因 48 小时合约时间锁推迟一天。未见榜内 KOL，KOL 加权为 0。"
+      "summary": "Note Systems（官号 @notesystems，样本约 3,653 粉）上一轮仍因第三方所称的 48 小时合约时间锁，而没有官号「已经开放」的确认。本窗口官号在 12 月 4 日 04:30（Asia/Shanghai）发帖（约 46 赞）称 Note Systems is live on Robinhood Chain mainnet，写经过两个多月测试网、15,000+ 用户和对 18,830+ 行代码的 Cyfrin 审计后，现已对所有人开放；Coupon 侧用 USDG 换每周票息，Shield 侧为 Stock Tokens 设置下行保护，并写 Swap、Credit 和 Omni 将随后推出。随后一条说明给出应用入口 https://note.systems/app。这些用户数、审计行数和票息机制都是官号口径，本看板未打开应用或核对成交。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是结构化票据/新协议跟踪，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号已明确宣布 Note Systems is live on Robinhood Chain mainnet，并写 it's open to everyone，同时给出应用入口。这是上一轮还在等待开放确认之后的重大进展。票息、测试网用户数和审计行数都是官号口径，本看板未打开应用或核对成交。Swap、Credit 和 Omni 仍是后续计划。不要写成已经验证的固定收益机会。",
+      "volume": "官号 @notesystems（约 3,653 粉）主网开放帖样本约 46 赞，使用说明约 6 赞，并给出 https://note.systems/app。第三方 @RobiLVR（约 419 粉）同步写到 permissionless Structured Notes 已在 Robinhood Chain 主网上线。未见榜内 KOL，KOL 加权为 0。"
     },
     {
       "name": "Satflow 铭文借贷（@Satflow）",
@@ -309,7 +360,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-02T23:23:00+08:00",
       "firstSeen": "2026-12-02T20:05:03+08:00",
-      "latestAt": "2026-12-02T23:21:25+08:00",
+      "latestAt": "2026-12-04T04:38:41+08:00",
       "kolScore": 0,
       "keywords": [
         "NVNM",
@@ -323,9 +374,14 @@
       "kolMentions": [],
       "keyTweets": [
         {
-          "id": "2128098116603940945",
-          "author": "InveniamIO",
-          "createdAt": "2026-12-02 20:05（Asia/Shanghai）"
+          "id": "2128525250203889676",
+          "author": "NVNM_Chain",
+          "createdAt": "2026-12-04 00:22（Asia/Shanghai）"
+        },
+        {
+          "id": "2128589763531981236",
+          "author": "Yung_Chib",
+          "createdAt": "2026-12-04 04:38（Asia/Shanghai）"
         },
         {
           "id": "2128127104890163271",
@@ -333,19 +389,19 @@
           "createdAt": "2026-12-02 22:00（Asia/Shanghai）"
         },
         {
+          "id": "2128098116603940945",
+          "author": "InveniamIO",
+          "createdAt": "2026-12-02 20:05（Asia/Shanghai）"
+        },
+        {
           "id": "2128142406151512384",
           "author": "NVNM_Chain_News",
           "createdAt": "2026-12-02 23:01（Asia/Shanghai）"
-        },
-        {
-          "id": "2128142507238097039",
-          "author": "TonieAnselm",
-          "createdAt": "2026-12-02 23:01（Asia/Shanghai）"
         }
       ],
-      "summary": "NVNM Chain（官号 @NVNM_Chain，样本约 1.7 万粉）及其关联账号 @InveniamIO、@NVNM_Chain_News 在 12 月 2 日窗口内发帖或转发称主网已上线、开始出块，并写到机构可以开始在链上 attest agentic data。官号还预告次日 Town Hall，把这条链写成面向可验证私募市场数据与 agentic finance 的主权 L1。独立交叉来源不多，部分转发话术相似，本轮没有核验区块浏览器或对普通用户开放的使用入口。评论里出现的 TGE 说法不是已纳入的官方时间表。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是新链/主网跟踪，不是 NFT 发行，不计入 20% 配额。",
-      "whyWatch": "官号和关联机构账号把主网写成已经出块，标的和定位都具体，值得核对浏览器和公开节点是否真的可用。本轮没有独立核验出块，也不是面向散户的公平铸造。先观察，不要把机构数据链的上线声明写成已经可参与的确认机会，也不要发明 TGE 或市值。",
-      "volume": "有效说明主要来自 @NVNM_Chain、@InveniamIO 和 @NVNM_Chain_News，另有少量转发。未见榜内 KOL，KOL 加权为 0。"
+      "summary": "NVNM Chain（官号 @NVNM_Chain，样本约 1.75 万粉）此前已由官号和关联机构账号在 12 月 2 日窗口宣称主网已出块。本窗口官号在 12 月 4 日 00:22（Asia/Shanghai）发帖（约 24 赞）回顾当天的 Mainnet Live Town Hall，并引用 Inveniam 主席 Pat O'Meara 关于如何确保链上信息被市场正确理解的提问；随后 @Yung_Chib（约 3,423 粉）发帖称 The @NVNM_Chain Mainnet is LIVE，仍把它写成面向可验证数据与机构金融的主权 L1。这是官号把「主网已上线」继续当作既成事实来召开说明会，但本看板仍未核验区块浏览器或对普通用户开放的使用入口。评论里出现的 TGE 说法不是已纳入的官方时间表。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是新链/主网跟踪，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "官号在本窗口举办 Mainnet Live Town Hall，并把 Inveniam 主席的提问写成主网已上线语境下的讨论，第三方也继续转述 Mainnet is LIVE。标的和定位仍然具体，但本看板仍未核验浏览器或公开节点是否真的可查、对普通用户是否可参与。先观察，不要把机构数据链的上线声明写成已经可参与的确认机会，也不要发明 TGE 或市值。",
+      "volume": "官号 @NVNM_Chain（约 1.75 万粉）本窗口「Mainnet Live Town Hall」帖样本约 24 赞；另有 @Yung_Chib（约 3,423 粉）发「Mainnet is LIVE」说明帖。未见榜内 KOL，KOL 加权为 0。"
     },
     {
       "name": "JURY（TON / Telemarket）",
@@ -403,7 +459,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-02T06:18:00+08:00",
       "firstSeen": "2026-12-01T23:30:36+08:00",
-      "latestAt": "2026-12-03T11:21:16+08:00",
+      "latestAt": "2026-12-04T04:25:37+08:00",
       "kolScore": 0,
       "keywords": [
         "Telcoin",
@@ -417,6 +473,11 @@
       ],
       "kolMentions": [],
       "keyTweets": [
+        {
+          "id": "2128586476384366651",
+          "author": "SantimentData",
+          "createdAt": "2026-12-04 04:25（Asia/Shanghai）"
+        },
         {
           "id": "2128328688613621858",
           "author": "P4Cap",
@@ -436,16 +497,11 @@
           "id": "2127787455931896258",
           "author": "adaplusplus",
           "createdAt": "2026-12-01 23:30（Asia/Shanghai）"
-        },
-        {
-          "id": "2127799945365200949",
-          "author": "_groundcrypto",
-          "createdAt": "2026-12-02 00:20（Asia/Shanghai）"
         }
       ],
-      "summary": "Telcoin Network 此前已按计划于 12 月 2 日进行主网 genesis 的 EVM L1 跟踪，上一轮仍以社区讨论为主、未见纳入官号出块公告。本窗口 @P4Cap（约 1.01 万粉）在 12 月 3 日 11:21（Asia/Shanghai）发帖（257 赞）称 Telcoin Network mainnet is live，并写首笔交易由 @9rantkee 于 2026-12-02 17:56:14 UTC 铭刻。这是社区庆祝口径，本看板未核验浏览器或官号是否发布了对应出块公告。未见榜内或用户重点关注账号点名，KOL 加权为 0。这不是 NFT 发行，不计入 20% 配额。",
-      "whyWatch": "社区已经在庆祝「主网已上线」和首笔交易，值得对照官方渠道和浏览器是否确认出块与公开使用。窗口截止时本看板仍没有纳入官号出块公告，不能把它写成已经对公众开放、且已经官方确认的主网。不要把 $TEL 旧币涨跌或未确认效果写成确定机会。",
-      "volume": "本窗口社区庆祝帖样本较高的是 @P4Cap（约 1.01 万粉，257 赞），称 12 月 2 日 17:56:14 UTC 出现首笔交易。仍未见本轮检索纳入的官号出块公告。未见榜内 KOL，KOL 加权为 0。"
+      "summary": "Telcoin Network 此前已按计划于 12 月 2 日进行主网 genesis 的 EVM L1 跟踪，上一轮出现社区庆祝「首笔交易」的帖，仍未见纳入官号出块公告。本窗口链上分析账号 @SantimentData（约 21.5 万粉）在 12 月 4 日 04:25（Asia/Shanghai）发帖（约 26 赞）称，约 0.65% 的 $TEL 供应在 12 月 1 日移动，这些筹码平均闲置约 1,298 天，时间点在其预定主网上线日前一天；该账号同时提醒，同类信号在 9 月以来既出现过下跌前、也出现过上涨前。这是第三方链上观察，不是官号出块公告，本看板仍未核验浏览器。未见榜内或用户重点关注账号点名，KOL 加权为 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "链上分析账号注意到主网上线计划日前有长期沉睡筹码移动，社区此前已在庆祝首笔交易。值得对照官方渠道和浏览器是否确认出块与公开使用。窗口截止时本看板仍没有纳入官号出块公告，不能把它写成已经对公众开放、且已经官方确认的主网。不要把 $TEL 旧币涨跌或未确认效果写成确定机会。",
+      "volume": "本窗口 @SantimentData（约 21.5 万粉）链上异动帖样本约 26 赞 / 3 转；此前社区庆祝帖仍以 @P4Cap（约 1.01 万粉，257 赞）较高。仍未见本轮检索纳入的官号出块公告。未见榜内 KOL，KOL 加权为 0。"
     },
     {
       "name": "TTEQ（Robinhood / T. Rowe Price Technology ETF）",
@@ -5151,8 +5207,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-03T23:20:00+08:00",
-    "dataCutoffAt": "2026-12-03T23:20:00+08:00",
+    "updatedAt": "2026-12-04T06:22:00+08:00",
+    "dataCutoffAt": "2026-12-04T06:22:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -5165,7 +5221,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 91,
+    "activeNonNft": 92,
     "activeNft": 4,
     "archivedNft": 22,
     "keptNft": [
