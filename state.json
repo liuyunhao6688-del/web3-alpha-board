@@ -1,9 +1,115 @@
 {
-  "lastCheckedAt": "2026-12-04T06:22:00+08:00",
-  "previousCheckedAt": "2026-12-03T23:20:00+08:00",
-  "windowStart": "2026-12-03T23:20:00+08:00",
+  "lastCheckedAt": "2026-12-04T23:15:00+08:00",
+  "previousCheckedAt": "2026-12-04T06:22:00+08:00",
+  "windowStart": "2026-12-04T06:22:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "TownSquare（@TownSquarexyz / $TOWN）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-04T23:15:00+08:00",
+      "firstSeen": "2026-12-04T16:27:04+08:00",
+      "latestAt": "2026-12-04T22:56:10+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keywords": [
+        "TownSquare",
+        "TownSquarexyz",
+        "TOWN",
+        "townRWA",
+        "townREIT",
+        "townAIROBO",
+        "townBATT",
+        "Legion",
+        "RWA",
+        "私募信贷"
+      ],
+      "volume": "用户重点关注 @AKAKAY04（约 1.62 万粉）在 16:27（Asia/Shanghai）引用 Legion 介绍长文并问「冲吗」（3 赞）。官号 @TownSquarexyz（约 5.14 万粉）在 22:01 说明 townRWA 私募信贷代币已在 Base、Robinhood Chain 和 Monad 上线（25 赞）。销售平台 @legiondotcc（约 9.66 万粉）在 20:36 宣布 Sale Terms 与倒计时已上线（83 赞），并给出 https://app.legion.cc/app/invest/townsquare。华语区独立说明包括 @zhuanfgghjnb（约 14.0 万粉，16 赞）、@wangy112375（约 1.54 万粉，13 赞）、@zaijin338191（约 2.74 万粉，11 赞）、@0xLin88（约 3,331 粉，16 赞）和 @DRbitcoin36（约 3.42 万粉，5 赞）。窗口内还有大量跟帖讨论申请规则。KOL 加权 10：用户重点关注 @AKAKAY04 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。",
+      "whyWatch": "有可指出的项目名、官号、销售页和文档：TownSquare 自称把私募信贷从找借款方、审计资产、再上链发行做起，而不是只包装已有的公募资产；官号把 townRWA 写成已在 Base、Robinhood Chain 和 Monad 上线，并称房地产 townREIT、AI 机器人 townAIROBO、储能 townBATT 等是其产品线。治理代币 $TOWN 在 Legion 开启社区销售，销售条款和倒计时已在 https://app.legion.cc/app/invest/townsquare 上线，文档站为 https://docs.townsq.xyz。用户重点关注 @AKAKAY04 点名，多条独立中文说明帖核对了申请时间和解锁口径。销售尚未开始申请，不要写成已经可认购或已经上线交易的确认机会，也不要把介绍帖里的估值、融资额或链上规模当成已经核验的数字。",
+      "summary": "TownSquare（官号 @TownSquarexyz，样本约 5.14 万粉）是本轮新写入的私募信贷 RWA 协议跟踪项。用户重点关注 @AKAKAY04 在 12 月 4 日 16:27（Asia/Shanghai）引用 @legiondotcc 的介绍长文并写「冲吗」。随后 Legion 在 20:36 宣布 Sale Terms 与 Sale Countdown 已上线，销售页为 https://app.legion.cc/app/invest/townsquare；官号在 22:01 称 townRWA 是从 AI 和实体经济资产发起的私募信贷代币，目标是让这类信贷不只掌握在私募基金手里，并写已在 @base、@RobinhoodCrypto 和 @monad 上线。多条独立中文说明把 $TOWN 社区销售规则写成：总量 100 亿枚，Legion 分配约 2.22%，申请开始 2026-12-08 19:00（Asia/Shanghai）、审核结束 2026-12-12 03:00，目标募资 50 万美元、硬顶 200 万美元、以以太坊主网 USDC 缴纳，介绍帖还写定价约 0.009 美元/枚、对应约 9,000 万美元 FDV，TGE 解锁 50%、剩余 50% 六个月线性释放，TGE 目标为 2026 年第四季度——这些条款是介绍帖和销售页转述，本看板未打开申请页逐项核对，也不是已经开始的认购。介绍帖还提到可通过 The Republic 任务积累 Valor Points 参与抽奖额度，VP 与参与都不保证分配。@zhuanfgghjnb 等还转述了 rwa.xyz 等页面上的资产规模、机构持有人和融资名单，以及货币市场已在 Monad 上线、有审计报告等说法，这些都不是本看板的独立核验，不能当成已确认的基本面。此前 Echo/Sonar 轮次的估值对比同样只是介绍帖口径。这是协议/资产机制跟踪，不是 NFT 发行，不计入 20% 配额。KOL 加权 10。",
+      "keyTweets": [
+        {
+          "id": "2128768035834241322",
+          "author": "AKAKAY04",
+          "createdAt": "2026-12-04 16:27（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2128830703462907915",
+          "author": "legiondotcc",
+          "createdAt": "2026-12-04 20:36（Asia/Shanghai）"
+        },
+        {
+          "id": "2128829971573727639",
+          "author": "zhuanfgghjnb",
+          "createdAt": "2026-12-04 20:33（Asia/Shanghai）"
+        },
+        {
+          "id": "2128830274310205560",
+          "author": "wangy112375",
+          "createdAt": "2026-12-04 20:34（Asia/Shanghai）"
+        },
+        {
+          "id": "2128852148029161799",
+          "author": "TownSquarexyz",
+          "createdAt": "2026-12-04 22:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2128860340490576272",
+          "author": "0xLin88",
+          "createdAt": "2026-12-04 22:33（Asia/Shanghai）"
+        }
+      ]
+    },
+    {
+      "name": "Mistline（@mistlinefi）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-04T23:15:00+08:00",
+      "firstSeen": "2026-12-04T09:06:31+08:00",
+      "latestAt": "2026-12-04T23:10:20+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Mistline",
+        "mistlinefi",
+        "Robinhood Chain",
+        "TEE",
+        "止损",
+        "密封触发"
+      ],
+      "volume": "官号 @mistlinefi 目前仅约 55 粉。窗口内官号在 09:06（Asia/Shanghai）发「Road to mainnet」进度（7 赞），15:36 讨论 NEAR MPC 与抗量子（30 赞），23:10 宣布「Mainnet is live on Robinhood Chain」（2 赞）。检索里大量高粉丝账号是索取合作或私信的弱相关回复，几乎没有独立研究帖。未见榜内或用户重点关注账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的项目名和官号，把产品写成在 Robinhood Chain 上用 TEE 代理密封止损触发条件，避免触发前被链上看到；官号称主网已上线，起步 5 只股票、仍处 beta 限额。机制说得比较具体，但官号粉丝很少，窗口内几乎没有独立交叉介绍，本看板也未核验交易入口或合约。先观察，不要写成已经可安全下单的确认机会。",
+      "summary": "Mistline（官号 @mistlinefi，样本约 55 粉）是本轮新写入的 Robinhood Chain 止损协议跟踪项。官号在 12 月 4 日 09:06（Asia/Shanghai）发「Road to mainnet」更新，称 TEE 方案已公开、主网分叉预演 42/42 通过、安全审查无 High 级别发现，当时还差主网账户、告警和一笔由 TEE 真实成交的小单。同日 15:36 官号称其 Robinhood Chain 地址经由 NEAR 的 MPC 签名器派生，并评论 NEAR 路线图上的跨链交易保护。23:10 官号宣布「Mainnet is live on Robinhood Chain」，写止损触发在离开浏览器前就被密封，只有 TEE 代理能打开，起步 5 只股票、beta 阶段有限额。这些都是官号自述，本看板未打开应用、未核验合约或成交。窗口内可见的第三方帖几乎都是索取合作或关注的套话，不能算独立研究。未见榜内或用户重点关注账号点名，KOL 加权为 0。这不是 NFT 发行，不计入 20% 配额。",
+      "keyTweets": [
+        {
+          "id": "2128869520093909149",
+          "author": "mistlinefi",
+          "createdAt": "2026-12-04 23:10（Asia/Shanghai）"
+        },
+        {
+          "id": "2128657167423357220",
+          "author": "mistlinefi",
+          "createdAt": "2026-12-04 09:06（Asia/Shanghai）"
+        },
+        {
+          "id": "2128755273334653155",
+          "author": "mistlinefi",
+          "createdAt": "2026-12-04 15:36（Asia/Shanghai）"
+        }
+      ]
+    },
     {
       "name": "Starknet L1（@Starknet / 抗量子结算层）",
       "type": "新链/主网",
@@ -157,8 +263,8 @@
       "isNftOffering": false,
       "addedAt": "2026-12-03T06:50:00+08:00",
       "firstSeen": "2026-12-03T00:00:04+08:00",
-      "latestAt": "2026-12-03T21:57:07+08:00",
-      "kolScore": 0,
+      "latestAt": "2026-12-04T22:50:15+08:00",
+      "kolScore": 10,
       "keywords": [
         "LOOP",
         "looplabsmeme",
@@ -168,8 +274,32 @@
         "预注册",
         "新机制"
       ],
-      "kolMentions": [],
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
       "keyTweets": [
+        {
+          "id": "2128864462958678392",
+          "author": "AKAKAY04",
+          "createdAt": "2026-12-04 22:50（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2128687597241418081",
+          "author": "looplabsmeme",
+          "createdAt": "2026-12-04 11:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2128700823064711196",
+          "author": "looplabsmeme",
+          "createdAt": "2026-12-04 12:00（Asia/Shanghai）"
+        },
         {
           "id": "2128488705040191674",
           "author": "7777chu",
@@ -184,26 +314,11 @@
           "id": "2128385506685980856",
           "author": "HM010169",
           "createdAt": "2026-12-03 15:07（Asia/Shanghai）"
-        },
-        {
-          "id": "2128200157871387071",
-          "author": "102BTC",
-          "createdAt": "2026-12-03 02:50（Asia/Shanghai）"
-        },
-        {
-          "id": "2128157258190364891",
-          "author": "looplabsmeme",
-          "createdAt": "2026-12-03 00:00（Asia/Shanghai）"
-        },
-        {
-          "id": "2128220063165792330",
-          "author": "Goback103795",
-          "createdAt": "2026-12-03 04:09（Asia/Shanghai）"
         }
       ],
-      "summary": "LOOP（官号 @looplabsmeme，样本约 3.02 万粉）仍是 BNB Chain 上的社区驱动发射台跟踪项，上一轮已记录其仍在预注册、自称限制上币频率，并会先做筛查。本窗口官号在 12 月 3 日 21:35（Asia/Shanghai）发帖（约 15 赞、23 回复）称 100K was just the warm-up，但没有公布最新预注册数字，只让读者猜测。中文区 @HM010169（约 11.3 万粉）和 @7777chu（约 9.85 万粉）继续介绍该项目；后者还写到官推放出 6 个专属白名单名额，并称这是首个代币的早期出资参与资格、和空投不是一回事——这是介绍帖转述，不是官号原文，本看板未核验白名单规则。介绍帖里出现的开盘市值和预注册总量说法不一，不是官号原文，本看板不采信为已确认数字。截止本轮仍未见发射开始。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是代币发射台/积分机制，不是以白名单为核心的 NFT 发行，不计入 20% 配额。",
-      "whyWatch": "仍是可核对的具体标的：社区发射台、预注册、自称限制上币频率。本窗口官号只把 10 万预注册写成 warm-up，没有公布新的官方注册数字；社区帖还提到 6 个首个代币早期出资白名单名额，这不是官号原文。目前仍在预注册和筛查阶段，不要写成已经可打新的确认机会，也不要沿用介绍帖里的市值或注册量数字。注册和规则以官方页面为准。",
-      "volume": "官号 @looplabsmeme 现约 3.02 万粉。本窗口官号预注册互动帖样本约 15 赞 / 23 回复；中文区独立介绍包括 @HM010169（约 11.3 万粉，49 赞）和 @7777chu（约 9.85 万粉，41 赞）。未见榜内 KOL，KOL 加权为 0。"
+      "summary": "LOOP（官号 @looplabsmeme，样本约 3.04 万粉）仍是 BNB Chain 上的社区驱动发射台跟踪项，上一轮已记录其仍在预注册、自称限制上币频率，并会先做筛查。本窗口用户重点关注 @AKAKAY04 在 12 月 4 日 22:50（Asia/Shanghai）发帖（5 赞）写「搞一下这个。邮箱注册就行」，链接指向 https://join.looplabs.meme 邀请页；该页卡片文案提到「现在注册 LOOP，可参与平台币空投，也有机会进入首发 MEME 的 NFT 白名单」，这是邀请页自己的营销表述，不是官号在本窗口宣布铸造或空投已经开放，本看板也不把空投写成可领取的机会。官号在 11:07 发帖（18 赞）称最近太兴奋、向团队请了三天假休息；12:00 另发 #LOOP #BNB #MEME 短帖（37 赞），没有新的注册数字或开盘时间。官号还回复 @DEVDAOOfficial 称达成合作，具体协作内容未见展开。截止本轮仍未见发射开始。KOL 加权更新为 10（用户重点关注 @AKAKAY04 +10）。这是代币发射台/积分机制，不是以白名单为核心的 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "仍是可核对的具体标的：BNB Chain 上的社区发射台，仍在预注册。本窗口用户重点关注 @AKAKAY04 转发了邮箱注册/邀请页，官号没有宣布发射已经开始，还发帖说团队要休息三天。邀请页文案提到平台币空投和首发 MEME 的 NFT 白名单，这是落地页口径，不是已经开放的铸造或已确认的空投。继续观察，不要写成已经可打新的确认机会。",
+      "volume": "用户重点关注 @AKAKAY04（约 1.62 万粉）在 22:50（Asia/Shanghai）发帖「搞一下这个。邮箱注册就行」（5 赞），指向 https://join.looplabs.meme 的邀请页。官号 @looplabsmeme 现约 3.04 万粉；本窗口互动较高的是 12:00 的 #LOOP 短帖约 37 赞，以及 11:07 称请三天假休息的帖约 18 赞。另有官号回复 @DEVDAOOfficial 称达成合作。KOL 加权 10：用户重点关注 @AKAKAY04 +10。"
     },
     {
       "name": "Note Systems（@notesystems）",
@@ -3699,9 +3814,9 @@
     {
       "name": "Zero Chain（LayerZero）",
       "type": "新链/主网",
-      "status": "观察",
+      "status": "值得盯",
       "firstSeen": "2026-11-16T21:41:00+08:00",
-      "latestAt": "2026-11-30T22:35:57+08:00",
+      "latestAt": "2026-12-04T23:01:04+08:00",
       "keywords": [
         "Zero Chain",
         "ZeroGuys",
@@ -3710,8 +3825,28 @@
         "新链",
         "铸造"
       ],
-      "summary": "Zero Chain 仍按 LayerZero 相关的新链跟踪。此前窗口已记录计划于 11 月 30 日主网、约 1 亿枚 $ZRO 质押锁定至 2027 年 3 月 31 日，以及把 40 多个创世验证者写成包括 Tether、ARK Invest、Gemini、Deutsche Telekom 等的转述，和官方质押站先按启动验证者均分存款、当时不能自选验证者的说明。本窗口正是原定主网日。讨论多为倒计时、社交交易应用 @globemkts 和空投/铸造 checker，例如 @mrchrismast_（约 33,233 粉）在 11 月 30 日 22:35（Asia/Shanghai）发帖（9 赞）称 zropunks checker 已开，并写 Public Mint 将在 Zero 主网上线后 1 小时开始——这是该帖口径，不是 LayerZero 官号原文。本窗口也有账号重复此前已记录的 40 多个创世验证者名单，没有看到比上一窗口更具体的新官方名单。更关键的是：本窗口的检索结果里未见 LayerZero 官号宣布主网已经实际启动。不要把原定日期或第三方 checker 写成已经确认的主网上线。上述账号均不在本次使用的 XHunt 三份 Top 100 榜内，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
+      "summary": "Zero Chain（LayerZero 官号口径中的高性能 Layer 1，定位全球资本市场/交易）此前因 11 月 30 日原定主网日未见官号宣布实际启动，一直保持观察。本窗口出现官号确认：@LayerZero_Core（约 70.8 万粉）在 12 月 4 日 20:07（Asia/Shanghai）发帖（108 赞）称「LayerZero ATLAS launched as the first application on Zero」，并写 @Meria_Finance 从最初区块就开始做验证者，ATLAS 场内交易在由 40 多个创世验证者守护的网络上结算。同日 21:15 官号介绍 @Quicknode 既是验证者、也为开发者提供接入（58 赞）；23:01 称 @everstake_pool 已加入 Zero 验证者，并提到亚太、欧洲和北美都有参与（27 赞）。第三方 @BBYweb3 转述 Gate Web3 Wallet 已可在 Zero 上管理资产、经 GateDEX 桥接 USDT0 与 $ZRO，并写 ATLAS 交易引擎于 12 月 2 日上线、场内分阶段开放——这是该帖口径，不是本看板对钱包或桥的核验。@Web3boi_Elmee 整理了一份 ATLAS 应用观察名单（如 @grid_arena、@perptools、@globemkts 等），其中多项仍写 waitlist、early access 或邀请制。本看板未打开区块浏览器或交易前端核对出块与成交。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是新链/主网跟踪，不是 NFT 发行，不计入 20% 配额。",
       "keyTweets": [
+        {
+          "id": "2128823586773467516",
+          "author": "LayerZero_Core",
+          "createdAt": "2026-12-04 20:07（Asia/Shanghai）"
+        },
+        {
+          "id": "2128840498840551612",
+          "author": "LayerZero_Core",
+          "createdAt": "2026-12-04 21:15（Asia/Shanghai）"
+        },
+        {
+          "id": "2128867187096182834",
+          "author": "LayerZero_Core",
+          "createdAt": "2026-12-04 23:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2128866415784476843",
+          "author": "BBYweb3",
+          "createdAt": "2026-12-04 22:58（Asia/Shanghai）"
+        },
         {
           "id": "2127411313735508041",
           "author": "mrchrismast_",
@@ -3721,29 +3856,14 @@
           "id": "2127226997210325451",
           "author": "bullonmarket",
           "createdAt": "2026-11-30 10:23（Asia/Shanghai）"
-        },
-        {
-          "id": "2127282522086359336",
-          "author": "Widmdge",
-          "createdAt": "2026-11-30 14:04（Asia/Shanghai）"
-        },
-        {
-          "id": "2126371796828180976",
-          "author": "scottmelker",
-          "createdAt": "2026-11-28 01:45（Asia/Shanghai）"
-        },
-        {
-          "id": "2126341025350488102",
-          "author": "DefiantNews",
-          "createdAt": "2026-11-27 23:43（Asia/Shanghai）"
         }
       ],
       "kolScore": 0,
       "kolMentions": null,
       "addedAt": "2026-11-17T18:22:29+08:00",
       "isNftOffering": false,
-      "whyWatch": "原定主网日已到，出现了钱包 checker 和 “主网上线后 1 小时开铸” 的第三方说明，信息密度高于只重复时间表。但本窗口没有官号确认主网已启动，验证者名单也仍是此前转述。继续观察，不要写成已经可参与的主网或已确认的铸造入口。",
-      "volume": "本窗口与主网日相关的讨论较多，互动可见的包括 @mrchrismast_ 的 checker 说明约 9 赞、账号约 33,233 粉。上述账号均不在 XHunt 三份 Top 100 榜内，KOL 加权保持 0。"
+      "whyWatch": "此前因原定 11 月 30 日主网日没有官号确认启动而保持观察。本窗口 @LayerZero_Core 明确把 LayerZero ATLAS 写成 Zero 上的第一个应用，并称交易在由 40 多个创世验证者守护的网络上结算，同时公布 @Meria_Finance、@Quicknode、@everstake_pool 等验证者动态。这是可核验的主网进展，从观察上调为值得盯。第三方还提到 Gate 钱包和多个交易前端，但入口、成交和可用功能仍需按官方和钱包页面核对，不要写成已经可以无门槛参与或已经验证安全的交易机会。",
+      "volume": "官号 @LayerZero_Core（约 70.8 万粉）本窗口连续发帖确认 ATLAS 已作为 Zero 上的首个应用上线，并有验证者加入：ATLAS 上线帖样本约 108 赞，@Quicknode 验证者说明约 58 赞，@everstake_pool 加入验证者约 27 赞。第三方说明包括 @BBYweb3（约 4,482 粉，3 赞）写 Gate Web3 Wallet 已可管理 Zero 资产并桥接 USDT0 与 $ZRO，以及 @Web3boi_Elmee（约 1,733 粉，2 赞）整理 ATLAS 场内应用名单。未见榜内或用户重点关注账号点名，KOL 加权为 0。"
     },
     {
       "name": "WARCoin",
@@ -5207,8 +5327,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-04T06:22:00+08:00",
-    "dataCutoffAt": "2026-12-04T06:22:00+08:00",
+    "updatedAt": "2026-12-04T23:15:00+08:00",
+    "dataCutoffAt": "2026-12-04T23:15:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -5221,7 +5341,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 92,
+    "activeNonNft": 94,
     "activeNft": 4,
     "archivedNft": 22,
     "keptNft": [

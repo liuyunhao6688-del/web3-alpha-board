@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T06:22:00+08:00",
-  "dataCutoffAt": "2026-12-04T06:22:00+08:00",
+  "updatedAt": "2026-12-04T23:15:00+08:00",
+  "dataCutoffAt": "2026-12-04T23:15:00+08:00",
   "nftQuota": {
-    "updatedAt": "2026-12-04T06:22:00+08:00",
-    "dataCutoffAt": "2026-12-04T06:22:00+08:00",
+    "updatedAt": "2026-12-04T23:15:00+08:00",
+    "dataCutoffAt": "2026-12-04T23:15:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -17,7 +17,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 92,
+    "activeNonNft": 94,
     "activeNft": 4,
     "archivedNft": 22,
     "keptNft": [
