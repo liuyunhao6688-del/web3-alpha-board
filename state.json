@@ -1,9 +1,183 @@
 {
-  "lastCheckedAt": "2026-12-04T23:15:00+08:00",
-  "previousCheckedAt": "2026-12-04T06:22:00+08:00",
-  "windowStart": "2026-12-04T06:22:00+08:00",
+  "lastCheckedAt": "2026-12-05T23:19:00+08:00",
+  "previousCheckedAt": "2026-12-04T23:15:00+08:00",
+  "windowStart": "2026-12-04T23:15:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "PQSB（Espresso Systems）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-05T23:19:00+08:00",
+      "firstSeen": "2026-12-04T23:59:58+08:00",
+      "latestAt": "2026-12-05T23:05:00+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keywords": [
+        "PQSB",
+        "Practical Quantum Safe Bitcoin",
+        "EspressoSys",
+        "benafisch",
+        "benediktbuenz",
+        "量子铭文",
+        "抗量子",
+        "Ord_Dropz",
+        "新机制"
+      ],
+      "volume": "官号 @EspressoSys（约 12.5 万粉）在 12 月 4 日 23:59（Asia/Shanghai）发布 X Article，随后 00:01 发文宣布公布 PQSB（样本约 165 赞 / 47 转 与 97 赞 / 13 转）。联创 @benafisch（约 9,807 粉）在 00:52 发 Part 2 说明（约 1,071 赞 / 253 转）。OMB 合集创始人 @ZK_shark（约 7.37 万粉）在 09:14 宣布比特币 L1 上首笔量子安全铭文已确认（约 1,695 赞 / 424 转 / 233 回复 / 125 引用）。用户重点关注 @CG_BRC20（约 4.37 万粉）在 09:36 日报（约 32 赞）和 21:25 长文（约 26 赞）把 PQB 与 PQSB、首笔铭文以及 @Ord_Dropz 铸造工具串起来说明。@Ob1_Wan_Satoshi（约 8,046 粉）在 12:59 宣布 Ord Dropz 将开放把文件直接铭进抗量子金库的工具（约 298 赞）。另有 @Valuable（约 3.35 万粉，40 赞）称自己花约 6 小时审计了新版本。@benediktbuenz（约 1.39 万粉）在 23:05 称出现第一笔进入 PQSB 钱包的真实经济交易（9 赞）。KOL 加权 10：用户重点关注 @CG_BRC20 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。",
+      "whyWatch": "有可指出的新机制名称、研究团队和主网演示：Espresso Systems 公布 Practical Quantum Safe Bitcoin（PQSB），称在不修改比特币协议、不做软分叉的前提下，用哈希一次性签名/谜题把币锁进金库，并给出论文、代码和主网花费演示。窗口内随后出现首笔量子安全铭文确认，以及 Ord Dropz 上的实验性铭文工具。用户重点关注 @CG_BRC20 写了独立说明，并把它与此前看板已跟踪的 Fireblocks PQB 区分开。代码仍写实验、尚未正式审计，不能保护未主动迁入金库的旧地址，也不要写成已经能给普通用户日常使用的抗量子钱包，更不要发明对币价的影响。检索里还出现未经验证的 $PQSB 代币地址，不能当成官方代币。",
+      "summary": "PQSB（Practical Quantum Safe Bitcoin）是本轮新写入的比特币抗量子交易/锁定机制跟踪项，研究团队为 Espresso Systems（官号 @EspressoSys，样本约 12.5 万粉；联创包括耶鲁大学计算机教授 @benafisch 和纽约大学 @benediktbuenz）。官号在 12 月 4 日 23:59（Asia/Shanghai）发出说明长文（https://x.com/EspressoSys/status/2128882010231918709），00:01 宣布正式公布 PQSB，口径是持有人可在现有比特币规则下用抗量子、抗 AI 的哈希签名锁定并花费 BTC，普通笔记本签名约 20 秒、无需软分叉；官号还写 SegWit 版本可走常规内存池，手续费口径来自官号，本看板未核验。@benafisch 在 00:52 的 Part 2 称该方法建立在 StarkWare、Fireblocks 和 Robin Linus 既有研究之上，并写签名时间比此前方案缩短约 3 万倍、不再需要 GPU；这些对比是作者口径。12 月 5 日 09:14，@ZK_shark 宣布首笔量子安全铭文交易已在比特币 L1 确认，铭文锁在 PQSB 金库 UTXO 中，并给出 Reveal Txid 与金库地址，互动样本约 1,695 赞。@Ob1_Wan_Satoshi 在 12:59 宣布 Ord Dropz 将于当晚开放 Quantum Inscriptions：在浏览器里为每件铭文生成哈希锁金库，密钥是本机保存的 vault 文件，并写该工具基于 Espresso 的 PQSB 研究、尚未审计，建议只用亏得起的额度试。用户重点关注 @CG_BRC20 在 09:36 日报和 21:25 长文中按时间线说明：先有 Fireblocks 的 PQB，再有 12 月 3 日试出、12 月 5 日正式公布的更轻量 PQSB，以及首笔铭文示范和 Ord Dropz 铸造工具；他同时提醒这在铭文上短期更可能是实验，后续会不会被拿来炒作还要看。@Valuable 称自己花约 6 小时审计了新版本并认为先前异议点已解决，这是个人声明，不是公开审计报告。@benediktbuenz 在 23:05 提到第一笔进入 PQSB 钱包的真实经济交易，并给出区块浏览器地址，本看板未逐笔核对链上。官号和研究者都写方案仍偏研究、未在项目外完成审查；只保护主动迁入特殊锁的币，不能自动保护中本聪时代或已暴露公钥的地址。检索里有人发布 $PQSB 合约地址，未见官方认领，视为未验证跟风盘。本看板此前已单独跟踪 Fireblocks 的 PQB，二者不是同一套方案，本条只记录 PQSB。这是交易格式/锁定机制，不是 NFT 发行，不计入 20% 配额。KOL 加权 10。",
+      "keyTweets": [
+        {
+          "id": "2129205632289190364",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-05 21:25（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2129027065353752881",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-05 09:36（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2128882010231918709",
+          "author": "EspressoSys",
+          "createdAt": "2026-12-04 23:59（Asia/Shanghai）"
+        },
+        {
+          "id": "2128882429679329341",
+          "author": "EspressoSys",
+          "createdAt": "2026-12-05 00:01（Asia/Shanghai）"
+        },
+        {
+          "id": "2128895138852122881",
+          "author": "benafisch",
+          "createdAt": "2026-12-05 00:52（Asia/Shanghai）"
+        },
+        {
+          "id": "2129021572308402582",
+          "author": "ZK_shark",
+          "createdAt": "2026-12-05 09:14（Asia/Shanghai）"
+        },
+        {
+          "id": "2129078073303966024",
+          "author": "Ob1_Wan_Satoshi",
+          "createdAt": "2026-12-05 12:59（Asia/Shanghai）"
+        },
+        {
+          "id": "2129230679678591225",
+          "author": "benediktbuenz",
+          "createdAt": "2026-12-05 23:05（Asia/Shanghai）"
+        }
+      ]
+    },
+    {
+      "name": "shhhhh Quantum Mint",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-05T23:19:00+08:00",
+      "firstSeen": "2026-12-05T15:17:51+08:00",
+      "latestAt": "2026-12-05T18:15:16+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keywords": [
+        "Quantum Mint",
+        "shhhhh",
+        "shhhhh.site",
+        "t_wixie",
+        "量子铭文",
+        "fair mint",
+        "铸造",
+        "PQSB"
+      ],
+      "volume": "关联账号 @t_wixie（约 6,363 粉）在 15:38（Asia/Shanghai）宣布 10,000 个 Quantum 名额已开放先到先得（约 48 赞），并给出 https://shhhhh.site/quantum/。用户重点关注 @AKAKAY04（约 1.62 万粉）在 18:15 发占名帖，带代码 QS-225B1316（7 赞，展示量样本约 2,244）。华语区独立说明包括 @luyuban69（约 8,526 粉，8 赞）和 @ibtc2023（约 10,278 粉，1 赞，点名 @t_wixie）。窗口内还有不少套用同一占名文案的跟帖，以及一些高粉丝、0 赞的套话回复，不能都算独立研究。KOL 加权 10：用户重点关注 @AKAKAY04 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。",
+      "whyWatch": "有可指出的铸造页、项目名和玩法：shhhhh Quantum Mint 把铭文直接刻进比特币 L1 上按 PQSB 做成的哈希锁金库，官网为 https://shhhhh.site/quantum/，共 10,000 个 allowlist 名额，用 bc1p 地址和一条带专属代码的 X 帖领取，页面写领取免费、铸造细则稍后公布。用户重点关注 @AKAKAY04 已发占名帖。这是铭文/新锁定机制上的公平铸造跟踪，不是以图片收藏或白名单本身为核心的 NFT 发行，不计入 20% 配额。官网写方法来自 Espresso 的 PQSB、尚未审计；本看板抓取页面时名额计数未稳定显示，也不要写成已经开铸或已经确认安全的机会。",
+      "summary": "shhhhh Quantum Mint 是本轮新写入的比特币 L1 量子安全铭文铸造跟踪项，铸造页为 https://shhhhh.site/quantum/，窗口内由 @t_wixie（约 6,363 粉）在 12 月 5 日 15:38（Asia/Shanghai）宣布 10,000 个名额先到先得开放领取（约 48 赞）。官网把每件铭文写成直接刻进哈希锁金库，不另做软分叉或新链，方法注明为 2026 年 12 月 Espresso Systems 的 PQSB，并写尚未审计、每个金库只能花费一次、花费后会回到普通地址。领取步骤是提交 Taproot（bc1p）地址和 X 账号、发一条含专属 QS- 代码的公开帖，再回填帖子链接；页面写每个地址和每个 X 账号限 1 个、领取免费、铸造细节稍后在同一页公布。@t_wixie 在 15:17 还公布了一笔「bitcoin is safe」铭文锁进金库的演示（txid 与金库地址写在帖中），与官网「Our live proof」一致。用户重点关注 @AKAKAY04 在 18:15 发占名帖（7 赞）并写出代码 QS-225B1316。@luyuban69 等中文说明还写过已领/剩余名额数字，这些是发帖时的页面转述，本看板抓取该页时计数未稳定渲染，也看到页面出现过「allowlist isn't open yet」的提示，因此不以某一时刻的剩余名额为准。窗口内大量重复占名文案和 0 赞套话回复不能当作独立声量。这是铭文铸造，不是 NFT 发行，不计入 20% 配额。不要写成已经开铸、已经审计或已经可以安全把大额资金锁进金库。KOL 加权 10。",
+      "keyTweets": [
+        {
+          "id": "2129157650508341524",
+          "author": "AKAKAY04",
+          "createdAt": "2026-12-05 18:15（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2129118174230790588",
+          "author": "t_wixie",
+          "createdAt": "2026-12-05 15:38（Asia/Shanghai）"
+        },
+        {
+          "id": "2129113001860989332",
+          "author": "t_wixie",
+          "createdAt": "2026-12-05 15:17（Asia/Shanghai）"
+        }
+      ]
+    },
+    {
+      "name": "Origin Flap（@Origin_Flap）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-05T23:19:00+08:00",
+      "firstSeen": "2026-12-05T19:20:10+08:00",
+      "latestAt": "2026-12-05T20:29:00+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keywords": [
+        "Origin_Flap",
+        "Origin Flap",
+        "私募",
+        "打新",
+        "权益币"
+      ],
+      "volume": "用户重点关注 @AKAKAY04（约 1.62 万粉）在 19:20（Asia/Shanghai）回复官号称私信发不出去（0 赞）。官号 @Origin_Flap 目前仅约 124 粉，窗口内在 20:28 称「公开私募在 21:30 开启」（0 赞），20:29 又称参与私募的人会获得权益币、也可直接转 BNB 到权益币合约参与，并持续回复「留下你的地址」「给白」。检索里大量是索要白名单的短回复，几乎没有独立机制说明。KOL 加权 10：用户重点关注 @AKAKAY04 +10，这只表示该账号出现在线程里，不是背书。未见榜内账号点名。",
+      "whyWatch": "有一个可指出的账号和「公开私募 / 权益币」说法，因此列入观察，但风险很高：官号粉丝很少，窗口内主要在收集地址和白名单，并公开提到把 BNB 转到权益币合约。本看板未见核验过的合约、官网或清晰的代币机制说明，不能把它写成已确认的打新机会，也不要按要求转账。与已在看板中的 FLAP TCG Vault 不是同一条记录。",
+      "summary": "Origin Flap（官号 @Origin_Flap，样本约 124 粉）是本轮因用户重点关注账号出现在其线程中而写入的观察项，不是已确认机会。@AKAKAY04 在 12 月 5 日 19:20（Asia/Shanghai）回复官号「dm下 私信不了」，没有介绍项目机制。随后官号在 20:28 称公开私募在 21:30 开启，20:29 写道「参与私募的人会获得权益币请勿乱转账，这是你领取到时候上线的代币的凭证，也可以直接转bnb到权益币合约直接参与私募」，并在多条回复里要地址、QQ 或白名单。这些都是官号自己的说法，本看板没有核验合约、募集规则或官网，也没有看到清晰的代币机制说明。窗口内绝大多数帖是「给个白」类短评，不能当成独立研究。任何要求把 BNB 转到未验证合约的安排都应视为高风险。KOL 加权 10 只来自 @AKAKAY04 出现在该线程，不代表推荐。这按代币私募/打新跟踪，不是以图片收藏为核心的 NFT 发行，不计入 20% 配额。与已跟踪的 FLAP TCG Vault（@flapdotsh）不是同一个标的。",
+      "keyTweets": [
+        {
+          "id": "2129173983899856924",
+          "author": "AKAKAY04",
+          "createdAt": "2026-12-05 19:20（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2129191068554219862",
+          "author": "Origin_Flap",
+          "createdAt": "2026-12-05 20:28（Asia/Shanghai）"
+        },
+        {
+          "id": "2129191531060076559",
+          "author": "Origin_Flap",
+          "createdAt": "2026-12-05 20:29（Asia/Shanghai）"
+        }
+      ]
+    },
     {
       "name": "TownSquare（@TownSquarexyz / $TOWN）",
       "type": "新协议/新机制",
@@ -415,7 +589,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-02T23:23:00+08:00",
       "firstSeen": "2026-12-02T10:52:25+08:00",
-      "latestAt": "2026-12-03T10:53:40+08:00",
+      "latestAt": "2026-12-05T21:25:56+08:00",
       "kolScore": 10,
       "keywords": [
         "PQB",
@@ -437,6 +611,18 @@
       ],
       "keyTweets": [
         {
+          "id": "2129205632289190364",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-05 21:25（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
+          "id": "2129027065353752881",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-05 09:36（Asia/Shanghai）",
+          "kolScore": 10
+        },
+        {
           "id": "2128321744767451234",
           "author": "CG_BRC20",
           "createdAt": "2026-12-03 10:53（Asia/Shanghai）",
@@ -452,21 +638,11 @@
           "id": "2128077815178514771",
           "author": "AshCrypto",
           "createdAt": "2026-12-02 18:44（Asia/Shanghai）"
-        },
-        {
-          "id": "2128104396240364008",
-          "author": "The_NewsCrypto",
-          "createdAt": "2026-12-02 20:30（Asia/Shanghai）"
-        },
-        {
-          "id": "2128146420075290913",
-          "author": "0xmediaco",
-          "createdAt": "2026-12-02 23:17（Asia/Shanghai）"
         }
       ],
-      "summary": "Fireblocks 研究员开源的 Post-Quantum Bitcoin（PQB）此前已记录为不改比特币共识的抗量子交易格式，并有主网演示；用户重点关注 @CG_BRC20 也写过 UniSat 想做钱包原型，那只是意向。本窗口 @CG_BRC20 在 12 月 3 日 10:53（Asia/Shanghai）日报中补充：mempool 浏览器联创 @mononautical 在内存池看到另一种抗量子交易，按现有规则就能广播，比此前讨论的 PQB 更省，但抗量子的安全余量也更小，现在还是实验。这是日报转述的另一项实验，不是 PQB 产品已经升级，也不是已经可在普通钱包里使用。KOL 加权保持 10，来自用户重点关注 @CG_BRC20。这是比特币交易格式/机制研究，不是 NFT 发行，不计入 20% 配额。",
-      "whyWatch": "仍是可指出的研究与演示，不是普通钱包里可日常使用的产品。本窗口日报还提到内存池里出现另一种按现有规则就能广播的抗量子交易实验，称比 PQB 更省，但安全余量更小，目前仍是实验。不要写成已经能给普通用户保命的抗量子方案，也不要发明对币价的影响。",
-      "volume": "本窗口用户重点关注 @CG_BRC20 在 12 月 3 日日报中再次提到抗量子交易实验，该日报样本约 40 赞。KOL 加权保持 10。"
+      "summary": "Fireblocks 研究员开源的 Post-Quantum Bitcoin（PQB）此前已记录为不改比特币共识的抗量子交易格式，并有主网演示；用户重点关注 @CG_BRC20 也写过 UniSat 想做钱包原型，那只是意向。本窗口 @CG_BRC20 在 12 月 5 日 09:36 和 21:25（Asia/Shanghai）的说明里，把 12 月 1 日 @orenyomtov 公布的 PQB 写成用现有比特币规则加一层哈希保护、比更早的 StarkWare 方案便宜，但仍需要 GPU 运算，交易也往往得直接找矿工发，并写 UniSat 创始人曾表示想做钱包原型、关心交易长期未确认时如何安全重发。他同时把 12 月 5 日正式说明的 Espresso PQSB 写成另一套更轻的方案。PQB 条目仍只跟踪 Fireblocks 这一条线，没有新的产品上线或审计结论；PQSB、首笔量子铭文和相关铸造页已单独写入本看板，不再混在本条里当成 PQB 的升级。KOL 加权保持 10，来自用户重点关注 @CG_BRC20。这是比特币交易格式/机制研究，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "仍是可指出的研究与演示，不是普通钱包里可日常使用的产品。本窗口日报把 PQB 与新公布的 Espresso PQSB 区分开：PQB 仍偏研究、更重；PQSB 已作为单独标的写入本看板。不要把两条方案混成已经能给普通用户保命的抗量子钱包，也不要发明对币价的影响。",
+      "volume": "本窗口用户重点关注 @CG_BRC20（约 4.37 万粉）在 12 月 5 日 09:36 日报（约 32 赞）和 21:25 长文（约 26 赞）中再次提到 Fireblocks / @orenyomtov 的 PQB，并把它写成需要 GPU、交易往往得直接找矿工广播的研究方案，用来对照随后正式公布的更轻量 PQSB。PQB 本身没有新的产品上线步骤。KOL 加权保持 10。"
     },
     {
       "name": "NVNM Chain（@NVNM_Chain）",
@@ -5327,8 +5503,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-04T23:15:00+08:00",
-    "dataCutoffAt": "2026-12-04T23:15:00+08:00",
+    "updatedAt": "2026-12-05T23:19:00+08:00",
+    "dataCutoffAt": "2026-12-05T23:19:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -5341,7 +5517,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 94,
+    "activeNonNft": 97,
     "activeNft": 4,
     "archivedNft": 22,
     "keptNft": [
