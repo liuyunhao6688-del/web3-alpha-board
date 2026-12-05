@@ -1,9 +1,59 @@
 {
-  "lastCheckedAt": "2026-12-05T23:19:00+08:00",
-  "previousCheckedAt": "2026-12-04T23:15:00+08:00",
-  "windowStart": "2026-12-04T23:15:00+08:00",
+  "lastCheckedAt": "2026-12-06T06:19:00+08:00",
+  "previousCheckedAt": "2026-12-05T23:19:00+08:00",
+  "windowStart": "2026-12-05T23:19:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Isobath（@useisobath / $ISOB）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-06T06:19:00+08:00",
+      "firstSeen": "2026-12-06T01:02:22+08:00",
+      "latestAt": "2026-12-06T05:51:24+08:00",
+      "kolScore": 0,
+      "keywords": [
+        "Isobath",
+        "ISOB",
+        "$ISOB",
+        "useisobath",
+        "@useisobath",
+        "depth-aware lending",
+        "Elysium"
+      ],
+      "kolMentions": [],
+      "keyTweets": [
+        {
+          "id": "2129260101248717003",
+          "author": "x_valito",
+          "createdAt": "2026-12-06 01:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2129264721505198446",
+          "author": "basedjhay",
+          "createdAt": "2026-12-06 01:20（Asia/Shanghai）"
+        },
+        {
+          "id": "2129268127460651063",
+          "author": "CryptChaz",
+          "createdAt": "2026-12-06 01:34（Asia/Shanghai）"
+        },
+        {
+          "id": "2129317324146524357",
+          "author": "majorzodx",
+          "createdAt": "2026-12-06 04:49（Asia/Shanghai）"
+        },
+        {
+          "id": "2129319906994749590",
+          "author": "ElysiumDaily",
+          "createdAt": "2026-12-06 05:00（Asia/Shanghai）"
+        }
+      ],
+      "summary": "Isobath（官号 @useisobath，$ISOB）是本轮新写入的 Elysium 借贷协议跟踪项。官网 https://useisobath.xyz/ 写明它读取 Hyperliquid 公开接口和 Elysium（chain 99901）的实时数据，HYPE 借贷市场已在 Elysium 上线，并写明初始额度较低、页面展示为实时数据、不构成投资建议。窗口内多名独立账号把它写成「深度感知借贷」（depth-aware lending）：可借额度不只看 HYPE 报价，还要看订单簿若需变现时实际能吸收多少；@x_valito（约 693 粉，9 赞）在 12 月 6 日 01:02（Asia/Shanghai）写到可把 HYPE 抵押借出 USDC 而不必先卖掉。@CryptChaz（约 1,912 粉，8 赞）转述代币合约为 0xadaab8e4c0048d230dd67c9db920f23c7bf8eb43，这是社区帖中的地址，本看板未上链核验，不能当成已确认官方合约。官号本窗口没有发帖，部分介绍帖带有竞赛参赛标记，先观察。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是借贷协议/新机制，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "有可指出的协议名、官网和玩法：Isobath 在 Elysium 上做按订单簿可吸收深度而不是只看报价的借贷，官网写明 HYPE 市场已上线、初始额度较低。窗口内有多名账号交叉提到，但官号本窗口沉默，合约地址来自社区转述、尚未上链核验，不要写成已经确认安全或已经可无门槛参与的机会。进展以 https://useisobath.xyz/ 和 @useisobath 为准。",
+      "volume": "本窗口至少 6 个独立账号提及，互动不高。样本较高的有 @x_valito（约 693 粉，9 赞）机制说明、@ElysiumDaily（约 6,045 粉，9 赞）将其列入 Elysium 24 小时观察名单、@CryptChaz（约 1,912 粉，8 赞）转述合约、@basedjhay（约 3,194 粉，3 赞）。未见榜内或用户重点关注账号点名，KOL 加权为 0。"
+    },
     {
       "name": "PQSB（Espresso Systems）",
       "type": "新协议/新机制",
@@ -746,11 +796,11 @@
     {
       "name": "Telcoin Network（$TEL 主网 genesis）",
       "type": "新链/主网",
-      "status": "观察",
+      "status": "值得盯",
       "isNftOffering": false,
       "addedAt": "2026-12-02T06:18:00+08:00",
       "firstSeen": "2026-12-01T23:30:36+08:00",
-      "latestAt": "2026-12-04T04:25:37+08:00",
+      "latestAt": "2026-12-06T00:55:16+08:00",
       "kolScore": 0,
       "keywords": [
         "Telcoin",
@@ -760,10 +810,20 @@
         "genesis",
         "主网",
         "Mobicom",
-        "GSMA"
+        "GSMA",
+        "telscan.io",
+        "Telscan",
+        "Telcoin Association",
+        "TelcoinTAO",
+        "@TelcoinTAO"
       ],
       "kolMentions": [],
       "keyTweets": [
+        {
+          "id": "2129258312923304396",
+          "author": "TelcoinTAO",
+          "createdAt": "2026-12-06 00:55（Asia/Shanghai）"
+        },
         {
           "id": "2128586476384366651",
           "author": "SantimentData",
@@ -790,9 +850,9 @@
           "createdAt": "2026-12-01 23:30（Asia/Shanghai）"
         }
       ],
-      "summary": "Telcoin Network 此前已按计划于 12 月 2 日进行主网 genesis 的 EVM L1 跟踪，上一轮出现社区庆祝「首笔交易」的帖，仍未见纳入官号出块公告。本窗口链上分析账号 @SantimentData（约 21.5 万粉）在 12 月 4 日 04:25（Asia/Shanghai）发帖（约 26 赞）称，约 0.65% 的 $TEL 供应在 12 月 1 日移动，这些筹码平均闲置约 1,298 天，时间点在其预定主网上线日前一天；该账号同时提醒，同类信号在 9 月以来既出现过下跌前、也出现过上涨前。这是第三方链上观察，不是官号出块公告，本看板仍未核验浏览器。未见榜内或用户重点关注账号点名，KOL 加权为 0。这不是 NFT 发行，不计入 20% 配额。",
-      "whyWatch": "链上分析账号注意到主网上线计划日前有长期沉睡筹码移动，社区此前已在庆祝首笔交易。值得对照官方渠道和浏览器是否确认出块与公开使用。窗口截止时本看板仍没有纳入官号出块公告，不能把它写成已经对公众开放、且已经官方确认的主网。不要把 $TEL 旧币涨跌或未确认效果写成确定机会。",
-      "volume": "本窗口 @SantimentData（约 21.5 万粉）链上异动帖样本约 26 赞 / 3 转；此前社区庆祝帖仍以 @P4Cap（约 1.01 万粉，257 赞）较高。仍未见本轮检索纳入的官号出块公告。未见榜内 KOL，KOL 加权为 0。"
+      "summary": "Telcoin Network 此前已按 12 月 2 日主网 genesis 的 EVM L1 跟踪，上一轮仍缺少可核验的出块入口。本窗口 @TelcoinTAO（展示名 Telcoin Association，约 6,403 粉）在 12 月 6 日 00:55（Asia/Shanghai）发布 12 月 3 日平台与财库理事会会议纪要（154 赞、43 转），称 Genesis 已完成、主网已于 12 月 2 日上线，公开访问仍目标为 12 月中旬、需等跨链桥集成完成，并给出首个区块浏览器 https://telscan.io/。纪要还写蒙古最大移动运营商 Mobicom 已在论坛提交验证者申请，以及 Kraken、Bybit、Uphold、BitUnix 已宣布支持以太坊上 TEL 升级合约 0x467bccd9d29f223bce8043b84e8c8b282827790f；交易所是否已完成升级、以及该合约权限，本看板未逐一核验，以各所公告为准。公开访问和跨链桥仍未开放，不能写成已经对普通用户开放进出的主网。未见榜内或用户重点关注账号点名，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "协会账号给出了可打开的区块浏览器，并书面确认 12 月 2 日主网已启动，因此从观察到值得盯。公开访问和桥仍目标为 12 月中旬，适合对照 https://telscan.io/ 是否持续出块，以及官方是否宣布对公众开放。不要把 $TEL 旧币涨跌或未完成的桥接写成已经可进出的确认机会。",
+      "volume": "本窗口 @TelcoinTAO（约 6,403 粉）会议纪要样本约 154 赞 / 43 转 / 3 回复，是该条目迄今纳入的最高互动官方说明。未见榜内 KOL，KOL 加权为 0。"
     },
     {
       "name": "TTEQ（Robinhood / T. Rowe Price Technology ETF）",
@@ -5503,8 +5563,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-05T23:19:00+08:00",
-    "dataCutoffAt": "2026-12-05T23:19:00+08:00",
+    "updatedAt": "2026-12-06T06:19:00+08:00",
+    "dataCutoffAt": "2026-12-06T06:19:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -5517,7 +5577,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 97,
+    "activeNonNft": 98,
     "activeNft": 4,
     "archivedNft": 22,
     "keptNft": [
