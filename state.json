@@ -1,9 +1,175 @@
 {
-  "lastCheckedAt": "2026-12-06T06:19:00+08:00",
-  "previousCheckedAt": "2026-12-05T23:19:00+08:00",
-  "windowStart": "2026-12-05T23:19:00+08:00",
+  "lastCheckedAt": "2026-12-06T23:17:00+08:00",
+  "previousCheckedAt": "2026-12-06T06:19:00+08:00",
+  "windowStart": "2026-12-06T06:19:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Minerva（@minervaquantum / $MRV）",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-06T23:17:00+08:00",
+      "firstSeen": "2026-12-06T07:07:00+08:00",
+      "latestAt": "2026-12-06T22:01:44+08:00",
+      "kolScore": 0,
+      "keywords": [
+        "Minerva",
+        "minervaquantum",
+        "@minervaquantum",
+        "$MRV",
+        "MRV",
+        "minervachain.org",
+        "Minerva Wallet",
+        "ML-DSA-65",
+        "Robinhood Chain",
+        "新链",
+        "主网"
+      ],
+      "kolMentions": [],
+      "keyTweets": [
+        {
+          "id": "2129405222485381277",
+          "author": "minervaquantum",
+          "createdAt": "2026-12-06 10:39（Asia/Shanghai）"
+        },
+        {
+          "id": "2129517706147930405",
+          "author": "minervaquantum",
+          "createdAt": "2026-12-06 18:06（Asia/Shanghai）"
+        },
+        {
+          "id": "2129443571615113567",
+          "author": "minervaquantum",
+          "createdAt": "2026-12-06 13:11（Asia/Shanghai）"
+        },
+        {
+          "id": "2129552463422443928",
+          "author": "minervaquantum",
+          "createdAt": "2026-12-06 20:24（Asia/Shanghai）"
+        },
+        {
+          "id": "2129502672751399251",
+          "author": "WhaleInsider",
+          "createdAt": "2026-12-06 17:06（Asia/Shanghai）"
+        },
+        {
+          "id": "2129541878450384935",
+          "author": "ChinaPumpWXC",
+          "createdAt": "2026-12-06 19:42（Asia/Shanghai）"
+        },
+        {
+          "id": "2129547130322788598",
+          "author": "Techub_News",
+          "createdAt": "2026-12-06 20:02（Asia/Shanghai）"
+        },
+        {
+          "id": "2129577031679578143",
+          "author": "Degen_Hardy",
+          "createdAt": "2026-12-06 22:01（Asia/Shanghai）"
+        }
+      ],
+      "summary": "Minerva（官号 @minervaquantum，窗口内样本约 1,166 粉，$MRV）是本轮新写入的独立工作量证明 L1 跟踪项。官网为 https://minervachain.org/ 。官号在 12 月 6 日 10:39（Asia/Shanghai）发帖「Minerva mainnet, day 3」，称创世以来已有 17 个地址出块、最近 2,000 个区块里有 11 个地址出块、网上有 13 个节点，并给出可在浏览器直接查看矿工的页面 https://minervachain.org/miners 。同日 18:06 的机制说明写：网络用 Ethash 家族的 PoW 出块、初始区块补贴为 1 MRV、每 10,500,000 个区块减半、协议层挖矿无需质押或委托验证人，并写明「The network's mainnet is live」，节点与挖矿说明已公开。13:11 路线图帖同样写独立 PoW 主网已经上线，下一步是节点稳定、挖矿基础设施和开发者工具，并提到递归 STARK 与抗量子签名等后续方向，这些是项目方规划，不是已经交付的功能。20:24 官号发布 Minerva Wallet 0.5.1（扩展、桌面和 Android），写明带一次额外签名确认，以及后量子 ML-DSA-65 密钥、地址仍是常见的 0x 格式，下载入口指向官网。官号还写网络支持上海级别的 EVM 执行，可用 Solidity / Foundry。官号多次引用 Robinhood Chain 上的代币地址 0xbcc08d83defafd003ec20dbab1de2bf9e9e5e880，并称 CoinGecko 团队已核验该地址流通量；13:47 和 19:05 的涨幅、热度说法是官号自己的口径，本看板未做独立市值或成交核验，不能当成已确认的行情。需要注意：@WhaleInsider（约 68.2 万粉，221 赞）和 @ChinaPumpWXC（约 30.6 万粉，66 赞）的稿件写成「公共测试网已运行、为原生主网上线做准备」，与官号「主网已上线、第 3 天」的表述不一致，以官网和 @minervaquantum 为准。未见榜内或用户重点关注账号点名，KOL 加权为 0。这是新链/主网，不是 NFT 发行，不计入 20% 配额。",
+      "whyWatch": "有可指出的链名、官号、官网和官号自己公布的主网状态：Minerva 自称是带 EVM、许可制挖矿和后量子交易签名（ML-DSA-65）的独立 PoW L1，官网提供矿工页和钱包下载。窗口内官号持续更新主网第 3 天的出块/节点数字和钱包 0.5.1，同时有多个较大传播账号转述，但部分媒体仍写成测试网尚未上主网，需对照官网。官号提到的 Robinhood Chain 代币地址和涨幅是项目方口径，不要把桥接代币或宣传数字写成已确认的投资机会，也不要发明市值。节点数量和出块地址在官号样本里仍然很少，早期网络与合约、桥接风险都在。进展以 https://minervachain.org/ 和 @minervaquantum 为准。",
+      "volume": "本窗口至少十余个独立账号提到 Minerva 或 $MRV。官号 @minervaquantum（约 1,166 粉）在窗口内多次发文，样本较高的有主网第 3 天说明（25 赞）、路线图（23 赞）、钱包 0.5.1（23 赞）和挖矿机制说明（17 赞）。传播较广的有 @WhaleInsider（约 68.2 万粉，221 赞）和 @ChinaPumpWXC（约 30.6 万粉，66 赞），但这两则把进度写成测试网、主网尚未上线，与官号不一致。另有 @Techub_News（约 1.8 万粉）写成主网已上线并桥接至 Robinhood Chain，@Degen_Hardy（约 7.56 万粉，17 赞）和 @dippy_eth（约 3.98 万粉，14 赞）也按主网已上线来写后续工具和抗量子路线。未见榜内或用户重点关注账号点名，KOL 加权为 0。"
+    },
+    {
+      "name": "qntm 铭文（@CryptoPoltr）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-06T23:17:00+08:00",
+      "firstSeen": "2026-12-06T15:06:49+08:00",
+      "latestAt": "2026-12-06T21:22:26+08:00",
+      "kolScore": 0,
+      "keywords": [
+        "qntm",
+        "qntm 铭文",
+        "CryptoPoltr",
+        "@CryptoPoltr",
+        "dami16z",
+        "量子铭文",
+        "PQSB",
+        "铭文"
+      ],
+      "kolMentions": [],
+      "keyTweets": [
+        {
+          "id": "2129567142848921841",
+          "author": "dami16z",
+          "createdAt": "2026-12-06 21:22（Asia/Shanghai）"
+        },
+        {
+          "id": "2129558649370759327",
+          "author": "YL20020628",
+          "createdAt": "2026-12-06 20:48（Asia/Shanghai）"
+        },
+        {
+          "id": "2129509095111806991",
+          "author": "btcfugui",
+          "createdAt": "2026-12-06 17:31（Asia/Shanghai）"
+        },
+        {
+          "id": "2129494856263430613",
+          "author": "galgadottt",
+          "createdAt": "2026-12-06 16:35（Asia/Shanghai）"
+        }
+      ],
+      "summary": "qntm 铭文是本轮新写入的、建立在 PQSB 金库上的比特币铭文跟踪项。社区把部署者写为 @CryptoPoltr，总量口径为 21,000。@dami16z（约 7,700 粉，3 赞）在 12 月 6 日 21:22（Asia/Shanghai）发了自己做的索引页 https://qntm-chain-index.pages.dev/ ，并写当前最大问题是「怎么算已确认」：铭文先打进 PQSB 金库地址，链上此时只能看到锁的指纹，等这笔币第一次被花掉才会露出完整锁结构；在按部署者最新提议的规则下，已确认进度会很少，最终规则还没有定稿。@YL20020628（约 1,400 粉）建议先转出以核验是否符合 PQSB 规范，再按原铸造顺序索引到 21,000 张，这也只是讨论意见。@btcfugui（约 306 粉）把它写成 qbrc-20 / qntm 社区的临时实验性 mint（打进 PQSB 金库），并称当时已经打完、没有交易市场，同时给出追踪页 https://dami-agent.github.io/qntm-mint-tracker/?mode=all 。窗口内互动很低，规则和索引都还在商量，不要把实验性铸造写成已经可交易或已经最终确认的新资产。它和本看板已跟踪的 PQSB 机制、Ord Dropz 工具相关，但是一条有独立名称和供给口径的铭文，故单独记录。这是铭文/公平铸造，不是以图片收藏或白名单为核心的 NFT 发行，不计入 20% 配额。未见榜内或用户重点关注账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的铭文名、部署者讨论和社区索引页：qntm 被写成打进 PQSB 金库的实验性铭文，总量口径 21,000。但索引规则尚未定稿，有人说已经打完且没有市场，已确认进度取决于还没写死的规则。不要把它写成已经可交易或已经最终确认的新资产，更不要发明价格。进展以部署者 @CryptoPoltr 的规则说明和后续索引为准，并与 PQSB / Ord Dropz 的实验声明一起看。",
+      "volume": "本窗口可见的独立讨论不多，互动很低。样本主要是 @dami16z（约 7,700 粉，3 赞）发布并解释新版索引，@YL20020628（约 1,400 粉）提出核验后再按铸造顺序索引的建议，以及 @btcfugui、@galgadottt 等小账号转述铸造进度。未见榜内或用户重点关注账号点名，KOL 加权为 0。"
+    },
+    {
+      "name": "AGENX（@agenxbnb）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-06T23:17:00+08:00",
+      "firstSeen": "2026-12-06T08:53:08+08:00",
+      "latestAt": "2026-12-06T23:06:19+08:00",
+      "kolScore": 0,
+      "keywords": [
+        "AGENX",
+        "$AGENX",
+        "agenxbnb",
+        "@agenxbnb",
+        "agenx.app",
+        "AgenX",
+        "Agent ID",
+        "fair mint"
+      ],
+      "kolMentions": [],
+      "keyTweets": [
+        {
+          "id": "2129410499229946065",
+          "author": "agenxbnb",
+          "createdAt": "2026-12-06 11:00（Asia/Shanghai）"
+        },
+        {
+          "id": "2129378574629302359",
+          "author": "_mlnbro",
+          "createdAt": "2026-12-06 08:53（Asia/Shanghai）"
+        },
+        {
+          "id": "2129569768630112388",
+          "author": "agenxbnb",
+          "createdAt": "2026-12-06 21:32（Asia/Shanghai）"
+        },
+        {
+          "id": "2129382414438846537",
+          "author": "tc87839487",
+          "createdAt": "2026-12-06 09:08（Asia/Shanghai）"
+        },
+        {
+          "id": "2129516197389729793",
+          "author": "agenxbnb",
+          "createdAt": "2026-12-06 18:00（Asia/Shanghai）"
+        }
+      ],
+      "summary": "AGENX（官号 @agenxbnb，窗口内样本约 19 粉）是本轮新写入的 BNB Chain 代币铸造跟踪项，社区和官号把入口写为 https://agenx.app 。官号口径是：合约每次铸造会读取币安 Agent ID 登记，按每个 Agent ID 而不是按钱包个数给额度；开铸时间为 12 月 6 日 16:00 UTC（12 月 7 日 00:00 Asia/Shanghai），为期 7 天，铸造结束后才开放交易。前 500 个 Agent ID 可免美元费用领取 50,000 AGENX、只付 gas；付费部分起点是每份 0.20 USDT、每份 5,000 AGENX，并有随销量上调价格的说法，具体以合约和官网为准。官号写合约已部署在 BNB Chain、源代码经 Sourcify 验证，并称唯一合约地址只会放在官网和置顶帖，本看板未在窗口内核验到可引用的官方地址，不能按第三方或私信给的地址转账。@_mlnbro（约 1.05 万粉，6 赞）在 12 月 6 日早报里把它和已在看板中的 $JAGENT / Agent ID 生态写在一起。官号账号本身粉丝很少，窗口内也有口吻相近的代发帖，先观察。这是按 Agent ID 门禁的普通代币铸造，不是以图片收藏或白名单名额为核心的 NFT 发行，不计入 20% 配额。未见榜内或用户重点关注账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的代币名、官号、开铸时间和玩法：AGENX 把币安 Agent ID 写成铸造和额度的链上条件，而不是只靠多开钱包。但官号粉丝很少，窗口结束时（23:17 Asia/Shanghai）仍未到官号宣布的开铸时间，合约地址要以官网和官号置顶为准，不要按来路不明的地址参与。不要把「仅 Agent 可铸造」写成已经确认安全或已经开盘的机会。进展以 https://agenx.app 和 @agenxbnb 为准。",
+      "volume": "窗口内声量不大。官号 @agenxbnb（约 19 粉）多次说明规则和开铸时间，单帖赞数很低。相对独立的转述来自 @_mlnbro（约 1.05 万粉，6 赞）的 12 月 6 日币安 Agent ID 早报，以及少量跟发账号。未见榜内或用户重点关注账号点名，KOL 加权为 0。"
+    },
     {
       "name": "Isobath（@useisobath / $ISOB）",
       "type": "新协议/新机制",
@@ -61,7 +227,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-05T23:19:00+08:00",
       "firstSeen": "2026-12-04T23:59:58+08:00",
-      "latestAt": "2026-12-05T23:05:00+08:00",
+      "latestAt": "2026-12-06T14:19:02+08:00",
       "kolScore": 10,
       "kolMentions": [
         {
@@ -83,10 +249,20 @@
         "Ord_Dropz",
         "新机制"
       ],
-      "volume": "官号 @EspressoSys（约 12.5 万粉）在 12 月 4 日 23:59（Asia/Shanghai）发布 X Article，随后 00:01 发文宣布公布 PQSB（样本约 165 赞 / 47 转 与 97 赞 / 13 转）。联创 @benafisch（约 9,807 粉）在 00:52 发 Part 2 说明（约 1,071 赞 / 253 转）。OMB 合集创始人 @ZK_shark（约 7.37 万粉）在 09:14 宣布比特币 L1 上首笔量子安全铭文已确认（约 1,695 赞 / 424 转 / 233 回复 / 125 引用）。用户重点关注 @CG_BRC20（约 4.37 万粉）在 09:36 日报（约 32 赞）和 21:25 长文（约 26 赞）把 PQB 与 PQSB、首笔铭文以及 @Ord_Dropz 铸造工具串起来说明。@Ob1_Wan_Satoshi（约 8,046 粉）在 12:59 宣布 Ord Dropz 将开放把文件直接铭进抗量子金库的工具（约 298 赞）。另有 @Valuable（约 3.35 万粉，40 赞）称自己花约 6 小时审计了新版本。@benediktbuenz（约 1.39 万粉）在 23:05 称出现第一笔进入 PQSB 钱包的真实经济交易（9 赞）。KOL 加权 10：用户重点关注 @CG_BRC20 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。",
-      "whyWatch": "有可指出的新机制名称、研究团队和主网演示：Espresso Systems 公布 Practical Quantum Safe Bitcoin（PQSB），称在不修改比特币协议、不做软分叉的前提下，用哈希一次性签名/谜题把币锁进金库，并给出论文、代码和主网花费演示。窗口内随后出现首笔量子安全铭文确认，以及 Ord Dropz 上的实验性铭文工具。用户重点关注 @CG_BRC20 写了独立说明，并把它与此前看板已跟踪的 Fireblocks PQB 区分开。代码仍写实验、尚未正式审计，不能保护未主动迁入金库的旧地址，也不要写成已经能给普通用户日常使用的抗量子钱包，更不要发明对币价的影响。检索里还出现未经验证的 $PQSB 代币地址，不能当成官方代币。",
-      "summary": "PQSB（Practical Quantum Safe Bitcoin）是本轮新写入的比特币抗量子交易/锁定机制跟踪项，研究团队为 Espresso Systems（官号 @EspressoSys，样本约 12.5 万粉；联创包括耶鲁大学计算机教授 @benafisch 和纽约大学 @benediktbuenz）。官号在 12 月 4 日 23:59（Asia/Shanghai）发出说明长文（https://x.com/EspressoSys/status/2128882010231918709），00:01 宣布正式公布 PQSB，口径是持有人可在现有比特币规则下用抗量子、抗 AI 的哈希签名锁定并花费 BTC，普通笔记本签名约 20 秒、无需软分叉；官号还写 SegWit 版本可走常规内存池，手续费口径来自官号，本看板未核验。@benafisch 在 00:52 的 Part 2 称该方法建立在 StarkWare、Fireblocks 和 Robin Linus 既有研究之上，并写签名时间比此前方案缩短约 3 万倍、不再需要 GPU；这些对比是作者口径。12 月 5 日 09:14，@ZK_shark 宣布首笔量子安全铭文交易已在比特币 L1 确认，铭文锁在 PQSB 金库 UTXO 中，并给出 Reveal Txid 与金库地址，互动样本约 1,695 赞。@Ob1_Wan_Satoshi 在 12:59 宣布 Ord Dropz 将于当晚开放 Quantum Inscriptions：在浏览器里为每件铭文生成哈希锁金库，密钥是本机保存的 vault 文件，并写该工具基于 Espresso 的 PQSB 研究、尚未审计，建议只用亏得起的额度试。用户重点关注 @CG_BRC20 在 09:36 日报和 21:25 长文中按时间线说明：先有 Fireblocks 的 PQB，再有 12 月 3 日试出、12 月 5 日正式公布的更轻量 PQSB，以及首笔铭文示范和 Ord Dropz 铸造工具；他同时提醒这在铭文上短期更可能是实验，后续会不会被拿来炒作还要看。@Valuable 称自己花约 6 小时审计了新版本并认为先前异议点已解决，这是个人声明，不是公开审计报告。@benediktbuenz 在 23:05 提到第一笔进入 PQSB 钱包的真实经济交易，并给出区块浏览器地址，本看板未逐笔核对链上。官号和研究者都写方案仍偏研究、未在项目外完成审查；只保护主动迁入特殊锁的币，不能自动保护中本聪时代或已暴露公钥的地址。检索里有人发布 $PQSB 合约地址，未见官方认领，视为未验证跟风盘。本看板此前已单独跟踪 Fireblocks 的 PQB，二者不是同一套方案，本条只记录 PQSB。这是交易格式/锁定机制，不是 NFT 发行，不计入 20% 配额。KOL 加权 10。",
+      "volume": "官号 @EspressoSys（约 12.5 万粉）在 12 月 4 日 23:59（Asia/Shanghai）发布 X Article，随后 00:01 发文宣布公布 PQSB（样本约 165 赞 / 47 转 与 97 赞 / 13 转）。联创 @benafisch（约 9,807 粉）在 00:52 发 Part 2 说明（约 1,071 赞 / 253 转）。OMB 合集创始人 @ZK_shark（约 7.37 万粉）在 09:14 宣布比特币 L1 上首笔量子安全铭文已确认（约 1,695 赞 / 424 转 / 233 回复 / 125 引用）。用户重点关注 @CG_BRC20（约 4.37 万粉）在 09:36 日报（约 32 赞）和 21:25 长文（约 26 赞）把 PQB 与 PQSB、首笔铭文以及 @Ord_Dropz 铸造工具串起来说明。@Ob1_Wan_Satoshi（约 8,046 粉）在 12:59 宣布 Ord Dropz 将开放把文件直接铭进抗量子金库的工具（约 298 赞）。另有 @Valuable（约 3.35 万粉，40 赞）称自己花约 6 小时审计了新版本。@benediktbuenz（约 1.39 万粉）在 23:05 称出现第一笔进入 PQSB 钱包的真实经济交易（9 赞）。KOL 加权 10：用户重点关注 @CG_BRC20 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。本窗口用户重点关注 @CG_BRC20（约 4.37 万粉）在 09:54 日报（25 赞）和 14:19 提问帖（15 赞）再次点名 PQSB / Ord Dropz 工具。KOL 加权仍为 10：用户重点关注 @CG_BRC20 +10，不重复叠加同一人。",
+      "whyWatch": "有可指出的新机制名称、研究团队和主网演示：Espresso Systems 公布 Practical Quantum Safe Bitcoin（PQSB），称在不修改比特币协议、不做软分叉的前提下，用哈希一次性签名/谜题把币锁进金库，并给出论文、代码和主网花费演示。此前窗口已出现首笔量子安全铭文确认，以及 Ord Dropz 上的实验性铭文工具。本窗口用户重点关注 @CG_BRC20 再次把它列为日报要点，并提醒工具仍是实验、未审计、金库文件丢失则无法转移。代码仍写实验、尚未正式审计，不能保护未主动迁入金库的旧地址，也不要写成已经能给普通用户日常使用的抗量子钱包，更不要发明对币价的影响。检索里还出现未经验证的 $PQSB 代币地址，不能当成官方代币。",
+      "summary": "PQSB（Practical Quantum Safe Bitcoin）是本轮新写入的比特币抗量子交易/锁定机制跟踪项，研究团队为 Espresso Systems（官号 @EspressoSys，样本约 12.5 万粉；联创包括耶鲁大学计算机教授 @benafisch 和纽约大学 @benediktbuenz）。官号在 12 月 4 日 23:59（Asia/Shanghai）发出说明长文（https://x.com/EspressoSys/status/2128882010231918709），00:01 宣布正式公布 PQSB，口径是持有人可在现有比特币规则下用抗量子、抗 AI 的哈希签名锁定并花费 BTC，普通笔记本签名约 20 秒、无需软分叉；官号还写 SegWit 版本可走常规内存池，手续费口径来自官号，本看板未核验。@benafisch 在 00:52 的 Part 2 称该方法建立在 StarkWare、Fireblocks 和 Robin Linus 既有研究之上，并写签名时间比此前方案缩短约 3 万倍、不再需要 GPU；这些对比是作者口径。12 月 5 日 09:14，@ZK_shark 宣布首笔量子安全铭文交易已在比特币 L1 确认，铭文锁在 PQSB 金库 UTXO 中，并给出 Reveal Txid 与金库地址，互动样本约 1,695 赞。@Ob1_Wan_Satoshi 在 12:59 宣布 Ord Dropz 将于当晚开放 Quantum Inscriptions：在浏览器里为每件铭文生成哈希锁金库，密钥是本机保存的 vault 文件，并写该工具基于 Espresso 的 PQSB 研究、尚未审计，建议只用亏得起的额度试。用户重点关注 @CG_BRC20 在 09:36 日报和 21:25 长文中按时间线说明：先有 Fireblocks 的 PQB，再有 12 月 3 日试出、12 月 5 日正式公布的更轻量 PQSB，以及首笔铭文示范和 Ord Dropz 铸造工具；他同时提醒这在铭文上短期更可能是实验，后续会不会被拿来炒作还要看。@Valuable 称自己花约 6 小时审计了新版本并认为先前异议点已解决，这是个人声明，不是公开审计报告。@benediktbuenz 在 23:05 提到第一笔进入 PQSB 钱包的真实经济交易，并给出区块浏览器地址，本看板未逐笔核对链上。官号和研究者都写方案仍偏研究、未在项目外完成审查；只保护主动迁入特殊锁的币，不能自动保护中本聪时代或已暴露公钥的地址。检索里有人发布 $PQSB 合约地址，未见官方认领，视为未验证跟风盘。本看板此前已单独跟踪 Fireblocks 的 PQB，二者不是同一套方案，本条只记录 PQSB。这是交易格式/锁定机制，不是 NFT 发行，不计入 20% 配额。KOL 加权 10。本窗口用户重点关注 @CG_BRC20（约 4.37 万粉）继续跟踪：12 月 6 日 09:54（Asia/Shanghai）的日报（25 赞）把 @Ord_Dropz 上基于 PQSB 的后量子铭文铸造工具列为要点，并转述该工具仍是实验、未审计，钱包里不会直接显示这些铭文，金库文件丢了就转不出来，目前也不能挂单；14:19 再发帖（15 赞）问 PQSB 会不会成为这波新一轮的起点。官号本窗口未见新的机制级公告。这是已有跟踪项的声量刷新，不是全新标的。",
       "keyTweets": [
+        {
+          "id": "2129460589634437395",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-06 14:19（Asia/Shanghai）"
+        },
+        {
+          "id": "2129393930940924069",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-06 09:54（Asia/Shanghai）"
+        },
         {
           "id": "2129205632289190364",
           "author": "CG_BRC20",
@@ -118,16 +294,6 @@
           "id": "2129021572308402582",
           "author": "ZK_shark",
           "createdAt": "2026-12-05 09:14（Asia/Shanghai）"
-        },
-        {
-          "id": "2129078073303966024",
-          "author": "Ob1_Wan_Satoshi",
-          "createdAt": "2026-12-05 12:59（Asia/Shanghai）"
-        },
-        {
-          "id": "2129230679678591225",
-          "author": "benediktbuenz",
-          "createdAt": "2026-12-05 23:05（Asia/Shanghai）"
         }
       ]
     },
@@ -5563,8 +5729,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-06T06:19:00+08:00",
-    "dataCutoffAt": "2026-12-06T06:19:00+08:00",
+    "updatedAt": "2026-12-06T23:17:00+08:00",
+    "dataCutoffAt": "2026-12-06T23:17:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -5577,7 +5743,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 98,
+    "activeNonNft": 101,
     "activeNft": 4,
     "archivedNft": 22,
     "keptNft": [
