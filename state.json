@@ -1,9 +1,139 @@
 {
-  "lastCheckedAt": "2026-12-07T06:17:00+08:00",
-  "previousCheckedAt": "2026-12-06T23:17:00+08:00",
-  "windowStart": "2026-12-06T23:17:00+08:00",
+  "lastCheckedAt": "2026-12-07T23:24:00+08:00",
+  "previousCheckedAt": "2026-12-07T06:17:00+08:00",
+  "windowStart": "2026-12-07T06:17:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "PARASITE（@harto_fr）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-07T23:24:00+08:00",
+      "firstSeen": "2026-12-07T08:54:19+08:00",
+      "latestAt": "2026-12-07T11:41:35+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keywords": [
+        "PARASITE",
+        "Parasite",
+        "harto_fr",
+        "@harto_fr",
+        "harto.es",
+        "PQSB",
+        "铭文",
+        "量子铭文"
+      ],
+      "websites": [
+        "https://harto.es/parasite/claim"
+      ],
+      "volume": "用户重点关注 @CG_BRC20（约 4.37 万粉，31 赞）在 12 月 7 日 08:54（Asia/Shanghai）的比特币热点整理里把 @harto_fr 的 PARASITE 列为可领取项，并注明铸造价一枚 33,000 聪，领取时可留在量子金库或转到普通 Taproot，转出即失去金库保护；他同时提醒该艺术家合集很多、一直收费，观感一般。独立中文整理 @xxlb_（约 4,062 粉，21 赞）在 11:41 的抗量子标的盘点中给出总量 2,330、每张 0.00033 BTC、一半收入租算力挖矿、艺术家粉丝样本约 6 万的口径。KOL 加权 10：用户重点关注 @CG_BRC20 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。",
+      "whyWatch": "有可指出的铭文名、艺术家官号和领取页：PARASITE 由 Ordinals 艺术家 @harto_fr 发出，领取页为 https://harto.es/parasite/claim。官号把每件写成直接铭进各自的 PQSB 金库，总量 2,330，标价 0.00033 BTC，领取时可选择留在金库或解锁到普通地址去交易。用户重点关注 @CG_BRC20 已写入当日要点，但也提醒收费合集风险。这是比特币铭文/新资产跟踪，不计入 20% NFT 配额。方法来自尚未审计的 PQSB，金库文件要自行备份；不要写成已经可安全交易或已经过独立审计的机会，也不要把发帖里的约价当成行情。",
+      "summary": "PARASITE 是本轮新写入的比特币 L1 抗量子铭文跟踪项，艺术家官号为 @harto_fr。领取页 https://harto.es/parasite/claim。艺术家说明（窗口前附近的长帖，本轮由社区转述）把每件写成直接铭进按 Espresso Systems PQSB 规则生成的独立金库，总量 2,330，编号按付款顺序 #001–#2329，标价 0.00033 BTC（艺术家自己写过约 14 美元含铸造与金库，这是项目口径，不是本看板核验的行情）。官号还写：在金库内显示为 LOCKED；若要上市场挂单需先 Unlock 到普通地址，作品会显示为 EXPOSED 并失去该次金库保护，之后也可再锁回新金库；每个金库带 1,500 sats 邮资。收入方面，艺术家写扣除费用和邮资后一半用于租算力做 Parasite Pool，本看板未核验资金去向。用户重点关注 @CG_BRC20 在 12 月 7 日 08:54（Asia/Shanghai）的日报（31 赞）写「Harto 的寄生虫能领」，铸造价一枚 33,000 聪，并可选择留在金库或转到普通 Taproot；他同时评了「这艺术家狂放各种合集资产，且一直收费」。@xxlb_（约 4,062 粉，21 赞）在 11:41 的 8 个抗量子标的整理里把它列为正在打的第 5 项，并转述总量 2,330、约 15U、知名艺术家约 6 万粉等口径。本条按铭文/公平铸造跟踪，不是以白名单为核心的 NFT 发行，不计入 20% 配额。PQSB 仍属实验、未审计，入口以艺术家官号和 harto.es 页面为准，谨防仿冒页。KOL 加权 10。",
+      "keyTweets": [
+        {
+          "id": "2129741258424029657",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-07T08:54:19+08:00",
+          "kolScore": 10
+        },
+        {
+          "id": "2129783354191139293",
+          "author": "xxlb_",
+          "createdAt": "2026-12-07T11:41:35+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Vibe Coders（@OrdVibeHQ）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-07T23:24:00+08:00",
+      "firstSeen": "2026-12-07T11:41:35+08:00",
+      "latestAt": "2026-12-07T11:41:35+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Vibe Coders",
+        "OrdVibeHQ",
+        "@OrdVibeHQ",
+        "ItsSmokeDev",
+        "@ItsSmokeDev",
+        "ordvibehq.com",
+        "PQSB Ordinal Bunker",
+        "PQSB",
+        "铭文"
+      ],
+      "websites": [
+        "https://ordvibehq.com/pqsb-ordinal-bunker/"
+      ],
+      "volume": "本窗口可见的独立讨论不多。主要是 @xxlb_（约 4,062 粉，21 赞）在 12 月 7 日 11:41（Asia/Shanghai）的抗量子标的盘点中把它列为第 3 项，并转述第一波 150 张 Free Mint 已打完、第二波 2,850 张计划 12 月 16 日开打、第一波持有者有白单。工程说明页 https://ordvibehq.com/pqsb-ordinal-bunker/ 由项目方发布，写明可选的 PQSB 金库工具和一次主网往返演示。未见用户重点关注或本次使用的 XHunt 三份 Top 100 榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的收藏名、开发者官号和工程页：Vibe Coders（@OrdVibeHQ / @ItsSmokeDev）在比特币 L1 上做铭文收藏，并开源了可选的 PQSB Ordinal Bunker。工程页 https://ordvibehq.com/pqsb-ordinal-bunker/ 写 Wave 01 默认仍是可交易的普通 Taproot，金库是选择加入，不是强制锁定。社区整理称第一波 150 张已结束，第二波 2,850 张定在 12 月 16 日，第一波持有者有白单。这是铭文/工具跟踪，不计入 20% NFT 配额。方法仍属实验，不要把项目方的主网演示写成已经审计或已经适合存放大额资产，也不要发明地板价。",
+      "summary": "Vibe Coders 是本轮新写入的比特币铭文收藏与开源抗量子锁定工具跟踪项，官号 @OrdVibeHQ，开发者署名为 Pedro Mendoza / @ItsSmokeDev。工程说明页 https://ordvibehq.com/pqsb-ordinal-bunker/ 把 Kit 04 写成可选的 PQSB-segwit Ordinal Bunker，并称 2026 年 12 月 5 日在比特币主网区块 978,843 与 978,845 完成了一次把 Vibe Coder #2278 锁进金库再花出、回到 Taproot 的往返，且检查结果指向 Espresso 的 PQSB Explorer；这些是项目方自己的核验陈述，本看板未逐笔复验链上。该页还写：Wave 01 藏品默认留在可交易的 bc1p 地址，可在常见铭文市场挂单，金库工具是 MIT 开源、适用于任意 Bitcoin Ordinal，并不强制持有人把资产锁死。@xxlb_（约 4,062 粉，21 赞）在 12 月 7 日 11:41（Asia/Shanghai）的整理中把它列为「主打开源的抗量子加锁工具」，并转述第一波 150 张 Free Mint 已打完、当时看到的地板约 45,000 sats、成交额不大，第二波 2,850 张计划 12 月 16 日凌晨 1 点开打、第一波持有者有白单；地板和倍数是发帖转述，不是本看板核验的行情。本条按铭文/工具跟踪，不计入 20% NFT 配额。窗口内独立声源有限，第二波白单安排以官号和工程页后续说明为准。未见榜内或用户重点关注账号点名，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2129783354191139293",
+          "author": "xxlb_",
+          "createdAt": "2026-12-07T11:41:35+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Bitcoin Quantum（$BTQ / BTQ Technologies）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-07T23:24:00+08:00",
+      "firstSeen": "2026-12-07T20:47:41+08:00",
+      "latestAt": "2026-12-07T22:25:46+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Bitcoin Quantum",
+        "BTQ",
+        "$BTQ",
+        "BTQ Technologies",
+        "BTQ_Tech",
+        "@BTQ_Tech",
+        "btc_quantum",
+        "@btc_quantum",
+        "Quarkslab",
+        "新链",
+        "主网"
+      ],
+      "websites": [
+        "https://www.prnewswire.com/news-releases/btq-technologies-bitcoin-quantum-completes-external-security-audit-by-quarkslab-an-airbus-company-and-targets-first-quarter-2027-mainnet-launch-302958977.html"
+      ],
+      "volume": "项目方 @BTQ_Tech（约 7,280 粉，57 赞）在 12 月 7 日 20:47（Asia/Shanghai）宣布 Bitcoin Quantum 完成 Quarkslab 外部安全审计，并把主网目标定为 2027 年第一季度。随后有财经账号转述同一则新闻稿，例如 @TheTape_TNM（10 赞）和 @DekmarTrades（约 12.2 万粉，5 赞）。新闻稿也见于 PR Newswire，时间为 2026 年 12 月 7 日。未见用户重点关注或本次使用的 XHunt 三份 Top 100 榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的新链名、上市公司主体和可核验公告：BTQ Technologies（Nasdaq: BTQ，官号 @BTQ_Tech）宣布其 Bitcoin Quantum 链已完成 Airbus Defence and Space 子公司 Quarkslab 的外部安全审计，并把主网目标从此前披露的 2027 年上半年收窄到 2027 年第一季度。公告写明审计覆盖截至 2026 年 11 月的主网代码，此后改动还要再审，报告计划在主网上线前公布，上线仍取决于技术、运营、安全、监管和市场条件。这是新链跟踪，不是已经上线的主网，也不要把它写成比特币本身的升级，更不要发明代币价格或市值。",
+      "summary": "Bitcoin Quantum 是本轮新写入的抗量子新链跟踪项，主体为上市公司 BTQ Technologies Corp.（新闻稿写 Nasdaq: BTQ、CBOE CA: BTQ，官号 @BTQ_Tech，链相关账号 @btc_quantum）。2026 年 12 月 7 日的 PR Newswire 新闻稿称，Airbus Defence and Space 子公司 Quarkslab 已完成对 Bitcoin Quantum 的外部安全审计，此前公司还在 2026 年第二季度做过内部审计；外部审计覆盖截至 2026 年 11 月的主网代码，此后改动将在上线前再审，公司打算在主网上线前公布审计报告。同一份公告把主网目标定为 2027 年第一季度，并写这仍落在 2026 年 11 月 17 日披露的 2027 年上半年窗口内，且取决于剩余的技术、运营、安全、监管和市场准备条件；完成审计本身不构成最终上线授权。公告还写方案设想在保留比特币式架构的同时加入后量子签名，并考虑主签名加一套不同数学假设的后备方案，以及公司可能参与财政持仓、自营挖矿和基础设施服务——这些都是公司口径。官号 @BTQ_Tech 在 12 月 7 日 20:47（Asia/Shanghai）发了同一消息（约 57 赞），另有财经账号转述。这是一条尚未上线的新链，不要写成比特币主网升级，也不要发明 $BTQ 股价或链上代币市值。未见榜内或用户重点关注账号点名，KOL 加权为 0。",
+      "keyTweets": [
+        {
+          "id": "2129920785091625069",
+          "author": "BTQ_Tech",
+          "createdAt": "2026-12-07T20:47:41+08:00"
+        },
+        {
+          "id": "2129945465663987718",
+          "author": "TheTape_TNM",
+          "createdAt": "2026-12-07T22:25:46+08:00"
+        },
+        {
+          "id": "2129924646027833791",
+          "author": "DekmarTrades",
+          "createdAt": "2026-12-07T21:03:02+08:00"
+        }
+      ]
+    },
     {
       "name": "Quantum Foxes（量子狐狸 / QSI）",
       "type": "Fair mint/铸造/打新",
@@ -11,7 +141,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-07T06:17:00+08:00",
       "firstSeen": "2026-12-07T00:08:52+08:00",
-      "latestAt": "2026-12-07T03:47:35+08:00",
+      "latestAt": "2026-12-07T11:41:35+08:00",
       "kolScore": 10,
       "keywords": [
         "Quantum Foxes",
@@ -59,15 +189,20 @@
           "id": "2129614962452795721",
           "author": "mchelxy",
           "createdAt": "2026-12-07 00:32（Asia/Shanghai）"
+        },
+        {
+          "id": "2129783354191139293",
+          "author": "xxlb_",
+          "createdAt": "2026-12-07T11:41:35+08:00"
         }
       ],
       "websites": [
         "https://quantumsecureinscription.com/",
         "https://quantumsecureinscription.com/verification/"
       ],
-      "volume": "用户重点关注 @AKAKAY04（约 1.62 万粉）在 12 月 7 日 00:20（Asia/Shanghai）转评 @impixxa（约 260 粉，64 赞）的打新帖，后者同时点名量子狐狸与量子小猫。独立中文说明包括 @zenyield（约 4,294 粉，38 赞，称铸造已结束、官方索引已出、市场尚未开放）、@qingyuan68（约 3,061 粉，7 赞，给出官网索引）和 @mchelxy（约 165 粉，3 赞，给出 https://quantumsecureinscription.com/verification/）。KOL 加权 10：用户重点关注 @AKAKAY04 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。",
-      "whyWatch": "有可指出的收藏名、官网和已完成的比特币 L1 铸造：Quantum Foxes（量子狐狸）官网 https://quantumsecureinscription.com/ 写明这是 10,000 枚 28×28 像素狐狸的量子安全铭文集，已全部铭刻完成，索引快照至比特币区块 979,014，铸造时经 Ord Dropz 的 Quantum Inscriptions 流程写入按 Espresso Systems PQSB 规则生成的金库。用户重点关注 @AKAKAY04 转评了点名该收藏的帖子。这是铭文/新资产跟踪，不是以白名单为核心的 NFT 发行，不计入 20% 配额。官网和既有 PQSB/Ord Dropz 说明都写方法仍偏实验、尚未审计，金库文件丢失则无法转移；社区称二级市场尚未开放。不要写成已经可安全交易或已经过独立审计的机会，也不要发明地板价或涨幅。",
-      "summary": "Quantum Foxes（量子狐狸，站点署名 QSI）是本轮新写入的比特币 L1 量子安全铭文收藏跟踪项。官网 https://quantumsecureinscription.com/ 把该集写成 The FIRST Quantum Secure Collection on Bitcoin，规格为 10,000 枚 28×28 像素狐狸、6 个稀有度档，并写 Mint progress 为 10,000 of 10,000 minted；索引页 https://quantumsecureinscription.com/verification/ 写最终索引记录 10,000 条官方铭文，收藏快照至比特币区块 979,014。官网还写收录规则要求原始 PNG 字节级匹配，且金库需符合 Espresso Systems 的 PQSB 花费规则；铸造时收藏者在 Ord Dropz 选择 Quantum Inscriptions，由浏览器生成本地金库文件后再签名广播。艺术说明里提到狐狸额纹编码 SLH-DSA 签名树路径，用于认证分组，这是项目自己的技术陈述，本看板未做密码学核验。用户重点关注 @AKAKAY04 在 12 月 7 日 00:20（Asia/Shanghai）转评 @impixxa 的打新帖（原帖约 64 赞），其中把量子狐狸写成当天打新标的，并称当时还没有场外。@mchelxy、@qingyuan68、@zenyield 等独立中文账号随后给出同一官方索引，并称铸造已结束、市场尚未打开。这与看板里已有的 PQSB、Ord Dropz 工具是同一机制线上的一次具名收藏落地，本条单独跟踪该收藏，不替代原协议条目。这是铭文铸造，不计入 20% NFT 配额。方法来自尚未审计的 PQSB 研究，金库文件需要自行备份，入口以官网为准，谨防仿冒页。KOL 加权 10。"
+      "volume": "用户重点关注 @AKAKAY04（约 1.62 万粉）在 12 月 7 日 00:20（Asia/Shanghai）转评 @impixxa（约 260 粉，64 赞）的打新帖，后者同时点名量子狐狸与量子小猫。独立中文说明包括 @zenyield（约 4,294 粉，38 赞，称铸造已结束、官方索引已出、市场尚未开放）、@qingyuan68（约 3,061 粉，7 赞，给出官网索引）和 @mchelxy（约 165 粉，3 赞，给出 https://quantumsecureinscription.com/verification/）。KOL 加权 10：用户重点关注 @AKAKAY04 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。本窗口 @xxlb_（21 赞）补充了铸造已结束、市场未开，以及稀有款集中度的链上观察；@xiaoqianbao（18 赞）提到 Shielded Vault 即将支持交易。KOL 加权仍为 10。",
+      "whyWatch": "有可指出的收藏名、官网和已完成的比特币 L1 铸造：Quantum Foxes 官网写 10,000 枚已全部铭刻完成，经 Ord Dropz 写入 PQSB 金库。本窗口仍未见已开放的二级市场；有整理帖指出稀有款可能高度集中，也有人说 Shielded Vault 交易即将上线，前者是作者观察、后者尚未核验。这是铭文/新资产跟踪，不计入 20% 配额。方法仍偏实验、未审计，不要写成已经可安全交易的机会，也不要发明地板价。",
+      "summary": "Quantum Foxes（量子狐狸，站点署名 QSI）是本轮新写入的比特币 L1 量子安全铭文收藏跟踪项。官网 https://quantumsecureinscription.com/ 把该集写成 The FIRST Quantum Secure Collection on Bitcoin，规格为 10,000 枚 28×28 像素狐狸、6 个稀有度档，并写 Mint progress 为 10,000 of 10,000 minted；索引页 https://quantumsecureinscription.com/verification/ 写最终索引记录 10,000 条官方铭文，收藏快照至比特币区块 979,014。官网还写收录规则要求原始 PNG 字节级匹配，且金库需符合 Espresso Systems 的 PQSB 花费规则；铸造时收藏者在 Ord Dropz 选择 Quantum Inscriptions，由浏览器生成本地金库文件后再签名广播。艺术说明里提到狐狸额纹编码 SLH-DSA 签名树路径，用于认证分组，这是项目自己的技术陈述，本看板未做密码学核验。用户重点关注 @AKAKAY04 在 12 月 7 日 00:20（Asia/Shanghai）转评 @impixxa 的打新帖（原帖约 64 赞），其中把量子狐狸写成当天打新标的，并称当时还没有场外。@mchelxy、@qingyuan68、@zenyield 等独立中文账号随后给出同一官方索引，并称铸造已结束、市场尚未打开。这与看板里已有的 PQSB、Ord Dropz 工具是同一机制线上的一次具名收藏落地，本条单独跟踪该收藏，不替代原协议条目。这是铭文铸造，不计入 20% NFT 配额。方法来自尚未审计的 PQSB 研究，金库文件需要自行备份，入口以官网为准，谨防仿冒页。KOL 加权 10。本窗口 @xxlb_（约 4,062 粉，21 赞）在 12 月 7 日 11:41（Asia/Shanghai）的整理中确认 10,000 张已全部打完、交易市场仍未开放，并称自己链上核验看到老鼠仓和批量脚本很重，前几个早期号吃掉了近 8 成顶级稀有款；这是该作者的链上观察，不是本看板的独立复盘，开市后需自行核对。@xiaoqianbao（约 6,357 粉，18 赞）则写基于 PQSB 铸造的量子狐狸即将可以在 Shielded Vault 交易，这是前瞻表述，窗口内未见市场已开放的核验。本条只刷新风险与声量，不改加入时间，KOL 加权仍为 10。"
     },
     {
       "name": "Minerva（@minervaquantum / $MRV）",
@@ -145,7 +280,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-06T23:17:00+08:00",
       "firstSeen": "2026-12-06T15:06:49+08:00",
-      "latestAt": "2026-12-06T21:22:26+08:00",
+      "latestAt": "2026-12-07T11:41:35+08:00",
       "kolScore": 0,
       "keywords": [
         "qntm",
@@ -180,7 +315,7 @@
           "createdAt": "2026-12-06 16:35（Asia/Shanghai）"
         }
       ],
-      "summary": "qntm 铭文是本轮新写入的、建立在 PQSB 金库上的比特币铭文跟踪项。社区把部署者写为 @CryptoPoltr，总量口径为 21,000。@dami16z（约 7,700 粉，3 赞）在 12 月 6 日 21:22（Asia/Shanghai）发了自己做的索引页 https://qntm-chain-index.pages.dev/ ，并写当前最大问题是「怎么算已确认」：铭文先打进 PQSB 金库地址，链上此时只能看到锁的指纹，等这笔币第一次被花掉才会露出完整锁结构；在按部署者最新提议的规则下，已确认进度会很少，最终规则还没有定稿。@YL20020628（约 1,400 粉）建议先转出以核验是否符合 PQSB 规范，再按原铸造顺序索引到 21,000 张，这也只是讨论意见。@btcfugui（约 306 粉）把它写成 qbrc-20 / qntm 社区的临时实验性 mint（打进 PQSB 金库），并称当时已经打完、没有交易市场，同时给出追踪页 https://dami-agent.github.io/qntm-mint-tracker/?mode=all 。窗口内互动很低，规则和索引都还在商量，不要把实验性铸造写成已经可交易或已经最终确认的新资产。它和本看板已跟踪的 PQSB 机制、Ord Dropz 工具相关，但是一条有独立名称和供给口径的铭文，故单独记录。这是铭文/公平铸造，不是以图片收藏或白名单为核心的 NFT 发行，不计入 20% 配额。未见榜内或用户重点关注账号点名，KOL 加权为 0。",
+      "summary": "qntm 铭文是本轮新写入的、建立在 PQSB 金库上的比特币铭文跟踪项。社区把部署者写为 @CryptoPoltr，总量口径为 21,000。@dami16z（约 7,700 粉，3 赞）在 12 月 6 日 21:22（Asia/Shanghai）发了自己做的索引页 https://qntm-chain-index.pages.dev/ ，并写当前最大问题是「怎么算已确认」：铭文先打进 PQSB 金库地址，链上此时只能看到锁的指纹，等这笔币第一次被花掉才会露出完整锁结构；在按部署者最新提议的规则下，已确认进度会很少，最终规则还没有定稿。@YL20020628（约 1,400 粉）建议先转出以核验是否符合 PQSB 规范，再按原铸造顺序索引到 21,000 张，这也只是讨论意见。@btcfugui（约 306 粉）把它写成 qbrc-20 / qntm 社区的临时实验性 mint（打进 PQSB 金库），并称当时已经打完、没有交易市场，同时给出追踪页 https://dami-agent.github.io/qntm-mint-tracker/?mode=all 。窗口内互动很低，规则和索引都还在商量，不要把实验性铸造写成已经可交易或已经最终确认的新资产。它和本看板已跟踪的 PQSB 机制、Ord Dropz 工具相关，但是一条有独立名称和供给口径的铭文，故单独记录。这是铭文/公平铸造，不是以图片收藏或白名单为核心的 NFT 发行，不计入 20% 配额。未见榜内或用户重点关注账号点名，KOL 加权为 0。本窗口 @xxlb_（约 4,062 粉，21 赞）在 12 月 7 日 11:41（Asia/Shanghai）把它写成社区临时搞的抗量子实验铭文 qbrc-20 $qntm（BTC），称已经打完、目前没有市场，建议了解即可。这与上一轮「已打完、没有交易市场、索引规则未定稿」的口径一致，本条只刷新声量，不改加入时间。另有人在讨论以太坊上的同名或相近矿工，不能自动当成同一标的。",
       "whyWatch": "有可指出的铭文名、部署者讨论和社区索引页：qntm 被写成打进 PQSB 金库的实验性铭文，总量口径 21,000。但索引规则尚未定稿，有人说已经打完且没有市场，已确认进度取决于还没写死的规则。不要把它写成已经可交易或已经最终确认的新资产，更不要发明价格。进展以部署者 @CryptoPoltr 的规则说明和后续索引为准，并与 PQSB / Ord Dropz 的实验声明一起看。",
       "volume": "本窗口可见的独立讨论不多，互动很低。样本主要是 @dami16z（约 7,700 粉，3 赞）发布并解释新版索引，@YL20020628（约 1,400 粉）提出核验后再按铸造顺序索引的建议，以及 @btcfugui、@galgadottt 等小账号转述铸造进度。未见榜内或用户重点关注账号点名，KOL 加权为 0。"
     },
@@ -292,7 +427,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-05T23:19:00+08:00",
       "firstSeen": "2026-12-04T23:59:58+08:00",
-      "latestAt": "2026-12-07T03:47:35+08:00",
+      "latestAt": "2026-12-07T11:41:35+08:00",
       "kolScore": 10,
       "kolMentions": [
         {
@@ -314,10 +449,16 @@
         "Ord_Dropz",
         "新机制"
       ],
-      "volume": "官号 @EspressoSys（约 12.5 万粉）在 12 月 4 日 23:59（Asia/Shanghai）发布 X Article，随后 00:01 发文宣布公布 PQSB（样本约 165 赞 / 47 转 与 97 赞 / 13 转）。联创 @benafisch（约 9,807 粉）在 00:52 发 Part 2 说明（约 1,071 赞 / 253 转）。OMB 合集创始人 @ZK_shark（约 7.37 万粉）在 09:14 宣布比特币 L1 上首笔量子安全铭文已确认（约 1,695 赞 / 424 转 / 233 回复 / 125 引用）。用户重点关注 @CG_BRC20（约 4.37 万粉）在 09:36 日报（约 32 赞）和 21:25 长文（约 26 赞）把 PQB 与 PQSB、首笔铭文以及 @Ord_Dropz 铸造工具串起来说明。@Ob1_Wan_Satoshi（约 8,046 粉）在 12:59 宣布 Ord Dropz 将开放把文件直接铭进抗量子金库的工具（约 298 赞）。另有 @Valuable（约 3.35 万粉，40 赞）称自己花约 6 小时审计了新版本。@benediktbuenz（约 1.39 万粉）在 23:05 称出现第一笔进入 PQSB 钱包的真实经济交易（9 赞）。KOL 加权 10：用户重点关注 @CG_BRC20 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。本窗口用户重点关注 @CG_BRC20（约 4.37 万粉）在 09:54 日报（25 赞）和 14:19 提问帖（15 赞）再次点名 PQSB / Ord Dropz 工具。KOL 加权仍为 10：用户重点关注 @CG_BRC20 +10，不重复叠加同一人。本窗口用户重点关注 @AKAKAY04（约 1.62 万粉）转评了点名 Quantum Foxes 的打新帖；@zenyield（38 赞）、@qingyuan68、@mchelxy 等给出官方索引 https://quantumsecureinscription.com/verification/，并称 10,000 枚已铸完、市场未开。这是工具落地后的具名铸造声量，KOL 加权仍为 10，不因同一重点关注账号或新收藏条目重复加分。",
-      "whyWatch": "有可指出的新机制名称、研究团队和主网演示：Espresso Systems 公布 Practical Quantum Safe Bitcoin（PQSB），称在不修改比特币协议、不做软分叉的前提下，用哈希一次性签名/谜题把币锁进金库，并给出论文、代码和主网花费演示。此前窗口已出现首笔量子安全铭文确认，以及 Ord Dropz 上的实验性铭文工具。本窗口出现该工具上的具名收藏 Quantum Foxes（10,000 枚已铸完，官方索引已发布，市场尚未开放），由用户重点关注 @AKAKAY04 转评点名。代码仍写实验、尚未正式审计，不能保护未主动迁入金库的旧地址，金库文件丢失则无法转移，也不要写成已经能给普通用户日常使用的抗量子钱包，更不要发明对币价的影响。检索里还出现未经验证的 $PQSB 代币地址，不能当成官方代币。",
-      "summary": "PQSB（Practical Quantum Safe Bitcoin）是本轮新写入的比特币抗量子交易/锁定机制跟踪项，研究团队为 Espresso Systems（官号 @EspressoSys，样本约 12.5 万粉；联创包括耶鲁大学计算机教授 @benafisch 和纽约大学 @benediktbuenz）。官号在 12 月 4 日 23:59（Asia/Shanghai）发出说明长文（https://x.com/EspressoSys/status/2128882010231918709），00:01 宣布正式公布 PQSB，口径是持有人可在现有比特币规则下用抗量子、抗 AI 的哈希签名锁定并花费 BTC，普通笔记本签名约 20 秒、无需软分叉；官号还写 SegWit 版本可走常规内存池，手续费口径来自官号，本看板未核验。@benafisch 在 00:52 的 Part 2 称该方法建立在 StarkWare、Fireblocks 和 Robin Linus 既有研究之上，并写签名时间比此前方案缩短约 3 万倍、不再需要 GPU；这些对比是作者口径。12 月 5 日 09:14，@ZK_shark 宣布首笔量子安全铭文交易已在比特币 L1 确认，铭文锁在 PQSB 金库 UTXO 中，并给出 Reveal Txid 与金库地址，互动样本约 1,695 赞。@Ob1_Wan_Satoshi 在 12:59 宣布 Ord Dropz 将于当晚开放 Quantum Inscriptions：在浏览器里为每件铭文生成哈希锁金库，密钥是本机保存的 vault 文件，并写该工具基于 Espresso 的 PQSB 研究、尚未审计，建议只用亏得起的额度试。用户重点关注 @CG_BRC20 在 09:36 日报和 21:25 长文中按时间线说明：先有 Fireblocks 的 PQB，再有 12 月 3 日试出、12 月 5 日正式公布的更轻量 PQSB，以及首笔铭文示范和 Ord Dropz 铸造工具；他同时提醒这在铭文上短期更可能是实验，后续会不会被拿来炒作还要看。@Valuable 称自己花约 6 小时审计了新版本并认为先前异议点已解决，这是个人声明，不是公开审计报告。@benediktbuenz 在 23:05 提到第一笔进入 PQSB 钱包的真实经济交易，并给出区块浏览器地址，本看板未逐笔核对链上。官号和研究者都写方案仍偏研究、未在项目外完成审查；只保护主动迁入特殊锁的币，不能自动保护中本聪时代或已暴露公钥的地址。检索里有人发布 $PQSB 合约地址，未见官方认领，视为未验证跟风盘。本看板此前已单独跟踪 Fireblocks 的 PQB，二者不是同一套方案，本条只记录 PQSB。这是交易格式/锁定机制，不是 NFT 发行，不计入 20% 配额。KOL 加权 10。本窗口用户重点关注 @CG_BRC20（约 4.37 万粉）继续跟踪：12 月 6 日 09:54（Asia/Shanghai）的日报（25 赞）把 @Ord_Dropz 上基于 PQSB 的后量子铭文铸造工具列为要点，并转述该工具仍是实验、未审计，钱包里不会直接显示这些铭文，金库文件丢了就转不出来，目前也不能挂单；14:19 再发帖（15 赞）问 PQSB 会不会成为这波新一轮的起点。官号本窗口未见新的机制级公告。这是已有跟踪项的声量刷新，不是全新标的。本窗口（2026-12-06 23:17 至 2026-12-07 06:17，Asia/Shanghai）出现以 PQSB 金库铭刻的具名收藏 Quantum Foxes / 量子狐狸：官网 https://quantumsecureinscription.com/ 写明 10,000 枚已全部铭刻完成，索引快照至比特币区块 979,014，并说明经 Ord Dropz 的 Quantum Inscriptions 流程写入 PQSB 金库。用户重点关注 @AKAKAY04 转评了点名该收藏的打新帖。社区称交易市场尚未开放。这是已有 PQSB / Ord Dropz 工具上的一次铸造落地，不是 Espresso 官号的新论文或新方案，本条只刷新声量与时间，不改为全新标的。该收藏已另开条目跟踪。",
+      "volume": "官号 @EspressoSys（约 12.5 万粉）在 12 月 4 日 23:59（Asia/Shanghai）发布 X Article，随后 00:01 发文宣布公布 PQSB（样本约 165 赞 / 47 转 与 97 赞 / 13 转）。联创 @benafisch（约 9,807 粉）在 00:52 发 Part 2 说明（约 1,071 赞 / 253 转）。OMB 合集创始人 @ZK_shark（约 7.37 万粉）在 09:14 宣布比特币 L1 上首笔量子安全铭文已确认（约 1,695 赞 / 424 转 / 233 回复 / 125 引用）。用户重点关注 @CG_BRC20（约 4.37 万粉）在 09:36 日报（约 32 赞）和 21:25 长文（约 26 赞）把 PQB 与 PQSB、首笔铭文以及 @Ord_Dropz 铸造工具串起来说明。@Ob1_Wan_Satoshi（约 8,046 粉）在 12:59 宣布 Ord Dropz 将开放把文件直接铭进抗量子金库的工具（约 298 赞）。另有 @Valuable（约 3.35 万粉，40 赞）称自己花约 6 小时审计了新版本。@benediktbuenz（约 1.39 万粉）在 23:05 称出现第一笔进入 PQSB 钱包的真实经济交易（9 赞）。KOL 加权 10：用户重点关注 @CG_BRC20 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。本窗口用户重点关注 @CG_BRC20（约 4.37 万粉）在 09:54 日报（25 赞）和 14:19 提问帖（15 赞）再次点名 PQSB / Ord Dropz 工具。KOL 加权仍为 10：用户重点关注 @CG_BRC20 +10，不重复叠加同一人。本窗口用户重点关注 @AKAKAY04（约 1.62 万粉）转评了点名 Quantum Foxes 的打新帖；@zenyield（38 赞）、@qingyuan68、@mchelxy 等给出官方索引 https://quantumsecureinscription.com/verification/，并称 10,000 枚已铸完、市场未开。这是工具落地后的具名铸造声量，KOL 加权仍为 10，不因同一重点关注账号或新收藏条目重复加分。本窗口用户重点关注 @CG_BRC20（约 4.37 万粉，31 赞）在 12 月 7 日 08:54（Asia/Shanghai）再发 PQSB 专向日报；@dapangdun（约 2.94 万粉，41 赞）在 09:01 写了机制说明。KOL 加权仍为 10：用户重点关注 @CG_BRC20 +10，不重复叠加同一人。",
+      "whyWatch": "有可指出的新机制名称、研究团队和主网演示：Espresso Systems 公布 Practical Quantum Safe Bitcoin（PQSB），称在不修改比特币协议的前提下用哈希一次性签名把币锁进金库。本窗口用户重点关注 @CG_BRC20 继续跟踪：项目方称 SegWit 版生成交易进一步提速、mempool 浏览器已能给测试交易打后量子标签，相关铸造工具和具名铭文仍在落地。代码仍写实验、尚未正式审计，不能保护未主动迁入金库的旧地址，也不要写成已经能给普通用户日常使用的抗量子钱包，更不要发明对币价的影响。检索里出现的未验证 $PQSB 代币不能当成官方资产。",
+      "summary": "PQSB（Practical Quantum Safe Bitcoin）是本轮新写入的比特币抗量子交易/锁定机制跟踪项，研究团队为 Espresso Systems（官号 @EspressoSys，样本约 12.5 万粉；联创包括耶鲁大学计算机教授 @benafisch 和纽约大学 @benediktbuenz）。官号在 12 月 4 日 23:59（Asia/Shanghai）发出说明长文（https://x.com/EspressoSys/status/2128882010231918709），00:01 宣布正式公布 PQSB，口径是持有人可在现有比特币规则下用抗量子、抗 AI 的哈希签名锁定并花费 BTC，普通笔记本签名约 20 秒、无需软分叉；官号还写 SegWit 版本可走常规内存池，手续费口径来自官号，本看板未核验。@benafisch 在 00:52 的 Part 2 称该方法建立在 StarkWare、Fireblocks 和 Robin Linus 既有研究之上，并写签名时间比此前方案缩短约 3 万倍、不再需要 GPU；这些对比是作者口径。12 月 5 日 09:14，@ZK_shark 宣布首笔量子安全铭文交易已在比特币 L1 确认，铭文锁在 PQSB 金库 UTXO 中，并给出 Reveal Txid 与金库地址，互动样本约 1,695 赞。@Ob1_Wan_Satoshi 在 12:59 宣布 Ord Dropz 将于当晚开放 Quantum Inscriptions：在浏览器里为每件铭文生成哈希锁金库，密钥是本机保存的 vault 文件，并写该工具基于 Espresso 的 PQSB 研究、尚未审计，建议只用亏得起的额度试。用户重点关注 @CG_BRC20 在 09:36 日报和 21:25 长文中按时间线说明：先有 Fireblocks 的 PQB，再有 12 月 3 日试出、12 月 5 日正式公布的更轻量 PQSB，以及首笔铭文示范和 Ord Dropz 铸造工具；他同时提醒这在铭文上短期更可能是实验，后续会不会被拿来炒作还要看。@Valuable 称自己花约 6 小时审计了新版本并认为先前异议点已解决，这是个人声明，不是公开审计报告。@benediktbuenz 在 23:05 提到第一笔进入 PQSB 钱包的真实经济交易，并给出区块浏览器地址，本看板未逐笔核对链上。官号和研究者都写方案仍偏研究、未在项目外完成审查；只保护主动迁入特殊锁的币，不能自动保护中本聪时代或已暴露公钥的地址。检索里有人发布 $PQSB 合约地址，未见官方认领，视为未验证跟风盘。本看板此前已单独跟踪 Fireblocks 的 PQB，二者不是同一套方案，本条只记录 PQSB。这是交易格式/锁定机制，不是 NFT 发行，不计入 20% 配额。KOL 加权 10。本窗口用户重点关注 @CG_BRC20（约 4.37 万粉）继续跟踪：12 月 6 日 09:54（Asia/Shanghai）的日报（25 赞）把 @Ord_Dropz 上基于 PQSB 的后量子铭文铸造工具列为要点，并转述该工具仍是实验、未审计，钱包里不会直接显示这些铭文，金库文件丢了就转不出来，目前也不能挂单；14:19 再发帖（15 赞）问 PQSB 会不会成为这波新一轮的起点。官号本窗口未见新的机制级公告。这是已有跟踪项的声量刷新，不是全新标的。本窗口（2026-12-06 23:17 至 2026-12-07 06:17，Asia/Shanghai）出现以 PQSB 金库铭刻的具名收藏 Quantum Foxes / 量子狐狸：官网 https://quantumsecureinscription.com/ 写明 10,000 枚已全部铭刻完成，索引快照至比特币区块 979,014，并说明经 Ord Dropz 的 Quantum Inscriptions 流程写入 PQSB 金库。用户重点关注 @AKAKAY04 转评了点名该收藏的打新帖。社区称交易市场尚未开放。这是已有 PQSB / Ord Dropz 工具上的一次铸造落地，不是 Espresso 官号的新论文或新方案，本条只刷新声量与时间，不改为全新标的。该收藏已另开条目跟踪。本窗口（2026-12-07 06:17 至 23:24，Asia/Shanghai）用户重点关注 @CG_BRC20（约 4.37 万粉，31 赞）在 08:54 的日报继续跟踪 PQSB：转述 @EspressoSys CEO @benafisch 称 SegWit 版生成交易提速 20 倍、普通笔记本约 3.5 秒即可生成并可走原有网络广播（此前官号写过约 20 秒，这是新的项目方口径）；@cz_binance 转发了该方案；比特币浏览器 mempool 联创 @mononautical 晒图称已能为 PQSB 交易打上 Post-Quantum 标签，并提到 12 月 2 日、3 日已有测试交易上链、其中一笔由 MARA 矿池收录，这仍是现有规则下的测试，不是比特币主网升级。日报还写 TAP 钱包 v1.0.53 可把铭文、TAP 代币和 DMT 直接铸进抗量子金库，Ord Dropz 计划支持金库间交易，◉RD 出现一笔荷兰拍卖成交，以及 @harto_fr 的 PARASITE 可领。@dapangdun（约 2.94 万粉，41 赞）另发了机制说明。本条只刷新声量与时间，不改为全新标的，也不因同一重点关注账号重复加分。KOL 加权仍为 10。",
       "keyTweets": [
+        {
+          "id": "2129741258424029657",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-07T08:54:19+08:00",
+          "kolScore": 10
+        },
         {
           "id": "2129460589634437395",
           "author": "CG_BRC20",
@@ -369,7 +510,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-05T23:19:00+08:00",
       "firstSeen": "2026-12-05T15:17:51+08:00",
-      "latestAt": "2026-12-05T18:15:16+08:00",
+      "latestAt": "2026-12-07T11:41:35+08:00",
       "kolScore": 10,
       "kolMentions": [
         {
@@ -390,9 +531,9 @@
         "铸造",
         "PQSB"
       ],
-      "volume": "关联账号 @t_wixie（约 6,363 粉）在 15:38（Asia/Shanghai）宣布 10,000 个 Quantum 名额已开放先到先得（约 48 赞），并给出 https://shhhhh.site/quantum/。用户重点关注 @AKAKAY04（约 1.62 万粉）在 18:15 发占名帖，带代码 QS-225B1316（7 赞，展示量样本约 2,244）。华语区独立说明包括 @luyuban69（约 8,526 粉，8 赞）和 @ibtc2023（约 10,278 粉，1 赞，点名 @t_wixie）。窗口内还有不少套用同一占名文案的跟帖，以及一些高粉丝、0 赞的套话回复，不能都算独立研究。KOL 加权 10：用户重点关注 @AKAKAY04 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。",
+      "volume": "关联账号 @t_wixie（约 6,363 粉）在 15:38（Asia/Shanghai）宣布 10,000 个 Quantum 名额已开放先到先得（约 48 赞），并给出 https://shhhhh.site/quantum/。用户重点关注 @AKAKAY04（约 1.62 万粉）在 18:15 发占名帖，带代码 QS-225B1316（7 赞，展示量样本约 2,244）。华语区独立说明包括 @luyuban69（约 8,526 粉，8 赞）和 @ibtc2023（约 10,278 粉，1 赞，点名 @t_wixie）。窗口内还有不少套用同一占名文案的跟帖，以及一些高粉丝、0 赞的套话回复，不能都算独立研究。KOL 加权 10：用户重点关注 @AKAKAY04 +10。未见本次使用的 XHunt 三份 Top 100 榜内账号点名。本窗口 @xxlb_（21 赞）转述公售占位约 759/10,000，刻录时间未定。",
       "whyWatch": "有可指出的铸造页、项目名和玩法：shhhhh Quantum Mint 把铭文直接刻进比特币 L1 上按 PQSB 做成的哈希锁金库，官网为 https://shhhhh.site/quantum/，共 10,000 个 allowlist 名额，用 bc1p 地址和一条带专属代码的 X 帖领取，页面写领取免费、铸造细则稍后公布。用户重点关注 @AKAKAY04 已发占名帖。这是铭文/新锁定机制上的公平铸造跟踪，不是以图片收藏或白名单本身为核心的 NFT 发行，不计入 20% 配额。官网写方法来自 Espresso 的 PQSB、尚未审计；本看板抓取页面时名额计数未稳定显示，也不要写成已经开铸或已经确认安全的机会。",
-      "summary": "shhhhh Quantum Mint 是本轮新写入的比特币 L1 量子安全铭文铸造跟踪项，铸造页为 https://shhhhh.site/quantum/，窗口内由 @t_wixie（约 6,363 粉）在 12 月 5 日 15:38（Asia/Shanghai）宣布 10,000 个名额先到先得开放领取（约 48 赞）。官网把每件铭文写成直接刻进哈希锁金库，不另做软分叉或新链，方法注明为 2026 年 12 月 Espresso Systems 的 PQSB，并写尚未审计、每个金库只能花费一次、花费后会回到普通地址。领取步骤是提交 Taproot（bc1p）地址和 X 账号、发一条含专属 QS- 代码的公开帖，再回填帖子链接；页面写每个地址和每个 X 账号限 1 个、领取免费、铸造细节稍后在同一页公布。@t_wixie 在 15:17 还公布了一笔「bitcoin is safe」铭文锁进金库的演示（txid 与金库地址写在帖中），与官网「Our live proof」一致。用户重点关注 @AKAKAY04 在 18:15 发占名帖（7 赞）并写出代码 QS-225B1316。@luyuban69 等中文说明还写过已领/剩余名额数字，这些是发帖时的页面转述，本看板抓取该页时计数未稳定渲染，也看到页面出现过「allowlist isn't open yet」的提示，因此不以某一时刻的剩余名额为准。窗口内大量重复占名文案和 0 赞套话回复不能当作独立声量。这是铭文铸造，不是 NFT 发行，不计入 20% 配额。不要写成已经开铸、已经审计或已经可以安全把大额资金锁进金库。KOL 加权 10。",
+      "summary": "shhhhh Quantum Mint 是本轮新写入的比特币 L1 量子安全铭文铸造跟踪项，铸造页为 https://shhhhh.site/quantum/，窗口内由 @t_wixie（约 6,363 粉）在 12 月 5 日 15:38（Asia/Shanghai）宣布 10,000 个名额先到先得开放领取（约 48 赞）。官网把每件铭文写成直接刻进哈希锁金库，不另做软分叉或新链，方法注明为 2026 年 12 月 Espresso Systems 的 PQSB，并写尚未审计、每个金库只能花费一次、花费后会回到普通地址。领取步骤是提交 Taproot（bc1p）地址和 X 账号、发一条含专属 QS- 代码的公开帖，再回填帖子链接；页面写每个地址和每个 X 账号限 1 个、领取免费、铸造细节稍后在同一页公布。@t_wixie 在 15:17 还公布了一笔「bitcoin is safe」铭文锁进金库的演示（txid 与金库地址写在帖中），与官网「Our live proof」一致。用户重点关注 @AKAKAY04 在 18:15 发占名帖（7 赞）并写出代码 QS-225B1316。@luyuban69 等中文说明还写过已领/剩余名额数字，这些是发帖时的页面转述，本看板抓取该页时计数未稳定渲染，也看到页面出现过「allowlist isn't open yet」的提示，因此不以某一时刻的剩余名额为准。窗口内大量重复占名文案和 0 赞套话回复不能当作独立声量。这是铭文铸造，不是 NFT 发行，不计入 20% 配额。不要写成已经开铸、已经审计或已经可以安全把大额资金锁进金库。KOL 加权 10。本窗口 @xxlb_（约 4,062 粉，21 赞）在 12 月 7 日 11:41（Asia/Shanghai）把它写成正在公售占位：总量仍是 10,000 张，每张 5,500 sats（发帖称约 2.5U，含 5,000 sats 作为以后解锁的矿工费），当时只定了 759 张（约 7.5%），何时刻录也还没定，并建议先观望。这些进度和标价是发帖转述，本看板未在本轮重新抓取官网计数。本条只刷新声量，不改加入时间。",
       "keyTweets": [
         {
           "id": "2129157650508341524",
@@ -623,7 +764,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-03T23:20:00+08:00",
       "firstSeen": "2026-12-03T04:19:45+08:00",
-      "latestAt": "2026-12-03T10:53:40+08:00",
+      "latestAt": "2026-12-07T08:54:19+08:00",
       "kolScore": 10,
       "kolMentions": [
         {
@@ -645,7 +786,7 @@
       ],
       "volume": "官号 @lifofifo（约 2.87 万粉）宣布帖样本约 188 赞 / 40 转 / 28 回复 / 7 引用。用户重点关注 @CG_BRC20（约 4.37 万粉）在 12 月 3 日日报中将其列为要点，该日报样本约 40 赞。另有独立账号在回复里确认零手续费和不可撤销出售。KOL 加权 10。",
       "whyWatch": "有可指出的产品名、创始人官号和已上线的铭文荷兰拍卖玩法：现价买或按时间表提前报较低价，2-of-2 多签防止卖家开拍后撤单，官号称零平台费，拍卖页可核对为 https://ord.net/auctions。用户重点关注账号已写入当日要点。参与前要把铭文或 BTC 存进拍卖钱包；这是新上线的交易机制，不是已经验证过的安全收益。不要写成稳赚机会，也不要发明成交额或费率以外的数字。",
-      "summary": "◉RD（创始人官号 @lifofifo，样本约 2.87 万粉）宣布铭文荷兰拍卖已上线：官号原文写 Dutch auctions are now live on ◉RD with zero marketplace fees，买家可按现价买，也可按时间表提前报较低价；与 ◉RD 的 2-of-2 多签用于防止卖家一旦开拍就撤单。官号宣布帖中的链接跳转到 https://ord.net/auctions。用户重点关注 @CG_BRC20 在 12 月 3 日 10:53（Asia/Shanghai）的日报里转述：参与前要把铭文或 BTC 存进拍卖钱包，卖家开拍后不能撤销。官号宣布帖时间为 12 月 3 日 04:19（Asia/Shanghai），落在上一轮检索末段，当时未被写入看板；本轮因 @CG_BRC20 日报点名而收录。这是铭文拍卖/市场协议，不是 NFT 发行或白名单项目，不计入 20% 配额。KOL 加权 10，来自用户重点关注 @CG_BRC20。本看板未核验钱包托管、成交或资金安全，入口以官号和 ord.net 页面为准，谨防仿冒站。",
+      "summary": "◉RD（创始人官号 @lifofifo，样本约 2.87 万粉）宣布铭文荷兰拍卖已上线：官号原文写 Dutch auctions are now live on ◉RD with zero marketplace fees，买家可按现价买，也可按时间表提前报较低价；与 ◉RD 的 2-of-2 多签用于防止卖家一旦开拍就撤单。官号宣布帖中的链接跳转到 https://ord.net/auctions。用户重点关注 @CG_BRC20 在 12 月 3 日 10:53（Asia/Shanghai）的日报里转述：参与前要把铭文或 BTC 存进拍卖钱包，卖家开拍后不能撤销。官号宣布帖时间为 12 月 3 日 04:19（Asia/Shanghai），落在上一轮检索末段，当时未被写入看板；本轮因 @CG_BRC20 日报点名而收录。这是铭文拍卖/市场协议，不是 NFT 发行或白名单项目，不计入 20% 配额。KOL 加权 10，来自用户重点关注 @CG_BRC20。本看板未核验钱包托管、成交或资金安全，入口以官号和 ord.net 页面为准，谨防仿冒站。本窗口用户重点关注 @CG_BRC20 在 12 月 7 日 08:54（Asia/Shanghai）的日报中写：◉RD 创始人 @lifofifo 确认一笔荷兰拍卖成交，降价按区块高度逐档生效，资金由双签钱包管理，平台不能单独动用，用户约 90 天后可自行取回资金。这是已有机制上的成交进展转述，本看板未逐笔核对，本条只刷新时间与声量，不改加入时间。KOL 加权仍为 10。",
       "keyTweets": [
         {
           "id": "2128321744767451234",
@@ -4941,6 +5082,36 @@
   ],
   "archivedSignals": [
     {
+      "name": "Schrodingers（以太薛定谔猫 / @0xFlorent_）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": true,
+      "addedAt": "2026-12-07T23:24:00+08:00",
+      "firstSeen": "2026-12-07T17:24:32+08:00",
+      "latestAt": "2026-12-07T17:24:32+08:00",
+      "archivedAt": "2026-12-07T23:24:00+08:00",
+      "archiveReason": "以图片收藏为核心的以太坊 NFT 发行；本轮合格非受限类新增 M=3，受限类上限 floor(3/4)=0，故写入持久归档。窗口内发帖称公开铸造已到约 95% 并临近关闭，且稀有度可被预计算。不是判定为骗局。保留 addedAt 与去重记录。",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Schrodingers",
+        "薛定谔猫",
+        "以太薛定谔猫",
+        "0xFlorent_",
+        "@0xFlorent_"
+      ],
+      "volume": "本窗口主要由 @yixing_web3（约 6,880 粉，13 赞）在 12 月 7 日 17:24（Asia/Shanghai）记录参与过程，并转述开发者 @0xFlorent_ 的设定。未见用户重点关注或榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的项目名和开发者账号：Schrodingers（以太薛定谔猫）被写成 10,000 只像素猫，所有权挂在哈希一次性签名密钥而非普通钱包地址上，铸造资金进入只能买 CryptoPunk 并永久锁住的金库。这是 NFT 发行，受 20% 配额限制。窗口内已有发帖指出公开铸造接近结束，且稀有度可在铸造前离线算出。不要写成已确认安全或仍大面积可参与的机会。",
+      "summary": "Schrodingers（以太薛定谔猫）是本轮检索到、但因 NFT 配额写入持久归档的以太坊像素收藏。@yixing_web3（约 6,880 粉，13 赞）在 12 月 7 日 17:24（Asia/Shanghai）把它写成匿名开发者 @0xFlorent_ 的实验：10,000 只猫不挂在普通地址上，而归属于由 24 个单词生成的哈希一次性签名密钥；铸造价按 24 小时匀速铸完的目标自动调节，公开窗口约 48 小时，发帖称北京时间 12 月 8 日 17:06 关闭；铸造资金进入金库合约，只能用来买公开挂卖的 CryptoPunk 并永久锁住，作者不能提款。该帖还写当时铸造进度约 8,626/9,042（约 95.4%），金库约 23.4 ETH 且尚未买过 punk，二级只能走合约自带市场；同时指出稀有度可在铸造前离线计算，导致所谓稀有款明显超发。这些数字和缺陷都是发帖转述，本看板未核验合约或成交。因本轮合格非受限类新增为 3、受限类上限为 0，本条不进入默认活跃看板。",
+      "keyTweets": [
+        {
+          "id": "2129869661324104051",
+          "author": "yixing_web3",
+          "createdAt": "2026-12-07T17:24:32+08:00"
+        }
+      ]
+    },
+    {
       "name": "Quantum Punks（@Quantum_Punks）",
       "type": "Fair mint/铸造/打新",
       "status": "观察",
@@ -5884,8 +6055,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-07T06:17:00+08:00",
-    "dataCutoffAt": "2026-12-07T06:17:00+08:00",
+    "updatedAt": "2026-12-07T23:24:00+08:00",
+    "dataCutoffAt": "2026-12-07T23:24:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -5898,9 +6069,9 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 102,
+    "activeNonNft": 105,
     "activeNft": 4,
-    "archivedNft": 24,
+    "archivedNft": 25,
     "keptNft": [
       "Forever Mint（@ForeverMintHQ / SentX）",
       "Hooja（@hoojafun）",
