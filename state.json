@@ -1,9 +1,109 @@
 {
-  "lastCheckedAt": "2026-12-07T23:24:00+08:00",
-  "previousCheckedAt": "2026-12-07T06:17:00+08:00",
-  "windowStart": "2026-12-07T06:17:00+08:00",
+  "lastCheckedAt": "2026-12-08T06:41:00+08:00",
+  "previousCheckedAt": "2026-12-07T23:24:00+08:00",
+  "windowStart": "2026-12-07T23:24:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "CABINS（Unipeg 作者 @0xhadrian / 一币一卡）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-08T06:41:00+08:00",
+      "firstSeen": "2026-12-08T04:21:59+08:00",
+      "latestAt": "2026-12-08T05:47:48+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "CABINS",
+        "cabins",
+        "$CABINS",
+        "Unipeg",
+        "Upeg",
+        "0xhadrian",
+        "@0xhadrian",
+        "图币",
+        "一币一卡",
+        "Robinhood Chain",
+        "0xe3c9982b169420747826d9ddf72264284437d6c5"
+      ],
+      "websites": [],
+      "volume": "本窗口有多个独立账号点名 CABINS。中文说明较完整的是 @Doge_memek（约 688 粉，4 赞，12 月 8 日 05:41 Asia/Shanghai）和 @DGYC999（约 2,341 粉，2 赞，05:24），都把它写成 Unipeg 作者 @0xhadrian 的第二代「一币一卡」实验，并给出合约 0xe3c9982b169420747826d9ddf72264284437d6c5。英文侧 @web3senq（约 244 粉，1 赞，04:50）写明机制：1 个整数代币对应 1 张卡，没有单独的 NFT，卡就是代币；卖掉或转出零头会永久撕毁该卡。另有 @NiksGambles（约 2,717 粉，2 赞）、@iamretardio（约 6,187 粉，6 赞）、@niuniu88688（约 2,761 粉，1 赞）和 @nftsamuraii（约 2,109 粉，1 赞）点名同一合约或「unipeg dev」。@impixxa（约 379 粉，1 赞，05:46）称晚上试了 Upeg dev 新作的图币玩法，并说行情一般、一路出掉几千枚卡牌。未见用户重点关注 @AKAKAY04、@CG_BRC20 或本次使用的 XHunt 三份 Top 100 榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的名称、作者和合约：CABINS 被写成 Unipeg 作者 @0xhadrian 在 Robinhood Chain 上的第二代「一币一卡 / 图币」实验，合约 0xe3c9982b169420747826d9ddf72264284437d6c5。社区口径是 10 万枚代币全量入池，每个整数代币对应一张链上生成的卡；拆分或转出零头可能永久撕毁卡牌，所以存世卡牌只会减少，没有单独铸造。这是代币与卡牌合一的新资产形态，不是以图片收藏或白名单为核心的 NFT 发行，不计入 20% 配额。流动性偏薄、约 1% 手续费去向、以及作者过往项目表现都是发帖口径，不要写成已确认机会。",
+      "summary": "CABINS 是本轮新写入的 Robinhood Chain「一币一卡」跟踪项。@Doge_memek 和 @DGYC999 把它写成 Unipeg 作者 @0xhadrian 的第二代实验：10 万枚代币全量入池，每个整数代币对应一张卡，随机揭示外观，图像全部链上生成；拆分代币时可能永久撕毁卡牌，让存世卡牌越来越少。合约 0xe3c9982b169420747826d9ddf72264284437d6c5。@web3senq 补充：没有单独 NFT，卡就是代币；艺术由下一区块哈希决定，开发者也不能挑选；买入路径是站点上的 Uniswap，而不是侧池；只有整数代币有卡，零头没有卡；若只想卖一部分，要先把杂卡移到前面再整枚卖出。他同时写流动性偏薄（约 1.8 万对约 6.7 万 FDV）以及每次兑换约 1% 进入手续费钱包，这些是发帖口径，本看板未核验池子。@impixxa 说自己试了一口这套图币玩法，审美没问题但行情一般。窗口内没有用户重点关注博主或 XHunt 榜内账号点名。先列为观察：机制具体，但声量不高，且有流动性与手续费风险。",
+      "keyTweets": [
+        {
+          "id": "2130035111651598543",
+          "author": "0xhadrian",
+          "createdAt": "2026-12-08T04:21:59+08:00"
+        },
+        {
+          "id": "2130042344305012898",
+          "author": "web3senq",
+          "createdAt": "2026-12-08T04:50:43+08:00"
+        },
+        {
+          "id": "2130050846666956938",
+          "author": "DGYC999",
+          "createdAt": "2026-12-08T05:24:30+08:00"
+        },
+        {
+          "id": "2130055213172367839",
+          "author": "Doge_memek",
+          "createdAt": "2026-12-08T05:41:51+08:00"
+        },
+        {
+          "id": "2130056475347488996",
+          "author": "impixxa",
+          "createdAt": "2026-12-08T05:46:52+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Resolve（@ResolveCash / Elysium 结果市场代币）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-08T06:41:00+08:00",
+      "firstSeen": "2026-12-07T23:53:00+08:00",
+      "latestAt": "2026-12-08T01:58:47+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Resolve",
+        "ResolveCash",
+        "@ResolveCash",
+        "resolve.cash",
+        "Elysium",
+        "Hyperliquid",
+        "结果市场",
+        "ERC-1155",
+        "0x649607c1D577D9C963e978CbCc7734c16B2320e7"
+      ],
+      "websites": [
+        "https://resolve.cash"
+      ],
+      "volume": "官号 @ResolveCash（约 155 粉，63 赞）在 12 月 7 日 23:53（Asia/Shanghai）宣布 Resolve is live，称 Hyperliquid 的结果市场现在可以在 Elysium 上作为全额抵押、可组合的代币交易，由 HyperCore 结算、不靠预言机，并给出合约 0x649607c1D577D9C963e978CbCc7734c16B2320e7 和 https://resolve.cash。@Flowslikeosmo（约 9.25 万粉）在 12 月 8 日 00:23 转述同一机制，称之为预测市场的新 primitive，并写 early days。@Whale_Alert38（约 9.54 万粉，199 赞）在 01:58 再次写 Resolve 已在 Elysium 上线，并把代币标准写成 ERC-1155。之后 Elysium 日报类帖子把 $SOLVE / @ResolveCash 列进当日涨幅名单，互动很低。未见用户重点关注或本次使用的 XHunt 三份 Top 100 榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的协议名、官号、官网和合约：Resolve（@ResolveCash）自称已上线，把 Hyperliquid 结果市场做成 Elysium 上全额抵押、可组合的代币，结算走 HyperCore。官网 https://resolve.cash，合约 0x649607c1D577D9C963e978CbCc7734c16B2320e7。这是预测市场/结果代币的新机制跟踪，不是 NFT 发行，不计入 20% 配额。官号粉丝很少，传播主要靠转述账号；合约与「无预言机结算」是项目和转述口径，本看板未做链上复验，不要写成已确认的交易机会。",
+      "summary": "Resolve 是本轮新写入的 Elysium 结果市场跟踪项，官号 @ResolveCash。12 月 7 日 23:53（Asia/Shanghai）官号写 Resolve is live：Hyperliquid 的 outcome markets 现在在 Elysium 上作为 fully collateralized、composable tokens 交易，settled by HyperCore with no oracle，并称 Elysium just got a new primitive。合约 0x649607c1D577D9C963e978CbCc7734c16B2320e7，官网 https://resolve.cash。@Whale_Alert38（199 赞）在 12 月 8 日 01:58 把它写成 fully collateralized, composable ERC-1155 tokens，settlement powered by HyperCore。@Flowslikeosmo 同日稍早也按新 primitive 转述，并注明 early days。这些机制描述来自发帖，本看板没有打开合约核验抵押和结算。Elysium 日报把它和一批当日标的放在一起，不能据此判断流动性或涨幅。未见重点关注博主或榜内 KOL 点名，KOL 加权 0。列为观察。",
+      "keyTweets": [
+        {
+          "id": "2129967419032768764",
+          "author": "ResolveCash",
+          "createdAt": "2026-12-07T23:53:00+08:00"
+        },
+        {
+          "id": "2129975097675166198",
+          "author": "Flowslikeosmo",
+          "createdAt": "2026-12-08T00:23:30+08:00"
+        },
+        {
+          "id": "2129999076360167427",
+          "author": "Whale_Alert38",
+          "createdAt": "2026-12-08T01:58:47+08:00"
+        }
+      ]
+    },
     {
       "name": "PARASITE（@harto_fr）",
       "type": "Fair mint/铸造/打新",
@@ -6055,8 +6155,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-07T23:24:00+08:00",
-    "dataCutoffAt": "2026-12-07T23:24:00+08:00",
+    "updatedAt": "2026-12-08T06:41:00+08:00",
+    "dataCutoffAt": "2026-12-08T06:41:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -6069,7 +6169,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 105,
+    "activeNonNft": 107,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
