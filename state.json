@@ -1,9 +1,98 @@
 {
-  "lastCheckedAt": "2026-12-08T23:23:00+08:00",
-  "previousCheckedAt": "2026-12-08T06:41:00+08:00",
-  "windowStart": "2026-12-08T06:41:00+08:00",
+  "lastCheckedAt": "2026-12-09T06:30:00+08:00",
+  "previousCheckedAt": "2026-12-08T23:23:00+08:00",
+  "windowStart": "2026-12-08T23:23:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Pod Network（@poddotnetwork / Exotic 主网上线）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-09T06:30:00+08:00",
+      "firstSeen": "2026-12-09T01:06:12+08:00",
+      "latestAt": "2026-12-09T04:38:26+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Pod Network",
+        "poddotnetwork",
+        "@poddotnetwork",
+        "Exotic",
+        "exoticdotxyz",
+        "@exoticdotxyz",
+        "app.exotic.xyz",
+        "capital markets 2.0"
+      ],
+      "websites": [
+        "http://app.exotic.xyz"
+      ],
+      "volume": "Exotic 官号 @exoticdotxyz（约 618 粉）在 12 月 9 日 01:06（Asia/Shanghai）发帖 Exotic is officially live（727 赞），写明为亚洲和 pre-IPO 的 AI、芯片、机器人公司提供 24/7 敞口，建在 @poddotnetwork 上。Pod 官号 @poddotnetwork（约 1.6 万粉）在 01:10 发帖 Pod Network mainnet is live，称 Exotic 是旗舰应用，Pod 在做 capital markets 2.0 的基础设施：自托管、24/7、fair by design。联合创始人 @dionyziz（约 7,000 粉，36 赞，01:12）长帖回顾：Pod 两年前半从 Common Prefix 分拆，种子轮约 1,300 万美元，投资方包括 a16z crypto CSX、1kx、Lemniscap；今天到了主网，第一个产品 Exotic 公开上线，并给出应用地址 http://app.exotic.xyz。英文账号 @hooeem（约 16.7 万粉，04:29）写 Exotic on Pod 提供前沿 AI、芯片和机器人名称的永续，全天开放；@shivst3r（约 5.1 万粉，17 赞，04:38）写通过自托管永续提供亚洲和 pre-IPO 公司的合成敞口，并称可由 AI agent 经 MCP 交易。另有大量短回复祝贺，不单独计为深度介绍。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 三份 Top 100 榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的链名、官号、旗舰应用和主网上线动作：Pod Network（@poddotnetwork）在 12 月 9 日 01:10（Asia/Shanghai）宣布主网已上线，旗舰应用是 Exotic（@exoticdotxyz，http://app.exotic.xyz）。Exotic 官号同日 01:06 写自己正式上线，提供亚洲及尚未上市的 AI、芯片、机器人公司的 24/7 敞口。这是新链主网加上一种面向难交易资产的永续/合成敞口，不是 NFT 发行，不计入 20% 配额。项目本身已运作约两年半，本轮信号是主网与 Exotic 公开上线，不是从零出现的匿名新盘。机制、杠杆和标的清单来自发帖与社区转述，本看板未打开应用核验，不要写成已确认机会。",
+      "summary": "Pod Network 是本轮新写入的主网上线跟踪项。Pod 官号 @poddotnetwork 在 12 月 9 日 01:10（Asia/Shanghai）宣布主网已上线，旗舰应用为 Exotic。Exotic 官号 @exoticdotxyz 在 01:06 发帖称 Exotic is officially live，为亚洲和 pre-IPO 的 AI、芯片、机器人公司提供 24/7 敞口，建在 Pod 上。@dionyziz 的长帖说明 Pod 从 Common Prefix 分拆约两年半，种子轮约 1,300 万美元，今天主网，第一个产品 Exotic 公开上线，应用地址 http://app.exotic.xyz；他也写早期科研路线后来让位于产品和获客。@hooeem、@shivst3r 等英文账号在 04:29–04:38 转述：Exotic 提供前沿 AI、芯片、机器人以及亚洲和 pre-IPO 公司的永续或合成敞口，自托管，并提到 AI agent 经 MCP 交易。项目并非全新团队，但主网与旗舰应用公开上线发生在本窗口。列为观察。",
+      "keyTweets": [
+        {
+          "id": "2130348231070818670",
+          "author": "exoticdotxyz",
+          "createdAt": "2026-12-09T01:06:12+08:00"
+        },
+        {
+          "id": "2130349209110855857",
+          "author": "poddotnetwork",
+          "createdAt": "2026-12-09T01:10:06+08:00"
+        },
+        {
+          "id": "2130349850583589213",
+          "author": "dionyziz",
+          "createdAt": "2026-12-09T01:12:39+08:00"
+        },
+        {
+          "id": "2130399432680112512",
+          "author": "hooeem",
+          "createdAt": "2026-12-09T04:29:40+08:00"
+        },
+        {
+          "id": "2130401640993677631",
+          "author": "shivst3r",
+          "createdAt": "2026-12-09T04:38:26+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Paird（@Pairdfamily / Elysium 配对交易代币）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-09T06:30:00+08:00",
+      "firstSeen": "2026-12-09T04:18:53+08:00",
+      "latestAt": "2026-12-09T04:38:57+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Paird",
+        "Pairdfamily",
+        "@Pairdfamily",
+        "Paird Protocol",
+        "Elysium",
+        "Enter_Elysium"
+      ],
+      "websites": [],
+      "volume": "官号 @Pairdfamily（约 188 粉，22 赞）在 12 月 9 日 04:18（Asia/Shanghai）发帖：Paird Protocol and token go live tomorrow on @Enter_Elysium。帖文称 Paird token 把一笔配对交易（做多一个市场、做空另一个，带杠杆）做成单个 ERC-20，可按 NAV 铸造和赎回，让人不需要自己开两个永续仓、管保证金和再平衡，就能持有相对价值观点；因为是普通代币，可以交易、放进任意钱包，之后也可以作为其他发行的底层。@Tuteth_（约 3.6 万粉，15 赞，04:38）写自己在帮 Paird 团队通过 AGNT 做上市推广，并说明天协议和代币在 Elysium 上线，把概念比作当初把代币和 RWA 配对的 stonkfun 时刻。其余多为短回复。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 三份 Top 100 榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的协议名、官号和机制：Paird（@Pairdfamily）称协议和代币将于发帖次日在 Elysium（@Enter_Elysium）上线，把配对交易（多一边、空一边，带杠杆）打包成一个可按 NAV 铸造和赎回的 ERC-20。这是新的代币/交易机制，不是 NFT 发行，不计入 20% 配额。官号粉丝很少，上线时间是「明天」的预告，尚未看到已上线确认；推广帖来自自称协助 go-to-market 的 @Tuteth_。不要写成已确认机会。",
+      "summary": "Paird 是本轮新写入的 Elysium 配对交易代币跟踪项。官号 @Pairdfamily 在 12 月 9 日 04:18（Asia/Shanghai）发帖，称 Paird Protocol and token 将于明天在 @Enter_Elysium 上线。机制按官号：一个 Paird token 把配对交易——做多一个市场、做空另一个，并带杠杆——变成单个 ERC-20，用户按 NAV 铸造和赎回，不必自己维护两腿永续、保证金和再平衡；作为普通代币，它可以交易、存放在任意钱包，并可能成为后续发行的底层。@Tuteth_ 在 04:38 表示自己在协助该团队通过 AGNT 做上市推广，并重复明天上线。没有看到合约地址或官网。预告上线，本看板未核验是否已部署。列为观察。",
+      "keyTweets": [
+        {
+          "id": "2130396719611252776",
+          "author": "Pairdfamily",
+          "createdAt": "2026-12-09T04:18:53+08:00"
+        },
+        {
+          "id": "2130401769373204489",
+          "author": "Tuteth_",
+          "createdAt": "2026-12-09T04:38:57+08:00"
+        }
+      ]
+    },
     {
       "name": "eta（@eta_cash / Narrative Token 叙事代币）",
       "type": "新资产/新叙事",
@@ -6278,8 +6367,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-08T23:23:00+08:00",
-    "dataCutoffAt": "2026-12-08T23:23:00+08:00",
+    "updatedAt": "2026-12-09T06:30:00+08:00",
+    "dataCutoffAt": "2026-12-09T06:30:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -6292,7 +6381,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 109,
+    "activeNonNft": 111,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
