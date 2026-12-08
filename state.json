@@ -1,9 +1,132 @@
 {
-  "lastCheckedAt": "2026-12-08T06:41:00+08:00",
-  "previousCheckedAt": "2026-12-07T23:24:00+08:00",
-  "windowStart": "2026-12-07T23:24:00+08:00",
+  "lastCheckedAt": "2026-12-08T23:23:00+08:00",
+  "previousCheckedAt": "2026-12-08T06:41:00+08:00",
+  "windowStart": "2026-12-08T06:41:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "eta（@eta_cash / Narrative Token 叙事代币）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-08T23:23:00+08:00",
+      "firstSeen": "2026-12-08T19:40:23+08:00",
+      "latestAt": "2026-12-08T21:41:03+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "eta",
+        "eta_cash",
+        "@eta_cash",
+        "eta.cash",
+        "Narrative Token",
+        "narrative token",
+        "Narrative Market",
+        "叙事代币",
+        "HyperEVM",
+        "LayerZero",
+        "Hyperliquid"
+      ],
+      "websites": [
+        "https://eta.cash"
+      ],
+      "volume": "官号 @eta_cash（约 107 粉）在 12 月 8 日 19:40（Asia/Shanghai）发创始人长帖（115 赞），自称创始人 Henry Choi，介绍 Narrative Token 与 Narrative Market，官网 https://eta.cash，并写明以邀请制 closed beta 运营。线程第 6 条（19:52）把 narrative token 写成 HyperEVM 上的 ERC-20 枢纽，每个相关资产放在各自链或 HyperEVM 的篮子金库里，跨链由 LayerZero 连接，订单路由到 Hyperliquid（HyperCore 现货/永续、HIP-3、HIP-4 结果市场）。线程第 11 条（19:58）写 narrative token 与 meme 交易在 12 月 10 日 12:00 CET（即 19:00 Asia/Shanghai）开放。英文侧 @LordOfAlts（约 3.1 万粉，228 赞，20:44）称用一个代币拿到整个叙事的敞口；@MookieNFT（约 14.4 万粉，92 赞，21:33）写 closed beta 已开、可交易现货和永续，并注明自己是 eta 的早期合作伙伴；@oG_Terry0x（约 7 万粉，10 赞，21:41）同样写现货和永续已可用、叙事代币 12 月 10 日开放。同一时段还有大量粉丝只有十几人的账号在 @MandoCT、@LordOfAlts 的帖下回复相似的夸赞，像是协同互动，不计入独立声量。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 三份 Top 100 榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的产品名、官号、官网和机制：eta（@eta_cash，https://eta.cash）提出一种新资产形态「narrative token」——一个代币装下一个叙事相关的一篮子资产（加密、RWA、meme、永续、预测市场），官号称其为 HyperEVM 上的 ERC-20，篮子金库由 LayerZero 跨链连接，交易路由到 Hyperliquid。这是新的资产/交易机制，不是 NFT 发行，不计入 20% 配额。但目前是邀请制 closed beta，叙事代币交易要到 12 月 10 日 19:00（Asia/Shanghai）才开放；篮子如何定价、赎回和托管，本看板未核验。官号粉丝很少，英文转述账号里有人自称早期合作伙伴，另有低粉协同回复，不要写成已确认机会。",
+      "summary": "eta 是本轮新写入的「叙事代币」跟踪项，官号 @eta_cash，官网 https://eta.cash。12 月 8 日 19:40（Asia/Shanghai）官号创始人长帖提出 Narrative Token：一个代币持有某个叙事相关的全部资产，把加密、RWA、memecoin、永续和预测市场装进一个篮子，用户买一次叙事就持有整个故事。线程第 6 条写技术结构：narrative token 是 HyperEVM 上的 ERC-20 枢纽，各资产放在篮子金库，LayerZero 负责跨链，订单路由到 Hyperliquid 的 HyperCore、HIP-3 和 HIP-4。产品还包括 Discover、Feed、Trade 和 Studio（把自己看好的叙事做成叙事代币，并从交易量和 AUM 费中分成）。官号写明只做邀请制 closed beta，叙事代币与 meme 交易 12 月 10 日 12:00 CET 开放；线程里还有合伙人 80% 返佣码、前 5,000 名终身 70% 推荐分成等推广条款。@LordOfAlts、@MookieNFT、@oG_Terry0x 等英文账号在 20:44–21:41 转述同一机制，其中 @MookieNFT 自称是 eta 的早期合作伙伴。低粉账号的相似回复不作为独立声量。机制与时间都是官号和转述口径，本看板未打开产品核验。列为观察。",
+      "keyTweets": [
+        {
+          "id": "2130266234784800919",
+          "author": "eta_cash",
+          "createdAt": "2026-12-08T19:40:23+08:00"
+        },
+        {
+          "id": "2130269344508866636",
+          "author": "eta_cash",
+          "createdAt": "2026-12-08T19:52:44+08:00"
+        },
+        {
+          "id": "2130270773449461949",
+          "author": "eta_cash",
+          "createdAt": "2026-12-08T19:58:25+08:00"
+        },
+        {
+          "id": "2130282252135461115",
+          "author": "LordOfAlts",
+          "createdAt": "2026-12-08T20:44:02+08:00"
+        },
+        {
+          "id": "2130294663605022898",
+          "author": "MookieNFT",
+          "createdAt": "2026-12-08T21:33:21+08:00"
+        },
+        {
+          "id": "2130296602187239830",
+          "author": "oG_Terry0x",
+          "createdAt": "2026-12-08T21:41:03+08:00"
+        }
+      ]
+    },
+    {
+      "name": "4Gacha（Four.meme × Renaiss 链上扭蛋模式）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-08T23:23:00+08:00",
+      "firstSeen": "2026-12-07T21:07:08+08:00",
+      "latestAt": "2026-12-08T22:01:01+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "4Gacha",
+        "4GACHA",
+        "$4GACHA",
+        "#4Gacha",
+        "Four.meme",
+        "Four_FORM_",
+        "@Four_FORM_",
+        "fourdotmemezh",
+        "@fourdotmemezh",
+        "Renaiss",
+        "renaissxyz",
+        "Renaiss Fair",
+        "扭蛋",
+        "BNB Chain",
+        "Binance Wallet"
+      ],
+      "websites": [
+        "https://four.meme"
+      ],
+      "volume": "Four 官号 @Four_FORM_（约 29.6 万粉，186 赞）在 12 月 7 日 21:07（Asia/Shanghai，上一轮窗口之前）发帖 Meet 4Gacha，称之为 A new on-chain primitive：Meme 与代币化美股第一次放进同一个扭蛋池，建在 BNB Chain 上，联合 @renaissxyz 与 @renaissCLTB，获 @BinanceWallet 支持。本窗口内中文社区持续解读：@Tinkerbell_web3（约 4,329 粉，36 赞，09:26）、@ytflzyyds（约 28.7 万粉，26 赞，13:11）、@wuliao_btc（约 8,393 粉，39 赞，14:03）、@qiuqiu232（约 4,601 粉，41 赞，14:20）、@0xMoon（约 4.5 万粉，17 赞，15:30）、@CryptoSociety42（约 3.4 万粉，8 赞，16:50）、@Pink_Piglet002（约 4,841 粉，11 赞，21:57）和 @Noah_nest（约 3,016 粉，22:01）。另有多条内容几乎相同的「链上热点叙事 12.8」列表帖把 #4GACHA 与合约 0x274d884deb465da1edc0f9fa6fa01cebeda6ffff 放在一起，属于重复搬运。也有负面声音：@gsi_qi（21:22）把 4Gacha 和 Four 以往的盘一起骂成 scam，@Leooooo_d（22:53）问 4GACHA 还建设吗。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 三份 Top 100 榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "有可指出的模式名、官号和合作方：4Gacha 是 Four.meme（@Four_FORM_）与 Renaiss 在 BNB Chain 上联合推出的链上扭蛋模式。官号规则：在 4Gacha 模式代币上交易，1U 交易税 = 1 个 credit，多个 4Gacha 代币的 credit 共用；11 个档位（4 到 104 credit）；Chill / Degen 两种波动模式，随机结果由 Renaiss Fair 链上验证；奖品是热门 Meme 和美股代币，可直接领到钱包，或按奖品价值的 97% 换回 credit。这是交易税与扭蛋、Meme 与代币化美股结合的新机制，不是 NFT 发行，不计入 20% 配额。注意区分：社区流传的 $4GACHA 合约 0x274d884deb465da1edc0f9fa6fa01cebeda6ffff 被帖子写成顺着玩法衍生的同名代币，不是官方模式本身。官号发布在上一轮窗口之前，前两轮原始样本里出现过但没有写入看板，本窗口讨论仍在持续，所以本轮补录。抽卡本身接近博彩，且有社区质疑，不要写成已确认机会。",
+      "summary": "4Gacha 是本轮补录的 Four.meme × Renaiss 链上扭蛋模式跟踪项。Four 官号 @Four_FORM_ 在 12 月 7 日 21:07（Asia/Shanghai）发帖：Meet 4Gacha，A new on-chain primitive，Meme 与代币化美股第一次同池，BNB Chain 上线，联合 Renaiss，获 Binance Wallet 支持。规则按官号：4Gacha 模式代币的交易税按 1U = 1 credit 计入，11 档（4–104 credit），Chill / Degen 双模式，Renaiss Fair 链上验证公平性，抽中的 Meme 或美股代币可领到钱包或按 97% 换回 credit。本窗口（12 月 8 日 06:41 之后）中文账号继续拆解：@ytflzyyds 称其为 four 的新机制、meme+美股+gacha 三合一；@wuliao_btc 称是第一个把热门 Meme 和美股代币（bStock）放进同一奖池、交易税直接开扭蛋的玩法；@0xMoon 写奖池约 30 种 RWA 或 Meme 代币、第一周有集卡挑战赛、集齐可得 4,444 USDT 奖金（活动口径）；@qiuqiu232 则从 Four 战略角度讨论，并提醒这是赌博性质的玩法。@gsi_qi 公开质疑 Four 出品。同名 $4GACHA 代币合约 0x274d884deb465da1edc0f9fa6fa01cebeda6ffff 是社区衍生叙事载体，帖子也说不是官方模式本身。官号发布时间早于上一轮窗口，前两轮没有写入看板，本轮补录并标为本轮新增。列为观察。",
+      "keyTweets": [
+        {
+          "id": "2129925679613628691",
+          "author": "Four_FORM_",
+          "createdAt": "2026-12-07T21:07:08+08:00"
+        },
+        {
+          "id": "2130168351418905064",
+          "author": "ytflzyyds",
+          "createdAt": "2026-12-08T13:11:26+08:00"
+        },
+        {
+          "id": "2130181401995850195",
+          "author": "wuliao_btc",
+          "createdAt": "2026-12-08T14:03:17+08:00"
+        },
+        {
+          "id": "2130185840131555817",
+          "author": "qiuqiu232",
+          "createdAt": "2026-12-08T14:20:00+08:00"
+        },
+        {
+          "id": "2130203315329978550",
+          "author": "0xMoon",
+          "createdAt": "2026-12-08T15:30:22+08:00"
+        }
+      ]
+    },
     {
       "name": "CABINS（Unipeg 作者 @0xhadrian / 一币一卡）",
       "type": "新资产/新叙事",
@@ -6155,8 +6278,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-08T06:41:00+08:00",
-    "dataCutoffAt": "2026-12-08T06:41:00+08:00",
+    "updatedAt": "2026-12-08T23:23:00+08:00",
+    "dataCutoffAt": "2026-12-08T23:23:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -6169,7 +6292,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 107,
+    "activeNonNft": 109,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
