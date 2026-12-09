@@ -1,9 +1,287 @@
 {
-  "lastCheckedAt": "2026-12-09T23:30:00+08:00",
-  "previousCheckedAt": "2026-12-09T06:30:00+08:00",
-  "windowStart": "2026-12-09T06:30:00+08:00",
+  "lastCheckedAt": "2026-12-10T06:17:00+08:00",
+  "previousCheckedAt": "2026-12-09T23:30:00+08:00",
+  "windowStart": "2026-12-09T23:30:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Tempo 抗量子账户（@tempo / Configurable Accounts 主网上线）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-10T06:17:00+08:00",
+      "firstSeen": "2026-12-09T04:47:54+08:00",
+      "latestAt": "2026-12-10T03:02:02+08:00",
+      "kolScore": 4,
+      "kolMentions": [
+        {
+          "username": "gakonst",
+          "board": "全球",
+          "rank": 80,
+          "score": 4,
+          "label": "全球#80（英文区#90）"
+        }
+      ],
+      "keywords": [
+        "Tempo",
+        "@tempo",
+        "gakonst",
+        "Configurable Accounts",
+        "post-quantum",
+        "抗量子",
+        "SLH-DSA",
+        "ML-DSA",
+        "Post-Quantum Readiness Group",
+        "Stripe"
+      ],
+      "websites": [],
+      "volume": "榜内 @gakonst（Tempo/Paradigm，约 21.4 万粉，全球#80、英文区#90）12 月 10 日 02:28（Asia/Shanghai）发帖称，Tempo 为抗量子准备的可配置账户（Configurable Accounts）已在主网上线，新老账户都能用，老账户一次调用即可升级；下一步是 ML-DSA 和 SLH-DSA 签名（28 赞）。03:02 再发帖说 SLH-DSA 将是 Tempo 第一种抗量子签名类型（72 赞）。此前 @kaidloscopes（约 1.3 万粉）、@Web3Alex_（约 1.5 万粉）、@juandoleal 等转述 Tempo 牵头 27–28 家机构（含 Stripe、Coinbase、Uniswap、Aave、Chainlink）成立抗量子准备小组，目标 2027 年一季度末完成迁移、1 月初上线抗量子密钥。KOL 加权 4：@gakonst 全球#80 +3，双榜再 +1。",
+      "whyWatch": "量子安全是本看板已跟踪的叙事（PQSB、Qins、Mortise 等多在比特币或小链），Tempo 是第一条由支付巨头背书、在主网把账户层改成可换签名算法的新链，还拉了一批大机构做协调。适合当作这条叙事里「大玩家落地」的参照。Tempo 目前没有公开代币，这里只作研究跟踪。",
+      "summary": "Tempo 是 Stripe 与 Paradigm 孵化的支付向新链。本轮新写入，因为其 CTO 级成员 @gakonst 在 12 月 10 日凌晨称：为抗量子准备的可配置账户已在主网上线，老账户可一次调用升级，后续将先支持 SLH-DSA、再加 ML-DSA 签名；配套的抗量子准备小组已有 27–28 家机构参与，目标 2027 年一季度末前完成迁移。列为观察：这是成熟团队在新链上的机制落地，但没有可交易代币，抗量子签名本身也还没上线。",
+      "keyTweets": [
+        {
+          "id": "2130731411577679949",
+          "author": "gakonst",
+          "createdAt": "2026-12-10T02:28:50+08:00",
+          "kolScore": 4
+        },
+        {
+          "id": "2130739768535441714",
+          "author": "gakonst",
+          "createdAt": "2026-12-10T03:02:02+08:00",
+          "kolScore": 4
+        },
+        {
+          "id": "2130678288914006136",
+          "author": "kaidloscopes",
+          "createdAt": "2026-12-09T22:57:44+08:00"
+        },
+        {
+          "id": "2130680009002201572",
+          "author": "juandoleal",
+          "createdAt": "2026-12-09T23:04:34+08:00"
+        },
+        {
+          "id": "2130404021345120479",
+          "author": "Web3Alex_",
+          "createdAt": "2026-12-09T04:47:54+08:00"
+        }
+      ]
+    },
+    {
+      "name": "QNTC（QTC-20 以太坊 calldata 铭文）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-10T06:17:00+08:00",
+      "firstSeen": "2026-12-09T00:05:26+08:00",
+      "latestAt": "2026-12-10T00:49:18+08:00",
+      "kolScore": 0,
+      "kolMentions": null,
+      "keywords": [
+        "QNTC",
+        "QTC-20",
+        "QTC20",
+        "qtc20protocol",
+        "@qtc20protocol",
+        "以太坊铭文",
+        "calldata",
+        "inscription",
+        "fair mint",
+        "quantum"
+      ],
+      "websites": [],
+      "volume": "目前几乎只有项目号 @qtc20protocol（约 39 粉）在发：12 月 9 日 00:05 起介绍 QTC-20 是以太坊上的铭文协议，部署 tick、铸造、交易都写在 calldata 里，没有代币合约，由索引器按公开规则记账；12 月 9 日 18:09 公布首个 tick QNTC，总量 2100 万、每份 1000、0.0002 ETH/份；12 月 10 日 00:49（Asia/Shanghai）发「MINT IS LIVE」，另发中文帖说一笔交易可打多份。单帖点赞多在 3–10，没有见到独立研究者或榜内 KOL 跟进。KOL 加权 —。",
+      "whyWatch": "这是本轮唯一的纯铭文公平铸造：没有预售、人人同价、没有合约，玩法接近 2023 年 ETH 铭文（ethscriptions）路线，再套上抗量子的叙事。属于用户优先关注的非 NFT 铸造类，不计入 20% 配额。但声量极小、索引器和官网都未核验，先放观察。",
+      "summary": "QNTC 是 QTC-20 协议在以太坊上的首个铭文 tick。规则（来自项目帖）：铸造就是一笔带一行文本的 ETH 转账，索引器读取 calldata 记余额；总量 2100 万枚、每份 1000 枚、每份 0.0002 ETH，12 月 10 日 00:49（Asia/Shanghai）宣布开打。列为观察：只有项目自己的小号在推，索引器是否公开、余额如何转账交易都还看不到第三方验证，存在纯营销或无人接盘的风险。",
+      "keyTweets": [
+        {
+          "id": "2130706365056520512",
+          "author": "qtc20protocol",
+          "createdAt": "2026-12-10T00:49:18+08:00"
+        },
+        {
+          "id": "2130605867976495263",
+          "author": "qtc20protocol",
+          "createdAt": "2026-12-09T18:09:58+08:00"
+        },
+        {
+          "id": "2130360284493877359",
+          "author": "qtc20protocol",
+          "createdAt": "2026-12-09T01:54:06+08:00"
+        },
+        {
+          "id": "2130635959872167957",
+          "author": "qtc20protocol",
+          "createdAt": "2026-12-09T20:09:32+08:00"
+        },
+        {
+          "id": "2130332938663600224",
+          "author": "qtc20protocol",
+          "createdAt": "2026-12-09T00:05:26+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Mortise（@mortisevault / Robinhood Chain 抗量子 AI 代理金库）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-10T06:17:00+08:00",
+      "firstSeen": "2026-12-09T07:08:28+08:00",
+      "latestAt": "2026-12-10T03:57:19+08:00",
+      "kolScore": 0,
+      "kolMentions": null,
+      "keywords": [
+        "Mortise",
+        "MORTISE",
+        "$MORTISE",
+        "mortisevault",
+        "@mortisevault",
+        "Bellwether",
+        "SLH-DSA",
+        "HSS",
+        "x402",
+        "Robinhood Chain",
+        "0x616a037cc0fc9b32dc039112d9c8876045abbcd0"
+      ],
+      "websites": [],
+      "volume": "项目号 @mortisevault（约 270 粉）12 月 9 日 13:18（Asia/Shanghai）发「Mortise 0.6.0 is live」（38 赞）：Bellwether 是链上一串 secp256k1 类曲线的 ECDLP 难题，难题被破解到金库设定的级别时，任何钱包一笔交易即可停掉金库里的代理和模块，资金仍归所有者。@Hermioneee_20 补充 0.6.0 给 x402 加了金库出资的一次性密钥付款，首批主网付款已发出。@Crypto_peet（约 1.4 万粉，21 赞）、@Chainriffs（约 5,800 粉，33 赞，帖文自称市值约 4 万美元，未核验）、@IMDK312 等发推广帖；@DonQuijotech1 给出 Robinhood Chain 合约 0x616a037cc0fc9b32dc039112d9c8876045abbcd0。KOL 加权 —。",
+      "whyWatch": "把「量子威胁到哪了」做成链上可验证的信号，再让 AI 代理金库在信号触发时自动熔断，是本看板没见过的组合；产品与合约都已在 Robinhood Chain 主网。和 Tempo、Qins 同属量子安全叙事，但落在小盘 meme 链上。",
+      "summary": "Mortise 是 Robinhood Chain 上给 AI 代理用的模块化金库：所有者给代理设权限与额度，所有者指令可用 HSS / SLH-DSA 抗量子签名锁住。12 月 9 日发布 0.6.0，新增 Bellwether 量子预警信号和 x402 付款方式。代币 $MORTISE 合约见关键词。列为观察：除项目号外的声量以推广帖为主，市值数字只是帖文口径，合约与代币经济未经本看板核验。",
+      "keyTweets": [
+        {
+          "id": "2130532630567309554",
+          "author": "mortisevault",
+          "createdAt": "2026-12-09T13:18:57+08:00"
+        },
+        {
+          "id": "2130753678361636902",
+          "author": "Hermioneee_20",
+          "createdAt": "2026-12-10T03:57:19+08:00"
+        },
+        {
+          "id": "2130673427388489947",
+          "author": "Crypto_peet",
+          "createdAt": "2026-12-09T22:38:25+08:00"
+        },
+        {
+          "id": "2130439395274522707",
+          "author": "Chainriffs",
+          "createdAt": "2026-12-09T07:08:28+08:00"
+        },
+        {
+          "id": "2130691510064779378",
+          "author": "DonQuijotech1",
+          "createdAt": "2026-12-09T23:50:16+08:00"
+        }
+      ]
+    },
+    {
+      "name": "ArbiPerp（@UseArbiperp / 股票代币与永续资金费率套利）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-10T06:17:00+08:00",
+      "firstSeen": "2026-12-10T01:21:30+08:00",
+      "latestAt": "2026-12-10T04:07:00+08:00",
+      "kolScore": 0,
+      "kolMentions": null,
+      "keywords": [
+        "ArbiPerp",
+        "ARBIPERP",
+        "$ARBIPERP",
+        "UseArbiperp",
+        "@UseArbiperp",
+        "Robinhood Chain",
+        "股票代币",
+        "funding",
+        "资金费率",
+        "Pons v3",
+        "0x8E6cC54ed6fEda8650670900195C926028054900"
+      ],
+      "websites": [],
+      "volume": "项目号 @UseArbiperp（约 90 粉）12 月 10 日 01:21（Asia/Shanghai）宣布在 Robinhood Chain 上线并给出 CA 0x8E6cC54ed6fEda8650670900195C926028054900：持有股票代币、做空对应永续、吃资金费率；01:23 称经 Pons v3 直接进入锁定流动性的 Uniswap v4 池；02:19 称已销毁 20.53 万枚；04:07 称代码已公开。@AliHamza3389（约 3,300 粉）评测称路由不错，但「代币部分按现在部署的方式是坏的」，给 5/10。KOL 加权 —。",
+      "whyWatch": "Robinhood Chain 的股票代币越来越多，ArbiPerp 第一次把「现货股票代币对冲永续、赚资金费」做成看板和可部署的 carry 代理，并把付费使用和代币销毁绑在一起。有 CA、有公开代码，但有独立评测指出代币设计有问题。",
+      "summary": "ArbiPerp 是 Robinhood Chain 上的股票代币资金费率套利工具：看板显示股票代币池与永续的资金费率，路由按次收费，付 10,000 枚代币或 0.001 ETH（用于回购销毁）；项目预告下一步可部署自己的 carry 代理。12 月 10 日凌晨通过 Pons v3 发币。列为观察：团队与粉丝量都很小，第三方评测称代币部署有缺陷，未核验合约。",
+      "keyTweets": [
+        {
+          "id": "2130714466581192968",
+          "author": "UseArbiperp",
+          "createdAt": "2026-12-10T01:21:30+08:00"
+        },
+        {
+          "id": "2130715064873423160",
+          "author": "UseArbiperp",
+          "createdAt": "2026-12-10T01:23:52+08:00"
+        },
+        {
+          "id": "2130729047626031504",
+          "author": "UseArbiperp",
+          "createdAt": "2026-12-10T02:19:26+08:00"
+        },
+        {
+          "id": "2130756116430692360",
+          "author": "UseArbiperp",
+          "createdAt": "2026-12-10T04:07:00+08:00"
+        },
+        {
+          "id": "2130718749581836566",
+          "author": "AliHamza3389",
+          "createdAt": "2026-12-10T01:38:31+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Pangea（@LaunchOnPangea / 一币五链同价发射台）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-10T06:17:00+08:00",
+      "firstSeen": "2026-12-09T02:05:51+08:00",
+      "latestAt": "2026-12-10T00:30:02+08:00",
+      "kolScore": 0,
+      "kolMentions": null,
+      "keywords": [
+        "Pangea",
+        "PANGEA",
+        "$PANGEA",
+        "LaunchOnPangea",
+        "@LaunchOnPangea",
+        "多链发射",
+        "multichain launch",
+        "Robinhood Chain",
+        "Solana",
+        "Base",
+        "BSC"
+      ],
+      "websites": [],
+      "volume": "官号 @LaunchOnPangea（约 5,300 粉）12 月 9 日 18:36（Asia/Shanghai）发近几周更新汇总（39 赞）：每条链可设不同开发者首买、Solana 买单可走任意 Jupiter 路由、发射页重做并可选普通/degen 模式、发射前展示费用去向。@Lennobeer 介绍 Pangea 让一枚代币同时在最多 5 条链（ETH、Base、BSC、Solana、Robinhood Chain）以同一价格上线，平台费 80% 回购销毁 $PANGEA；@Erzo_136 转述官方称已回购销毁 2 亿枚以上，占多链总量 4%。@CryptoThannos（约 7.8 万粉，125 赞）推荐 Pangea 上的一枚 Solana 代币（FT6bn…ar6ea），称其在 4 条链 16 个 meme 之间做跨链手续费分成。KOL 加权 —。",
+      "whyWatch": "多数发射台只做一条链，Pangea 主打一次部署、多链同价同时开盘，并且已有在其上发行的代币被较大账号点名。属于新发行机制，非 NFT。",
+      "summary": "Pangea 是多链代币发射台：一次发币可同时在最多 5 条链按同一价格开盘，平台费大部分用于回购销毁 $PANGEA。本轮因官方更新汇总和多个账号讨论首次写入。列为观察：回购销毁、市值对比等数据均为帖文口径，跨链同价如何维持、流动性如何分布未经核验，推荐帖多带持仓立场。",
+      "keyTweets": [
+        {
+          "id": "2130612447044120959",
+          "author": "LaunchOnPangea",
+          "createdAt": "2026-12-09T18:36:06+08:00"
+        },
+        {
+          "id": "2130701515350249749",
+          "author": "CryptoThannos",
+          "createdAt": "2026-12-10T00:30:02+08:00"
+        },
+        {
+          "id": "2130691378392785326",
+          "author": "Lennobeer",
+          "createdAt": "2026-12-09T23:49:45+08:00"
+        },
+        {
+          "id": "2130363242618704181",
+          "author": "Erzo_136",
+          "createdAt": "2026-12-09T02:05:51+08:00"
+        }
+      ]
+    },
     {
       "name": "Qins（原 Qord / Trac AgentHub 量子金库铭文交易）",
       "type": "新协议/新机制",
@@ -6644,8 +6922,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-09T23:30:00+08:00",
-    "dataCutoffAt": "2026-12-09T23:30:00+08:00",
+    "updatedAt": "2026-12-10T06:17:00+08:00",
+    "dataCutoffAt": "2026-12-10T06:17:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -6658,7 +6936,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 115,
+    "activeNonNft": 120,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
