@@ -1,9 +1,246 @@
 {
-  "lastCheckedAt": "2026-12-09T06:30:00+08:00",
-  "previousCheckedAt": "2026-12-08T23:23:00+08:00",
-  "windowStart": "2026-12-08T23:23:00+08:00",
+  "lastCheckedAt": "2026-12-09T23:30:00+08:00",
+  "previousCheckedAt": "2026-12-09T06:30:00+08:00",
+  "windowStart": "2026-12-09T06:30:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Qins（原 Qord / Trac AgentHub 量子金库铭文交易）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-09T23:30:00+08:00",
+      "firstSeen": "2026-12-08T12:34:55+08:00",
+      "latestAt": "2026-12-09T09:29:02+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keywords": [
+        "Qins",
+        "Qord",
+        "Quantum Ord",
+        "TracNetwork",
+        "@TracNetwork",
+        "Trac",
+        "AgentHub",
+        "Intercom",
+        "TAP Wallet",
+        "TAP 协议",
+        "PQSB",
+        "量子金库",
+        "铭文"
+      ],
+      "websites": [],
+      "volume": "Trac 官号 @TracNetwork（约 4.5 万粉，65 赞）在 12 月 8 日 23:29（Asia/Shanghai）发帖介绍 Qord（Quantum Ord）：让 agent 在比特币上、在抗量子金库之间直接交易铭文，铭文转手和卖家收 BTC 在同一笔交易完成，由 Trac 的 Intercom 点对点撮合，不需要市场联署。@rarity_garden（约 1.46 万粉）12 月 8 日 12:34 首发说明（95 赞），称这是铭文端到端的量子金库交易方案，手续费也从金库出；12 月 9 日 08:19 又写因与 @QbitDotOrg 撞名，Qord 改名为 Qins，AgentHub 安装数过 1,000（40 赞）；08:33 另写可用 TAP Wallet + TapScope 直接把铭文铸进量子金库（51 赞）。用户重点关注 @CG_BRC20 在 12 月 9 日 09:29 的「12.9 饼子热点信息整理」第 8 条写「Qord 上线抗量子金库交易」：锁在抗量子金库的铭文也能买卖，买家收铭文、卖家收 BTC 同一笔交易搞定，不用平台代签，双方需在线，TAP 钱包需 1.0.64 或更新。另有 @SnoopyBTCtrac、@x88btc 等小号转述。KOL 加权 10：用户重点关注 @CG_BRC20 +10。",
+      "whyWatch": "PQSB 等量子金库把铭文锁起来后，原本要先解锁到普通地址才能挂单，失去金库保护。Qins（原 Qord）给出的是金库对金库、同一笔交易成交、没有平台代签的点对点交易方式，直接补上量子铭文这条已跟踪叙事（PQSB、Quantum Foxes 等）的交易环节。有官号、改名说明、钱包版本要求和用户重点关注博主点名。不是 NFT 发行，不计入 20% 配额。双方需同时在线，机制仍新，本看板未实测。",
+      "summary": "Qins（原名 Qord，Quantum Ord）是本轮新写入的比特币铭文交易机制跟踪项，由 Trac（@TracNetwork）在 AgentHub 里作为 agent 应用推出。官号 12 月 8 日 23:29（Asia/Shanghai）介绍：在两只抗量子比特币金库之间直接交易铭文，铭文交付和 BTC 付款在同一笔交易里完成，通过 Trac Intercom 点对点连接买卖双方，无需市场联署方；需要 TAP Wallet 1.0.64 或更新版本，双方都要在线。12 月 9 日因与 @QbitDotOrg 撞名改名为 Qins，AgentHub 安装数据称过 1,000。用户重点关注 @CG_BRC20 在当日日报里收录此事。列为值得盯，属于量子铭文叙事里的交易基础设施，不是已确认的投资机会。",
+      "keyTweets": [
+        {
+          "id": "2130474771997745375",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-09T09:29:02+08:00",
+          "kolScore": 10
+        },
+        {
+          "id": "2130323895068577797",
+          "author": "TracNetwork",
+          "createdAt": "2026-12-08T23:29:30+08:00"
+        },
+        {
+          "id": "2130159161224704300",
+          "author": "rarity_garden",
+          "createdAt": "2026-12-08T12:34:55+08:00"
+        },
+        {
+          "id": "2130457372397064193",
+          "author": "rarity_garden",
+          "createdAt": "2026-12-09T08:19:54+08:00"
+        },
+        {
+          "id": "2130460799399542871",
+          "author": "rarity_garden",
+          "createdAt": "2026-12-09T08:33:31+08:00"
+        }
+      ]
+    },
+    {
+      "name": "CAS20（BNB Chain 合规资产代币标准 / BEP-702）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-09T23:30:00+08:00",
+      "firstSeen": "2026-12-08T11:11:56+08:00",
+      "latestAt": "2026-12-09T23:00:05+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "CAS20",
+        "CAS-20",
+        "BEP-702",
+        "Jenner",
+        "BNB Chain",
+        "BNBCHAIN",
+        "@BNBCHAIN",
+        "BSC",
+        "稳定币",
+        "RWA",
+        "ActivationRegistry",
+        "CAS20Created"
+      ],
+      "websites": [],
+      "volume": "官号 @BNBCHAIN（约 387 万粉）12 月 8 日 11:11（Asia/Shanghai）发帖 Jenner 升级已在 BSC 主网上线（179 赞），列出底层 CAS20 功能；12 月 9 日 21:00 发 CAS20 长串说明（首帖 70 赞）：每个 CAS20 代币创建时永久选定 Stablecoin 或 Asset 类型，原生可选黑/白名单、转账附发票备注、发布一个 NAV 就全部余额重定价、签名授权等；BEP-20 不变，CAS20 面向带规则的资产，钱包和交易所一次集成可覆盖所有 CAS20；并写明 CAS20 仍处于 pre-launch，开放创始发行方联系。23:00 再发一条说明（25 赞）。华语区 @0xawansmith（约 2,946 粉，15 赞，19:34）写在蹲 BSC 新链支持的 cas20 标准「第一个应该有高度」，并说链上 ActivationRegistry 管理员地址仍是 0x0，按 BEP-702 需先治理提案任命管理员再开启，打算监控工厂 CAS20Created 事件。西语媒体 @DiarioBitcoin（约 22 万粉，22:19）与 @BSCDailyN 做了新闻转述。另有自称 JennerChain 的低粉账号（约 237 粉）声称已在其网站开放 CAS20 发行并发 $CAS20 代币，与官方 pre-launch 口径不符。未见用户重点关注博主或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "BNB Chain 在 BEP-20 之外新增的原生资产标准，专门给稳定币和代币化资产（RWA）用：类型二选一、合规名单、付款备注、NAV 一次重定价都写进标准里。这是新资产形态的底层开关，官方口径是已随 Jenner 升级上主网但仍未正式开启。华语区已有人在盯「第一个 CAS20 代币」。不是 NFT，不计入配额。值得盯的是正式开启时间和首批发行方，不是借名发的蹭热度代币。",
+      "summary": "CAS20 是本轮新写入的新资产标准跟踪项。@BNBCHAIN 在 12 月 8 日宣布 Jenner 升级上线 BSC 主网，带来 CAS20 底层功能；12 月 9 日官方长串说明 CAS20 面向稳定币与代币化资产，创建时永久选定 Stablecoin 或 Asset，提供可选黑/白名单、发票备注、NAV 统一重定价、签名授权等原语，BEP-20 不受影响，目前仍是 pre-launch。社区有人按 BEP-702 规则判断管理员尚未任命、开关未开，打算监控首个 CAS20 代币。列为观察。",
+      "keyTweets": [
+        {
+          "id": "2130648747344617524",
+          "author": "BNBCHAIN",
+          "createdAt": "2026-12-09T21:00:21+08:00"
+        },
+        {
+          "id": "2130138278078849275",
+          "author": "BNBCHAIN",
+          "createdAt": "2026-12-08T11:11:56+08:00"
+        },
+        {
+          "id": "2130678878704201933",
+          "author": "BNBCHAIN",
+          "createdAt": "2026-12-09T23:00:05+08:00"
+        },
+        {
+          "id": "2130627021332168903",
+          "author": "0xawansmith",
+          "createdAt": "2026-12-09T19:34:01+08:00"
+        },
+        {
+          "id": "2130668592374993163",
+          "author": "DiarioBitcoin",
+          "createdAt": "2026-12-09T22:19:12+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Etchy（@EtchydotFun / 比特币符文搬上 Solana 发射台）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-09T23:30:00+08:00",
+      "firstSeen": "2026-12-09T13:31:23+08:00",
+      "latestAt": "2026-12-09T20:50:05+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Etchy",
+        "ETCHY",
+        "$ETCHY",
+        "EtchydotFun",
+        "@EtchydotFun",
+        "etchy.fun",
+        "Runes",
+        "符文",
+        "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+        "OPCAT",
+        "Solana",
+        "WBTC"
+      ],
+      "websites": [],
+      "volume": "@cfm_sol（约 3.5 万粉，26 赞）在 12 月 9 日 13:31（Asia/Shanghai）长帖写 $ETCHY 是把比特币符文搬到 Solana 交易的基础设施，CA GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH，认为它在证明能承接更多比特币原生资产的发行、交易与流动性。@HawkFi_（约 6.8 万粉）13:52 的 24 小时热门代币榜把 ETCHY 列第 1，写 Etchy 是以 Solana 速度交易符文的发射台，并预告约 5 天后、约 12 月 13 日四字母符文名解锁前有新动作（涨幅、市值是帖文口径，本看板未核验）。@Shivfreespirit（约 1.39 万粉，31 赞，14:19）写每个代币与 $WBTC 配对、由比特币上真实符文 1:1 支撑，手续费用于回购销毁 ETCHY，称这是把比特币资产带到 Solana 的新 meta。华语区 @IBadirli21592（约 4,476 粉，16:29）中文转述同一 CA 与机制；@0xCeka（20:50）称 Magic Internet Money 是发射台上部署的第一个代币。未见用户重点关注博主或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "把比特币符文做成 Solana 上可秒级买卖的对应代币（帖文口径为 1:1 由真实符文支撑、与 WBTC 配对），再在上面做发射台，是比特币资产与 Solana 交易场的新组合玩法，配合本周 OpenSea 铭文/符文传闻和铭文回暖。有项目官号、原生代币 CA 和多位独立英文/华语账号介绍。不是 NFT，不计入配额。1:1 支撑与赎回机制未经本看板核验，跨链托管是主要风险。",
+      "summary": "Etchy（@EtchydotFun）是本轮新写入的跨链机制跟踪项：把比特币符文搬到 Solana 上交易并提供发射台，原生代币 $ETCHY（Solana CA GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH）。帖文口径为每个符文代币与 WBTC 配对、由比特币上的真实符文 1:1 支撑，手续费回购销毁 ETCHY；HawkFi 转述其预告约 12 月 13 日四字母符文名解锁前后有新动作。12 月 9 日多位英文与华语账号集中介绍。列为观察。",
+      "keyTweets": [
+        {
+          "id": "2130535759295991851",
+          "author": "cfm_sol",
+          "createdAt": "2026-12-09T13:31:23+08:00"
+        },
+        {
+          "id": "2130541018990948703",
+          "author": "HawkFi_",
+          "createdAt": "2026-12-09T13:52:17+08:00"
+        },
+        {
+          "id": "2130547815445045520",
+          "author": "Shivfreespirit",
+          "createdAt": "2026-12-09T14:19:17+08:00"
+        },
+        {
+          "id": "2130580503476715587",
+          "author": "IBadirli21592",
+          "createdAt": "2026-12-09T16:29:10+08:00"
+        },
+        {
+          "id": "2130646162096972119",
+          "author": "0xCeka",
+          "createdAt": "2026-12-09T20:50:05+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Saturn（@saturn_credit / $STRN TGE，STRC 收益稳定币）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-09T23:30:00+08:00",
+      "firstSeen": "2026-12-09T12:17:40+08:00",
+      "latestAt": "2026-12-09T22:13:09+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Saturn",
+        "saturn_credit",
+        "@saturn_credit",
+        "STRN",
+        "$STRN",
+        "USDat",
+        "sUSDat",
+        "STRC",
+        "0x9b0189b80c7041c98ce354531e039b8f0fa7258d",
+        "币安 Alpha"
+      ],
+      "websites": [],
+      "volume": "12 月 9 日 Saturn 治理代币 $STRN TGE：@kucoincom（12:17 Asia/Shanghai）、@bitget、@krakenlistings（20:03，称 STRN 是 USDat 稳定币和 sUSDat 信用单元背后协议的治理与功能代币）相继公告上线。华语区 @congge918（约 3.2 万粉，63 赞，15:16）写这是币安 Alpha 停摆以来第一个 TGE 新项目，并同时上 OKX 和 Bithumb 现货；@luge517（约 7.4 万粉，40 赞，18:08）同样梳理交易所阵容；@2024MacBookPro（35 赞，17:24）贴出合约 0x9b0189b80c7041c98ce354531e039b8f0fa7258d 和池子构成；@0xSleepinRain（约 3.1 万粉，22:13）长文解释 USDat 由代币化美债 1:1 锚定，质押进金库才吃 Strategy 的 STRC 优先股股息，另有高低风险分级金库，并提示 STRC 曾经脱锚；英文 @3liXBT（24 赞）称自己在用其产品。市值数字均为帖文口径，本看板未核验。未见用户重点关注博主或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "whyWatch": "把 Strategy 的 STRC 优先股股息包装成链上收益稳定币（USDat / sUSDat 与分级金库），本轮代币 $STRN 正式 TGE，并同时上多家头部交易所，是「币股」收益类新资产形态的一个具体样本。有合约地址和多位独立华语、英文账号介绍。不是 NFT。项目有机构背景、开盘即上多所，早期性弱于匿名新盘；STRC 脱锚风险与估值偏高是主要风险。",
+      "summary": "Saturn（@saturn_credit）是本轮新写入的新资产跟踪项。它以 Strategy 的 STRC 优先股为底层：USDat 为代币化美债 1:1 支撑的美元稳定币，质押后成为 sUSDat 并获取 STRC 股息，提供高低风险分级金库与借贷产品。12 月 9 日治理代币 $STRN（以太坊合约 0x9b0189b80c7041c98ce354531e039b8f0fa7258d，来自社区帖）TGE，币安 Alpha 首发，KuCoin、Bitget、Kraken 等公告上线，华语区称其为币安 Alpha 停摆后首个新项目。列为观察，不是投资建议。",
+      "keyTweets": [
+        {
+          "id": "2130634384789414240",
+          "author": "krakenlistings",
+          "createdAt": "2026-12-09T20:03:17+08:00"
+        },
+        {
+          "id": "2130562231863779753",
+          "author": "congge918",
+          "createdAt": "2026-12-09T15:16:34+08:00"
+        },
+        {
+          "id": "2130605374193742328",
+          "author": "luge517",
+          "createdAt": "2026-12-09T18:08:00+08:00"
+        },
+        {
+          "id": "2130594365471113223",
+          "author": "2024MacBookPro",
+          "createdAt": "2026-12-09T17:24:15+08:00"
+        },
+        {
+          "id": "2130667066747465767",
+          "author": "0xSleepinRain",
+          "createdAt": "2026-12-09T22:13:09+08:00"
+        },
+        {
+          "id": "2130636196451635209",
+          "author": "3liXBT",
+          "createdAt": "2026-12-09T20:10:29+08:00"
+        }
+      ]
+    },
     {
       "name": "Pod Network（@poddotnetwork / Exotic 主网上线）",
       "type": "新链/主网",
@@ -11,9 +248,17 @@
       "isNftOffering": false,
       "addedAt": "2026-12-09T06:30:00+08:00",
       "firstSeen": "2026-12-09T01:06:12+08:00",
-      "latestAt": "2026-12-09T04:38:26+08:00",
-      "kolScore": 0,
-      "kolMentions": [],
+      "latestAt": "2026-12-09T19:44:47+08:00",
+      "kolScore": 6,
+      "kolMentions": [
+        {
+          "username": "Zeneca",
+          "board": "英文区",
+          "rank": 59,
+          "score": 6,
+          "label": "英文区#59（全球#66）"
+        }
+      ],
       "keywords": [
         "Pod Network",
         "poddotnetwork",
@@ -27,10 +272,16 @@
       "websites": [
         "http://app.exotic.xyz"
       ],
-      "volume": "Exotic 官号 @exoticdotxyz（约 618 粉）在 12 月 9 日 01:06（Asia/Shanghai）发帖 Exotic is officially live（727 赞），写明为亚洲和 pre-IPO 的 AI、芯片、机器人公司提供 24/7 敞口，建在 @poddotnetwork 上。Pod 官号 @poddotnetwork（约 1.6 万粉）在 01:10 发帖 Pod Network mainnet is live，称 Exotic 是旗舰应用，Pod 在做 capital markets 2.0 的基础设施：自托管、24/7、fair by design。联合创始人 @dionyziz（约 7,000 粉，36 赞，01:12）长帖回顾：Pod 两年前半从 Common Prefix 分拆，种子轮约 1,300 万美元，投资方包括 a16z crypto CSX、1kx、Lemniscap；今天到了主网，第一个产品 Exotic 公开上线，并给出应用地址 http://app.exotic.xyz。英文账号 @hooeem（约 16.7 万粉，04:29）写 Exotic on Pod 提供前沿 AI、芯片和机器人名称的永续，全天开放；@shivst3r（约 5.1 万粉，17 赞，04:38）写通过自托管永续提供亚洲和 pre-IPO 公司的合成敞口，并称可由 AI agent 经 MCP 交易。另有大量短回复祝贺，不单独计为深度介绍。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 三份 Top 100 榜内账号点名，KOL 加权为 0。",
+      "volume": "Exotic 官号 @exoticdotxyz（约 618 粉）在 12 月 9 日 01:06（Asia/Shanghai）发帖 Exotic is officially live（727 赞），写明为亚洲和 pre-IPO 的 AI、芯片、机器人公司提供 24/7 敞口，建在 @poddotnetwork 上。Pod 官号 @poddotnetwork（约 1.6 万粉）在 01:10 发帖 Pod Network mainnet is live，称 Exotic 是旗舰应用，Pod 在做 capital markets 2.0 的基础设施：自托管、24/7、fair by design。联合创始人 @dionyziz（约 7,000 粉，36 赞，01:12）长帖回顾：Pod 两年前半从 Common Prefix 分拆，种子轮约 1,300 万美元，投资方包括 a16z crypto CSX、1kx、Lemniscap；今天到了主网，第一个产品 Exotic 公开上线，并给出应用地址 http://app.exotic.xyz。英文账号 @hooeem（约 16.7 万粉，04:29）写 Exotic on Pod 提供前沿 AI、芯片和机器人名称的永续，全天开放；@shivst3r（约 5.1 万粉，17 赞，04:38）写通过自托管永续提供亚洲和 pre-IPO 公司的合成敞口，并称可由 AI agent 经 MCP 交易。另有大量短回复祝贺，不单独计为深度介绍。 12 月 9 日 19:44（Asia/Shanghai）XHunt 英文区#59 / 全球#66 @Zeneca（约 39 万粉，22 赞）发帖称 Exotic 与 Pyth 合作，Pod 主网刚上线、Exotic 是提供亚洲 pre-IPO 半导体、机器人、AI 公司敞口的 DEX；他写明自己是与项目合作帮忙宣传（属合作推广，非独立研究）。KOL 加权 6：@Zeneca 最好名次 59 计 +5，上双榜 +1。",
       "whyWatch": "有可指出的链名、官号、旗舰应用和主网上线动作：Pod Network（@poddotnetwork）在 12 月 9 日 01:10（Asia/Shanghai）宣布主网已上线，旗舰应用是 Exotic（@exoticdotxyz，http://app.exotic.xyz）。Exotic 官号同日 01:06 写自己正式上线，提供亚洲及尚未上市的 AI、芯片、机器人公司的 24/7 敞口。这是新链主网加上一种面向难交易资产的永续/合成敞口，不是 NFT 发行，不计入 20% 配额。项目本身已运作约两年半，本轮信号是主网与 Exotic 公开上线，不是从零出现的匿名新盘。机制、杠杆和标的清单来自发帖与社区转述，本看板未打开应用核验，不要写成已确认机会。",
       "summary": "Pod Network 是本轮新写入的主网上线跟踪项。Pod 官号 @poddotnetwork 在 12 月 9 日 01:10（Asia/Shanghai）宣布主网已上线，旗舰应用为 Exotic。Exotic 官号 @exoticdotxyz 在 01:06 发帖称 Exotic is officially live，为亚洲和 pre-IPO 的 AI、芯片、机器人公司提供 24/7 敞口，建在 Pod 上。@dionyziz 的长帖说明 Pod 从 Common Prefix 分拆约两年半，种子轮约 1,300 万美元，今天主网，第一个产品 Exotic 公开上线，应用地址 http://app.exotic.xyz；他也写早期科研路线后来让位于产品和获客。@hooeem、@shivst3r 等英文账号在 04:29–04:38 转述：Exotic 提供前沿 AI、芯片、机器人以及亚洲和 pre-IPO 公司的永续或合成敞口，自托管，并提到 AI agent 经 MCP 交易。项目并非全新团队，但主网与旗舰应用公开上线发生在本窗口。列为观察。",
       "keyTweets": [
+        {
+          "id": "2130629729556598994",
+          "author": "Zeneca",
+          "createdAt": "2026-12-09T19:44:47+08:00",
+          "kolScore": 6
+        },
         {
           "id": "2130348231070818670",
           "author": "exoticdotxyz",
@@ -1171,7 +1422,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-03T06:50:00+08:00",
       "firstSeen": "2026-12-03T00:00:04+08:00",
-      "latestAt": "2026-12-04T22:50:15+08:00",
+      "latestAt": "2026-12-09T16:59:40+08:00",
       "kolScore": 10,
       "keywords": [
         "LOOP",
@@ -1192,6 +1443,22 @@
         }
       ],
       "keyTweets": [
+        {
+          "id": "2130588177530527751",
+          "author": "AKAKAY04",
+          "createdAt": "2026-12-09T16:59:40+08:00",
+          "kolScore": 10
+        },
+        {
+          "id": "2130463061282603124",
+          "author": "tangyuan131419",
+          "createdAt": "2026-12-09T08:42:30+08:00"
+        },
+        {
+          "id": "2130580272274145373",
+          "author": "Mulight",
+          "createdAt": "2026-12-09T16:28:15+08:00"
+        },
         {
           "id": "2128864462958678392",
           "author": "AKAKAY04",
@@ -1224,9 +1491,9 @@
           "createdAt": "2026-12-03 15:07（Asia/Shanghai）"
         }
       ],
-      "summary": "LOOP（官号 @looplabsmeme，样本约 3.04 万粉）仍是 BNB Chain 上的社区驱动发射台跟踪项，上一轮已记录其仍在预注册、自称限制上币频率，并会先做筛查。本窗口用户重点关注 @AKAKAY04 在 12 月 4 日 22:50（Asia/Shanghai）发帖（5 赞）写「搞一下这个。邮箱注册就行」，链接指向 https://join.looplabs.meme 邀请页；该页卡片文案提到「现在注册 LOOP，可参与平台币空投，也有机会进入首发 MEME 的 NFT 白名单」，这是邀请页自己的营销表述，不是官号在本窗口宣布铸造或空投已经开放，本看板也不把空投写成可领取的机会。官号在 11:07 发帖（18 赞）称最近太兴奋、向团队请了三天假休息；12:00 另发 #LOOP #BNB #MEME 短帖（37 赞），没有新的注册数字或开盘时间。官号还回复 @DEVDAOOfficial 称达成合作，具体协作内容未见展开。截止本轮仍未见发射开始。KOL 加权更新为 10（用户重点关注 @AKAKAY04 +10）。这是代币发射台/积分机制，不是以白名单为核心的 NFT 发行，不计入 20% 配额。",
+      "summary": "LOOP（官号 @looplabsmeme，样本约 3.04 万粉）仍是 BNB Chain 上的社区驱动发射台跟踪项，上一轮已记录其仍在预注册、自称限制上币频率，并会先做筛查。本窗口用户重点关注 @AKAKAY04 在 12 月 4 日 22:50（Asia/Shanghai）发帖（5 赞）写「搞一下这个。邮箱注册就行」，链接指向 https://join.looplabs.meme 邀请页；该页卡片文案提到「现在注册 LOOP，可参与平台币空投，也有机会进入首发 MEME 的 NFT 白名单」，这是邀请页自己的营销表述，不是官号在本窗口宣布铸造或空投已经开放，本看板也不把空投写成可领取的机会。官号在 11:07 发帖（18 赞）称最近太兴奋、向团队请了三天假休息；12:00 另发 #LOOP #BNB #MEME 短帖（37 赞），没有新的注册数字或开盘时间。官号还回复 @DEVDAOOfficial 称达成合作，具体协作内容未见展开。截止本轮仍未见发射开始。KOL 加权更新为 10（用户重点关注 @AKAKAY04 +10）。这是代币发射台/积分机制，不是以白名单为核心的 NFT 发行，不计入 20% 配额。 12 月 9 日官方公布首发 meme 规则：以 300U 的 MEME-NFT（3,000 枚）换取 bonding curve 优先轮资格，毕业后用合约内资金持续回购销毁（帖文口径）。核心仍是发射台与 meme 代币，NFT 是参与凭证，暂不计为 NFT 发行类，但其 NFT 销售部分需留意。",
       "whyWatch": "仍是可核对的具体标的：BNB Chain 上的社区发射台，仍在预注册。本窗口用户重点关注 @AKAKAY04 转发了邮箱注册/邀请页，官号没有宣布发射已经开始，还发帖说团队要休息三天。邀请页文案提到平台币空投和首发 MEME 的 NFT 白名单，这是落地页口径，不是已经开放的铸造或已确认的空投。继续观察，不要写成已经可打新的确认机会。",
-      "volume": "用户重点关注 @AKAKAY04（约 1.62 万粉）在 22:50（Asia/Shanghai）发帖「搞一下这个。邮箱注册就行」（5 赞），指向 https://join.looplabs.meme 的邀请页。官号 @looplabsmeme 现约 3.04 万粉；本窗口互动较高的是 12:00 的 #LOOP 短帖约 37 赞，以及 11:07 称请三天假休息的帖约 18 赞。另有官号回复 @DEVDAOOfficial 称达成合作。KOL 加权 10：用户重点关注 @AKAKAY04 +10。"
+      "volume": "12 月 9 日更新：用户重点关注 @AKAKAY04 在 16:59（Asia/Shanghai）发帖（47 赞），称 LOOP 首发 meme 规则已公布：MEME-NFT 共 3,000 枚（白名单 2,500、公开 500），mint 提前 3 天开放，持 NFT 可优先进入 bonding curve；初始市值 4.2 万、毕业 66.6 万，分优先轮与公开轮间隔 1 小时，单钱包限购 0.2%，交易税 bonding 阶段 10%、毕业后 2%，帖文称主要用于回购销毁与慈善，NFT mint 资金进合约、毕业后自动每 10 秒回购销毁 300 美元；并提到与 @Four_FORM_ 合作联名 NFT、45% $LOOP 挖矿权。华语区 @tangyuan131419（约 3.5 万粉，50 赞，08:42）、@Mulight（约 1.8 万粉，16:28，写单价 300U）、@qmmmike、@mjhuo888、@Hovz0217（写截止 12 月 15 日）同日跟进。以上参数均为帖文口径。KOL 加权仍为 10（@AKAKAY04 已计入，不重复叠加）。 用户重点关注 @AKAKAY04（约 1.62 万粉）在 22:50（Asia/Shanghai）发帖「搞一下这个。邮箱注册就行」（5 赞），指向 https://join.looplabs.meme 的邀请页。官号 @looplabsmeme 现约 3.04 万粉；本窗口互动较高的是 12:00 的 #LOOP 短帖约 37 赞，以及 11:07 称请三天假休息的帖约 18 赞。另有官号回复 @DEVDAOOfficial 称达成合作。KOL 加权 10：用户重点关注 @AKAKAY04 +10。"
     },
     {
       "name": "Note Systems（@notesystems）",
@@ -4082,7 +4349,7 @@
       "type": "新协议/新机制",
       "status": "值得盯",
       "firstSeen": "2026-11-17T22:08:00+08:00",
-      "latestAt": "2026-11-29T18:14:14+08:00",
+      "latestAt": "2026-12-09T20:05:00+08:00",
       "keywords": [
         "zETH",
         "Zeru",
@@ -4094,6 +4361,16 @@
       ],
       "summary": "Zeru Activity Market / zETH（官号 @zerufinance，约 73,195 粉）此前已作为「用链上活跃度决定供给销毁」的新市场跟踪，并记录过首轮 zETH 回购销毁和第二市场 zBASE 上线。本窗口官号在 11 月 29 日 18:14（Asia/Shanghai）发帖（50 赞）称可在 @base 上用 zTokens on Zaps 发行代币：前 30 分钟是 fair rally，所有人（含创建者）按同一价格买入；结束后流动性进入永久锁定的池子，每笔交易产生 ACTIVITY；并写没有创建者免费配额、也没有内部提前入口。发行入口是官号给出的链接，本看板未打开页面或核验合约权限。本窗口未做新的榜内定向检索，KOL 加权保持 0。这不是 NFT 发行，不计入 20% 配额。",
       "keyTweets": [
+        {
+          "id": "2130634817704190137",
+          "author": "zerufinance",
+          "createdAt": "2026-12-09T20:05:00+08:00"
+        },
+        {
+          "id": "2130470208586539478",
+          "author": "zerufinance",
+          "createdAt": "2026-12-09T09:10:54+08:00"
+        },
         {
           "id": "2126983064517497105",
           "author": "zerufinance",
@@ -4120,7 +4397,7 @@
       "addedAt": "2026-11-18T12:25:00+08:00",
       "isNftOffering": false,
       "whyWatch": "在已记录的 zETH / zBASE 机制上，官号本窗口又给出了 Base 上的公平发行路径（统一定价窗口、锁池、无创建者免费配额），这是明确的新产品步骤。合约权限和实际发行结果仍以官方页面与链上为准，不要写成已确认的公平发射机会。",
-      "volume": "本窗口互动最高的是官号 18:14 的 zTokens 说明约 50 赞，账号约 73,195 粉。本窗口未做新的榜内定向检索，KOL 加权为 0。"
+      "volume": "12 月 9 日更新：官号 @zerufinance 09:10（Asia/Shanghai）介绍 $zBASE 用 Base 上的真实链上活跃度决定代币发行中的位置（19 赞），20:05 宣布 $zBASE 拍卖参与者可领取（18 赞）。同日 @1Sonweb3（约 2.3 万粉）批评 zETH 销售时区安排，并称 zBASE 拍卖在 1 万或 1.7 万美元市值参与者目前浮亏（帖文口径）。 本窗口互动最高的是官号 18:14 的 zTokens 说明约 50 赞，账号约 73,195 粉。本窗口未做新的榜内定向检索，KOL 加权为 0。"
     },
     {
       "name": "Rushr（$RUSHR）",
@@ -6367,8 +6644,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-09T06:30:00+08:00",
-    "dataCutoffAt": "2026-12-09T06:30:00+08:00",
+    "updatedAt": "2026-12-09T23:30:00+08:00",
+    "dataCutoffAt": "2026-12-09T23:30:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -6381,7 +6658,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 111,
+    "activeNonNft": 115,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
