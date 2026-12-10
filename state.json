@@ -1,9 +1,319 @@
 {
-  "lastCheckedAt": "2026-12-10T06:17:00+08:00",
-  "previousCheckedAt": "2026-12-09T23:30:00+08:00",
-  "windowStart": "2026-12-09T23:30:00+08:00",
+  "lastCheckedAt": "2026-12-10T23:21:00+08:00",
+  "previousCheckedAt": "2026-12-10T06:17:00+08:00",
+  "windowStart": "2026-12-10T06:17:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "UniSat RGB 测试网（USDT 回归比特币前演练）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "addedAt": "2026-12-10T23:21:00+08:00",
+      "firstSeen": "2026-12-10T18:26:09+08:00",
+      "latestAt": "2026-12-10T20:29:05+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "board": "用户重点关注",
+          "rank": 0,
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "keywords": [
+        "UniSat",
+        "@unisat_wallet",
+        "RGB",
+        "USDT",
+        "RGB USDT",
+        "Signet",
+        "UniSat Inscribe",
+        "PPRGB",
+        "Utexo",
+        "MASKED",
+        "比特币稳定币"
+      ],
+      "websites": [
+        "https://unisat.io"
+      ],
+      "volume": "用户重点关注 @CG_BRC20 12 月 10 日 20:29（Asia/Shanghai）发帖：UniSat 钱包正式开放 RGB 测试，更新到最新版并切到 Signet 测试网即可发测试资产、互相转账，并提醒 USDT 马上要以 RGB 形式回到比特币、转账需先创建 RGB 发票（上限 20 张）。官号 @unisat_wallet（约 18.3 万粉）18:26 发公告（约 196 赞）：钱包 v1.9.0 在 Signet 上支持收发 RGB 测试资产，可用 UniSat Inscribe 自发测试资产，测试期 12 月 10–17 日；USDT 将以桥接 RGB 资产形式上线比特币主网，主网操作步骤与本次测试一致。@juechen6688、@niubainan、@feier031、@8x8x8_x、@ETH116688 等华语账号同日转述教程；@ratsonchain 称已从 MASKED 钱包把 RGB 测试 USDT 转到 UniSat，跨钱包可用。KOL 加权 10：@CG_BRC20 用户重点关注 +10。",
+      "whyWatch": "RGB 上的 USDT 是比特币生态今年最具体的新资产落地之一，现在头部钱包 UniSat 已开放公测，说明离主网更近一步。看板里 Bitlight、SatSea 等 RGB 条目都会受这条进展影响，值得盯主网时间和其他钱包跟进。",
+      "summary": "UniSat 钱包本轮新写入：12 月 10 日起在比特币 Signet 测试网开放 RGB 公测（至 12 月 17 日），可收发和自发 RGB 测试资产；官方称 USDT 将以桥接 RGB 资产形式上线比特币主网，届时操作与测试一致。用户重点关注 @CG_BRC20 第一时间转发教程。测试资产没有价值，主网上线时间未公布。",
+      "keyTweets": [
+        {
+          "id": "2131003266687508651",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-10T20:29:05+08:00",
+          "kolScore": 10
+        },
+        {
+          "id": "2130972328100327567",
+          "author": "unisat_wallet",
+          "createdAt": "2026-12-10T18:26:09+08:00"
+        },
+        {
+          "id": "2130976591950000189",
+          "author": "juechen6688",
+          "createdAt": "2026-12-10T18:43:05+08:00"
+        },
+        {
+          "id": "2130998038462378476",
+          "author": "niubainan",
+          "createdAt": "2026-12-10T20:08:19+08:00"
+        },
+        {
+          "id": "2130985393654808811",
+          "author": "ratsonchain",
+          "createdAt": "2026-12-10T19:18:04+08:00"
+        }
+      ]
+    },
+    {
+      "name": "tzero（@T0dotfun / LayerZero 新链 Zero 的 zrc-20 铭文发射台）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-10T23:21:00+08:00",
+      "firstSeen": "2026-12-10T13:28:10+08:00",
+      "latestAt": "2026-12-10T19:35:33+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "tzero",
+        "T0",
+        "$T0",
+        "T0dotfun",
+        "@T0dotfun",
+        "zrc-20",
+        "Zero",
+        "LayerZero",
+        "ZRO",
+        "铭文",
+        "inscription"
+      ],
+      "websites": [],
+      "volume": "@Curdineth（约 5,100 粉）12 月 10 日 13:28（Asia/Shanghai）长帖介绍（约 69 赞）：tzero 在 LayerZero 新链 Zero 上做 zrc-20 铭文发射台，因为 Zero 在路线图第 5 阶段前不开放智能合约，所以用写在普通交易里的文本铭文加开放索引器记账；$T0 总量 10 亿，49% 以铭文形式按 1 ZRO = 3,250 枚出售（单次最多 32.5 万），当时已铸 1.037 亿（21.2%），募集约 3.19 万 ZRO；另有 11% 空投/积分、7.5% 团队（锁仓）、32.5% 流动性与储备。他同时提示：铭文只是凭证，要等 Zero 能部署合约后才 1:1 兑换代币，没有时间表。@0xbiswasweb3（约 3,100 粉，62 赞）称无预挖、无白名单；@Cryptokasogon 19:35 跟进。KOL 加权 —。",
+      "whyWatch": "Zero 链本身已在看板跟踪；tzero 是在「链上还不能跑合约」时先用铭文做公平铸造的玩法，和 2023 铭文早期很像，属于非 NFT 的代币公平铸造，不受配额限制。",
+      "summary": "tzero 是 LayerZero 新链 Zero 上的 zrc-20 铭文发射台，$T0 铸造已开：一半供应用 ZRO 按固定价格以铭文形式铸造，无预挖、无白名单，铭文要等 Zero 开放合约后才 1:1 兑换成代币。本轮因铸造开启首次写入看板。列为观察：兑换没有时间表，在那之前只是索引器记账的凭证，相关数字为帖文口径。",
+      "keyTweets": [
+        {
+          "id": "2130897340701749289",
+          "author": "Curdineth",
+          "createdAt": "2026-12-10T13:28:10+08:00"
+        },
+        {
+          "id": "2130912024393925103",
+          "author": "0xbiswasweb3",
+          "createdAt": "2026-12-10T14:26:31+08:00"
+        },
+        {
+          "id": "2130989792418509140",
+          "author": "Cryptokasogon",
+          "createdAt": "2026-12-10T19:35:33+08:00"
+        }
+      ]
+    },
+    {
+      "name": "satoshipad（SHRINCS 后量子铭文发射台，同波还有 $ENGRAVE / $QEPE）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-10T23:21:00+08:00",
+      "firstSeen": "2026-12-10T13:21:30+08:00",
+      "latestAt": "2026-12-10T17:16:41+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "satoshipad",
+        "$satoshipad",
+        "SHRINCS",
+        "SHRINCSnet",
+        "后量子",
+        "post-quantum",
+        "铭文",
+        "ordinals",
+        "ENGRAVE",
+        "$ENGRAVE",
+        "EngravedotFun",
+        "QEPE",
+        "$QEPE",
+        "pqc.market",
+        "Solana",
+        "Bitcoin"
+      ],
+      "websites": [
+        "https://satoshipad.io",
+        "https://pqc.market"
+      ],
+      "volume": "@satoshipad_io（开发者自述此前做过 Solana 首个后量子发射台 pqc.market）12 月 10 日 15:01–15:53（Asia/Shanghai）连发：在 pump.fun 发币后，币图会被转成 24×24 像素图并在几分钟内铭刻到比特币上，每条铭文带 SHRINCS（比特币后量子签名方案）签名，可在币页核验 commit/reveal 交易；随后上线「Sealed」模式，铭文上链时加密、币毕业后才公布密钥揭晓。同期 @AlphaSeeker21（约 6 万粉）推 $ENGRAVE（@EngravedotFun，ML-DSA 后量子铭文、WBTC 计价、可把 Solana 代币烧换比特币符文），@cfm_sol、@alphz_ai 推 $QEPE（据称源自 SHRINCSnet 测试网上用多笔交易画出的 Pepe）。背景：榜内 @VitalikButerin 17:16 在回帖里讨论比特币采用 SHRINCS 的升级路径，但没有提到这些项目，故不计加权。KOL 加权 —。",
+      "whyWatch": "比特币后量子签名（SHRINCS）是这两天最热的话题，Solana 上已经冒出多个把它和铭文、发币结合的发射台，属于新机制叙事。看板已有 Etchy（符文搬上 Solana）等条目，这条代表「后量子 + 铭文 + Solana 发射」的新变种。",
+      "summary": "satoshipad 是本轮新写入的发射台：Solana 上发的币会自动生成像素图铭刻到比特币，并带 SHRINCS 后量子签名，还能选择加密铭文、等币毕业再揭晓。同一波还有 $ENGRAVE、$QEPE 等。列为观察：开发者账号粉丝很少，代币和铭文流程未经第三方核验，后量子概念容易被包装成营销，竞品扎堆。",
+      "keyTweets": [
+        {
+          "id": "2130920901935784268",
+          "author": "satoshipad_io",
+          "createdAt": "2026-12-10T15:01:48+08:00"
+        },
+        {
+          "id": "2130921143603208523",
+          "author": "satoshipad_io",
+          "createdAt": "2026-12-10T15:02:45+08:00"
+        },
+        {
+          "id": "2130934025996914972",
+          "author": "satoshipad_io",
+          "createdAt": "2026-12-10T15:53:57+08:00"
+        },
+        {
+          "id": "2130895663462494556",
+          "author": "AlphaSeeker21",
+          "createdAt": "2026-12-10T13:21:30+08:00"
+        },
+        {
+          "id": "2130907354468376644",
+          "author": "cfm_sol",
+          "createdAt": "2026-12-10T14:07:58+08:00"
+        },
+        {
+          "id": "2130954846870376560",
+          "author": "VitalikButerin",
+          "createdAt": "2026-12-10T17:16:41+08:00"
+        }
+      ]
+    },
+    {
+      "name": "QDECAY（供应每小时衰减的工作量铭文）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-10T23:21:00+08:00",
+      "firstSeen": "2026-12-10T10:17:51+08:00",
+      "latestAt": "2026-12-10T10:17:51+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "QDECAY",
+        "qdecay.com",
+        "铭文",
+        "衰减",
+        "GPU",
+        "免费打",
+        "索引器"
+      ],
+      "websites": [
+        "https://qdecay.com"
+      ],
+      "volume": "华语账号 @zsf11221（约 1.15 万粉）12 月 10 日 10:17（Asia/Shanghai）发帖介绍：QDECAY 总量 210 亿、0 预留，未挖出的额度每小时衰减 2,100 万，最终供应由实际挖出量决定；它是铭文式资产，没有 ERC-20 合约，余额靠索引器记账，免费打，但需要计算工作量（作者称普通电脑 3–4 分钟出一张，GPU 更快），并提到还有动态燃烧。目前只检索到这一条独立介绍。KOL 加权 —。",
+      "whyWatch": "供应随时间衰减、靠算力免费打的铭文，是对公平铸造的一种新设计，非 NFT，不受配额限制。",
+      "summary": "QDECAY 是本轮新写入的铭文式资产：免费打但要算力，未打出的额度每小时衰减，最终总量取决于实际打出多少。列为观察：声量只有一个账号，所在链、索引器和规则都未经核验。",
+      "keyTweets": [
+        {
+          "id": "2130849444048552205",
+          "author": "zsf11221",
+          "createdAt": "2026-12-10T10:17:51+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Gapline（$GAPL / Robinhood Chain 配对交易）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-10T23:21:00+08:00",
+      "firstSeen": "2026-12-10T17:10:31+08:00",
+      "latestAt": "2026-12-10T21:04:24+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Gapline",
+        "$GAPL",
+        "GAPL",
+        "gaplinetrade",
+        "@gaplinetrade",
+        "pair trading",
+        "配对交易",
+        "Lighter",
+        "Pons",
+        "Robinhood Chain"
+      ],
+      "websites": [
+        "https://gapline.trade"
+      ],
+      "volume": "官号 @gaplinetrade（不足百粉）12 月 10 日 19:35（Asia/Shanghai）宣布 $GAPL 在 @ponsdotfamily 上线并贴 CA 0x23072859b92d12d6bdd9a205de6aff40f89e51ae（约 38 赞）：Gapline 是 Robinhood Chain 上的配对交易应用，一买一空两条腿作为一个篮子同时发到 Lighter，一条没成交就自动平掉另一条；提供基于 Lighter 价格、资金费、持仓量的配对思路和篮子历史走势，代码与文档公开。21:04 再提醒 dexscreener 上有同名仿盘，以此 CA 为准，仍在 Pons 曲线上。KOL 加权 —。",
+      "whyWatch": "Robinhood Chain 上股票代币和永续的组合玩法在增多（看板已有 ArbiPerp、Paird 等），Gapline 把「股票对加密」的配对交易做成一键篮子，产品已可用。",
+      "summary": "Gapline 是 Robinhood Chain 上的配对交易工具，把多空两条腿打包成一个篮子在 Lighter 上执行，本轮因发币上线首次写入。列为观察：团队与声量极小，已有仿盘，合约和代币设计未核验。",
+      "keyTweets": [
+        {
+          "id": "2130953294906630171",
+          "author": "gaplinetrade",
+          "createdAt": "2026-12-10T17:10:31+08:00"
+        },
+        {
+          "id": "2130989716820361557",
+          "author": "gaplinetrade",
+          "createdAt": "2026-12-10T19:35:15+08:00"
+        },
+        {
+          "id": "2131012155948560858",
+          "author": "langmanyuni",
+          "createdAt": "2026-12-10T21:04:24+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Hookr 后量子门（Post Quantum Gate / Robinhood Chain）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "addedAt": "2026-12-10T23:21:00+08:00",
+      "firstSeen": "2026-12-10T07:00:03+08:00",
+      "latestAt": "2026-12-10T19:20:31+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Hookr",
+        "hookrfun",
+        "@hookrfun",
+        "Post Quantum Gate",
+        "Hook Block",
+        "Codemen",
+        "CODEMEN",
+        "LMS",
+        "RFC 8554",
+        "Robinhood Chain",
+        "后量子"
+      ],
+      "websites": [
+        "https://hookr.fun"
+      ],
+      "volume": "@RobinHubHB（约 2.4 万粉）12 月 9 日 23:00（Asia/Shanghai）日报称 @hookrfun 推出用后量子密钥限制买入的 Robinhood Chain 池子；@IceCraftedArt 12 月 10 日 11:48 说明：钱包登记一次后量子密钥、签一个最长 30 天的会话即可在这类池子买入。@Yuui_732 14:15 拆解一个实际池子：用浏览器生成的 LMS 后量子密钥（RFC 8554）登记和授权各一笔交易，终端和聚合器买不了，路由不放行；@CodemenTech 19:20 汇总本周上线的多种 Hook Block（防夹、限仓、退出时钟等）和匿名发射。KOL 加权 —。",
+      "whyWatch": "把「只有持后量子密钥的钱包才能买」做成池子级别的规则，是发射台层面的新机制，也顺着本周后量子热点。适合和 Mortise、Tempo 等抗量子条目一起看。",
+      "summary": "Hookr 是 Robinhood Chain 上的发射与池子工具，本轮新写入它的「后量子门」：池子可设定只有登记过后量子密钥、会话有效的钱包才能买入。列为观察：主要是功能上线，相关代币与合约未核验，门槛会降低流动性，实际安全收益有限。",
+      "keyTweets": [
+        {
+          "id": "2130799668410126398",
+          "author": "RobinHubHB",
+          "createdAt": "2026-12-10T07:00:03+08:00"
+        },
+        {
+          "id": "2130872323330752847",
+          "author": "IceCraftedArt",
+          "createdAt": "2026-12-10T11:48:46+08:00"
+        },
+        {
+          "id": "2130909173668102440",
+          "author": "Yuui_732",
+          "createdAt": "2026-12-10T14:15:12+08:00"
+        },
+        {
+          "id": "2130986012838965331",
+          "author": "CodemenTech",
+          "createdAt": "2026-12-10T19:20:31+08:00"
+        }
+      ]
+    },
     {
       "name": "Tempo 抗量子账户（@tempo / Configurable Accounts 主网上线）",
       "type": "新链/主网",
@@ -6922,8 +7232,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-10T06:17:00+08:00",
-    "dataCutoffAt": "2026-12-10T06:17:00+08:00",
+    "updatedAt": "2026-12-10T23:21:00+08:00",
+    "dataCutoffAt": "2026-12-10T23:21:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -6936,7 +7246,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 120,
+    "activeNonNft": 126,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
