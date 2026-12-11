@@ -1,9 +1,59 @@
 {
-  "lastCheckedAt": "2026-12-11T06:18:00+08:00",
-  "previousCheckedAt": "2026-12-10T23:21:00+08:00",
-  "windowStart": "2026-12-10T23:21:00+08:00",
+  "lastCheckedAt": "2026-12-11T23:27:21+08:00",
+  "previousCheckedAt": "2026-12-11T06:18:00+08:00",
+  "windowStart": "2026-12-11T06:18:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "BITCARVE（@BITCARVEsol / 按比特币区块节奏、每块只发一个币的 Solana 发射台）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-11T23:27:21+08:00",
+      "firstSeen": "2026-12-11T17:22:02+08:00",
+      "latestAt": "2026-12-11T23:21:42+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "BITCARVE",
+        "BITCARVEsol",
+        "@BITCARVEsol",
+        "$BITCARVE",
+        "bitcarve",
+        "比特币区块发射台",
+        "Raydium LaunchLab",
+        "铭文发射台",
+        "29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP"
+      ],
+      "websites": [],
+      "summary": "BITCARVE 是本轮新写入的发射台：官号 @BITCARVEsol 称它按比特币主网出块节奏发币，每个比特币区块只放出一个发射名额（约每天 144 个），出价最高的项目在下一个比特币区块确认时自动部署到 Solana 的 Raydium LaunchLab，并把该次 Solana 发射的交易哈希、mint 地址和图片用 Taproot 铭文刻到比特币上。社区帖给出地址 29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP，并称第一个比特币区块已经出块、已有项目在发射。列为观察：官号只有约 16 个粉丝，机制和「已出块」都是项目方与回复口径，本看板未核验链上发射或铭文。",
+      "whyWatch": "有可指出的名称、官号和具体玩法：把 Solana 发币名额和比特币出块绑定，一个区块只发一个币，并用优先出价决定谁拿到下一个区块，再把发射记录铭刻到比特币。这是发射台节奏与比特币铭文结合的新机制，属于非 NFT 的代币发行，不计入 20% 配额。但官号粉丝极少，独立讨论主要是回复区的少数账号，地址和「第一个区块已出」未独立核验，不要写成已确认机会。",
+      "volume": "官号 @BITCARVEsol（约 16 粉）12 月 11 日 17:22（Asia/Shanghai）首发介绍 BITCARVE — Bitcoin Block Launchpad：约每 10 分钟一个比特币主网区块，每个区块触发 1 次 Raydium LaunchLab 代币发射，mint、交易哈希和图片经 Taproot Ordinals 刻到比特币。22:52 再次介绍为与比特币心跳同步的 Solana 发射台；22:56 写流程：连接 Phantom 或 Solflare，用优先出价排队（起步 0.01 SOL），下一个比特币主网区块确认后胜出代币自动在 LaunchLab 上线；23:21 写每个比特币区块只能承载一个 BITCARVE 代币，优先出价在 Solana 上锁定，起步 0.01 SOL 加 0.02 SOL 基础费，最高链上出价赢得下一个确认区块。23:08 官号称已通过 Streamflow 锁定 34,906,978 枚 $BITCARVE。中文账号 @mewudi669（约 8,106 粉）22:58–23:17 在官号帖下回复，称「十分钟一个区块，一个区块发一次币」「有人在发射了」，并说第一个比特币区块已经出了、网站正常运行，多次附地址 29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP。@iaura_sol（约 43 粉）23:18 概括为 one btc block = one raydium launch + one taproot inscription，约 1 美元聪可把币的起源刻到比特币，并写 1 launched。其余回复多为合作邀约或泛泛称赞，不计为独立声量。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权 —。",
+      "risk": "官号粉丝极少，项目很新。发射是否真的绑定比特币区块、铭文是否真实写入、以及社区帖给出的地址 29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP 是否为官方代币，本看板均未做链上核验。$BITCARVE 锁定数量来自官号自述。不要把回复里的「已经出块」「有人在发射」当成已验证进展。",
+      "keyTweets": [
+        {
+          "id": "2131318583074644281",
+          "author": "BITCARVEsol",
+          "createdAt": "2026-12-11T17:22:02+08:00"
+        },
+        {
+          "id": "2131401739819741536",
+          "author": "BITCARVEsol",
+          "createdAt": "2026-12-11T22:52:28+08:00"
+        },
+        {
+          "id": "2131407933019959765",
+          "author": "mewudi669",
+          "createdAt": "2026-12-11T23:17:05+08:00"
+        },
+        {
+          "id": "2131408390803042486",
+          "author": "iaura_sol",
+          "createdAt": "2026-12-11T23:18:54+08:00"
+        }
+      ]
+    },
     {
       "name": "Tolly Labs RGB（@TollyLabs / Signet 上的 RGB 交易与发行套件）",
       "type": "新协议/新机制",
@@ -7309,8 +7359,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-11T06:18:00+08:00",
-    "dataCutoffAt": "2026-12-11T06:18:00+08:00",
+    "updatedAt": "2026-12-11T23:27:21+08:00",
+    "dataCutoffAt": "2026-12-11T23:27:21+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -7323,7 +7373,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 128,
+    "activeNonNft": 129,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
