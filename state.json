@@ -1,9 +1,110 @@
 {
-  "lastCheckedAt": "2026-12-11T23:27:21+08:00",
-  "previousCheckedAt": "2026-12-11T06:18:00+08:00",
-  "windowStart": "2026-12-11T06:18:00+08:00",
+  "lastCheckedAt": "2026-12-12T06:26:05+08:00",
+  "previousCheckedAt": "2026-12-11T23:27:21+08:00",
+  "windowStart": "2026-12-11T23:27:21+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Guise（@useguise / $GUISE / 基于 Helius Privacy Rings 的隐私 Solana 交易终端）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-12T06:26:05+08:00",
+      "firstSeen": "2026-12-12T05:31:18+08:00",
+      "latestAt": "2026-12-12T06:16:36+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Guise",
+        "useguise",
+        "@useguise",
+        "$GUISE",
+        "GUISE",
+        "Helius Privacy Rings",
+        "隐私交易终端",
+        "2rX6CLBE8zauRkCcXW7HLQXCmXkSg9xgmksVeJdCVPTa",
+        "useguise.com"
+      ],
+      "websites": [
+        "https://useguise.com/"
+      ],
+      "summary": "Guise 是本轮新写入的 Solana 隐私交易终端。官号 @useguise（约 82 粉）在 12 月 11 日 10:57（Asia/Shanghai）发帖称 $GUISE is live，并给出合约 2rX6CLBE8zauRkCcXW7HLQXCmXkSg9xgmksVeJdCVPTa，称 Guise 是由 Helius Privacy Rings 驱动的全隐私交易终端：每次买入都从一把新的一次性密钥发出，该钱包此前没有交易且不再复用，卖出后 SOL 回到用户余额，链上没有指向交易者的钱包历史；另有 Pulse 新盘一键买入、Boards 自选看板与 1 秒 K 线、拆单买入等。官号后续说明买入流程：用户的隐私余额先付给一个 desk，desk 再自动给一次性钱包注资，用户钱包只在充值和提现时出现。12 月 12 日 05:31（Asia/Shanghai），@RuggedWojak（约 20,448 粉，5 赞）介绍它刚上线，并列出一次性密钥、卖出后 5 到 60 分钟扫回 SOL、服务端限价/止盈/止损，以及质押 50 万枚 $GUISE 可把 0.5% 终端费降为 0。",
+      "whyWatch": "有可指出的产品名、官号、官网和合约：把 Solana 交易终端和 Helius Privacy Rings 结合，每次买入换一个一次性钱包，试图让跟单机器人和链上追踪找不到交易者的主钱包。这是交易执行层的隐私机制，属于非 NFT 的新机制，不计入 20% 配额。但它是 12 月 11 日上午上线、上一轮检索未收录的项目，本轮因窗口内的介绍帖补录；官号粉丝少，独立讨论主要来自少数 Solana 交易账号。",
+      "volume": "窗口内主要由 @RuggedWojak（约 20,448 粉）12 月 12 日 05:31（Asia/Shanghai）介绍；官号 @useguise 在 12 月 12 日 02:48–03:57 回复费用分配：0.5% 交易费与 $GUISE 交易费进入私有池，按 25% 回购销毁、25% 回购进锁定流动性、25% 给质押者、25% 给团队分配。窗口外（12 月 11 日 13:20–17:04）有 @stellarbased（约 4,937 粉）、@DosukaSOL（约 7,631 粉）等账号称其为首个使用 Helius Rings 的终端。@Larpcheckbot（约 9,942 粉）12 月 11 日 13:52 的自动检查给出 50/100，称底层隐私技术真实，但当时终端没有实盘成交、采用托管式 desk 模式，并指出开发者卖出。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "托管式 desk 模式意味着资金经过项目方控制的环节；外部自动检查称上线初期终端实盘成交为零、开发者有卖出。隐私效果、合约和费用分配均未由本看板独立核验。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2131502107702292622",
+          "author": "RuggedWojak",
+          "createdAt": "2026-12-12T05:31:18+08:00"
+        },
+        {
+          "id": "2131221739497546083",
+          "author": "useguise",
+          "createdAt": "2026-12-11T10:57:13+08:00"
+        },
+        {
+          "id": "2131399601848516695",
+          "author": "useguise",
+          "createdAt": "2026-12-11T22:43:59+08:00"
+        },
+        {
+          "id": "2131461011953639819",
+          "author": "useguise",
+          "createdAt": "2026-12-12T02:48:00+08:00"
+        },
+        {
+          "id": "2131265726824546391",
+          "author": "Larpcheckbot",
+          "createdAt": "2026-12-11T13:52:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Astatine（@astatinecore / Jecta 在 Injective 上的工作量证明挖矿资产）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-12T06:26:05+08:00",
+      "firstSeen": "2026-12-11T23:32:16+08:00",
+      "latestAt": "2026-12-12T04:07:37+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Astatine",
+        "astatinecore",
+        "@astatinecore",
+        "jectadotai",
+        "@jectadotai",
+        "$AST",
+        "Injective 挖矿",
+        "PoW SoV"
+      ],
+      "websites": [],
+      "summary": "Astatine 是本轮新写入的 Injective 上的工作量证明挖矿资产，由 Jecta 构建。@jectadotai（约 621 粉，16 赞）在 12 月 11 日 23:32（Asia/Shanghai）发帖称 Astatine goes live on Injective Mainnet next week，并把测试网挖矿称为主网前最后机会；官号 @astatinecore（约 91 粉）23:34 发帖引导到 Injective 测试网体验挖矿，为主网发布做准备。此前官号口径：总量 3,000,000 $AST、9 个独立挖矿节点、团队零分配、由储备驱动的减半、预计挖矿约 27.98 年；难度由 9 个节点按 EMA 自动调整，目标约 180 秒，每 120 个块重定难度；9 个节点都到 4,901 块后测试网阶段结束并做快照。官号还称它是 Injective 上第一个抗量子的价值储存资产，理由是挖矿设计本身抗量子。",
+      "whyWatch": "有可指出的资产名、官号、构建方和具体机制：在 Injective 这条已有链上做比特币式的工作量证明挖矿资产，节点自动调难度、团队零分配、主网预计下周上线。属于非 NFT 的新资产形态，不计入 20% 配额。但声量几乎全来自官号和构建方 @jectadotai，粉丝很少，主网尚未上线，机制参数均为项目方自述。",
+      "volume": "窗口内 @jectadotai（约 621 粉）12 月 11 日 23:32 宣布主网下周上线；@astatinecore（约 91 粉）23:34 发测试网挖矿引导，12 月 12 日 02:30、02:31 回复称下周链上活动会重复，04:07 发 $INJ。测试网阶段数据（75,000+ 笔交易、15,000+ 个块）来自 12 月 10 日 20:01 的官号周报，属窗口外背景。未见独立大号、用户重点关注或榜内账号点名，KOL 加权为 0。",
+      "risk": "官号与构建方粉丝很少，主网尚未上线；供应、节点数、减半和「抗量子」说法均为项目方自述，未独立核验。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2131411753410150603",
+          "author": "jectadotai",
+          "createdAt": "2026-12-11T23:32:16+08:00"
+        },
+        {
+          "id": "2131412245531824516",
+          "author": "astatinecore",
+          "createdAt": "2026-12-11T23:34:13+08:00"
+        },
+        {
+          "id": "2131152815582031928",
+          "author": "astatinecore",
+          "createdAt": "2026-12-11T06:23:20+08:00"
+        }
+      ]
+    },
     {
       "name": "BITCARVE（@BITCARVEsol / 按比特币区块节奏、每块只发一个币的 Solana 发射台）",
       "type": "新协议/新机制",
@@ -12,7 +113,7 @@
       "restricted": false,
       "addedAt": "2026-12-11T23:27:21+08:00",
       "firstSeen": "2026-12-11T17:22:02+08:00",
-      "latestAt": "2026-12-11T23:21:42+08:00",
+      "latestAt": "2026-12-12T05:37:57+08:00",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -29,7 +130,7 @@
       "websites": [],
       "summary": "BITCARVE 是本轮新写入的发射台：官号 @BITCARVEsol 称它按比特币主网出块节奏发币，每个比特币区块只放出一个发射名额（约每天 144 个），出价最高的项目在下一个比特币区块确认时自动部署到 Solana 的 Raydium LaunchLab，并把该次 Solana 发射的交易哈希、mint 地址和图片用 Taproot 铭文刻到比特币上。社区帖给出地址 29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP，并称第一个比特币区块已经出块、已有项目在发射。列为观察：官号只有约 16 个粉丝，机制和「已出块」都是项目方与回复口径，本看板未核验链上发射或铭文。",
       "whyWatch": "有可指出的名称、官号和具体玩法：把 Solana 发币名额和比特币出块绑定，一个区块只发一个币，并用优先出价决定谁拿到下一个区块，再把发射记录铭刻到比特币。这是发射台节奏与比特币铭文结合的新机制，属于非 NFT 的代币发行，不计入 20% 配额。但官号粉丝极少，独立讨论主要是回复区的少数账号，地址和「第一个区块已出」未独立核验，不要写成已确认机会。",
-      "volume": "官号 @BITCARVEsol（约 16 粉）12 月 11 日 17:22（Asia/Shanghai）首发介绍 BITCARVE — Bitcoin Block Launchpad：约每 10 分钟一个比特币主网区块，每个区块触发 1 次 Raydium LaunchLab 代币发射，mint、交易哈希和图片经 Taproot Ordinals 刻到比特币。22:52 再次介绍为与比特币心跳同步的 Solana 发射台；22:56 写流程：连接 Phantom 或 Solflare，用优先出价排队（起步 0.01 SOL），下一个比特币主网区块确认后胜出代币自动在 LaunchLab 上线；23:21 写每个比特币区块只能承载一个 BITCARVE 代币，优先出价在 Solana 上锁定，起步 0.01 SOL 加 0.02 SOL 基础费，最高链上出价赢得下一个确认区块。23:08 官号称已通过 Streamflow 锁定 34,906,978 枚 $BITCARVE。中文账号 @mewudi669（约 8,106 粉）22:58–23:17 在官号帖下回复，称「十分钟一个区块，一个区块发一次币」「有人在发射了」，并说第一个比特币区块已经出了、网站正常运行，多次附地址 29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP。@iaura_sol（约 43 粉）23:18 概括为 one btc block = one raydium launch + one taproot inscription，约 1 美元聪可把币的起源刻到比特币，并写 1 launched。其余回复多为合作邀约或泛泛称赞，不计为独立声量。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权 —。",
+      "volume": "官号 @BITCARVEsol（约 16 粉）12 月 11 日 17:22（Asia/Shanghai）首发介绍 BITCARVE — Bitcoin Block Launchpad：约每 10 分钟一个比特币主网区块，每个区块触发 1 次 Raydium LaunchLab 代币发射，mint、交易哈希和图片经 Taproot Ordinals 刻到比特币。22:52 再次介绍为与比特币心跳同步的 Solana 发射台；22:56 写流程：连接 Phantom 或 Solflare，用优先出价排队（起步 0.01 SOL），下一个比特币主网区块确认后胜出代币自动在 LaunchLab 上线；23:21 写每个比特币区块只能承载一个 BITCARVE 代币，优先出价在 Solana 上锁定，起步 0.01 SOL 加 0.02 SOL 基础费，最高链上出价赢得下一个确认区块。23:08 官号称已通过 Streamflow 锁定 34,906,978 枚 $BITCARVE。中文账号 @mewudi669（约 8,106 粉）22:58–23:17 在官号帖下回复，称「十分钟一个区块，一个区块发一次币」「有人在发射了」，并说第一个比特币区块已经出了、网站正常运行，多次附地址 29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP。@iaura_sol（约 43 粉）23:18 概括为 one btc block = one raydium launch + one taproot inscription，约 1 美元聪可把币的起源刻到比特币，并写 1 launched。其余回复多为合作邀约或泛泛称赞，不计为独立声量。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权 —。 本轮（12 月 11 日 23:27 至 12 月 12 日 06:19，Asia/Shanghai）官号粉丝约 82。官号 12 月 12 日 02:06 再次介绍 Solana 发射与比特币心跳绑定，并称经 Taproot Ordinals 刻入比特币；03:15 发 Solana speed × Bitcoin permanence，称每个新比特币区块自动在 Raydium LaunchLab 部署 1 个代币，并把发射哈希与图片刻到比特币主网；04:30 发 Live now，称连接 Phantom 或 Solflare、链上锁定优先出价（起步 0.01 SOL），即可拥有下一个比特币区块高度。@MoneroCat（约 92 粉）03:48 追问是否类似 engraved runes 但因每块一次而限量；@AbsoluteChadDev（约 105 粉）02:10 提到稀缺性可能带来竞价。其余回复多为合作、互关或推广邀约，不计为独立声量。仍未见重点关注或榜内账号点名。",
       "risk": "官号粉丝极少，项目很新。发射是否真的绑定比特币区块、铭文是否真实写入、以及社区帖给出的地址 29Dzpvrz2oBcDeFHi8RQ4N9WtVLJH71Pevgtf8Aaa2aP 是否为官方代币，本看板均未做链上核验。$BITCARVE 锁定数量来自官号自述。不要把回复里的「已经出块」「有人在发射」当成已验证进展。",
       "keyTweets": [
         {
@@ -51,6 +152,11 @@
           "id": "2131408390803042486",
           "author": "iaura_sol",
           "createdAt": "2026-12-11T23:18:54+08:00"
+        },
+        {
+          "id": "2131486680435614101",
+          "author": "BITCARVEsol",
+          "createdAt": "2026-12-12T04:30:00+08:00"
         }
       ]
     },
@@ -7359,8 +7465,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-11T23:27:21+08:00",
-    "dataCutoffAt": "2026-12-11T23:27:21+08:00",
+    "updatedAt": "2026-12-12T06:26:05+08:00",
+    "dataCutoffAt": "2026-12-12T06:26:05+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -7373,7 +7479,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 129,
+    "activeNonNft": 131,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
