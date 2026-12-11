@@ -2681,6 +2681,14 @@
     if (bOk) return -1;
     return String(a || "").localeCompare(String(b || ""));
   }
+  function formatCaptured(iso) {
+    if (!iso) return "未知";
+    const date = new Date(iso);
+    if (Number.isNaN(date.getTime())) return "未知";
+    const parts = new Intl.DateTimeFormat("en-US", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(date);
+    const get = (type) => parts.find((part) => part.type === type)?.value ?? "";
+    return get("year") + "-" + get("month") + "-" + get("day") + " " + get("hour") + ":" + get("minute");
+  }
   function formatShanghai(iso) {
     if (!iso) return "—";
     const date = new Date(iso);
@@ -2727,6 +2735,7 @@
       aliases: unique([...(row.aliases || []), ...(row.previousNames || []), ...handles]),
       previousIds: unique([...(row.previousIds || []), row.previousId]),
       addedAt: String(row.addedAt || ""),
+      capturedAt: formatCaptured(String(row.capturedAt || row.addedAt || "")),
       type: String(row.type || ""),
       summary: String(row.summary || ""),
       whyWatch: String(row.whyWatch || row.why || ""),
@@ -2804,7 +2813,7 @@
     if (filters.grade !== "all" && grade !== filters.grade) return false;
     const query = filters.query.trim().toLowerCase();
     if (!query) return true;
-    const blob = [signal.name, signal.id, signal.type, signal.summary, signal.whyWatch, signal.volume, signal.status, signal.keywords.join(" "), signal.kolMentionsLabel, signal.tweets.map((tweet) => tweet.title).join(" "), isNew(signal, snapshot) ? "本轮新增" : ""].join(" ").toLowerCase();
+    const blob = [signal.name, signal.id, signal.type, signal.summary, signal.whyWatch, signal.volume, signal.status, signal.keywords.join(" "), signal.kolMentionsLabel, signal.tweets.map((tweet) => tweet.title).join(" "), signal.capturedAt, isNew(signal, snapshot) ? "本轮新增" : ""].join(" ").toLowerCase();
     return blob.includes(query);
   }
   function emptyRatings() {
@@ -2989,6 +2998,7 @@
             ${signal.kolScore > 0 ? `<span class="badge">KOL 加分 ${esc(signal.kolScore)}</span>` : ""}
           </div>
           <div class="name">${esc(signal.name)}</div>
+          <p class="meta captured">抓取时间：${esc(signal.capturedAt)}（东八区）</p>
           <p class="meta">我的评级 · 当前${esc(gradeName(grade))}</p>
           <div class="grades" role="radiogroup" aria-label="${esc(signal.name)}的手动评级">${gradeButtons}<button type="button" data-action="clear" data-id="${esc(signal.id)}" ${grade ? "" : "disabled"}>清除</button></div>
         </th>
@@ -3045,7 +3055,7 @@
         <div><span>截止</span><strong>${esc(formatShanghai(snapshot.lastCheckedAt))}</strong></div>
         <div><span>活跃 NFT</span><strong>${nft}/${active.length}</strong><small>${((nft / (active.length || 1)) * 100).toFixed(1)}%，上限 ${max} 条</small></div>
       </section>
-      <p class="meta">当前数据来自${esc(origin)}。时间按 Asia/Shanghai 显示。NFT/白名单上限 ${Math.round((parsed.quota.maxRatio || 0.2) * 100)}%，${esc(parsed.quota.formula || "")}。${esc(parsed.quota.selectionPriority || "")}</p>
+      <p class="meta">当前数据来自${esc(origin)}。时间按 Asia/Shanghai（东八区）显示。「抓取时间」是该条第一次被监控抓到并写入看板的时间，精确到分钟，不是帖文更早出现的时间。NFT/白名单上限 ${Math.round((parsed.quota.maxRatio || 0.2) * 100)}%，${esc(parsed.quota.formula || "")}。${esc(parsed.quota.selectionPriority || "")}</p>
       ${banner ? `<p class="banner">${esc(banner)}</p>` : ""}
       <label>搜索<input id="query" value="${esc(filters.query)}" placeholder="名称、关键词、推文"></label>
       ${chips("类型", filters.onlyNew ? "new" : filters.type, [["all", "全部"], ["new", "本轮新增"], ...types.map((type) => [type, type])], "type")}
