@@ -1,9 +1,99 @@
 {
-  "lastCheckedAt": "2026-12-12T06:26:05+08:00",
-  "previousCheckedAt": "2026-12-11T23:27:21+08:00",
-  "windowStart": "2026-12-11T23:27:21+08:00",
+  "lastCheckedAt": "2026-12-12T16:28:38+08:00",
+  "previousCheckedAt": "2026-12-12T06:26:05+08:00",
+  "windowStart": "2026-12-12T06:26:05+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Winx（@winxperp / $WINX / Robinhood Chain 上的零知识隐私永续合约 DEX）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-12T16:28:38+08:00",
+      "firstSeen": "2026-12-12T07:05:42+08:00",
+      "latestAt": "2026-12-12T15:14:13+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Winx",
+        "winxperp",
+        "@winxperp",
+        "$WINX",
+        "WINX",
+        "隐私永续",
+        "private perpetual",
+        "Robinhood Chain 永续",
+        "0x955a96c53ae684182091e64ddc6c60356de701d3"
+      ],
+      "websites": [],
+      "summary": "Winx 是本轮新写入的 Robinhood Chain 隐私永续合约 DEX。官号 @winxperp（约 192 粉，13 赞）在 12 月 12 日 07:05（Asia/Shanghai）发帖称 Winx Mainnet is live，并给出合约 0x955a96c53ae684182091e64ddc6c60356de701d3。同一天 07:48，@8wings_（约 22 粉，4 赞）自称 Today, I launched Winx, the private perpetual DEX on Robinhood Chain，称主流永续 DEX 的公开订单簿会在成交前暴露仓位大小、方向和保证金，而 Winx 的每笔交易都用零知识证明封装，链上校验的是证明而不是交易本身，连清算也不暴露信息；手续费用于回购 $WINX 以加深流动性池。列为观察：官号和自称发布者的粉丝都很少，讨论多为回复中的期待或喊单，隐私机制与合约未由本看板独立核验。",
+      "whyWatch": "有可指出的产品名、官号和合约：在 Robinhood Chain 上做用零知识证明隐藏仓位大小、方向和保证金的永续合约交易，属于非 NFT 的新交易机制，不计入 20% 配额。但它是 12 月 12 日早上刚宣布主网上线的小项目，独立声源很少，适合放观察。",
+      "volume": "窗口内官号 @winxperp（约 192 粉）07:05 宣布主网上线；@8wings_（约 22 粉）07:48 自称发布 Winx 并说明零知识封装机制；@Knight_Caller11（约 1,675 粉）07:16 两次贴出 $WINX 合约并喊单。其余多为对官号的回复，例如询问总成交量、称产品不错但曝光不足，以及一条称电脑端有访问问题、手机端可用。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "官号与发布者粉丝很少，独立介绍不多，且有喊单帖。零知识隐私效果、合约安全性、回购机制和实际成交量均未核验；有回复提到电脑端访问异常。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2131525863296651484",
+          "author": "winxperp",
+          "createdAt": "2026-12-12T07:05:42+08:00"
+        },
+        {
+          "id": "2131536714766143847",
+          "author": "8wings_",
+          "createdAt": "2026-12-12T07:48:49+08:00"
+        },
+        {
+          "id": "2131528568135930018",
+          "author": "Knight_Caller11",
+          "createdAt": "2026-12-12T07:16:27+08:00"
+        }
+      ]
+    },
+    {
+      "name": "OrdStudio（@jerry543 / 用 AI 智能体创作比特币 Ordinals 与递归铭文的工具，邀请制）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-12T16:28:38+08:00",
+      "firstSeen": "2026-12-12T00:17:11+08:00",
+      "latestAt": "2026-12-12T14:44:04+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "label": "用户重点关注",
+          "score": 10,
+          "postId": "2131570916459241822"
+        }
+      ],
+      "keywords": [
+        "OrdStudio",
+        "ordstudio",
+        "Ord Studio",
+        "jerry543",
+        "@jerry543",
+        "AI 铭文创作",
+        "递归铭文"
+      ],
+      "websites": [],
+      "summary": "OrdStudio 是本轮新写入的比特币铭文创作工具。开发者 @jerry543（约 14,705 粉，28 赞）在 12 月 12 日 00:17（Asia/Shanghai）发帖称 I think I've built the best tool to create cool Ordinal inscriptions on Bitcoin: ordstudio，称它专门用于创作 Ordinals 和递归铭文，并接入当前用 AI 智能体构建的工作流，可以把智能体连接进来。用户重点关注 @CG_BRC20 在 12 月 12 日 10:04 的「12.12 饼子热点信息整理」第 5 条写到：比特币铭文开发者 @jerry543 推出 OrdStudio，可以用 AI 助手一起做 Ordinals 或递归铭文，先在本地做好再上主网，目前只开放邀请。它是创作工具，不是代币发行或 NFT 收藏发行，不计入 20% 配额。列为观察：目前邀请制，功能描述来自开发者与整理帖口径。",
+      "whyWatch": "有可指出的工具名和开发者，并且被用户重点关注 @CG_BRC20 列入当日饼子热点：把 AI 智能体接入比特币 Ordinals 与递归铭文的创作流程，属于铭文创作侧的新工具。仍是邀请制，是否形成新的发行玩法还要看公开后的使用情况。",
+      "volume": "开发者 @jerry543 00:17 发布介绍（约 28 赞）；用户重点关注 @CG_BRC20（约 43,683 粉，27 赞）10:04 在每日整理中列为第 5 条。回复多为求邀请码或表示想试用，例如 @pawellwitt（约 12,002 粉）询问是否需要邀请码、是否很快公开。KOL 加权 10：@CG_BRC20 用户重点关注 +10。",
+      "risk": "目前只开放邀请，公开时间和功能范围未确认；工具本身不代表任何代币或资产机会。描述来自发帖口径，未实测。",
+      "keyTweets": [
+        {
+          "id": "2131570916459241822",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-12T10:04:43+08:00"
+        },
+        {
+          "id": "2131423057915121666",
+          "author": "jerry543",
+          "createdAt": "2026-12-12T00:17:11+08:00"
+        }
+      ]
+    },
     {
       "name": "Guise（@useguise / $GUISE / 基于 Helius Privacy Rings 的隐私 Solana 交易终端）",
       "type": "新协议/新机制",
@@ -215,7 +305,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-11T06:18:00+08:00",
       "firstSeen": "2026-12-11T00:00:02+08:00",
-      "latestAt": "2026-12-11T00:00:02+08:00",
+      "latestAt": "2026-12-12T13:34:00+08:00",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -226,16 +316,32 @@
         "隐私链"
       ],
       "websites": [],
-      "volume": "官号 @z0network（约 145 粉）12 月 11 日 00:00（Asia/Shanghai）发帖：z0 主网上线已确认，时间为 12 月 12 日 00:00 UTC（北京时间 12 月 12 日 08:00）。同时上线 z0 矿池和另一个矿池。测试链余额不带到主网；主网源码、钱包和节点在上线时发布。若希望测试链算力自动切到主网，矿池用户名要用完整钱包地址。更早的官方帖（12 月 8–9 日）称这是原生链、没有 CA，可挖 SHA256d、Scrypt 或 QPoW，可发隐私支付和质押；并提醒有人用 z0 名字发了无关代币，官方未关联。KOL 加权 —。",
-      "whyWatch": "这是一条即将上线的独立新链：官方把公网主网钉在 12 月 12 日，并提供挖矿、隐私支付和质押。声量很小，而且已有同名仿盘代币，适合放观察，等主网源码和节点真正放出再核对。",
-      "summary": "z0 是本轮新写入的隐私向原生新链。官号确认公网主网于 12 月 12 日 00:00 UTC 上线，届时发布源码、钱包和节点，并同时开两个矿池；测试链余额不迁移。官方称没有合约地址，链本身不是某个代币。列为观察：官号粉丝很少，已声明存在冒用 z0 名称的代币，主网尚未上线，产品细节来自项目方口径。",
+      "volume": "官号 @z0network（约 145 粉）12 月 11 日 00:00（Asia/Shanghai）发帖：z0 主网上线已确认，时间为 12 月 12 日 00:00 UTC（北京时间 12 月 12 日 08:00）。同时上线 z0 矿池和另一个矿池。测试链余额不带到主网；主网源码、钱包和节点在上线时发布。若希望测试链算力自动切到主网，矿池用户名要用完整钱包地址。更早的官方帖（12 月 8–9 日）称这是原生链、没有 CA，可挖 SHA256d、Scrypt 或 QPoW，可发隐私支付和质押；并提醒有人用 z0 名字发了无关代币，官方未关联。KOL 加权 —。 本轮刷新：官号 12 月 12 日 08:05（Asia/Shanghai）宣布主网上线（约 39 赞），09:13–09:16 回复矿池连接问题并称代币未来几天会上交易所；@YGYxop6 08:35 发布背景调查。回复区多为询问合约、购买渠道或推广无关 meme。未见用户重点关注或榜内账号点名，KOL 加权仍为 —。",
+      "whyWatch": "这是一条已经宣布主网上线的独立隐私新链：零知识屏蔽支付、后量子密码、三类工作量证明合并挖矿。重大进展是主网已上线，但交易所上币尚未发生，且存在同名仿冒代币风险，继续观察。",
+      "summary": "z0 是隐私向原生新链。官号 @z0network（约 375 粉，39 赞）在 12 月 12 日 08:05（Asia/Shanghai）发帖：🟢 z0 Mainnet is live，称每笔支付由零知识证明屏蔽、由后量子密码保护，Windows、Linux 和 macOS 的 Wallet 1.0.0 同步提供，并在 SHA256d、Scrypt 和 QPoW 三类算法上合并挖矿；帖末写 Welcome block 1。12 月 12 日 09:16 官方回复称代币尚未开放购买，未来几天会上交易所。@YGYxop6（约 716 粉）08:35 的背景调查称创世块时间为 12 月 12 日 00:00 UTC，总量 6,300 万 Z0 封顶，并列出官网、文档、区块浏览器、矿池和 GitHub 链接。官方此前称没有合约地址，链本身是原生链。仍列观察：主网上线来自官方口径，本看板未核对区块浏览器；回复中有人质疑此前「没有代币」的说法，也有账号借机推广 Solana 上的同名 meme 合约。",
       "keyTweets": [
         {
           "id": "2131056354672656425",
           "author": "z0network",
           "createdAt": "2026-12-11T00:00:02+08:00"
+        },
+        {
+          "id": "2131540815134536127",
+          "author": "z0network",
+          "createdAt": "2026-12-12T08:05:07+08:00"
+        },
+        {
+          "id": "2131558718017806458",
+          "author": "z0network",
+          "createdAt": "2026-12-12T09:16:15+08:00"
+        },
+        {
+          "id": "2131548355105071566",
+          "author": "YGYxop6",
+          "createdAt": "2026-12-12T08:35:04+08:00"
         }
-      ]
+      ],
+      "risk": "主网上线为官方口径，未独立核对；官方称代币未来几天才上交易所，回复中已有账号推广 Solana 上的同名 meme 合约地址，谨防冒用。挖矿与隐私设计仍来自项目方口径。"
     },
     {
       "name": "UniSat RGB 测试网（USDT 回归比特币前演练）",
@@ -7465,8 +7571,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-12T06:26:05+08:00",
-    "dataCutoffAt": "2026-12-12T06:26:05+08:00",
+    "updatedAt": "2026-12-12T16:28:38+08:00",
+    "dataCutoffAt": "2026-12-12T16:28:38+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -7479,7 +7585,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 131,
+    "activeNonNft": 133,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
