@@ -1,9 +1,57 @@
 {
-  "lastCheckedAt": "2026-12-12T23:22:35+08:00",
-  "previousCheckedAt": "2026-12-12T16:28:38+08:00",
-  "windowStart": "2026-12-12T16:28:38+08:00",
+  "lastCheckedAt": "2026-12-13T06:27:48+08:00",
+  "previousCheckedAt": "2026-12-12T23:22:35+08:00",
+  "windowStart": "2026-12-12T23:22:35+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "TCASH（@tcashcoin / $TCSH / 公平启动的抗量子隐私链，主网 12 月 13 日上线）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-13T06:27:48+08:00",
+      "firstSeen": "2026-12-12T23:55:11+08:00",
+      "latestAt": "2026-12-13T05:30:32+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "TCASH",
+        "tcashcoin",
+        "@tcashcoin",
+        "TCSH",
+        "$TCSH",
+        "tCash",
+        "Ironwood"
+      ],
+      "websites": [],
+      "summary": "TCASH 是本轮新写入的独立隐私链，官号 @tcashcoin（约 199 粉），原生币记为 TCSH。官号此前说明：屏蔽支付沿用 Zcash 的技术路线，创世区块不产生任何币，没有预挖、没有开发基金；从第一个区块起使用抗量子地址；挖矿用 BLAKE3 上的 Equihash，官号称现有 Zcash 矿机不能直接挖，普通 CPU 和 GPU 可以挖。主网时间表为 12 月 12 日 20:00 UTC（北京时间 12 月 13 日 04:00）启动，19:50 UTC 起任何人都可以挖第 1 个区块，团队也不例外。官号在北京时间 12 月 13 日 04:12 发帖称 TCASH Mainnet is live，并写 Ironwood shielded payments、Post-quantum addresses from block one、Fair start: no premine, no developer fund，可自行运行节点、单人挖矿或加入 0% 手续费矿池。区块奖励口径为 2.08 TCSH（官号挖矿说明）。列为观察：主网上线是官号自述，本看板未核对区块浏览器或节点；官号粉丝少，独立讨论不多。",
+      "whyWatch": "有可指出的链名、官号、代币符号和主网上线动作：一条新的隐私工作量证明链，公平启动（无预挖、无开发基金、团队与所有人同一时刻开挖），从创世起带抗量子地址，普通电脑即可挖矿。属于新链/新资产发行，非 NFT，不计入 20% 配额。但官号很小，声量主要来自官号和少数推广账号，主网刚上线数小时，适合放观察，等网络稳定和独立核验后再看。",
+      "volume": "本窗口内相关帖约十余条。官号 @tcashcoin 在 12 月 12 日 23:55（北京时间）提醒主网当天 20:00 UTC 启动，02:59 发「距离主网一小时」，04:12 发主网已上线；01:51 说明单人挖矿与 0% 手续费矿池，单块奖励 2.08 TCSH。第三方：@MischiefFinance（约 8,826 粉）00:22 发帖称今天开始从第 1 个区块挖新隐私币 tCash；@AaronShames（约 7,142 粉，此前自称参与构建 TCASH）01:52 解释单人与矿池挖矿；@Alpha_ChrisX（约 2,717 粉）04:30 回复官号让大家去看主网；@papiswagoo（约 1,030 粉）05:30 在官号下问上线日期。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "官号粉丝约 199，团队身份与代码审计情况不明。主网已上线、屏蔽支付、抗量子地址、无预挖等均为项目方口径，本看板未核验链上出块或软件签名。刚上线的小链可能出现节点不稳定、流动性极薄或同名仿冒币，下载节点软件只认官号给出的入口。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2131844706460176761",
+          "author": "tcashcoin",
+          "createdAt": "2026-12-13T04:12:40+08:00"
+        },
+        {
+          "id": "2131786739601768751",
+          "author": "MischiefFinance",
+          "createdAt": "2026-12-13T00:22:20+08:00"
+        },
+        {
+          "id": "2131809467302039625",
+          "author": "AaronShames",
+          "createdAt": "2026-12-13T01:52:38+08:00"
+        },
+        {
+          "id": "2131826239665225762",
+          "author": "tcashcoin",
+          "createdAt": "2026-12-13T02:59:17+08:00"
+        }
+      ]
+    },
     {
       "name": "QVAULT（@QVAULT_ / $QV / BSC 首发的抗量子金库铭文 DeFi）",
       "type": "新协议/新机制",
@@ -7624,8 +7672,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-12T23:22:35+08:00",
-    "dataCutoffAt": "2026-12-12T23:22:35+08:00",
+    "updatedAt": "2026-12-13T06:27:48+08:00",
+    "dataCutoffAt": "2026-12-13T06:27:48+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -7638,7 +7686,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 134,
+    "activeNonNft": 135,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
