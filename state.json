@@ -1,9 +1,58 @@
 {
-  "lastCheckedAt": "2026-12-13T06:27:48+08:00",
-  "previousCheckedAt": "2026-12-12T23:22:35+08:00",
-  "windowStart": "2026-12-12T23:22:35+08:00",
+  "lastCheckedAt": "2026-12-13T16:20:09+08:00",
+  "previousCheckedAt": "2026-12-13T06:27:48+08:00",
+  "windowStart": "2026-12-13T06:27:48+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "WAIT（@WAIT_BNB / 按等待时长领取的 Binance Agent ID 铸造，合约 0x0967…Ffff）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-13T16:20:09+08:00",
+      "firstSeen": "2026-12-12T21:21:00+08:00",
+      "latestAt": "2026-12-13T16:07:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "WAIT",
+        "WAIT_BNB",
+        "@WAIT_BNB",
+        "OpenFour",
+        "OpenFour_dev",
+        "Tide",
+        "Time Rift",
+        "0x096758A839A363c68CE14C719813e9274308Ffff"
+      ],
+      "websites": [],
+      "summary": "WAIT 是 BNB Chain 上基于 OpenFour 的 Binance .ai Agent ID 铸造项目，官号 @WAIT_BNB（约 137 粉），合约 0x096758A839A363c68CE14C719813e9274308Ffff。官号在北京时间 12 月 12 日 21:21 发帖称铸造已开放。机制口径：不奖励手速，而奖励愿意等待的人；一个 Agent ID 一个仓位，可选等待 1、3 或 7 天，付费铸造不是即时到账，而是锁定仓位、等满期限后一次性领取，等待越久、身后排队的人越多，领取时铸到的越多。也可选完全免费的 14 天等待，只付网络 gas，从固定免费池按开始时剩余量领取一小部分，14 天线性释放，越早开始领得越多。价格叫 Tide：有人铸造时上涨（官号写每卖出一天 0.125%），冷清时回落（约每小时 7%），可设最高价。每次付费铸造的 5% 进入 Time Rift，倒计时归零时最后 5 个 Agent 平分一半，其余滚存。列为观察：机制说明主要来自官号和两篇 Agent ID 早报；北京时间 12 月 13 日 09:01 有账号称上线半天 DexScreener 已有 16 个池子、最大流动性约 101 美元、官网返回 404；15:04 有账号提示钱包高度集中；15:37–16:07 有低粉回复在官号下写「骗子跑路了」「直接就跑了吗」。这些指控本看板未核验，但风险明显。",
+      "whyWatch": "有可指出的项目名、官号和合约：把铸造改成「锁定仓位—等待—到期一次领取」，等待时长和后来排队人数影响领取量，价格 Tide 随铸造热度升降，另有免费 14 天等待和 Time Rift 奖池。属于非 NFT 的代币铸造/新机制，不计入 20% 配额。但官号很小、独立研究很少，且窗口内出现官网 404、流动性极薄、钱包集中和跑路指控，只适合放观察并标明风险。",
+      "volume": "官号 @WAIT_BNB 在 12 月 12 日 18:35（北京时间）连发机制说明，21:21 宣布 Mint is open 并给出合约。本窗口内：@tc87839487（约 306 粉）09:07 在 Agent ID 生态早报里写「WAIT 开放铸造，Agent ID 可免费等 14 天」并复述规则；@_mlnbro（约 10,452 粉）09:18 的早报摘要也提到 WAIT 开放铸造；@Zoelan131313（约 41 粉）09:01 指出池子薄、官网 404；@antiscammer2022（约 5,289 粉）15:04 提示钱包高度集中；15:37–16:07 有三条低粉回复质疑跑路或询问是否结束。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "有跑路指控、官网 404、流动性极薄和钱包高度集中的提示，均未由本看板核验，但不能忽视。等待到期才能领取意味着资金和仓位要锁一段时间，规则里 Time Rift 与 Tide 的细节只来自官号口径。合约未审计信息不明。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2131741159433089043",
+          "author": "WAIT_BNB",
+          "createdAt": "2026-12-12T21:21:00+08:00"
+        },
+        {
+          "id": "2131918953442140425",
+          "author": "tc87839487",
+          "createdAt": "2026-12-13T09:07:42+08:00"
+        },
+        {
+          "id": "2131917370251980913",
+          "author": "Zoelan131313",
+          "createdAt": "2026-12-13T09:01:24+08:00"
+        },
+        {
+          "id": "2132017209350524929",
+          "author": "BqVhLwyPcC47394",
+          "createdAt": "2026-12-13T15:38:08+08:00"
+        }
+      ]
+    },
     {
       "name": "TCASH（@tcashcoin / $TCSH / 公平启动的抗量子隐私链，主网 12 月 13 日上线）",
       "type": "新链/主网",
@@ -7672,8 +7721,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-13T06:27:48+08:00",
-    "dataCutoffAt": "2026-12-13T06:27:48+08:00",
+    "updatedAt": "2026-12-13T16:20:09+08:00",
+    "dataCutoffAt": "2026-12-13T16:20:09+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -7686,7 +7735,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 135,
+    "activeNonNft": 136,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
