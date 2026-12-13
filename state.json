@@ -1,9 +1,61 @@
 {
-  "lastCheckedAt": "2026-12-13T23:24:46+08:00",
-  "previousCheckedAt": "2026-12-13T16:20:09+08:00",
-  "windowStart": "2026-12-13T16:20:09+08:00",
+  "lastCheckedAt": "2026-12-14T06:23:28+08:00",
+  "previousCheckedAt": "2026-12-13T23:24:46+08:00",
+  "windowStart": "2026-12-13T23:24:46+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Brok（@tetsuoai / 把约 1570 万参数的开源小语言模型刻进 65 条比特币铭文，浏览器可直接从链上运行）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-14T06:23:28+08:00",
+      "firstSeen": "2026-12-12T15:55:00+08:00",
+      "latestAt": "2026-12-14T06:22:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Brok",
+        "BROK",
+        "$BROK",
+        "tetsuoai",
+        "@tetsuoai",
+        "AgenC"
+      ],
+      "websites": [],
+      "summary": "开发者 @tetsuoai（约 27.2 万粉，与 AgenC 相关）在北京时间 12 月 12 日把一个小型开源语言模型 Brok 刻进比特币：权重、分词器、运行代码和它学习过的密码朋克文献共约 8.2 MB，拆成 65 条 Ordinals 铭文，落在区块 979,799–979,801。帖内页面会读取清单、逐条取回并按 SHA-256 校验，然后在浏览器本地运行模型，不依赖中心服务器。v0.1 约 1570 万参数，按 3.4 bit 量化；据 Bitcoin News 报道，它在 14 份文献（中本聪的文字、《密码朋克宣言》、Hashcash、b-money、Bit Gold 等）上微调，523 段测试文本里有 459 段能逐字复述。作者称动机是「有人想禁止开源语言模型」，把它放到难以删除的地方。北京时间 12 月 14 日 03:41 作者称 Brok v0.2 正在测试，3.6 亿参数，约为 v0.1 的 23 倍。列为观察：这是一次链上存储与运行的概念验证，不是代币发行；同名 Solana meme 币 $BROK 与模型本身无直接关系。",
+      "whyWatch": "有可指出的作者、模型名和链上铭文：把一个可运行的 AI 模型整体放进比特币铭文，属于铭文用法的新形态和新叙事（链上保存「生成知识的能力」），被多家加密媒体和较大账号讨论。属于非 NFT 的铭文/新资产形态，不计入 20% 配额。但作者 12 月 12 日已发布，本轮才被关键词检索抓到，不是刚出现；没有对应的官方代币，跟风 meme 币风险高，适合放观察。",
+      "volume": "本窗口（北京时间 12 月 13 日 23:24 之后）讨论明显增多：Bitcoin News（@BitcoinNewsCom，约 26.8 万粉）12 月 14 日 04:32 报道；Cryptoast（约 27.2 万粉）02:51 报道；@BNNBags（约 1.5 万粉）05:06 发快讯；@aixbt_agent（约 45.7 万粉）05:13 讨论模型与 Solana $BROK 代币的关系；@pawellwitt（约 1.2 万粉）03:32 给出铭文编号与浏览器运行入口；@XinYeLuMao（约 4,065 粉）06:15 用中文介绍；@AAAniulaile（约 454 粉）05:00 讨论铭文保存知识的意义。作者 @tetsuoai 03:41 称 v0.2 在测试。Grok 账号也多次回答相关提问。Solana 上有多个同名 $BROK meme 币，Meme 快讯提到其中一个 1 小时回撤 38%、前 5 个地址占成交 55%。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "模型本身没有官方代币。Solana 上多个 $BROK meme 币借这个叙事发行，有人在作者帖下提醒存在捆绑严重的仿盘，合约各不相同，不要把 meme 币当成项目方发行。作者公开了一个接收捐赠、用于刻录更大模型的比特币地址，注意仿冒。模型只能复述和回答其训练文献范围内的内容，不是通用大模型；占用约 8 MB 区块空间也有「链上垃圾」的争议。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2131856775532228714",
+          "author": "tetsuoai",
+          "createdAt": "2026-12-13T05:00:00+08:00"
+        },
+        {
+          "id": "2132212034993348744",
+          "author": "BitcoinNewsCom",
+          "createdAt": "2026-12-14T04:32:00+08:00"
+        },
+        {
+          "id": "2132199164234936333",
+          "author": "tetsuoai",
+          "createdAt": "2026-12-14T03:41:00+08:00"
+        },
+        {
+          "id": "2132196917308170437",
+          "author": "pawellwitt",
+          "createdAt": "2026-12-14T03:32:00+08:00"
+        },
+        {
+          "id": "2132220718658306342",
+          "author": "BNNBags",
+          "createdAt": "2026-12-14T05:06:00+08:00"
+        }
+      ]
+    },
     {
       "name": "Nostra（@NostraPQ / $NOSTRA / 抗量子工作量证明 L1，主网预计 24–48 小时内启动）",
       "type": "新链/主网",
@@ -7789,7 +7841,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 137,
+    "activeNonNft": 138,
     "activeNft": 4,
     "archivedNft": 25,
     "keptNft": [
