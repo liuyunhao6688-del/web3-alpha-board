@@ -1,9 +1,214 @@
 {
-  "lastCheckedAt": "2026-12-14T16:33:44+08:00",
-  "previousCheckedAt": "2026-12-14T06:23:28+08:00",
-  "windowStart": "2026-12-14T06:23:28+08:00",
+  "lastCheckedAt": "2026-12-14T23:35:15+08:00",
+  "previousCheckedAt": "2026-12-14T16:33:44+08:00",
+  "windowStart": "2026-12-14T16:33:44+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "LAMPORT（@_Lamport / $LAMPORT / 把一个用 Solana 文档训练的语言模型分 60 段写进 Solana 交易，用代币创作者费用支付写入）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-14T23:35:15+08:00",
+      "firstSeen": "2026-12-14T20:05:39+08:00",
+      "latestAt": "2026-12-14T22:55:35+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "LAMPORT",
+        "$LAMPORT",
+        "_Lamport",
+        "@_Lamport"
+      ],
+      "websites": [],
+      "summary": "账号 @_Lamport（仅 3 粉）在北京时间 12 月 14 日 20:05 起连续发帖：Bitcoin has $BROK. Solana now has $LAMPORT，称把一个语言模型放到 Solana 上，分 60 段按固定顺序写入（先是含 SHA-256 的清单，再是页面、运行器、分词器、训练文本，最后是权重），每笔交易 955 字节，每一笔 $LAMPORT 交易的费用用于写入下一段数据。模型被描述为只用 Solana 白皮书、Alpenglow、Firedancer、核心文档、全部 SIMD 以及比特币相关六篇文本训练的 GPT。20:21 称已开始用 $LAMPORT 的创作者奖励把模型写进交易。22:55 @nuKiroooo（约 151 粉）在介绍 Brok 时提到「今天已经冒出来一个 LAMPORT，把同样的思路搬去了 Solana」。列为观察：声量很小，几乎全部来自项目账号本身。",
+      "whyWatch": "有可指出的项目账号和代币名：把一个语言模型分片写进 Solana 交易，并用代币交易产生的创作者费用支付写入，是 Brok（比特币铭文存模型）和 WEIGHTS（Qwen 权重上 Solana）之后「模型上链」叙事的又一个具体变体。属于非 NFT 的新资产/新叙事，不计入 20% 配额。但项目账号几乎没有粉丝，独立讨论只有一条，合约地址未在样本中给出，适合放观察。",
+      "volume": "本窗口（北京时间 12 月 14 日 16:33 之后）定向检索到 7 条相关帖、3 个账号，其中 6 条来自 @_Lamport 自己，1 条来自 @nuKiroooo 的提及。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "项目账号新建且粉丝极少，模型是否真的完整写入链上、能否在浏览器运行，本看板未核验。样本中未出现合约地址，同名仿盘风险需自行核对。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132446919498887341",
+          "author": "_Lamport",
+          "createdAt": "2026-12-14T20:05:39+08:00"
+        },
+        {
+          "id": "2132447232859460083",
+          "author": "_Lamport",
+          "createdAt": "2026-12-14T20:06:53+08:00"
+        },
+        {
+          "id": "2132448558301536366",
+          "author": "_Lamport",
+          "createdAt": "2026-12-14T20:12:09+08:00"
+        },
+        {
+          "id": "2132452284890276164",
+          "author": "_Lamport",
+          "createdAt": "2026-12-14T20:26:58+08:00"
+        },
+        {
+          "id": "2132489686618636486",
+          "author": "nuKiroooo",
+          "createdAt": "2026-12-14T22:55:35+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Inscribes 发射台（@Im_zo_sol / IQ Labs / inscribe.codes / 从链上铭文直接发币的 Solana 发射台；社区代币 $INSCRIBE 7xTM…pump）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-14T23:35:15+08:00",
+      "firstSeen": "2026-12-14T12:18:59+08:00",
+      "latestAt": "2026-12-14T23:26:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Inscribes",
+        "Inscribe",
+        "$INSCRIBE",
+        "inscribe.codes",
+        "Im_zo_sol",
+        "@Im_zo_sol",
+        "IQLabsOfficial",
+        "7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump"
+      ],
+      "websites": [
+        "https://inscribe.codes"
+      ],
+      "summary": "@Im_zo_sol（IQ Labs 创始人）做的 Solana 发射台，官网 inscribe.codes。上一轮 @nubsvault 在 12 月 14 日 12:18 提到她用同样的铭刻技术做了「元数据完全上链」的发币台，当时只作为 WEIGHTS 条目里的一句旁注。本窗口多个账号把它描述为「第一个可以从链上铭文直接发币的发射台」：代币名称、图片等元数据全部写在 Solana 链上，不依赖 IPFS 或服务器。20:06 @trencherrz100x（约 431 粉）称已联系到创始人并将确认；21:04 @rafazr74（约 1,019 粉）称其为 Solana 第一个「铭文优先」发射台；22:59 @MarioPrezldente（约 1,504 粉）说她的技术能把文字和图片永久刻进 Solana。社区代币 $INSCRIBE（7xTM…pump）在晚上被大量喊单帖推动，23:15 @shitvestor 公开询问该合约是否为官方发射台币，未见创始人确认。上一轮未单独收录，本轮因独立讨论增多补录。列为观察。",
+      "whyWatch": "有可指出的创始人账号、官网和玩法：把发币所需的元数据直接铭刻在 Solana 链上，再从铭文发币，是「模型上链 / 数据完全上链」这条线在发射台层面的延伸。属于非 NFT 的新发射机制，不计入 20% 配额。但 $INSCRIBE 是否为官方代币尚未确认，讨论中喊单和倍数帖占比很高，适合放观察。",
+      "volume": "本窗口定向检索到约 50 条提到 Inscribe / @Im_zo_sol 的帖、约 38 个账号，其中多数是 $INSCRIBE 的喊单、倍数炫耀或无关的普通英文用法。介绍发射台本身的独立帖包括 @trencherrz100x 20:06、@rafazr74 21:04、@MarioPrezldente 22:59、@TheLionCalls 23:24。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "社区代币 $INSCRIBE 与发射台本身的关系未获创始人确认，且样本中出现了其他合约地址（如 7ZyP…），仿盘风险高。喊单帖给出的市值和倍数互相矛盾，本看板不采用。发射台是否已开放、实际发币数量本看板未核验。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132447115578167307",
+          "author": "trencherrz100x",
+          "createdAt": "2026-12-14T20:06:25+08:00"
+        },
+        {
+          "id": "2132461801480876281",
+          "author": "rafazr74",
+          "createdAt": "2026-12-14T21:04:47+08:00"
+        },
+        {
+          "id": "2132490725304750512",
+          "author": "MarioPrezldente",
+          "createdAt": "2026-12-14T22:59:43+08:00"
+        },
+        {
+          "id": "2132494635151077450",
+          "author": "shitvestor",
+          "createdAt": "2026-12-14T23:15:15+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Qhoodinals（@Qhoodinals / Robinhood Chain 上经 Pons 发币、并把币的图案逐像素刻进 SHRINCSnet 后量子铭文的发射玩法；$QHOOD 0x2461…e674）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-14T23:35:15+08:00",
+      "firstSeen": "2026-12-14T22:40:21+08:00",
+      "latestAt": "2026-12-14T23:11:13+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Qhoodinals",
+        "@Qhoodinals",
+        "$QHOOD",
+        "SHRINCSnet",
+        "Pons",
+        "0x2461cc058ed75f9f30e27ee98cf4630efaa4e674"
+      ],
+      "websites": [],
+      "summary": "账号 @Qhoodinals（8 粉）在北京时间 12 月 14 日 22:40 起介绍 Qhoodinals：在 Robinhood Chain 上通过 Pons 发币，默认与 cbBTC 配对；每个币的图案被拆成 441 个像素，每个像素对应一笔用 SHRINCS 后量子签名的交易，逐像素画进比特币测试网络 SHRINCSnet 的区块，币的页面可以查看绘制过程并在出块后验证铭文。官号称不收额外平台费和铭文费，22:51 称已销毁全部 4% 开发者份额。22:58 @run1ooooo1（约 11,149 粉）回复称「甚至比 etchy 和 ordinals 加起来还要好，而且还是 Robinhood 上的第一个」。23:05 @0xArii 质疑其代码仓库里 readme 名为 Qscribe、目录名为 quantcription，像是从别的项目改名或复制。列为观察。",
+      "whyWatch": "有可指出的项目账号、玩法和关联合约：把 Robinhood Chain 上的 Pons 发币与比特币测试网上的后量子铭文绑定，是 satoshipad / SHRINCS 后量子铭文这条已跟踪叙事在 Robinhood Chain 上的新组合。属于非 NFT 的新发射机制，不计入 20% 配额。但官号极小，出现时间和独立讨论都只有当晚一小时左右，且有复制质疑，适合放观察。",
+      "volume": "本窗口定向检索到 15 条相关帖、7 个账号，多数是 @Qhoodinals 自己的介绍帖和回复。独立提及：@run1ooooo1 22:58 的正面评价、@0xArii 的复制质疑、@TheGoblinRadar 的 Robinhood 新盘雷达帖（给出 $QHOOD 合约 0x2461…e674）。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "官号新建、粉丝极少；有用户指出代码命名残留，怀疑是改名或复制的项目。铭文写在 SHRINCSnet 测试网而非比特币主网。$QHOOD 合约来自雷达帖口径，需自行核对。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132485851343159370",
+          "author": "Qhoodinals",
+          "createdAt": "2026-12-14T22:40:21+08:00"
+        },
+        {
+          "id": "2132489794542588009",
+          "author": "Qhoodinals",
+          "createdAt": "2026-12-14T22:56:01+08:00"
+        },
+        {
+          "id": "2132490322282516911",
+          "author": "run1ooooo1",
+          "createdAt": "2026-12-14T22:58:07+08:00"
+        },
+        {
+          "id": "2132492161857863725",
+          "author": "0xArii",
+          "createdAt": "2026-12-14T23:05:25+08:00"
+        },
+        {
+          "id": "2132493618464403655",
+          "author": "Qhoodinals",
+          "createdAt": "2026-12-14T23:11:13+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Ordynals（@ordynals / 自称后量子发射台，每个币按编号发行、不重发；$ORDYNALS BTMo…ETCH）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-14T23:35:15+08:00",
+      "firstSeen": "2026-12-14T22:47:00+08:00",
+      "latestAt": "2026-12-14T23:25:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Ordynals",
+        "ordynals",
+        "@ordynals",
+        "$ORDYNALS",
+        "OCAT",
+        "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH"
+      ],
+      "websites": [],
+      "summary": "北京时间 12 月 14 日 22:47 起，Solana 上的 $ORDYNALS（BTMo…ETCH）被大量喊单帖讨论。@K1rajj 称 ordynals 是一个后量子（PQC）发射台，每个币的名称、代码和图片只有一份，并称 #000001 是「Post Quantum Cat」$OCAT。官号 @ordynals（约 3,383 粉）23:03 发帖：everything is numbered. nothing is reissued. trade the coin. keep the receipt. 23:00 @XPnftclub（约 13,483 粉）称其为「史上首个 Ordynals 铭文」，是使用后量子密钥签名的 meme。同时多个账号在官号下留言称其为 scam、fake larp，@MoneroCat 称是「回收账号」；也有人把它和前一天的 OrdiLink 比较。列为观察并标明风险。",
+      "whyWatch": "有可指出的官号、代币合约和玩法描述：按编号发行、名称不重发的后量子发射台，属于 Etchy / 后量子铭文这条线在 Solana 上的又一个变体。属于非 NFT 的新发射机制，不计入 20% 配额。但讨论几乎全是喊单和倍数帖，且有多条骗局指控，只适合放观察。",
+      "volume": "本窗口定向检索到 49 条相关帖、约 35 个账号，绝大多数是「X 倍」「DM 进 TG」类喊单帖。机制描述来自 @K1rajj 22:58、官号 23:03 和 @XPnftclub 23:00。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "多个账号公开指控其为骗局或冒用；喊单帖的市值与倍数口径互相矛盾，本看板不采用。后量子签名、编号发行等机制均为发帖口径，本看板未核验合约或平台。存在同名或仿盘合约风险。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132490488397603188",
+          "author": "K1rajj",
+          "createdAt": "2026-12-14T22:58:46+08:00"
+        },
+        {
+          "id": "2132490819571782095",
+          "author": "XPnftclub",
+          "createdAt": "2026-12-14T23:00:05+08:00"
+        },
+        {
+          "id": "2132491659271418302",
+          "author": "ordynals",
+          "createdAt": "2026-12-14T23:03:26+08:00"
+        },
+        {
+          "id": "2132493449706328205",
+          "author": "AceDaRogue",
+          "createdAt": "2026-12-14T23:10:32+08:00"
+        },
+        {
+          "id": "2132494865992925433",
+          "author": "MoneroCat",
+          "createdAt": "2026-12-14T23:16:10+08:00"
+        }
+      ]
+    },
     {
       "name": "WEIGHTS（@nubsvault / 把 Qwen 开源模型权重写进 Solana 交易，用 IQ Labs 存储，浏览器可本地运行；社区发的 Solana 代币 9vv3…pump）",
       "type": "新资产/新叙事",
@@ -6980,6 +7185,43 @@
   ],
   "archivedSignals": [
     {
+      "name": "PQuantum（@pquantumxyz / 以太坊主网浏览器工作量证明挖矿 NFT）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": true,
+      "restricted": true,
+      "addedAt": "2026-12-14T23:35:15+08:00",
+      "firstSeen": "2026-12-14T17:33:51+08:00",
+      "latestAt": "2026-12-14T23:25:00+08:00",
+      "archivedAt": "2026-12-14T23:35:15+08:00",
+      "archiveReason": "以太坊 NFT 系列（浏览器 PoW 挖矿铸造 NFT），按核心玩法属于受限类。本轮合格非受限类新增 M=4，受限类上限 floor(4/4)=1；但 NFT 发行项目在 Alpha 筛选中默认较低优先级，且活跃看板 NFT 已有 4 条，本轮不新增受限类，写入持久归档。不是判定为骗局。保留 addedAt 与去重记录，不出现在默认计数、值得盯、一览和关键推文中。",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "PQuantum",
+        "pquantum",
+        "pquantumxyz",
+        "@pquantumxyz"
+      ],
+      "websites": [],
+      "summary": "@btcfugui 17:33 在「最近2-3天观察到的新东西」里列出 @pquantumxyz：ETH 主网挖矿项目，仍在挖矿中。@vibeman_0 18:13 称其为 POW mint：浏览器解一个 66 位的锁来挖出一个 NFT，难度随每个 epoch 上升。@0xForrest_ 18:17 称当时为付费 mint，价格 0.01 ETH。NFT 成交榜单帖把 PQuantum 列为过去 24 小时以太坊 NFT 二级成交笔数第 3。",
+      "whyWatch": "NFT 发行项目，默认较低优先级。",
+      "volume": "本窗口约 37 条相关帖、28 个账号。",
+      "risk": "NFT 二级价格波动大；有持有人抱怨稀有度排名被更改。",
+      "keyTweets": [
+        {
+          "id": "2132408717987459313",
+          "author": "btcfugui",
+          "createdAt": "2026-12-14T17:33:51+08:00"
+        },
+        {
+          "id": "2132418706412089562",
+          "author": "vibeman_0",
+          "createdAt": "2026-12-14T18:13:32+08:00"
+        }
+      ]
+    },
+    {
       "name": "Schrodingers（以太薛定谔猫 / @0xFlorent_）",
       "type": "Fair mint/铸造/打新",
       "status": "观察",
@@ -8009,8 +8251,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-14T16:33:44+08:00",
-    "dataCutoffAt": "2026-12-14T16:33:44+08:00",
+    "updatedAt": "2026-12-14T23:35:15+08:00",
+    "dataCutoffAt": "2026-12-14T23:35:15+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -8023,9 +8265,9 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 140,
+    "activeNonNft": 144,
     "activeNft": 4,
-    "archivedNft": 26,
+    "archivedNft": 27,
     "keptNft": [
       "Forever Mint（@ForeverMintHQ / SentX）",
       "Hooja（@hoojafun）",
