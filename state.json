@@ -1,9 +1,119 @@
 {
-  "lastCheckedAt": "2026-12-14T06:23:28+08:00",
-  "previousCheckedAt": "2026-12-13T23:24:46+08:00",
-  "windowStart": "2026-12-13T23:24:46+08:00",
+  "lastCheckedAt": "2026-12-14T16:33:44+08:00",
+  "previousCheckedAt": "2026-12-14T06:23:28+08:00",
+  "windowStart": "2026-12-14T06:23:28+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "WEIGHTS（@nubsvault / 把 Qwen 开源模型权重写进 Solana 交易，用 IQ Labs 存储，浏览器可本地运行；社区发的 Solana 代币 9vv3…pump）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-14T16:33:44+08:00",
+      "firstSeen": "2026-12-14T10:52:00+08:00",
+      "latestAt": "2026-12-14T16:25:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "WEIGHTS",
+        "$WEIGHTS",
+        "weights.sol",
+        "nubsvault",
+        "@nubsvault",
+        "IQ Labs",
+        "IQLabsOfficial",
+        "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump"
+      ],
+      "websites": [],
+      "summary": "开发者 @nubsvault（约 1,085 粉）称不愿为下载或上传开源模型提交身份信息，于是把 Qwen 模型权重通过 Solana 与 IQ Labs 永久存到链上，浏览器打开即可在本地运行，不依赖服务器和 KYC。北京时间 12 月 14 日 10:52，他转发自己的说明帖「i am not uploading a picture of my identity just to download and upload open weight models」；11:55 发帖称社区交易者给他的项目发了代币合约 9vv3…pump（「the degens made a CA for it」），并说会把部分创作者费用再投入，让更多开源权重放到 Solana 上。12:18 他提到 @Im_zo_sol 用同样的铭刻技术做了一个「元数据完全上链」的发币台。本轮多份中文「链上热点叙事」帖把 $WEIGHTS 与 $BROK、ChatEVM、SOLAMA AI 一起归为「模型上链」叙事。列为观察：代币是社区发行，不是开发者自己发行；模型文件上链本身是存储实验。",
+      "whyWatch": "有可指出的开发者账号、代币名和合约：把一个开源大模型的权重文件整体放到 Solana 链上并可在浏览器运行，是 Brok（比特币铭文存模型）之后「模型上链」叙事在 Solana 上的延伸，窗口内被多个账号讨论并进入热点榜单帖。属于非 NFT 的新资产/新叙事，不计入 20% 配额。但代币由社区交易者发行，开发者与代币的关系只是发帖口径；大量帖子是模板化喊单，适合放观察。",
+      "volume": "本窗口（北京时间 12 月 14 日 06:23 之后）定向检索到约 60 条相关帖、约 48 个账号。开发者 @nubsvault 11:55 的合约帖约 146 赞、1.6 万次浏览。中文介绍帖：@Aqealswagger（约 226 粉）13:41、@kurgan2011（约 166 粉）13:43 写「把 Qwen 权重写进 Solana，用 IQ Labs 存链上」；@Qlamb352676（约 234 粉）11:56 把 IQ Labs 与 GH0ST、ChatEVM 对比；@green_bai（约 3,836 粉）11:00 把 Brok、ChatEVM、SOLAMA AI 并列为链上模型；@XYJNDA8（约 1,882 粉）11:59 把 $WEIGHTS 与 $BROK 并列为「开源语言模型发布在链上」；@trencher_X（约 849 粉）16:23 称其为少见的新叙事。另有多组模板化喊单帖（同一文案由多个账号同步发出，引用的市值口径互相矛盾）。15:40 前后多账号同步发布的「链上热点叙事 12.14」把 $WEIGHTS 列为第一条。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "代币 9vv3…pump 由社区交易者发行，开发者只是转发并认可，不等于项目方发行；同名或仿盘风险需自行核对合约。讨论中大量是「GMGN 扫链」「一键跟单」模板帖，不能当作独立判断。把大模型权重放上 Solana 的成本和可运行性未经本看板核验；IQ Labs 只负责存储，运行仍在本地浏览器。喊单帖给出的市值口径不一致，本看板不采用。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132323474379305416",
+          "author": "nubsvault",
+          "createdAt": "2026-12-14T11:55:07+08:00"
+        },
+        {
+          "id": "2132329479624446160",
+          "author": "nubsvault",
+          "createdAt": "2026-12-14T12:18:59+08:00"
+        },
+        {
+          "id": "2132350331111543187",
+          "author": "Aqealswagger",
+          "createdAt": "2026-12-14T13:41:00+08:00"
+        },
+        {
+          "id": "2132323716449374392",
+          "author": "Qlamb352676",
+          "createdAt": "2026-12-14T11:56:05+08:00"
+        },
+        {
+          "id": "2132391102946611525",
+          "author": "trencher_X",
+          "createdAt": "2026-12-14T16:23:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Lean / LeanClient（@LeanClient / Solana 上 0% 协议费 AMM 与公平发射台，$LEAN；早期公平发射 $FEELESS 7HaE…f2Ti）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-14T16:33:44+08:00",
+      "firstSeen": "2026-12-14T14:41:00+08:00",
+      "latestAt": "2026-12-14T16:27:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Lean",
+        "LeanClient",
+        "@LeanClient",
+        "$LEAN",
+        "FEELESS",
+        "$FEELESS",
+        "MidTermDev",
+        "@MidTermDev",
+        "leandirectory",
+        "7HaEjhEbuwvtFmXMQCPAFzUDztnGkRkA3GLpapTYf2Ti"
+      ],
+      "websites": [],
+      "summary": "Lean（@LeanClient）在发帖口径中被描述为：用 Lean 4 做形式化验证的 Solana 验证者客户端，同时提供 0% 协议费的 AMM 和「基于证明」的发射台，用来减少 rug；部分手续费用于回购销毁 $LEAN。@0xweekend59（约 1.1 万粉）北京时间 12 月 14 日 14:41 发帖称 Toly 多次谈到 Lean，并列出：Lean AMM v2 已在 Solana 上线、AMM 手续费的 50% 用于 $LEAN 回购销毁、Proof Bounty Marketplace 已上主网、Toly 的 Percolator 已有 4 个证明被接受。14:47 他称 $FEELESS 是 Lean 上最早的公平发射之一：预售募集 62.75 SOL、预计开盘市值约 7.1K、募集 SOL 的 95% 进入流动性、没有声明团队份额。15:40 有人称 $FEELESS 是 Lean 发射台的「首射」、0 税。@chen77033（约 5,831 粉）15:50 称这已是该台子第三个叫 feeless 的币，前两个只能在网页交易，这次直接上 Raydium 的 SOL 池，各交易终端都能看到，并称 @toly 近期频繁与该台子互动。列为观察：机制描述全部来自发帖，合约未审计（有回复询问是否安排外部审计）。",
+      "whyWatch": "有可指出的项目账号、平台代币和首批发射代币合约：0% 协议费 AMM 加上公平发射、预售资金大部分进流动性，是发射台机制上的新变体；窗口内因 Solana 联创 toly 的关注而被多个中英文账号讨论。属于非 NFT 的新机制/发射台，不计入 20% 配额。但 $FEELESS 短期涨幅大、喊单多，且「第三个 feeless」说明同名币已多次出现，适合放观察。",
+      "volume": "本窗口定向检索到约 35 条相关帖、约 27 个账号。@0xweekend59（约 1.1 万粉）14:41 的进展帖约 21 赞，14:47 的 $FEELESS 公平发射帖约 14 赞，之后发帖称涨幅倍数（为其自述）。@chen77033（约 5,831 粉）15:50 用中文说明这是第三个 feeless 及上 Raydium 的变化；@Naiwaxianren（约 176 粉）15:22 称「Lean 台子首射」；@yungswum（约 146 粉）15:40 称 0 手续费、在 LEAN 上发射、toly 在推 LEAN；@cr15pe（约 3,144 粉）、@earlydex1（约 3,969 粉）15:21 讨论是否为 Lean 上第一个币。有开发者回复称网站打不开。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "合约未见外部审计；「0 手续费」「基于证明防 rug」是项目与喊单方口径。$FEELESS 同名币已出现多次，需核对合约 7HaE…f2Ti。开盘后短时间涨幅很大，追高风险高；喊单帖的涨幅倍数为发帖自述。toly 互动的说法来自第三方转述。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132365430022918615",
+          "author": "0xweekend59",
+          "createdAt": "2026-12-14T14:41:50+08:00"
+        },
+        {
+          "id": "2132366951884509630",
+          "author": "0xweekend59",
+          "createdAt": "2026-12-14T14:47:53+08:00"
+        },
+        {
+          "id": "2132375642750763035",
+          "author": "Naiwaxianren",
+          "createdAt": "2026-12-14T15:22:00+08:00"
+        },
+        {
+          "id": "2132382587545108910",
+          "author": "chen77033",
+          "createdAt": "2026-12-14T15:50:01+08:00"
+        },
+        {
+          "id": "2132380272628998269",
+          "author": "yungswum",
+          "createdAt": "2026-12-14T15:40:00+08:00"
+        }
+      ]
+    },
     {
       "name": "Brok（@tetsuoai / 把约 1570 万参数的开源小语言模型刻进 65 条比特币铭文，浏览器可直接从链上运行）",
       "type": "新资产/新叙事",
@@ -12,9 +122,15 @@
       "restricted": false,
       "addedAt": "2026-12-14T06:23:28+08:00",
       "firstSeen": "2026-12-12T15:55:00+08:00",
-      "latestAt": "2026-12-14T06:22:00+08:00",
-      "kolScore": 0,
-      "kolMentions": [],
+      "latestAt": "2026-12-14T16:24:00+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "priority": true,
+          "score": 10
+        }
+      ],
       "keywords": [
         "Brok",
         "BROK",
@@ -26,7 +142,7 @@
       "websites": [],
       "summary": "开发者 @tetsuoai（约 27.2 万粉，与 AgenC 相关）在北京时间 12 月 12 日把一个小型开源语言模型 Brok 刻进比特币：权重、分词器、运行代码和它学习过的密码朋克文献共约 8.2 MB，拆成 65 条 Ordinals 铭文，落在区块 979,799–979,801。帖内页面会读取清单、逐条取回并按 SHA-256 校验，然后在浏览器本地运行模型，不依赖中心服务器。v0.1 约 1570 万参数，按 3.4 bit 量化；据 Bitcoin News 报道，它在 14 份文献（中本聪的文字、《密码朋克宣言》、Hashcash、b-money、Bit Gold 等）上微调，523 段测试文本里有 459 段能逐字复述。作者称动机是「有人想禁止开源语言模型」，把它放到难以删除的地方。北京时间 12 月 14 日 03:41 作者称 Brok v0.2 正在测试，3.6 亿参数，约为 v0.1 的 23 倍。列为观察：这是一次链上存储与运行的概念验证，不是代币发行；同名 Solana meme 币 $BROK 与模型本身无直接关系。",
       "whyWatch": "有可指出的作者、模型名和链上铭文：把一个可运行的 AI 模型整体放进比特币铭文，属于铭文用法的新形态和新叙事（链上保存「生成知识的能力」），被多家加密媒体和较大账号讨论。属于非 NFT 的铭文/新资产形态，不计入 20% 配额。但作者 12 月 12 日已发布，本轮才被关键词检索抓到，不是刚出现；没有对应的官方代币，跟风 meme 币风险高，适合放观察。",
-      "volume": "本窗口（北京时间 12 月 13 日 23:24 之后）讨论明显增多：Bitcoin News（@BitcoinNewsCom，约 26.8 万粉）12 月 14 日 04:32 报道；Cryptoast（约 27.2 万粉）02:51 报道；@BNNBags（约 1.5 万粉）05:06 发快讯；@aixbt_agent（约 45.7 万粉）05:13 讨论模型与 Solana $BROK 代币的关系；@pawellwitt（约 1.2 万粉）03:32 给出铭文编号与浏览器运行入口；@XinYeLuMao（约 4,065 粉）06:15 用中文介绍；@AAAniulaile（约 454 粉）05:00 讨论铭文保存知识的意义。作者 @tetsuoai 03:41 称 v0.2 在测试。Grok 账号也多次回答相关提问。Solana 上有多个同名 $BROK meme 币，Meme 快讯提到其中一个 1 小时回撤 38%、前 5 个地址占成交 55%。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "volume": "本窗口（北京时间 12 月 13 日 23:24 之后）讨论明显增多：Bitcoin News（@BitcoinNewsCom，约 26.8 万粉）12 月 14 日 04:32 报道；Cryptoast（约 27.2 万粉）02:51 报道；@BNNBags（约 1.5 万粉）05:06 发快讯；@aixbt_agent（约 45.7 万粉）05:13 讨论模型与 Solana $BROK 代币的关系；@pawellwitt（约 1.2 万粉）03:32 给出铭文编号与浏览器运行入口；@XinYeLuMao（约 4,065 粉）06:15 用中文介绍；@AAAniulaile（约 454 粉）05:00 讨论铭文保存知识的意义。作者 @tetsuoai 03:41 称 v0.2 在测试。Grok 账号也多次回答相关提问。Solana 上有多个同名 $BROK meme 币，Meme 快讯提到其中一个 1 小时回撤 38%、前 5 个地址占成交 55%。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。 ｜ 12 月 14 日 06:23 后刷新：作者 @tetsuoai 07:25 发帖（约 244 赞）称有人通过 Etchy 把 BROK 刻成比特币符文，并把手续费锁定到与模型一起刻在链上的 Brok 捐赠地址，该符文也可经 Etchy 在 Solana 交易并桥回比特币。用户重点关注 @CG_BRC20 09:48 的「12.14 饼子热点信息整理」把「小语言模型被刻进比特币」列为第 4 条。此后 @bitzhiliao（约 9,908 粉）14:25、@real_sirwoody（约 5,240 粉）15:47、@GPPY666（约 1,433 粉）16:24 等继续介绍；Meme 快讯 16:08 称 Brok 缩量回调。同叙事下出现 Solana 上的 $WEIGHTS、SOLAMA AI、Dauntless 等「模型上链」项目。",
       "risk": "模型本身没有官方代币。Solana 上多个 $BROK meme 币借这个叙事发行，有人在作者帖下提醒存在捆绑严重的仿盘，合约各不相同，不要把 meme 币当成项目方发行。作者公开了一个接收捐赠、用于刻录更大模型的比特币地址，注意仿冒。模型只能复述和回答其训练文献范围内的内容，不是通用大模型；占用约 8 MB 区块空间也有「链上垃圾」的争议。不要写成已确认机会。",
       "keyTweets": [
         {
@@ -53,6 +169,16 @@
           "id": "2132220718658306342",
           "author": "BNNBags",
           "createdAt": "2026-12-14T05:06:00+08:00"
+        },
+        {
+          "id": "2132255683202679009",
+          "author": "tetsuoai",
+          "createdAt": "2026-12-14T07:25:44+08:00"
+        },
+        {
+          "id": "2132291524151136622",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-14T09:48:10+08:00"
         }
       ]
     },
@@ -64,7 +190,7 @@
       "restricted": false,
       "addedAt": "2026-12-13T23:24:46+08:00",
       "firstSeen": "2026-12-13T17:17:00+08:00",
-      "latestAt": "2026-12-13T22:17:01+08:00",
+      "latestAt": "2026-12-14T15:17:00+08:00",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -80,7 +206,7 @@
       ],
       "summary": "Nostra 是官号 @NostraPQ（约 311 粉，账号 2026 年 12 月 3 日注册）介绍的抗量子工作量证明 L1，自称 proof-of-work layer 1 for the quantum era，每笔支付带 ML-DSA 与 SLH-DSA 两种不同数学基础的后量子签名。官号口径的主网规则：约每 60 秒一个区块，scrypt 挖矿，区块最大 4 MB，总量硬顶 10 亿，每个区块奖励的 25% 销毁，第一个区块预留 5 亿用于从现有 $NOSTRA 单向兑换，称没有团队币；CPU 可挖，提供一行安装命令。主网前开放了按主网规则运行的公开「主网彩排」，彩排测试币无价值、不结转。北京时间 12 月 13 日 19:23 官号称主网在接下来 24–48 小时内启动；22:17 发布主网创世清单：规则已锁定、主网代码通过全部 269 项测试、完整发布演练通过、发布可重复构建出相同字节、有首日回滚方案、开放 100 万主网币的漏洞赏金池；尚未完成的两项是「发布带校验和的版本」和「第一个区块」。节点浏览器在 explorer.nostra.sh。列为观察：主网尚未出第一个区块，以上均为官号自述，本看板未核验代码、节点或链上数据；官号粉丝少。",
       "whyWatch": "有可指出的链名、官号、代币符号和节点浏览器：一条新的抗量子 PoW L1，每笔支付双重后量子签名，CPU 可挖，官号称主网在 24–48 小时内启动并已公布创世检查清单。属于新链/主网，非 NFT，不计入 20% 配额。但主网还没出块，信息主要来自官号和官号下的回复，独立研究很少，适合放观察，等主网真正出块和发布校验和后再看。",
-      "volume": "本窗口（北京时间 12 月 13 日 16:20 之后）官号 @NostraPQ 多次发帖：17:17 称主网下周、18:27 称测试网 43 名矿工、19:10 称主网彩排已开放、19:23 称主网在接下来 24–48 小时内、称 13 个社区节点在测试网运行 72 小时并符合 Season 1 节点奖励（每个 2,000 $NOSTRA）；20:17 说明三条网络分工；21:17 公布彩排矿工奖励（主网前最先挖到至少 10 个区块的前 50 个地址各得 500 $NOSTRA）；22:17 发布创世清单。第三方：@keylomon（约 666 粉）18:35 发「一切准备就绪 明天主网上线 $nostra」；官号下有 @cryptozombie81（约 6,573 粉）、@Drewniany78（约 3,030 粉）、@ZYDEXN（约 1,196 粉）等回复，多为简短互动；窗口前 @winiam4444（约 20,922 粉）12 月 10–11 日写过 $NOSTRA 介绍，@DeGodey2 12 月 13 日 04:32 提到它。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "volume": "本窗口（北京时间 12 月 13 日 16:20 之后）官号 @NostraPQ 多次发帖：17:17 称主网下周、18:27 称测试网 43 名矿工、19:10 称主网彩排已开放、19:23 称主网在接下来 24–48 小时内、称 13 个社区节点在测试网运行 72 小时并符合 Season 1 节点奖励（每个 2,000 $NOSTRA）；20:17 说明三条网络分工；21:17 公布彩排矿工奖励（主网前最先挖到至少 10 个区块的前 50 个地址各得 500 $NOSTRA）；22:17 发布创世清单。第三方：@keylomon（约 666 粉）18:35 发「一切准备就绪 明天主网上线 $nostra」；官号下有 @cryptozombie81（约 6,573 粉）、@Drewniany78（约 3,030 粉）、@ZYDEXN（约 1,196 粉）等回复，多为简短互动；窗口前 @winiam4444（约 20,922 粉）12 月 10–11 日写过 $NOSTRA 介绍，@DeGodey2 12 月 13 日 04:32 提到它。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。 ｜ 12 月 14 日 06:23 后：官号 @NostraPQ 10:47 说明钱包双重后量子签名并称「主网在接下来 24–48 小时」；14:21 回应称 GitHub 上仍是测试网代码、主网规则已在 Rust 验证器中公开；15:17 称「主网将在接下来 24 小时内启动」，主网彩排奖励名额已占 7/50。仍未见主网出块消息。",
       "risk": "官号 2026 年 12 月 3 日才注册，约 311 粉，团队身份不明。主网尚未启动，规则、测试通过、无团队币等均为项目方口径。现有 $NOSTRA 需单向兑换成主网币，兑换合约 0xe3a0ab7b487d1c3f7c60a18dd14eeeafd42f4f77 只见于第三方回复，未核验。官号下有不少「let's connect」、推广上币之类的回复，注意仿冒链接和假兑换入口。不要写成已确认机会。",
       "keyTweets": [
         {
@@ -7824,11 +7950,67 @@
       "archiveReason": "用户配额与筛选优先级调整：NFT发行/图片收藏/以白名单为核心的项目在活跃看板占比不超过20%，且发NFT项目在Alpha候选筛选中优先级较低；不是项目被判骗局。",
       "whyWatch": "名称、链、供应量和日期都具体，声量比上一轮明显上升；但传播方式仍像协作转发，先留在观察，不升级。",
       "volume": "本轮仍有一批介绍和回复。@Fayyonchain（约 4,900 粉，77 赞 / 13 转）写了较完整的介绍，下面还有多条句式相近的短回复。传播方式仍像协作转发，不升级。"
+    },
+    {
+      "name": "ChatEVM（@RyleyOh / 在以太坊 EVM 内运行的约 20 万参数聊天模型，1 万个 ERC-721，每次铸造把提问与链上回复存进 NFT）",
+      "type": "NFT发行",
+      "status": "观察",
+      "isNftOffering": true,
+      "restricted": true,
+      "addedAt": "2026-12-14T16:33:44+08:00",
+      "firstSeen": "2026-12-14T06:32:30+08:00",
+      "latestAt": "2026-12-14T16:20:00+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "priority": true,
+          "score": 10
+        }
+      ],
+      "keywords": [
+        "ChatEVM",
+        "chatevm",
+        "#ChatEVM",
+        "RyleyOh",
+        "@RyleyOh"
+      ],
+      "websites": [
+        "https://opensea.io/collection/chatevm"
+      ],
+      "summary": "ChatEVM 是 @RyleyOh 做的以太坊 NFT 系列：一个约 20 万参数的小型聊天模型以 EVM 字节码形式部署在 46 个合约里，铸造时在同一笔交易中读取铸造者的提问、运行模型并抽样回复，把提问、回复和采样种子存进 NFT。总量 10,000。作者北京时间 12 月 14 日 06:32 发帖称 ChatEVM 已铸完，前 1 万次交互永久留在以太坊 L1，并把模型和合约入口部署到 Base、Arbitrum、Robinhood。用户重点关注 @AKAKAY04 12:48 发帖「ChatEVM 4u-20u」并附 OpenSea 链接。多个帖子讨论二级地板从约 4U 涨到约 20U（发帖口径）。属于 NFT 发行，受 20% 配额限制。",
+      "whyWatch": "有可指出的作者、系列名和 OpenSea 页面，且被用户重点关注 @AKAKAY04 点名；机制上是「在铸造交易内运行链上小模型」的实验，与 Brok 的链上模型叙事相关。但它是 ERC-721 图片/对话收藏品发行，属于受限类；铸造已在窗口开始后约 9 分钟售罄，后续讨论以二级价格为主。",
+      "volume": "定向检索到约 50 条相关帖、约 44 个账号。作者 @RyleyOh（约 1,059 粉）06:32 宣布铸完，约 96 赞。@AKAKAY04（约 1.6 万粉，用户重点关注）12:48 发帖。@TMxCrypto（约 8.5 万粉）12:27 长帖分析；@qiuqiu232（约 4,713 粉）07:53、13:00 讨论铸造与地板；@0xliuxing（约 3,677 粉）12:21 介绍模型与 Gas；@oranj0x（约 1.1 万粉）12:17 批评多数回复雷同。KOL 加权 10：用户重点关注 @AKAKAY04 +10。",
+      "risk": "NFT 二级流动性差，地板价可能由少量挂单支撑（有回复质疑）。有人称作者提示存在骗局页面。合约未经审计（作者白皮书自述内部审查）。铸造已结束，不是可参与的 mint 机会。不要写成已确认机会。",
+      "archiveReason": "以太坊 ERC-721 NFT 系列发行（图片/对话收藏）；本轮合格非受限类新增 M=2，受限类上限 floor(2/4)=0，故写入持久归档。虽被用户重点关注 @AKAKAY04 点名，仍按新增集配额归档。不是判定为骗局。保留 addedAt 与去重记录。",
+      "archivedAt": "2026-12-14T16:33:44+08:00",
+      "keyTweets": [
+        {
+          "id": "2132242284230111387",
+          "author": "RyleyOh",
+          "createdAt": "2026-12-14T06:32:30+08:00"
+        },
+        {
+          "id": "2132336956269056343",
+          "author": "AKAKAY04",
+          "createdAt": "2026-12-14T12:48:41+08:00"
+        },
+        {
+          "id": "2132331647379083556",
+          "author": "TMxCrypto",
+          "createdAt": "2026-12-14T12:27:36+08:00"
+        },
+        {
+          "id": "2132330193419386964",
+          "author": "0xliuxing",
+          "createdAt": "2026-12-14T12:21:00+08:00"
+        }
+      ]
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-13T16:20:09+08:00",
-    "dataCutoffAt": "2026-12-13T16:20:09+08:00",
+    "updatedAt": "2026-12-14T16:33:44+08:00",
+    "dataCutoffAt": "2026-12-14T16:33:44+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -7841,9 +8023,9 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 138,
+    "activeNonNft": 140,
     "activeNft": 4,
-    "archivedNft": 25,
+    "archivedNft": 26,
     "keptNft": [
       "Forever Mint（@ForeverMintHQ / SentX）",
       "Hooja（@hoojafun）",
