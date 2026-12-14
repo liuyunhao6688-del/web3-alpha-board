@@ -1,9 +1,144 @@
 {
-  "lastCheckedAt": "2026-12-14T23:35:15+08:00",
-  "previousCheckedAt": "2026-12-14T16:33:44+08:00",
-  "windowStart": "2026-12-14T16:33:44+08:00",
+  "lastCheckedAt": "2026-12-15T06:36:00+08:00",
+  "previousCheckedAt": "2026-12-14T23:35:15+08:00",
+  "windowStart": "2026-12-14T23:35:15+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Inscrybe（@inscrybedd / 把图片、视频、GIF 或音频用 Metaplex Inscriptions 写进 Solana，再一笔签名在 Pumpfun 发币的铭文发射工具；$INSCRYBE CePv…pump）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-15T06:36:00+08:00",
+      "firstSeen": "2026-12-15T02:21:00+08:00",
+      "latestAt": "2026-12-15T03:02:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Inscrybe",
+        "INSCRYBE",
+        "$Inscrybe",
+        "$INSCRYBE",
+        "inscrybedd",
+        "@inscrybedd",
+        "Metaplex Inscriptions",
+        "CePvqPXPxBfJfd9SApopVzW86AAovLE4ANUwJtotpump"
+      ],
+      "websites": [],
+      "summary": "账号 @inscrybedd（约 22 粉）在北京时间 12 月 15 日 02:21 发帖「Inscrybe is live」，称可以把图片、视频、GIF 或歌曲用 Metaplex Inscriptions 直接写进 Solana，并用校验和供任何人验证，然后一笔签名在 Pumpfun 上发币，发币人可选择手续费去向。02:46 又称 $Inscrybe 的创作者费用用于自动领取并回购销毁，经它发射的币把 90% 给任意链上的指定地址、10% 用于销毁主币，称已销毁 500 万枚 $INSCRYBE。多个账号给出 $INSCRYBE 合约 CePvqPXPxBfJfd9SApopVzW86AAovLE4ANUwJtotpump。同期有用户反馈「launch not working」，并有多条回复直接说 rug、bundled。与上一轮收录的 Inscribes 发射台（@Im_zo_sol）是不同项目，名字相近。列为观察。",
+      "whyWatch": "有可指出的项目账号、玩法和合约：先把内容铭刻到 Solana，再从铭文发币，属于近期「铭文 + 发币」发射工具这条线的又一个具体变体。属于非 NFT 的新发射机制，不计入 20% 配额。但项目账号几乎没有粉丝，上线一小时内就出现 rug 指控，适合放观察。",
+      "volume": "本窗口定向检索到约 24 条相关帖、约 20 个账号，多数是 $INSCRYBE 合约喊单、直播间引流或 rug 质疑。介绍工具本身的主要是 @inscrybedd 自己的两条帖；@ddparikh13（约 864 粉）称开发者此前 3 个项目都成功，@cryptoser100（约 949 粉）称技术比 etchy 好。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "项目账号粉丝极少。上线后有用户称发币功能不可用，多条回复指控 rug 或捆绑。合约来自喊单帖口径，需自行核对。喊单帖给出的倍数和市值互相矛盾，本看板不采用。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132541386239131958",
+          "author": "inscrybedd",
+          "createdAt": "2026-12-15T02:21:00+08:00"
+        },
+        {
+          "id": "2132547807030739035",
+          "author": "inscrybedd",
+          "createdAt": "2026-12-15T02:46:00+08:00"
+        },
+        {
+          "id": "2132542493677810124",
+          "author": "thegoatdevv69",
+          "createdAt": "2026-12-15T02:25:00+08:00"
+        },
+        {
+          "id": "2132551243923177650",
+          "author": "Shelbypz9",
+          "createdAt": "2026-12-15T03:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Ricchezza（@Ricchezzacoin / $RICZ / 12 月 14 日宣布主网上线的自建隐私 Layer-1，零知识隐私、PoS、四种交易隐私模式，配套 Ricchezza Vault 加密通讯）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-15T06:36:00+08:00",
+      "firstSeen": "2026-12-14T23:32:00+08:00",
+      "latestAt": "2026-12-15T05:57:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Ricchezza",
+        "Ricchezzacoin",
+        "@Ricchezzacoin",
+        "RICZ",
+        "$RICZ"
+      ],
+      "websites": [],
+      "summary": "官号 @Ricchezzacoin（约 165 粉，账号 2026 年 10 月注册）在北京时间 12 月 14 日 23:32 发帖称 Ricchezza 主网正式上线，称 $RICZ 运行在自建的 Layer-1 上，采用零知识隐私技术、PoS 共识、四种交易隐私模式，称链经过 CertiK 审计，配套 Ricchezza Vault 加密通讯，总量上限 6000 万 RICZ，帖中附官网和主网浏览器链接。此前 12 月 13 日官号称已提交 CoinMarketCap 收录申请。00:27 @gems_whale5（约 20,387 粉）回复祝贺其主网上线，称自建带隐私功能的 L1 是正确方向。其余回复多为「合作」「DM」类推广私信。列为观察。",
+      "whyWatch": "有可指出的官号、代币符号和主网浏览器：一条新宣布主网上线的隐私 L1，属于新链/主网，非 NFT，不计入 20% 配额。但官号粉丝少，独立研究几乎没有，主网是否真正出块、隐私功能是否可用本看板未核验，适合放观察。",
+      "volume": "本窗口定向检索到的相关帖中，官号自己的主网上线帖 1 条；独立提及主要是 @gems_whale5 的祝贺回复，其余约 10 条是对官号的推广、合作私信回复。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "官号粉丝少，团队身份不明。主网上线、审计、隐私模式等均为项目方口径。官号下推广私信很多，注意仿冒链接。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132498852229894197",
+          "author": "Ricchezzacoin",
+          "createdAt": "2026-12-14T23:32:00+08:00"
+        },
+        {
+          "id": "2132512733887422566",
+          "author": "gems_whale5",
+          "createdAt": "2026-12-15T00:27:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Xeris（@xeriscoin / $XERIS、$XRS / 从 Solana 脱离、12 月 18 日上线主网的三重共识抗量子 L1，协议内置 DEX 与发射台）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-15T06:36:00+08:00",
+      "firstSeen": "2026-12-15T01:12:00+08:00",
+      "latestAt": "2026-12-15T05:14:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Xeris",
+        "xeriscoin",
+        "@xeriscoin",
+        "XerisDaily",
+        "@XerisDaily",
+        "$XERIS",
+        "XRS",
+        "$XRS",
+        "XerisSol"
+      ],
+      "websites": [],
+      "summary": "官号 @xeriscoin（约 3,354 粉）12 月 14 日 11:45 宣布 Xeris 主网 12 月 18 日发布，并称 70% 的主网访问代币已从 Solana 上的 XerisSol 迁移到原生 XRS。社区号 @XerisDaily（约 467 粉）12 月 15 日 01:12 发帖称 12 月 18 日将脱离 Solana、正式上线 Xeris 主网。其 12 月 14 日 21:46 起的长帖介绍：三重共识（PoH 排序、PoW 出块、PoS 选 leader），约 4 秒一个块、最高 1 万 TPS、64 个块后最终确认；从创世块起强制使用 Ed25519 + ML-DSA-65 混合签名；协议内置 DEX、发射台和无需 keeper 的条件单；可为房地产、股权、债务发行带持有人白名单的链上权益；称经 CertiK 社区审计、得分 88.9。另有账号称同一天主网上线社区币 $TWAX。列为观察：主网尚未上线。",
+      "whyWatch": "有可指出的官号、代币符号和明确上线日期：一条即将脱离 Solana 独立运行的新 L1，主打三重共识与创世起强制的后量子混合签名。属于新链/主网，非 NFT，不计入 20% 配额。但讨论以项目方和社区喊单为主，适合放观察，等 12 月 18 日主网真正上线后再看。",
+      "volume": "本窗口及稍早，官号 @xeriscoin 与社区号 @XerisDaily 多次发主网日期和迁移进度；第三方提及包括 @Alexdee3737（约 23 粉）两条回复、@zoomkins232（约 3,153 粉）两条、@Crotonerc 一条喊单、@rajesh_gn 称已迁移代币。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "主网尚未上线，性能、审计、迁移比例均为项目方口径。存在 Solana 版本代币与主网代币的迁移环节，注意仿冒迁移链接。社区帖有「1000x」之类喊单。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132321001518330074",
+          "author": "xeriscoin",
+          "createdAt": "2026-12-14T11:45:00+08:00"
+        },
+        {
+          "id": "2132524239496638585",
+          "author": "XerisDaily",
+          "createdAt": "2026-12-15T01:12:00+08:00"
+        },
+        {
+          "id": "2132472896249606156",
+          "author": "XerisDaily",
+          "createdAt": "2026-12-14T21:48:00+08:00"
+        },
+        {
+          "id": "2132568564523548692",
+          "author": "zoomkins232",
+          "createdAt": "2026-12-15T04:09:00+08:00"
+        }
+      ]
+    },
     {
       "name": "LAMPORT（@_Lamport / $LAMPORT / 把一个用 Solana 文档训练的语言模型分 60 段写进 Solana 交易，用代币创作者费用支付写入）",
       "type": "新资产/新叙事",
@@ -395,7 +530,7 @@
       "restricted": false,
       "addedAt": "2026-12-13T23:24:46+08:00",
       "firstSeen": "2026-12-13T17:17:00+08:00",
-      "latestAt": "2026-12-14T15:17:00+08:00",
+      "latestAt": "2026-12-14T23:39:00+08:00",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -411,9 +546,14 @@
       ],
       "summary": "Nostra 是官号 @NostraPQ（约 311 粉，账号 2026 年 12 月 3 日注册）介绍的抗量子工作量证明 L1，自称 proof-of-work layer 1 for the quantum era，每笔支付带 ML-DSA 与 SLH-DSA 两种不同数学基础的后量子签名。官号口径的主网规则：约每 60 秒一个区块，scrypt 挖矿，区块最大 4 MB，总量硬顶 10 亿，每个区块奖励的 25% 销毁，第一个区块预留 5 亿用于从现有 $NOSTRA 单向兑换，称没有团队币；CPU 可挖，提供一行安装命令。主网前开放了按主网规则运行的公开「主网彩排」，彩排测试币无价值、不结转。北京时间 12 月 13 日 19:23 官号称主网在接下来 24–48 小时内启动；22:17 发布主网创世清单：规则已锁定、主网代码通过全部 269 项测试、完整发布演练通过、发布可重复构建出相同字节、有首日回滚方案、开放 100 万主网币的漏洞赏金池；尚未完成的两项是「发布带校验和的版本」和「第一个区块」。节点浏览器在 explorer.nostra.sh。列为观察：主网尚未出第一个区块，以上均为官号自述，本看板未核验代码、节点或链上数据；官号粉丝少。",
       "whyWatch": "有可指出的链名、官号、代币符号和节点浏览器：一条新的抗量子 PoW L1，每笔支付双重后量子签名，CPU 可挖，官号称主网在 24–48 小时内启动并已公布创世检查清单。属于新链/主网，非 NFT，不计入 20% 配额。但主网还没出块，信息主要来自官号和官号下的回复，独立研究很少，适合放观察，等主网真正出块和发布校验和后再看。",
-      "volume": "本窗口（北京时间 12 月 13 日 16:20 之后）官号 @NostraPQ 多次发帖：17:17 称主网下周、18:27 称测试网 43 名矿工、19:10 称主网彩排已开放、19:23 称主网在接下来 24–48 小时内、称 13 个社区节点在测试网运行 72 小时并符合 Season 1 节点奖励（每个 2,000 $NOSTRA）；20:17 说明三条网络分工；21:17 公布彩排矿工奖励（主网前最先挖到至少 10 个区块的前 50 个地址各得 500 $NOSTRA）；22:17 发布创世清单。第三方：@keylomon（约 666 粉）18:35 发「一切准备就绪 明天主网上线 $nostra」；官号下有 @cryptozombie81（约 6,573 粉）、@Drewniany78（约 3,030 粉）、@ZYDEXN（约 1,196 粉）等回复，多为简短互动；窗口前 @winiam4444（约 20,922 粉）12 月 10–11 日写过 $NOSTRA 介绍，@DeGodey2 12 月 13 日 04:32 提到它。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。 ｜ 12 月 14 日 06:23 后：官号 @NostraPQ 10:47 说明钱包双重后量子签名并称「主网在接下来 24–48 小时」；14:21 回应称 GitHub 上仍是测试网代码、主网规则已在 Rust 验证器中公开；15:17 称「主网将在接下来 24 小时内启动」，主网彩排奖励名额已占 7/50。仍未见主网出块消息。",
+      "volume": "本窗口（北京时间 12 月 13 日 16:20 之后）官号 @NostraPQ 多次发帖：17:17 称主网下周、18:27 称测试网 43 名矿工、19:10 称主网彩排已开放、19:23 称主网在接下来 24–48 小时内、称 13 个社区节点在测试网运行 72 小时并符合 Season 1 节点奖励（每个 2,000 $NOSTRA）；20:17 说明三条网络分工；21:17 公布彩排矿工奖励（主网前最先挖到至少 10 个区块的前 50 个地址各得 500 $NOSTRA）；22:17 发布创世清单。第三方：@keylomon（约 666 粉）18:35 发「一切准备就绪 明天主网上线 $nostra」；官号下有 @cryptozombie81（约 6,573 粉）、@Drewniany78（约 3,030 粉）、@ZYDEXN（约 1,196 粉）等回复，多为简短互动；窗口前 @winiam4444（约 20,922 粉）12 月 10–11 日写过 $NOSTRA 介绍，@DeGodey2 12 月 13 日 04:32 提到它。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。 ｜ 12 月 14 日 06:23 后：官号 @NostraPQ 10:47 说明钱包双重后量子签名并称「主网在接下来 24–48 小时」；14:21 回应称 GitHub 上仍是测试网代码、主网规则已在 Rust 验证器中公开；15:17 称「主网将在接下来 24 小时内启动」，主网彩排奖励名额已占 7/50。仍未见主网出块消息。 ｜ 12 月 14 日 23:35 后：官号 @NostraPQ（约 383 粉）在北京时间 12 月 14 日 23:39 发帖「The Nostra mainnet is live」，公布创世哈希 0xcb17…2967，称每笔支付带 ML-DSA-65 与 SLH-DSA 两种后量子签名、每个节点都校验两者，支付需 100 个确认（约 100 分钟）才结算。06:25 有用户在官号下询问比赛奖励。这是此前等待的主网启动消息，属于重大进展，但仍为官号口径，本看板未核验节点或区块数据；状态维持观察，加入时间不变。",
       "risk": "官号 2026 年 12 月 3 日才注册，约 311 粉，团队身份不明。主网尚未启动，规则、测试通过、无团队币等均为项目方口径。现有 $NOSTRA 需单向兑换成主网币，兑换合约 0xe3a0ab7b487d1c3f7c60a18dd14eeeafd42f4f77 只见于第三方回复，未核验。官号下有不少「let's connect」、推广上币之类的回复，注意仿冒链接和假兑换入口。不要写成已确认机会。",
       "keyTweets": [
+        {
+          "id": "2132500616802922924",
+          "author": "NostraPQ",
+          "createdAt": "2026-12-14T23:39:00+08:00"
+        },
         {
           "id": "2132117594274402621",
           "author": "NostraPQ",
@@ -428,13 +568,9 @@
           "id": "2132102495648317707",
           "author": "NostraPQ",
           "createdAt": "2026-12-13T21:17:02+08:00"
-        },
-        {
-          "id": "2132061731174363326",
-          "author": "keylomon",
-          "createdAt": "2026-12-13T18:35:00+08:00"
         }
-      ]
+      ],
+      "progressNote": "2026-12-14 23:39（Asia/Shanghai）官号称主网已上线并公布创世哈希"
     },
     {
       "name": "WAIT（@WAIT_BNB / 按等待时长领取的 Binance Agent ID 铸造，合约 0x0967…Ffff）",
@@ -8251,8 +8387,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-14T23:35:15+08:00",
-    "dataCutoffAt": "2026-12-14T23:35:15+08:00",
+    "updatedAt": "2026-12-15T06:36:00+08:00",
+    "dataCutoffAt": "2026-12-15T06:36:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -8265,7 +8401,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 144,
+    "activeNonNft": 147,
     "activeNft": 4,
     "archivedNft": 27,
     "keptNft": [
