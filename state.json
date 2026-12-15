@@ -1,9 +1,160 @@
 {
-  "lastCheckedAt": "2026-12-15T06:36:00+08:00",
-  "previousCheckedAt": "2026-12-14T23:35:15+08:00",
-  "windowStart": "2026-12-14T23:35:15+08:00",
+  "lastCheckedAt": "2026-12-15T16:30:39+08:00",
+  "previousCheckedAt": "2026-12-15T06:36:00+08:00",
+  "windowStart": "2026-12-15T06:36:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "SOLDINAL（@Soldinal_fun / $DINAL 4YHv…iNAL / 给 Solana 上每个铭文文件按区块顺序编号、可在浏览器重建并校验 SHA-256，铭刻图片、歌曲、视频或游戏的同时发币的 Solana 铭文发射工具）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-15T16:30:39+08:00",
+      "firstSeen": "2026-12-15T08:39:00+08:00",
+      "latestAt": "2026-12-15T10:08:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "SOLDINAL",
+        "Soldinal",
+        "soldinal_fun",
+        "@Soldinal_fun",
+        "$SOLDINAL",
+        "DINAL",
+        "$DINAL",
+        "4YHvpoSwzyC4c6oD7Km9mDpAVguhNj59ZPNvZiddiNAL",
+        "soldinal.fun"
+      ],
+      "websites": [
+        "https://soldinal.fun"
+      ],
+      "summary": "账号 @Soldinal_fun（约 14 粉）在北京时间 12 月 15 日 08:39 发帖称 $SOLDINAL 会给 Solana 上的每个铭文文件编号：从链上重建文件、校验 SHA-256，并按区块顺序编号，编号不会改变；可以铭刻图片、歌曲、视频或游戏，并在同一流程里发出它的币。08:53 发帖「SOLDINAL is live」，给出 $DINAL 合约 4YHvpoSwzyC4c6oD7Km9mDpAVguhNj59ZPNvZiddiNAL 和网站 soldinal.fun，称不用部署合约、用 SHA-256 校验。09:14 展示 #27「Chisel Cat」：一张 32 KB 图片写进 55 笔 memo 交易，可在浏览器从链上数据重建并校验哈希，它的币在同一流程里发出。09:48 有用户在其帖下回复「rug 诈骗」，项目方回复称市值到 15K 以上会付 DEX。与已收录的 Inscrybe、Inscribes 发射台同属「Solana 铭文 + 发币」这条线，是不同项目。列为观察。",
+      "whyWatch": "有可指出的项目账号、网站、代币合约和玩法：把 Solana 铭文按编号索引，并在铭刻时同步发币，属于近期 Solana 铭文发射工具的又一个具体变体。属于非 NFT 的新发射机制，不计入 20% 配额。但项目账号粉丝极少，独立介绍几乎没有，且有 rug 指控，适合放观察。",
+      "volume": "本窗口定向检索到约 16 条相关帖，绝大多数是项目账号 @Soldinal_fun 自己的帖子和转发；第三方互动只有少量回复，包括 @formarryoo 的「rug 诈骗」指控、@TheW3Space 的合作私信式回复和几条调侃回复。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "项目账号粉丝极少，声量几乎全部来自项目方自己。有用户公开指控 rug。合约和编号机制来自项目方口径，本看板未核验链上数据。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132636683891847451",
+          "author": "Soldinal_fun",
+          "createdAt": "2026-12-15T08:39:42+08:00"
+        },
+        {
+          "id": "2132640265102090664",
+          "author": "Soldinal_fun",
+          "createdAt": "2026-12-15T08:53:56+08:00"
+        },
+        {
+          "id": "2132645319514919137",
+          "author": "Soldinal_fun",
+          "createdAt": "2026-12-15T09:14:01+08:00"
+        },
+        {
+          "id": "2132653887794667624",
+          "author": "formarryoo",
+          "createdAt": "2026-12-15T09:48:04+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Lataris（@latarisnetwork / LTR / 12 月 15 日官号称主网上线的 CPU 可挖工作量证明币，从第一个区块起使用 ML-DSA-65 后量子签名，无预挖、无创始人奖励、无代币销售；lataris.com）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-15T16:30:39+08:00",
+      "firstSeen": "2026-12-15T12:09:00+08:00",
+      "latestAt": "2026-12-15T12:11:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Lataris",
+        "latarisnetwork",
+        "@latarisnetwork",
+        "LTR",
+        "lataris.com"
+      ],
+      "websites": [
+        "https://lataris.com",
+        "https://github.com/lataris-network/lataris"
+      ],
+      "summary": "官号 @latarisnetwork（0 粉）在北京时间 12 月 15 日 12:09 发帖「Lataris mainnet is live」，称这是从第一个区块起使用后量子签名的工作量证明货币，没有预挖、没有创始人奖励、没有代币销售，所有币都靠挖矿产出，附官网 lataris.com。随后几分钟连发说明：输出只保存公钥的 32 字节哈希，花费时才公开 1,952 字节的 ML-DSA-65 公钥和 3,309 字节签名（NIST FIPS 204），花费前公钥不上链；使用 RandomX 工作量证明，普通 CPU 可挖，快速挖矿约需 2 GB 内存、轻模式 256 MB；1 分钟一个块，ASERT 难度调整，总量上限 20,978,394.727 LTR；提供 Windows、macOS、Linux 桌面端、网页钱包和 Android，代码以 MIT 协议开源在 GitHub。列为观察。",
+      "whyWatch": "有可指出的官号、官网和开源代码地址：一条新宣布主网上线的 CPU 挖矿工作量证明链，主打从创世起的后量子签名和公平启动（无预挖、无销售）。属于新链/主网与公平启动的新资产，非 NFT，不计入 20% 配额。但官号 0 粉，本窗口没有看到任何第三方提及，主网是否真实运行未核验，适合放观察。",
+      "volume": "本窗口定向检索只找到官号自己的 4 条帖（主网上线、签名设计、挖矿参数、下载与代码），没有第三方账号讨论。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "官号没有任何粉丝，团队身份不明，没有任何独立来源。主网上线、后量子签名、供应上限等均为官号口径，本看板未核验节点或区块。下载钱包前需自行核对官网与代码来源，注意仿冒下载。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132689551617405003",
+          "author": "latarisnetwork",
+          "createdAt": "2026-12-15T12:09:47+08:00"
+        },
+        {
+          "id": "2132689752990405047",
+          "author": "latarisnetwork",
+          "createdAt": "2026-12-15T12:10:35+08:00"
+        },
+        {
+          "id": "2132689941692088722",
+          "author": "latarisnetwork",
+          "createdAt": "2026-12-15T12:11:20+08:00"
+        },
+        {
+          "id": "2132690078992412830",
+          "author": "latarisnetwork",
+          "createdAt": "2026-12-15T12:11:52+08:00"
+        }
+      ]
+    },
+    {
+      "name": "CAMO（@CAMO_Coin / 计划北京时间 12 月 16 日 02:00 开放主网的 CPU 挖矿隐私币，公平启动：无预售、无空投、无官方矿池；camocoin.org）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-15T16:30:39+08:00",
+      "firstSeen": "2026-12-15T15:38:00+08:00",
+      "latestAt": "2026-12-15T16:08:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "CAMO",
+        "CAMO_Coin",
+        "@CAMO_Coin",
+        "camocoin",
+        "camocoin.org",
+        "Ghillie"
+      ],
+      "websites": [
+        "https://camocoin.org",
+        "https://github.com/camo-coin"
+      ],
+      "summary": "英文区早期项目清单账号 @9Xvenom（约 7,146 粉）在北京时间 12 月 15 日 15:38 的「early alpha projects」清单里列出 @CAMO_Coin：CPU 挖矿的隐私币，12 月 15 日启动，无预售。官号 @CAMO_Coin（约 39 粉）12 月 14 日 22:58 发帖称 CAMO 主网将在 12 月 15 日 18:00 UTC（北京时间 12 月 16 日 02:00）开放，要求从官网 camocoin.org 下载 v1.0.1 或 Ghillie v0.9.2 并校验，提前启动节点，从 18:00 UTC 开始挖矿；称公平启动，无预售、无空投。12 月 12 日 03:00 官号称没有官方矿池，人人可单机挖矿，并开源了带 CAMO 首块规则的矿池代码。官号另发帖列出官网、GitHub 代码和校验页，称没有其他链上的代币，不会主动私信或索要助记词。截至本轮检查，主网尚未到开放时间。列为观察。",
+      "whyWatch": "有可指出的官号、官网、开源代码和明确启动时间：一个即将开放的 CPU 挖矿隐私币，主打公平启动。属于公平启动的新资产发行，非 NFT，不计入 20% 配额。但官号粉丝少，独立研究很少，主网尚未开放，适合放观察，等主网开放后再看。",
+      "volume": "本窗口内 @9Xvenom 的早期项目清单点名 CAMO；另有 @ahmedrazaeth（约 19,702 粉）12 月 15 日 08:21 的早期项目清单和 @PrincipiaRes 12 月 13 日的清单提到它。其余为本窗口外官号自己的启动说明和少量转发、提问回复。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "主网尚未开放。隐私、CPU 挖矿、公平启动等均为项目方口径，本看板未核验代码。官号粉丝少。下载节点软件需按官号给出的校验页核对，注意仿冒下载与私信骗局。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132742100215288026",
+          "author": "9Xvenom",
+          "createdAt": "2026-12-15T15:38:35+08:00"
+        },
+        {
+          "id": "2132490482286473508",
+          "author": "CAMO_Coin",
+          "createdAt": "2026-12-14T22:58:45+08:00"
+        },
+        {
+          "id": "2132490089666335109",
+          "author": "CAMO_Coin",
+          "createdAt": "2026-12-14T22:57:11+08:00"
+        },
+        {
+          "id": "2131464275952898309",
+          "author": "CAMO_Coin",
+          "createdAt": "2026-12-12T03:00:58+08:00"
+        }
+      ]
+    },
     {
       "name": "Inscrybe（@inscrybedd / 把图片、视频、GIF 或音频用 Metaplex Inscriptions 写进 Solana，再一笔签名在 Pumpfun 发币的铭文发射工具；$INSCRYBE CePv…pump）",
       "type": "新机制/新发射台",
@@ -8387,8 +8538,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-15T06:36:00+08:00",
-    "dataCutoffAt": "2026-12-15T06:36:00+08:00",
+    "updatedAt": "2026-12-15T16:30:39+08:00",
+    "dataCutoffAt": "2026-12-15T16:30:39+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -8401,7 +8552,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 147,
+    "activeNonNft": 150,
     "activeNft": 4,
     "archivedNft": 27,
     "keptNft": [
