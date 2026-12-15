@@ -1,9 +1,218 @@
 {
-  "lastCheckedAt": "2026-12-15T16:30:39+08:00",
-  "previousCheckedAt": "2026-12-15T06:36:00+08:00",
-  "windowStart": "2026-12-15T06:36:00+08:00",
+  "lastCheckedAt": "2026-12-15T23:57:11+08:00",
+  "previousCheckedAt": "2026-12-15T16:30:39+08:00",
+  "windowStart": "2026-12-15T16:30:39+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "rune.family（@rune_family / $RUNE 0xc787…5002 / 在 Robinhood Chain 经 Pons 联合曲线发币，毕业后在比特币上刻成 Bitcoin Rune，并接入 Espresso PQSB 铭文的发射台）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-15T23:57:11+08:00",
+      "firstSeen": "2026-12-14T19:16:54+08:00",
+      "latestAt": "2026-12-15T18:12:16+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "rune.family",
+        "rune_family",
+        "@rune_family",
+        "$RUNE family",
+        "0xc787Ab0928197d8ccE4A4FEFBc30CB9400945002"
+      ],
+      "websites": [
+        "https://rune.family"
+      ],
+      "summary": "官号 @rune_family（账号 2026-12-13 注册，约 171 粉）在北京时间 12 月 14 日 19:16 发帖介绍 rune.family：「Launch on Robinhood. Graduate to Bitcoin.」在 Robinhood Chain 上创建和交易币，每个币经 Pons 联合曲线交易；毕业后，该币会在比特币上刻成一个 Rune。帖中给出 $RUNE 合约 0xc787Ab0928197d8ccE4A4FEFBc30CB9400945002 和网站 rune.family。同日 20:04 官号称在其上发币完全免费、不收服务费，使用 Pons v3 合约，发出的币会显示在 @ponsdotfamily 界面；19:31 称没有团队份额，$RUNE 迁移后会在比特币上刻一个 Rune 并空投给持有人。北京时间 12 月 15 日 18:12 官号称已接入 @EspressoSys 的 PQSB 铭文，毕业后成为「QR Bitcoin Rune」。与已收录的 Qhoodinals（经 Pons 发币并刻进 SHRINCSnet 后量子铭文）同属 Robinhood Chain 发币再落到比特币铭文/符文的思路，但是不同项目。列为观察。",
+      "whyWatch": "有可指出的官号、网站、代币合约和玩法：把 Robinhood Chain 上的 Pons 发币与毕业后在比特币上刻 Rune 连起来，属于跨链发射机制的具体新变体。属于非 NFT 的新发射机制，不计入 20% 配额。但官号粉丝少，回复几乎都是合作私信式推广，适合放观察。",
+      "volume": "定向检索到官号自己的介绍、费用说明和 12 月 15 日 PQSB 接入帖；第三方回复多为「DM me」「follow back」类合作推广，另有 @r_swagg0 回复「cool tek」、@mezie_ohozara 抱怨更新慢导致社区卖出、@BruceWayne2608 在 PQSB 接入帖下问「Proof?」。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "官号注册仅两天，粉丝少。毕业刻 Rune、空投和 PQSB 接入均为项目方口径，本看板未核验链上数据，已有用户要求出示接入证明。合约未验证。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132434653759910317",
+          "author": "rune_family",
+          "createdAt": "2026-12-14T19:16:54+08:00"
+        },
+        {
+          "id": "2132446638576693309",
+          "author": "rune_family",
+          "createdAt": "2026-12-14T20:04:32+08:00"
+        },
+        {
+          "id": "2132780773157544176",
+          "author": "rune_family",
+          "createdAt": "2026-12-15T18:12:16+08:00"
+        },
+        {
+          "id": "2132780915952849047",
+          "author": "BruceWayne2608",
+          "createdAt": "2026-12-15T18:12:50+08:00"
+        }
+      ]
+    },
+    {
+      "name": "LoopRise（@LoopRise_X / looprise.fun / BNB Chain 上的公平发射台主网测试版：同一公平发射窗口内下单、窗口结束后随机顺序处理，交易赚取的 Points 可到兑换池换币）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-15T23:57:11+08:00",
+      "firstSeen": "2026-12-14T14:43:38+08:00",
+      "latestAt": "2026-12-15T22:03:43+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "LoopRise",
+        "LoopRise_X",
+        "@LoopRise_X",
+        "Looprisebusi",
+        "@Looprisebusi",
+        "looprise.fun"
+      ],
+      "websites": [
+        "https://looprise.fun"
+      ],
+      "summary": "官号 @LoopRise_X（约 4 粉）在北京时间 12 月 14 日 14:43 发帖称 LoopRise 已在 BNB Chain 上线：社区可以在同一个公平发射窗口里发币，窗口关闭后订单按随机顺序处理；交易可赚取 Points，用来兑换池内代币。网站 looprise.fun。一分钟后发布主网测试版的创作者与社区奖励规则：符合条件的创作者 30 天 2 倍 Points，或按其项目 LoopRise 平台费的一定比例永久分成（基础 20%，按平均 FDV 分档最高 100%）；项目需先向团队登记，毕业且 72 小时后快照至少有 100 个合格钱包、每个钱包持仓不少于 5 美元。11 月下旬官号已多次介绍「共享公平发射窗口」和 Points 兑换池的设想。北京时间 12 月 15 日 20:01–22:03，商务号 @Looprisebusi（约 4 粉）在多个项目帖下回复推广，称用户可在公平发射期下单、用交易积分兑换池内代币，并称处于封测；22:00 官号发「New to LoopRise? Start here」。列为观察。",
+      "whyWatch": "有可指出的官号、网站和玩法：BNB Chain 上的公平发射窗口（随机顺序处理订单）加交易积分兑换池，属于公平发射类新发射台。属于非 NFT 的公平发射机制，不计入 20% 配额。但两个账号都只有约 4 粉，讨论几乎全是项目方自己的回复推广，适合放观察。",
+      "volume": "本窗口内主要是商务号 @Looprisebusi 在 @AntNestWars、@Tapekoala 等帖下的推广回复和官号的引导帖。未见独立第三方介绍，也未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "账号粉丝极少，声量来自项目方自己。主网测试版、随机顺序分配和积分兑换规则均为项目方口径，本看板未核验合约。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132365882559193397",
+          "author": "LoopRise_X",
+          "createdAt": "2026-12-14T14:43:38+08:00"
+        },
+        {
+          "id": "2132366114986545473",
+          "author": "LoopRise_X",
+          "createdAt": "2026-12-14T14:44:33+08:00"
+        },
+        {
+          "id": "2132808266141044901",
+          "author": "Looprisebusi",
+          "createdAt": "2026-12-15T20:01:30+08:00"
+        },
+        {
+          "id": "2132838087755735063",
+          "author": "LoopRise_X",
+          "createdAt": "2026-12-15T22:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Persona Blockchain / Hatch Coin（@Persona_Chain / $HATCH / 介绍帖称主网已上线的开源 SHA-256 工作量证明 Layer 1，主打 1 TB 区块容量与 6.6M TPS 目标；personablockchain.com）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-15T23:57:11+08:00",
+      "firstSeen": "2026-12-15T04:37:37+08:00",
+      "latestAt": "2026-12-15T19:30:54+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Persona Blockchain",
+        "Persona_Chain",
+        "@Persona_Chain",
+        "Hatch Coin",
+        "$HATCH",
+        "personablockchain.com"
+      ],
+      "websites": [
+        "https://personablockchain.com/"
+      ],
+      "summary": "官号 @Persona_Chain（约 7 粉，简介「Identity Chain」）在北京时间 12 月 15 日 04:37 发帖「Hello World, My name is Persona Blockchain」，附官网 personablockchain.com（页面标题「HATCH COIN | The Terabyte Blockchain Revolution」）。北京时间 12 月 15 日 19:30，@Bank_of_eth（约 1,066 粉）发介绍帖：Persona 是开源的 SHA-256 工作量证明 Layer 1，原生币 Hatch Coin（$HATCH），总量上限 10 亿，10 分钟出块，最大区块容量 1 TB，ASERT 难度调整，MIT 开源，并称「Mainnet is live」；6.6M TPS 是项目方给出的扩容目标，帖中也写明这不是经独立基准测试的生产性能。帖中列出网站、浏览器、GitHub、钱包和 Discord。列为观察。",
+      "whyWatch": "有可指出的官号、官网和原生币名称：一条介绍帖称主网已上线的大区块工作量证明新链。属于新链/主网，非 NFT，不计入 20% 配额。但官号粉丝极少，介绍主要来自一个推广账号，1 TB 区块和 TPS 目标未经独立验证，适合放观察。",
+      "volume": "定向检索「Persona Blockchain」只找到官号的自我介绍和 @Bank_of_eth 的一条介绍帖，没有其他独立讨论。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "主网上线、区块容量与 TPS 目标均为发帖口径，本看板未核验节点或区块。官号简介写「Identity Chain」，与介绍帖的大区块叙事是否一致未核实。下载钱包前需核对官网来源。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132575761068605526",
+          "author": "Persona_Chain",
+          "createdAt": "2026-12-15T04:37:37+08:00"
+        },
+        {
+          "id": "2132800562630721866",
+          "author": "Bank_of_eth",
+          "createdAt": "2026-12-15T19:30:54+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Lenus（@Lenus_sol / Solana 上不用外部预言机的借贷协议：按抵押币在池子里实际能卖出的金额而不是报价来定借款额度，目前在 devnet，准备小规模限额主网）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-15T23:57:11+08:00",
+      "firstSeen": "2026-12-15T18:38:09+08:00",
+      "latestAt": "2026-12-15T22:44:05+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Lenus",
+        "Lenus_sol",
+        "@Lenus_sol"
+      ],
+      "websites": [],
+      "summary": "项目号 @Lenus_sol（账号 2026-12-04 注册，约 30 粉，简介「An oracle-free lending protocol built on @solana」）在北京时间 12 月 15 日 18:38 发布长文「How Lenus actually works」。文章称大多数借贷市场用外部价格源给抵押品报价，而 Lenus 在每笔交易内读取该币在 PumpSwap、Raydium、Orca、Meteora 池子的储备，模拟「这袋币现在必须卖出会拿回多少」，用这个数决定能借多少；每个市场维护自己的链上 TWAP，借款取现价与 TWAP 的较低者，清算只看 TWAP，同一笔交易若已触碰价格池则拒绝借款或清算；市场相互隔离，清算通过 Jupiter 卖出抵押品，不足部分由保险基金承担。费用来自 Lenus 代币池的交易费，按比例分给保险基金、出借人、金库等。文章明确写：目前运行在 Solana devnet，准备小规模、有上限的主网上线；程序尚未经独立审计；升级目前由单一管理员密钥控制，主网前改为多签。22:44 项目号又发视频介绍目标：让更多 Solana 代币可以作为抵押品。列为观察。",
+      "whyWatch": "有可指出的项目号和具体机制：不用外部预言机、按链上流动性的实际退出价值给抵押品定价的 Solana 借贷协议，属于新协议机制。非 NFT，不计入 20% 配额。但目前只在 devnet，未审计，项目号粉丝少，适合放观察，等主网上线或审计后再看。",
+      "volume": "项目号自己的长文和视频；其余回复几乎都是大号的「DM me」「follow back」合作推广。未见独立第三方介绍，也未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "仍在 devnet，项目方自述未独立审计、单一管理员密钥。机制描述全部来自项目方文章，本看板未核验代码。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132787286966215150",
+          "author": "Lenus_sol",
+          "createdAt": "2026-12-15T18:38:09+08:00"
+        },
+        {
+          "id": "2132849179919573160",
+          "author": "Lenus_sol",
+          "createdAt": "2026-12-15T22:44:05+08:00"
+        }
+      ]
+    },
+    {
+      "name": "FIRE（@Fire_BSC_ / 0xcbb3…1945 / BSC 上自称「公平铸造 + 合约托底」的代币，12 月 15 日晚称公平铸造已开启；firebsc.com）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-15T23:57:11+08:00",
+      "firstSeen": "2026-12-15T19:02:40+08:00",
+      "latestAt": "2026-12-15T19:42:36+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "FIRE BSC",
+        "Fire_BSC_",
+        "@Fire_BSC_",
+        "FIREofToken",
+        "firebsc.com",
+        "0xcbb35E2eeEB1323978b828f4a1E794122fF81945"
+      ],
+      "websites": [
+        "https://firebsc.com"
+      ],
+      "summary": "北京时间 12 月 15 日 19:02，@Katherine_XBT（约 42,518 粉）发帖称 FIRE 是亚裔社区在 BSC 链上发行的第一款「公平铸造 + 合约托底」代币，公平铸造已开启，给出合约 0xcbb35E2eeEB1323978b828f4a1E794122fF81945、官网、Telegram、Debox 和 CK 审计链接，并写明自己是早期参与者。19:42 项目号 @Fire_BSC_（约 175 粉）发布同样内容的中文帖，官网 firebsc.com。12 月 10 日有自称 LBank 的账号在 @FireofToken 下留言谈上币。帖子没有说明公平铸造的价格、分配规则或「合约托底」的具体做法。列为观察。",
+      "whyWatch": "有可指出的项目号、官网和合约：一个刚开启的 BSC 公平铸造代币，自称带合约托底。普通代币公平铸造不计入 20% 配额，也不因此降权。但介绍来自项目号和一位自称早期参与者的推广帖，机制细节缺失，适合放观察。",
+      "volume": "本窗口定向检索到 2 条相关帖：@Katherine_XBT 的推广帖和项目号 @Fire_BSC_ 的中文帖。没有独立讨论。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "推广帖作者自称早期参与者，可能有利益关系。「公平铸造」「合约托底」和审计均为项目方口径，铸造规则未公开说明，合约未由本看板核验。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132793457391415807",
+          "author": "Katherine_XBT",
+          "createdAt": "2026-12-15T19:02:40+08:00"
+        },
+        {
+          "id": "2132803506952425667",
+          "author": "Fire_BSC_",
+          "createdAt": "2026-12-15T19:42:36+08:00"
+        }
+      ]
+    },
     {
       "name": "SOLDINAL（@Soldinal_fun / $DINAL 4YHv…iNAL / 给 Solana 上每个铭文文件按区块顺序编号、可在浏览器重建并校验 SHA-256，铭刻图片、歌曲、视频或游戏的同时发币的 Solana 铭文发射工具）",
       "type": "新机制/新发射台",
@@ -8538,8 +8747,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-15T16:30:39+08:00",
-    "dataCutoffAt": "2026-12-15T16:30:39+08:00",
+    "updatedAt": "2026-12-15T23:57:11+08:00",
+    "dataCutoffAt": "2026-12-15T23:57:11+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -8552,7 +8761,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 150,
+    "activeNonNft": 155,
     "activeNft": 4,
     "archivedNft": 27,
     "keptNft": [
