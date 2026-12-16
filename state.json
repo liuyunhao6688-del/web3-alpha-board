@@ -1,9 +1,105 @@
 {
-  "lastCheckedAt": "2026-12-16T16:32:42+08:00",
-  "previousCheckedAt": "2026-12-16T06:33:17+08:00",
-  "windowStart": "2026-12-16T06:33:17+08:00",
+  "lastCheckedAt": "2026-12-16T23:29:03+08:00",
+  "previousCheckedAt": "2026-12-16T16:32:42+08:00",
+  "windowStart": "2026-12-16T16:32:42+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Ducat（@Ducatstable / DUCAT 代币、UNIT 稳定币 / 官号宣布已上线主网的比特币 L1 原生信贷与稳定币协议：存入 BTC 开金库、借出 UNIT，通过官方奖励计划获得 DUCAT）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-16T23:29:03+08:00",
+      "firstSeen": "2026-12-14T23:29:39+08:00",
+      "latestAt": "2026-12-16T23:20:07+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Ducat",
+        "Ducatstable",
+        "@Ducatstable",
+        "DUCAT",
+        "$DUCAT",
+        "UNIT",
+        "wUNIT",
+        "ducatprotocol.com",
+        "Bitcoin Passport"
+      ],
+      "websites": [
+        "https://ducatprotocol.com/"
+      ],
+      "summary": "官号 @Ducatstable（约 4.3 万粉）在北京时间 12 月 16 日 23:04 宣布 Ducat 主网上线：把收益、信贷和稳定币带到比特币 Layer 1，任何人都可以无许可借贷，流程是存入 BTC、借出 UNIT 稳定币，并通过 Ducat 奖励计划获得 DUCAT。官号 12 月 14 日的回顾帖称测试网有 12 万用户、400 万笔交易，此后做了与 Chainlink 合作的比特币原生预言机、手机 App、统一的比特币/EVM 钱包、TRON 上的 wUNIT、独立 Guardians 和 Bitcoin Passport。上线前一天官号还发起了猜主网首笔交易区块高度的活动。官号简介中的官网为 ducatprotocol.com。",
+      "whyWatch": "比特币原生的抵押借贷加稳定币协议，官号确认主网已上线，玩法清楚（BTC 金库借出 UNIT），属于新协议/新资产形态，非 NFT，不计入 20% 配额。此前几轮在预热阶段扫到但没写入，本轮主网上线算重大新进展，首次写入。可以盯主网实际存入规模、UNIT 锚定情况和 DUCAT 代币信息。",
+      "volume": "本窗口内提到 Ducat 的帖文 18 条、来自 16 个账号，集中在官号公告前后：华语账号 @466Anan（约 6.1 万粉）介绍主网与 BTC 金库存入开放，@lubijiaocheng（约 2.9 万粉）、@DRPC777、@Web3ridyanulh、@CRYPTO___BUNNY、@randygoats 等转述；其中有标注「SPONSORED CONTENT」的付费推广帖。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "主网和测试网数据均为官号口径，本看板未核验合约、金库或 UNIT 抵押率。部分讨论是带奖励活动的推广帖，热度可能来自刷积分。新上线的信贷协议有清算、预言机和合约风险，UNIT 能否稳定锚定待观察。DUCAT 是否已可交易、发行量等本看板没有数据。注意仿冒链接，只认官号简介里的官网。",
+      "keyTweets": [
+        {
+          "id": "2133216640359673959",
+          "author": "Ducatstable",
+          "createdAt": "2026-12-16T23:04:00+08:00"
+        },
+        {
+          "id": "2133220636852183472",
+          "author": "466Anan",
+          "createdAt": "2026-12-16T23:20:00+08:00"
+        },
+        {
+          "id": "2132904735157985726",
+          "author": "Ducatstable",
+          "createdAt": "2026-12-16T02:24:00+08:00"
+        },
+        {
+          "id": "2132498259834778038",
+          "author": "Ducatstable",
+          "createdAt": "2026-12-14T23:29:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Covenchain（@Tensor_Verse / 原生币 COV / 自称用「量子见证」封存共识、没有传统验证者、手机可当轻节点验证赚收益的新 Layer 1，测试阶段可 1 美元起发币；covenchain.xyz）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-16T23:29:03+08:00",
+      "firstSeen": "2026-12-15T19:01:18+08:00",
+      "latestAt": "2026-12-16T17:51:44+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Covenchain",
+        "Tensor_Verse",
+        "@Tensor_Verse",
+        "TensorVerse",
+        "COV",
+        "covenchain.xyz"
+      ],
+      "websites": [
+        "http://covenchain.xyz"
+      ],
+      "summary": "@Crypto_Holding_（约 10.4 万粉）在北京时间 12 月 16 日 17:51 发帖介绍 Covenchain：TensorVerse 做的一条全新 Layer 1，称协议由「真实量子见证」封存，没有传统验证者和质押，网络里的手机都能验证并赚取报酬；功能包括 1 美元起发自己的币、把商店或社区接到自己的币上、在设备上跑轻节点，原生币为 COV。帖子写明仍在测试阶段，开放提前体验。官号 @Tensor_Verse（约 573 粉，2025-06 注册）简介写「新的加密链，People agree. Physics seals it.」，官网 covenchain.xyz；官号 12 月 15 日起在大量 meme 币账号下回复引流，称 beta 已上线、第一个币免费、正在办比赛，还称可以通过和机器人聊天发币。",
+      "whyWatch": "有官号、官网、原生币名和一套说法明确的新链玩法（量子见证共识、手机验证、低门槛发币），属于新链，非 NFT，不计入 20% 配额。但「量子封存」怎么实现没有技术文档可核，只放观察。",
+      "volume": "本窗口内第三方介绍 1 条（@Crypto_Holding_，约 10.4 万粉），官号 @Tensor_Verse 12 月 15 日起批量在 meme 币帖下回复引流。未见多个独立账号讨论，也未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "「量子见证」「无验证者」等均为项目方说法，本看板没有找到白皮书、代码或测试网浏览器可核验。官号粉丝少，靠批量回复引流。COV 是否已发行、如何分配没有数据。可能只是发币平台包装成新链，谨慎看待，不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2133137995230240888",
+          "author": "Crypto_Holding_",
+          "createdAt": "2026-12-16T17:51:00+08:00"
+        },
+        {
+          "id": "2132798621456216544",
+          "author": "Tensor_Verse",
+          "createdAt": "2026-12-15T19:23:00+08:00"
+        },
+        {
+          "id": "2132799693021155820",
+          "author": "Tensor_Verse",
+          "createdAt": "2026-12-15T19:27:00+08:00"
+        }
+      ]
+    },
     {
       "name": "Tachyon Coin（@TachyonCoin / $TCH / 介绍帖称主网已上线的独立工作量证明 Layer 1：双 SHA-256 挖矿、无预挖、总量 3000 万、创世 coinbase 为 0）",
       "type": "新链/主网",
@@ -8980,8 +9076,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-16T16:32:42+08:00",
-    "dataCutoffAt": "2026-12-16T16:32:42+08:00",
+    "updatedAt": "2026-12-16T23:29:03+08:00",
+    "dataCutoffAt": "2026-12-16T23:29:03+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -8994,7 +9090,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 160,
+    "activeNonNft": 162,
     "activeNft": 4,
     "archivedNft": 27,
     "keptNft": [
