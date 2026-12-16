@@ -1,9 +1,90 @@
 {
-  "lastCheckedAt": "2026-12-16T06:33:17+08:00",
-  "previousCheckedAt": "2026-12-15T23:57:11+08:00",
-  "windowStart": "2026-12-15T23:57:11+08:00",
+  "lastCheckedAt": "2026-12-16T16:32:42+08:00",
+  "previousCheckedAt": "2026-12-16T06:33:17+08:00",
+  "windowStart": "2026-12-16T06:33:17+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Tachyon Coin（@TachyonCoin / $TCH / 介绍帖称主网已上线的独立工作量证明 Layer 1：双 SHA-256 挖矿、无预挖、总量 3000 万、创世 coinbase 为 0）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-16T16:32:42+08:00",
+      "firstSeen": "2026-12-16T08:57:00+08:00",
+      "latestAt": "2026-12-16T12:46:15+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Tachyon Coin",
+        "TachyonCoin",
+        "@TachyonCoin",
+        "$TCH",
+        "TCH"
+      ],
+      "websites": [],
+      "summary": "@Bank_of_eth（约 1,075 粉）在北京时间 12 月 16 日 12:46 发帖介绍 Tachyon Coin（$TCH）：一条独立的 Layer 1，采用双 SHA-256 工作量证明，无预挖，总量 3000 万 TCH，区块奖励 50 TCH，每 300,000 个区块减半，难度每 2,016 个区块调整，交易签名用 Ed25519，创世 coinbase 为 0，代码以 MIT 许可开源。帖中称主网已上线并已超过第 7,600 个区块，但挖矿参与仍然很少，项目在找矿工和节点；没有交易所上币或 ICO，TCH 目前来自挖矿或用户之间转账。官号 @TachyonCoin（约 594 粉，账号 2026-09-06 注册）简介写其为无预挖、总量 3000 万的新工作量证明 Layer 1，可挖矿或使用网页钱包；窗口内官号主要是表情包比赛和「谁愿意拿东西换一些 Tachyon Coin」这类帖，没有单独的主网上线公告。列为观察。",
+      "whyWatch": "有可指出的官号、代币符号和一组链参数：一条自称已上线主网、无预挖的双 SHA-256 工作量证明新链。属于新链/主网，非 NFT，不计入 20% 配额。介绍主要来自一个第三方账号，官号窗口内没有机制说明，适合放观察。",
+      "volume": "本窗口内第三方介绍 1 条（@Bank_of_eth），官号 @TachyonCoin 有表情包比赛、索要兑换等帖。未见多个独立账号讨论，也未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "主网高度、无预挖和供应参数均为介绍帖与官号简介口径，本看板未核验区块或代码。介绍帖给出的上手方式包含从网络直接下载并执行安装脚本，不要照做，先核对源码。挖矿参与少，网络小，可能有漏洞或停机。注意仿冒下载页。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2133061117627035835",
+          "author": "Bank_of_eth",
+          "createdAt": "2026-12-16T12:46:15+08:00"
+        },
+        {
+          "id": "2133003662184103969",
+          "author": "TachyonCoin",
+          "createdAt": "2026-12-16T08:57:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "UniWall（@uniwallhook / $UNIWALL 0x2559…3A / Robinhood Chain 上基于 Uniswap v4 hook 的 Proof-of-Swap 挖矿：符合条件的买入把买入手续费记为 Work，每轮奖励按 Work 分配；手续费分给 Hook Wall 储备、回购和持有人 ETH 空投）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-16T16:32:42+08:00",
+      "firstSeen": "2026-12-16T07:54:06+08:00",
+      "latestAt": "2026-12-16T07:54:06+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "UniWall",
+        "uniwallhook",
+        "@uniwallhook",
+        "$UNIWALL",
+        "UNIWALL",
+        "0x255979302fD6a5E2Ff6dce0D8b018F51e06e243A",
+        "uniwall.org"
+      ],
+      "websites": [
+        "https://uniwall.org"
+      ],
+      "summary": "@ahmedrazaeth（约 19,712 粉）在北京时间 12 月 16 日 07:54 的「16 Fresh Early Projects」清单里列出 @uniwallhook：Robinhood Chain 上的 proof-of-swap mining。官号 @uniwallhook（约 515 粉）简介写 $UNIWALL 合约 0x255979302fD6a5E2Ff6dce0D8b018F51e06e243A，ownerless、permissionless，Proof of swap，站点 uniwall.org。官号 12 月 9 日至 14 日的说明：符合条件的已完成买入会把代币交给买家，并把买入手续费按区块记为挖矿 Work；每轮有自己的奖励预算，达到 Work 目标后按记录的 Work 比例分配；挖矿奖励是 $UNIWALL，轮次结束后领取。Uniswap v4 hook 把已实现的手续费 ETH 分成几路：Hook Wall 的 ETH 储备、回购、持有人 ETH 空投和协议维护。Hook Wall 用 ETH 出资，在市场价格触及它时买入代币并销毁。12 月 15 日 04:32（北京时间）官号称第一次减半已生效，Era 2 的 UNIWALL 挖矿分配和 Work 目标都减半。此前未被本看板收录，本轮按清单补录。列为观察。",
+      "whyWatch": "有可指出的官号、合约、官网和玩法：把买入手续费记成挖矿工作量，再按轮次分配代币，并用 v4 hook 把手续费导向墙储备、回购和持有人奖励。属于新机制，非 NFT，不计入 20% 配额。项目在本窗口之前已经运行并完成一次减半，不是刚刚出现；本窗口的新提及是一份早期项目清单。适合放观察。",
+      "volume": "本窗口内的提及是 @ahmedrazaeth 12 月 16 日 07:54 的早期项目清单。机制说明来自官号 12 月 9 日至 15 日的帖子，早于本窗口。12 月 15 日另有清单和讨论帖提到它，也早于本窗口。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "risk": "合约地址来自官号简介，本看板未核验合约、hook 或资金分配。ownerless 与手续费分配均为项目方口径。有回复称其为骗局，未见核实。买入即挖矿会鼓励刷量交易。注意仿冒站点。不要写成已确认机会。",
+      "keyTweets": [
+        {
+          "id": "2132987596083286197",
+          "author": "ahmedrazaeth",
+          "createdAt": "2026-12-16T07:54:06+08:00"
+        },
+        {
+          "id": "2131268658236129590",
+          "author": "uniwallhook",
+          "createdAt": "2026-12-11T14:03:39+08:00"
+        },
+        {
+          "id": "2132574346837110893",
+          "author": "uniwallhook",
+          "createdAt": "2026-12-15T04:32:00+08:00"
+        }
+      ]
+    },
     {
       "name": "Annum（@AnnumFi / $ANNUM / Robinhood Chain 上基于 Morpho USDG 市场的固定利率协议：锁定借款利率、赚固定存款利率或买入利率上限，按 7/30/90/180 天分期限池）",
       "type": "新协议/新机制",
@@ -108,7 +189,7 @@
       "restricted": false,
       "addedAt": "2026-12-16T06:33:17+08:00",
       "firstSeen": "2026-12-15T20:50:00+08:00",
-      "latestAt": "2026-12-16T06:03:07+08:00",
+      "latestAt": "2026-12-16T14:00:00+08:00",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -121,9 +202,14 @@
       "websites": [],
       "summary": "官号 @hegemonprotocol（约 287 粉）12 月 13 日 19:54 发帖称 Hegemon（HGN）主网 12 月 18 日上线，定位为后量子隐私币，并列出比特币矿工熟悉的设定：与比特币相同的 SHA-256 工作量证明、可用 ASIC、比特币的 80 字节区块头格式、2100 万上限、四年减半。北京时间 12 月 15 日 20:50 @PrincipiaRes（约 10,155 粉）在「daily early projects」清单中介绍：Hegemon 是后量子隐私币，所有币放在同一个屏蔽池，使用比特币式 SHA-256 工作量证明，团队称主网 12 月 18 日上线，此前公开测试网络已超过第 56,000 个区块。12 月 16 日 06:03 @0xfluxie（约 846 粉）发帖提示关注 @hegemonprotocol，称主网计划本周上线，从创世起后量子（格密码，不用椭圆曲线），类似比特币：2100 万上限、纯 SHA-256 工作量证明、无预挖，并称完全屏蔽。12 月 14 日 @DAhyta01 称其公开主网前网络已上线，使用仅屏蔽转账和 ML-DSA/SLH-DSA。列为观察：主网尚未上线。",
       "whyWatch": "有可指出的官号、代币符号、明确机制和主网日期：把比特币式工作量证明与默认屏蔽的后量子隐私结合，属于新链/新资产，非 NFT，不计入 20% 配额。讨论量不大，适合放观察。",
-      "volume": "官号自己的主网日期与机制帖；第三方包括 @PrincipiaRes 12 月 15 日清单、@0xfluxie 12 月 16 日提示、@johnlilic 12 月 12–13 日的推荐，以及 @DAhyta01 的介绍。官号下有不少合作、推广类回复。此前相关清单帖已被监控扫到，但 Hegemon 未写入看板，本轮补录。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "volume": "官号自己的主网日期与机制帖；第三方包括 @PrincipiaRes 12 月 15 日清单、@0xfluxie 12 月 16 日提示、@johnlilic 12 月 12–13 日的推荐，以及 @DAhyta01 的介绍。官号下有不少合作、推广类回复。此前相关清单帖已被监控扫到，但 Hegemon 未写入看板，本轮补录。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。 ｜ 12 月 16 日 06:33 后：官号 @hegemonprotocol 在 14:00 再次说明 HGN 是隐私数字现金、主网 12 月 18 日上线，并列出 SHA-256 工作量证明、2100 万上限、SmallWood 证明等；日期与此前口径一致，不是主网已经上线。@ahmedrazaeth 07:54 的早期项目清单也列了它。",
       "risk": "主网尚未上线。后量子、隐私、无预挖、测试网区块数等均为项目方或第三方口径，本看板未核验代码。隐私币可能面临交易所支持方面的不确定性。注意仿冒链接。不要写成已确认机会。",
       "keyTweets": [
+        {
+          "id": "2133079708615279047",
+          "author": "hegemonprotocol",
+          "createdAt": "2026-12-16T14:00:00+08:00"
+        },
         {
           "id": "2132081816567951639",
           "author": "hegemonprotocol",
@@ -8894,8 +8980,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-16T06:33:17+08:00",
-    "dataCutoffAt": "2026-12-16T06:33:17+08:00",
+    "updatedAt": "2026-12-16T16:32:42+08:00",
+    "dataCutoffAt": "2026-12-16T16:32:42+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -8908,7 +8994,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 158,
+    "activeNonNft": 160,
     "activeNft": 4,
     "archivedNft": 27,
     "keptNft": [
