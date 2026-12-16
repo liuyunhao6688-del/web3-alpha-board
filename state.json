@@ -1,9 +1,110 @@
 {
-  "lastCheckedAt": "2026-12-16T23:29:03+08:00",
-  "previousCheckedAt": "2026-12-16T16:32:42+08:00",
-  "windowStart": "2026-12-16T16:32:42+08:00",
+  "lastCheckedAt": "2026-12-17T06:25:25+08:00",
+  "previousCheckedAt": "2026-12-16T23:29:03+08:00",
+  "windowStart": "2026-12-16T23:29:03+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Coinbase 代币化 iShares ETF（@base / @coinbase / 首批 11 只引用贝莱德 iShares ETF 的 Coinbase Tokenized Stocks 在 Base 上线：每枚由受监管托管的 ETF 份额 1:1 支持，可 24/7 交易并接入 Base DeFi）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-17T06:25:25+08:00",
+      "firstSeen": "2026-12-16T21:55:21+08:00",
+      "latestAt": "2026-12-17T06:23:00+08:00",
+      "kolScore": 11,
+      "kolMentions": [
+        {
+          "username": "jessepollak",
+          "board": "全球",
+          "rank": 10,
+          "multiBoard": true,
+          "score": 11,
+          "via": "转发 @zoomerfied 报道"
+        }
+      ],
+      "keywords": [
+        "Coinbase",
+        "Base",
+        "@base",
+        "BlackRock",
+        "贝莱德",
+        "iShares",
+        "IBIT",
+        "IVV",
+        "IAU",
+        "IWM",
+        "TLT",
+        "SGOV",
+        "Coinbase Tokenized Stocks",
+        "代币化ETF",
+        "tokenized ETF"
+      ],
+      "websites": [],
+      "summary": "官号 @base（约 153 万粉）在北京时间 12 月 16 日 21:55 发帖：11 只引用 iShares ETF 的代币化股票已在 Base 上线，每枚由受监管托管的一份 ETF 支持，可 24/7 交易，并能接入 Base 上的 DeFi 应用；@coinbase（约 715 万粉）随后确认这些代币以「Coinbase Tokenized Stocks」形式提供，并注明只在符合条件的司法辖区开放。转述帖列出的品种包括 IBIT、IVV、IAU、IWM、TLT、SGOV 等，覆盖标普 500、纳斯达克 100、黄金、美债和比特币 ETF。@rogueeugor 的转述称每枚背后的 ETF 份额托管在 Alpaca，但代币是 Coinbase 发行的独立产品、不是 ETF 份额本身。",
+      "whyWatch": "从单只股票扩展到 ETF 的链上代币化，是 Base 上的新资产形态（RWA），非 NFT，不计入 20% 配额。虽然出自已成名机构，但属于发全新资产，按规则收录。可盯的是 Base 上 DeFi 协议是否开始把这些 ETF 代币当抵押品或做成新玩法，以及开放地区范围。",
+      "volume": "本轮检索到 20 多条独立账号的转述，集中在北京时间 12 月 16 日 21:50 后到 12 月 17 日早上：@base 原帖约 418 赞、9 万次浏览，@coinbase 确认帖约 310 赞；XHunt 全球榜第 10 名 @jessepollak 转发了 @zoomerfied 的相关报道（+10，多榜再 +1，计 11）；@TR401（约 2.2 万粉）、@Healthy_07、@Coiniseasy 等转述。未见用户重点关注 @AKAKAY04、@CG_BRC20 提及。",
+      "risk": "只在符合条件的地区可用，大陆用户大概率无法参与。代币是 Coinbase 发行的独立产品，持有人对底层 ETF 的权利、赎回方式以本看板未核验的官方条款为准。这不是散户能早期上车的代币，更像是 Base 生态的 RWA 基础设施信号。成交量、规模等本看板没有独立数据。",
+      "keyTweets": [
+        {
+          "id": "2133199302704955686",
+          "author": "base",
+          "createdAt": "2026-12-16T21:55:21+08:00"
+        },
+        {
+          "id": "2133199581353828447",
+          "author": "coinbase",
+          "createdAt": "2026-12-16T21:56:27+08:00"
+        },
+        {
+          "id": "2133283241155269041",
+          "author": "jessepollak",
+          "createdAt": "2026-12-17T03:28:00+08:00"
+        },
+        {
+          "id": "2133322279144628356",
+          "author": "rogueeugor",
+          "createdAt": "2026-12-17T06:04:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "QUTM（@Quantum_Punks / $QUTM / 自称首个抗量子发射台 QUTM.fun 的 BNB Chain 代币公平铸造：铸出即进入 WOTS 哈希签名金库，12 月 17 日 20:00 东八区开铸，硬顶 100 BNB）",
+      "type": "Fair mint/铸造/打新",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-17T06:25:25+08:00",
+      "firstSeen": "2026-12-17T01:11:00+08:00",
+      "latestAt": "2026-12-17T01:11:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "QUTM",
+        "$QUTM",
+        "QUTM.fun",
+        "Quantum_Punks",
+        "@Quantum_Punks",
+        "WOTS",
+        "抗量子",
+        "quantum-resistant launchpad"
+      ],
+      "websites": [
+        "https://QUTM.fun"
+      ],
+      "summary": "@Quantum_Punks（约 3,500 粉）在北京时间 12 月 17 日 01:11 发帖，称 QUTM.fun 是首个抗量子发射台：$QUTM 铸出后直接进入抗量子金库，用 WOTS 哈希签名（keccak256，每笔交易换一次性密钥）保护。帖内参数：公平铸造在 12 月 17 日 12:00 UTC（东八区 20:00）开始，硬顶 100 BNB，1 BNB 换 500 万 QUTM，总量 10 亿中的 5 亿用于公平铸造，售罄后自动上 PancakeSwap，链为 BNB Chain。",
+      "whyWatch": "这是普通代币的公平铸造，不是 NFT，不计入 20% 配额；卖点是把后量子签名金库做进发射台，和近期抗量子叙事相关。同一团队此前的 Quantum Punks 铭文头像按 NFT/白名单类已归档，这条是独立的新代币发射，单独收录为观察。",
+      "volume": "本轮只看到官号这一条原帖（约 15 赞、1,000 次浏览）和一条零星提问，声量很小。未见用户重点关注博主或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "单一来源，团队匿名，此前同团队的金库实验被指未审计。合约地址、金库代码均未核验，「首个抗量子发射台」是自称。付 BNB 参与公平铸造有合约风险，注意仿冒链接，只认官号帖内的 QUTM.fun。没有市值数据。",
+      "keyTweets": [
+        {
+          "id": "2133248752953737640",
+          "author": "Quantum_Punks",
+          "createdAt": "2026-12-17T01:11:00+08:00"
+        }
+      ]
+    },
     {
       "name": "Ducat（@Ducatstable / DUCAT 代币、UNIT 稳定币 / 官号宣布已上线主网的比特币 L1 原生信贷与稳定币协议：存入 BTC 开金库、借出 UNIT，通过官方奖励计划获得 DUCAT）",
       "type": "新协议/新机制",
@@ -9076,8 +9177,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-16T23:29:03+08:00",
-    "dataCutoffAt": "2026-12-16T23:29:03+08:00",
+    "updatedAt": "2026-12-17T06:25:25+08:00",
+    "dataCutoffAt": "2026-12-17T06:25:25+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -9090,7 +9191,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 162,
+    "activeNonNft": 164,
     "activeNft": 4,
     "archivedNft": 27,
     "keptNft": [
