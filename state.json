@@ -1,9 +1,238 @@
 {
-  "lastCheckedAt": "2026-12-17T23:20:53+08:00",
-  "previousCheckedAt": "2026-12-17T16:22:36+08:00",
-  "windowStart": "2026-12-17T16:22:36+08:00",
+  "lastCheckedAt": "2026-12-18T06:26:00+08:00",
+  "previousCheckedAt": "2026-12-17T23:20:53+08:00",
+  "windowStart": "2026-12-17T23:20:53+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T06:26:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "DarkHorse（@RGBHorse / 比特币 RGB v0.11 主网生态 Launchpad + Swap：计划 2027 年 1 月 15 日前上线，配合 UTEXO 比特币原生 USDT；已开放首个 Memecoin 全球申请，不到 24 小时超 200 个项目申请，采用社区 100% 投票决定首发权）",
+      "type": "新机制/新发射台",
+      "status": "值得盯",
+      "firstSeen": "2026-12-16T20:44:43+08:00",
+      "latestAt": "2026-12-18T06:09:38+08:00",
+      "keywords": [
+        "DarkHorse",
+        "RGBHorse",
+        "RGB v0.11",
+        "比特币生态",
+        "Launchpad",
+        "UTEXO",
+        "BTC原生USDT"
+      ],
+      "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。",
+      "whyWatch": "比特币 RGB 主网生态的早期发射台与原生资产基础设施，定位类似早期 BTC 铭文/符文生态入口；非 NFT，不计入 20% 配额。可重点跟踪 1 月 15 日前 Launchpad 上线进度、社区投票选出的首个 RGB Memecoin 及 UTEXO 原生 USDT 流动性接入情况。",
+      "volume": "过去 36 小时及本窗口内中文 BTC 生态与英文社区多账号独立讨论（逾 25 条相关帖）：@Bitcoin_RGB 原帖 47 赞 / 13 转发，@yuanpin29599 14 赞，@8x8x8_x（约 2.7 万粉）在 12 月 18 日 06:00 日报头题报道，@DennisYao0306、@yzq6868、@future123_ip、@elviz131 等均有跟进。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "Launchpad 尚未正式开盘（预计 1 月 15 日前），目前仍处于项目报名与社区投票阶段；投票权绑定 DarkHorse Knights & Horseshoe 持有者，存在筹码集中与二级预期透支风险；RGB 生态整体流动性与工具成熟度仍有待主网实际成交验证，本看板未核验合约与钱包代码。",
+      "keyTweets": [
+        {
+          "id": "2133683720335073400",
+          "author": "8x8x8_x",
+          "createdAt": "2026-12-18T06:00:15+08:00"
+        },
+        {
+          "id": "2133686081782452431",
+          "author": "elviz131",
+          "createdAt": "2026-12-18T06:09:38+08:00"
+        },
+        {
+          "id": "2133181526875783455",
+          "author": "Bitcoin_RGB",
+          "createdAt": "2026-12-16T20:44:43+08:00"
+        },
+        {
+          "id": "2133529453242483115",
+          "author": "yuanpin29599",
+          "createdAt": "2026-12-17T19:47:15+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T06:26:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://e4.xyz/docs/e4-founders/"
+      ],
+      "name": "e4（@e4_xyz / e4.xyz / Lighter 创始工程师参与打造的「无限杠杆」链上永续与 CFD 平台：主打 24/7 股票/指数/外汇/黄金/加密极高杠杆交易，计划 2027 年 Q1 公平发射，亏损每 $10 返 1 枚 E4 代币）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-16T22:55:07+08:00",
+      "latestAt": "2026-12-18T03:01:09+08:00",
+      "keywords": [
+        "e4",
+        "e4.xyz",
+        "Lighter",
+        "无限杠杆",
+        "Perp DEX",
+        "CFD",
+        "E4"
+      ],
+      "summary": "由 Lighter 创始工程师与前 IG 背景成员参与打造的预上线链上永续/CFD 平台 e4（@e4_xyz，约 1.2 万粉），主打「无限杠杆」、零滑点零点差与 24/7 链上股票、指数、外汇、黄金和加密交易，计划 2027 年 Q1 推出并称采用公平发射，目前已开放创始社区测试网入口（e4.xyz/docs/e4-founders/）。官方在回复中确认其采用流动性池对手盘模式，高杠杆盈利按预设曲线兑付、亏损补充池子，池子不足时盈利进入队列。社区帖指出其带有「每亏损 $10 奖励 1 枚 E4 代币」的机制。",
+      "whyWatch": "带有 Lighter 创始工程师背景的新型极高杠杆 RWA/CFD 链上衍生品实验，且 Smart Money 关注度上升（@Twiter_score 称本周新增 34 位 Smart Followers，含 Stacy Muur 关注）。非 NFT，不计入 20% 配额。",
+      "volume": "过去 48 小时检索到逾 25 条相关帖：@Dannyboy_0x 34 赞，@Ifeanyi_gmi 26 赞，@e4_xyz 官方转述 19 赞，@cryptoo_tor（10 赞）发布机制拆解与风险警示，@Twiter_score（约 9,650 粉）将其列为本周 Smart Follows 首位。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "高风险、强不对称赔付：@cryptoo_tor 援引文档指出，亏损按全额杠杆计提，而高杠杆盈利被曲线大幅截断（如 1,000,000x 下有利波动 1% 仅兑付 2.4% 盈利）；对手盘池仅由亏损者资金填充，池干时盈利排队无明确兑付日；喂价由平台自营且运营方可延迟或拒单；且前期出现集中推广帖，存在类似「亏损挖矿」资金盘隐患，暂列观察。",
+      "keyTweets": [
+        {
+          "id": "2133591595769352608",
+          "author": "e4_xyz",
+          "createdAt": "2026-12-17T23:54:11+08:00"
+        },
+        {
+          "id": "2133596584390926525",
+          "author": "e4_xyz",
+          "createdAt": "2026-12-18T00:14:00+08:00"
+        },
+        {
+          "id": "2133607218872488384",
+          "author": "cryptoo_tor",
+          "createdAt": "2026-12-18T00:56:16+08:00"
+        },
+        {
+          "id": "2133638648923034087",
+          "author": "Twiter_score",
+          "createdAt": "2026-12-18T03:01:09+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T06:26:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "Stellar × MoneyGram × Crossmint 后量子签名主网落地（@StellarOrg / @MoneyGram / @crossmint / MoneyGram 通过 Crossmint 智能合约钱包在 Stellar 主网完成首笔后量子签名交易，支持不换钱包、不迁移资金直接升级后量子签名器）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-17T23:00:37+08:00",
+      "latestAt": "2026-12-18T05:30:35+08:00",
+      "keywords": [
+        "Stellar",
+        "MoneyGram",
+        "Crossmint",
+        "后量子签名",
+        "Post-Quantum",
+        "主网"
+      ],
+      "summary": "北京时间 12 月 17 日晚，@StellarOrg（约 84.7 万粉）、@MoneyGram（约 24.6 万粉）与 @crossmint（约 3.2 万粉）联合宣布，MoneyGram 已通过 Crossmint 智能合约钱包在 Stellar 主网成功完成生产级后量子签名交易。据 Crossmint 说明，其智能合约钱包将账户与控制密钥解耦，现有钱包无需新建地址或迁移资金即可添加后量子签名器（并可选移除传统签名器），由 Stellar 合约直接验签。",
+      "whyWatch": "继 Zcash NU8 / Bonsai 后，又一条主流公链在主网落地可实际使用的后量子签名方案，且直接由全球支付机构 MoneyGram 实测，属于近期「抗量子基建」主线的真实产业进展。非 NFT，不计入 20% 配额。",
+      "volume": "本窗口检索到逾 25 条相关帖：@StellarOrg 原帖 769 赞 / 166 转发，@MoneyGram 两帖合计 228 赞 / 59 转发，@Crypto_Briefing（约 6.3 万粉）14 赞，@Brainrot_Labs、@TheQuantumState、@MediaQSI、@cesar_w3 等跟进。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "属于已成名老链（Stellar / XLM）与传统支付机构的技术能力落地，而非新发代币或早期高赔率标的；抗量子签名在普通用户与第三方钱包中的实际普及周期较长，本看板未对合约实现做独立密码学审计。",
+      "keyTweets": [
+        {
+          "id": "2133580007666602158",
+          "author": "StellarOrg",
+          "createdAt": "2026-12-17T23:08:08+08:00"
+        },
+        {
+          "id": "2133579111788351941",
+          "author": "MoneyGram",
+          "createdAt": "2026-12-17T23:04:34+08:00"
+        },
+        {
+          "id": "2133625341574865076",
+          "author": "MoneyGram",
+          "createdAt": "2026-12-18T02:08:16+08:00"
+        },
+        {
+          "id": "2133590714147836332",
+          "author": "Brainrot_Labs",
+          "createdAt": "2026-12-17T23:50:41+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T06:26:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "Zama BNB Chain 保密代币协议（@zama / @BNBCHAIN / ERC-7984 / Zama 在 BNB Chain 测试网上线 FHEVM 保密代币协议，可将现有 BEP-20 代币与稳定币封装为余额和转账金额加密的 ERC-7984 代币，目标 2027 年主网上线）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-16T23:05:02+08:00",
+      "latestAt": "2026-12-18T02:35:26+08:00",
+      "keywords": [
+        "Zama",
+        "ERC-7984",
+        "BNB Chain",
+        "FHEVM",
+        "保密代币",
+        "隐私协议"
+      ],
+      "summary": "全同态加密项目 Zama（@zama）在 BNB Chain 测试网上线保密代币协议（FHEVM + ERC-7984），支持将现有 BEP-20 代币（含稳定币）封装为保密版本：余额与转账金额链上加密，同时钱包地址与交易时间仍保持公开以兼顾合规与可审计性，目标 2027 年在 BNB Chain 主网上线。同步配套包括 @goldskyio 在 Turbo Pipelines 中支持 ERC-7984 授权解密流数据，以及 BNB Chain 隐私黑客松 Zama 赛道启动（12 月 17 日晚开展技术 Workshop）。",
+      "whyWatch": "BNB Chain 稳定币流通量庞大，ERC-7984 保密封装配合数据索引（Goldsky）与黑客松赛道，可能催生一批基于 FHE 的隐私稳定币与保密 DeFi 新应用。非 NFT，不计入 20% 配额。",
+      "volume": "过去 48 小时检索到逾 25 条相关帖：@smartcoded 原帖 71 赞，@BNBCHAIN 隐私黑客松 Workshop 帖 55 赞，@goldskyio 合作公告 33 赞 / 8 转发，@YsmmWeb3 早期加密项目雷达第 51 期与开发者 @0xFaysalAI 均有收录。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "目前仍处于测试网与开发者黑客松阶段，主网上线目标在 2027 年，距离实际资产规模落地尚有时间差；且 ERC-7984 仅加密金额而非完全匿名（发送方地址与时间仍可见），生态应用尚未成型。",
+      "keyTweets": [
+        {
+          "id": "2133593322836889948",
+          "author": "smartcoded",
+          "createdAt": "2026-12-18T00:01:03+08:00"
+        },
+        {
+          "id": "2133580430633038142",
+          "author": "BNBCHAIN",
+          "createdAt": "2026-12-17T23:09:49+08:00"
+        },
+        {
+          "id": "2133216838368559364",
+          "author": "goldskyio",
+          "createdAt": "2026-12-16T23:05:02+08:00"
+        },
+        {
+          "id": "2133632174566047765",
+          "author": "YsmmWeb3",
+          "createdAt": "2026-12-18T02:35:26+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T06:26:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "RuneX（@RuneXmoney / 跨链多发射台手续费直发 X Money 协议：拟覆盖 PumpFun、Pons、Flap、Montra 等，并推出浏览器 24 词哈希锁与一次性哈希签名的「抗量子发射模式」）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "firstSeen": "2026-12-16T12:16:38+08:00",
+      "latestAt": "2026-12-18T04:33:48+08:00",
+      "keywords": [
+        "RuneX",
+        "RuneXmoney",
+        "X Money",
+        "抗量子发射",
+        "Hashlock",
+        "多链发射台"
+      ],
+      "summary": "早期项目 @RuneXmoney（约 266 粉）宣布两项新机制路线：一是扩展为跨链多发射台手续费直发协议，计划支持 PumpFun、Pons、Flap、Montra 等发射台，将交易手续费直接结算至指定 X 账号的 X Money（此前已在 Solana Etchy 合约 Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH 上由 @RuneXBOT 记录小额美元直发）；二是推出可选的「抗量子发射模式」，浏览器生成 24 词助记词并仅将哈希上链，通过哈希锁程序与一次性哈希签名部署代币和托管手续费金库，并称比特币 Rune 发射会将哈希刻录至 BTC。官号称前半部分预计周六上线、后半部分周一上线。",
+      "whyWatch": "把「多发射台手续费直发 X Money」与「哈希锁抗量子发射」结合的早期实验机制，非 NFT，不计入 20% 配额；可观察其周末实际交付与合约开源情况。",
+      "volume": "过去 48 小时检索到约 25 条相关帖，但主要集中在官号与极早期小号：@RuneXmoney 路线帖 17 赞 / 8 转发，@_uznec（73 粉）9 赞，@RuneXBOT 自动播报小额 X Money 结算。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "极早期且体量极小（官号仅约 266 粉），所谓「抗量子哈希锁金库」与「X Money 自动直发」在技术实现与托管信任假设上均未经过独立审计与核验（官号亦明言出金由其侧一次性哈希签名触发，存在中心化托管风险）；未核验合约与流动性，切勿盲目交互。",
+      "keyTweets": [
+        {
+          "id": "2133661963159040323",
+          "author": "RuneXmoney",
+          "createdAt": "2026-12-18T04:33:48+08:00"
+        },
+        {
+          "id": "2133393128019079257",
+          "author": "_uznec",
+          "createdAt": "2026-12-17T10:45:32+08:00"
+        }
+      ]
+    },
     {
       "isNftOffering": false,
       "restricted": false,
@@ -15,7 +244,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-17T21:09:00+08:00",
-      "latestAt": "2026-12-17T22:58:50+08:00",
+      "latestAt": "2026-12-18T05:12:45+08:00",
       "keywords": [
         "xPO",
         "xStocks Private Markets",
@@ -9682,8 +9911,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-17T23:20:53+08:00",
-    "dataCutoffAt": "2026-12-17T23:20:53+08:00",
+    "updatedAt": "2026-12-18T06:26:00+08:00",
+    "dataCutoffAt": "2026-12-18T06:26:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -9696,7 +9925,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 174,
+    "activeNonNft": 179,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -9707,8 +9936,8 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261217_2316",
-      "M": 4,
+      "round": "round_20261218_0626",
+      "M": 5,
       "K": 1,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
