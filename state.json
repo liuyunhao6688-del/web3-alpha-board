@@ -1,9 +1,148 @@
 {
-  "lastCheckedAt": "2026-12-18T16:28:00+08:00",
-  "previousCheckedAt": "2026-12-18T06:26:00+08:00",
-  "windowStart": "2026-12-18T06:26:00+08:00",
+  "lastCheckedAt": "2026-12-18T23:25:00+08:00",
+  "previousCheckedAt": "2026-12-18T16:28:00+08:00",
+  "windowStart": "2026-12-18T16:28:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T23:25:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "Injective One（@injective / $INJ 驱动的一站式链上金融超级应用：正式取代 Injective Hub，整合 25+ 链跨链兑换、实时生息、RWA 与 DeFi 入口）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-18T00:12:20+08:00",
+      "latestAt": "2026-12-18T21:37:19+08:00",
+      "keywords": [
+        "Injective One",
+        "INJ",
+        "跨链兑换",
+        "RWA",
+        "DeFi",
+        "超级应用"
+      ],
+      "summary": "Injective 官方（@injective）宣布正式上线由 $INJ 驱动的链上金融超级应用 Injective One，并取代原 Injective Hub（旧资产无需迁移）。产品将跨链桥与兑换整合进单笔交易，支持 Solana、Ethereum、Base 等 25+ 链资产一键兑换至 Injective，并在同一界面聚合加密资产、实时生息（real-time earnings）、RWA 代币化资产与 DeFi 应用入口。",
+      "whyWatch": "公链级生态入口重构：把跨链桥、DEX、生息与 RWA 收拢进单一超级应用，降低多链资金进入 Injective 生态与 RWA 资产的摩擦。非 NFT，不计入 20% 配额；可重点跟踪上线后跨链净流入、RWA 品种扩展及 $INJ 生态新协议联动情况。",
+      "volume": "过去 24 小时及本窗口内英文区多账号独立报道（12+ 独立账号、20+ 条推文）：@injective 官宣帖 773 赞 / 167 转发，@CryptosBatman 142 赞 / 26 转发，@web3ife 46 赞，@Avinash_frfr 40 赞，@sakshi_views 25 赞。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "属于已有公链生态的产品整合升级，短期可能伴随叙事驱动的社媒推广热度；实际留存、跨链成交量与 RWA 真实流动性仍需链上数据验证，不构成对 $INJ 或生态代币的价格判断。",
+      "keyTweets": [
+        {
+          "id": "2133596163089580270",
+          "author": "injective",
+          "createdAt": "2026-12-18T00:12:20+08:00"
+        },
+        {
+          "id": "2133596168395317500",
+          "author": "injective",
+          "createdAt": "2026-12-18T00:12:21+08:00"
+        },
+        {
+          "id": "2133846553219780813",
+          "author": "CryptosBatman",
+          "createdAt": "2026-12-18T16:47:17+08:00"
+        },
+        {
+          "id": "2133900766683234583",
+          "author": "web3ife",
+          "createdAt": "2026-12-18T20:22:43+08:00"
+        },
+        {
+          "id": "2133919539247427739",
+          "author": "sakshi_views",
+          "createdAt": "2026-12-18T21:37:19+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T23:25:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "Binance Wallet Agent ID 生态页（@BinanceWallet / 币安钱包网页端上线专属 Agent ID dApp Store：已领取超 28 万个 Agent ID，聚合黑客松 672 参赛项目与 20 支获奖生态应用入口）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-17T17:29:24+08:00",
+      "latestAt": "2026-12-18T22:25:27+08:00",
+      "keywords": [
+        "Binance Wallet",
+        "Agent ID",
+        "dApp Store",
+        "AI Agent",
+        "BNB Chain",
+        "新生态"
+      ],
+      "summary": "继 @BinanceWallet 公布 Agent ID 黑客松结果（共 672 个提交项目，选出 20 个获奖项目及 10 个开发者扶持项目）后，币安钱包网页端正式在顶部菜单「Build - Agent ID」上线专属 Agent ID 生态页 / dApp Store，集中收录支持 Agent ID 交互的链上项目与参与入口。社区实测显示目前已有超 28 万个 Agent ID 被领取。",
+      "whyWatch": "近期 BNB Chain 上已连续涌现多个围绕 Binance Agent ID 铸造与交互的新标的（如 WAIT、AGENX、BLKH、咩祥祥等），币安钱包单独开设生态聚合页意味着官方流量分发入口正式成型，适合作为顺藤摸瓜扫早期 AI Agent 链上新标的的雷达入口。非 NFT，不计入 20% 配额。",
+      "volume": "本窗口内中文区独立账号跟进传播：@crypto_pumpman（约 4 万粉）44 赞，@fan128168（约 1.3 万粉）23 赞；结合 @BinanceWallet 官方黑客松获奖名单帖同步发酵。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "生态页本身是项目聚合入口，不代表对入驻第三方合约的审计背书；早期 Agent ID 衍生项目良莠不齐、波动极大，交互前需自行核验合约与授权范围。",
+      "keyTweets": [
+        {
+          "id": "2133902861352542692",
+          "author": "crypto_pumpman",
+          "createdAt": "2026-12-18T20:31:02+08:00"
+        },
+        {
+          "id": "2133931655513637189",
+          "author": "fan128168",
+          "createdAt": "2026-12-18T22:25:27+08:00"
+        },
+        {
+          "id": "2133494761650889097",
+          "author": "BinanceWallet",
+          "createdAt": "2026-12-17T17:29:24+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T23:25:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://hush.offrouter.org"
+      ],
+      "name": "OffRouter / Wick（@OffRouter / hush.offrouter.org / 构建在 Robinhood Chain 发射台 @ponsdotfamily 上的个人隐私链上代理：对话即可查新、买卖并一键生成 Logo 发币）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-18T23:00:01+08:00",
+      "latestAt": "2026-12-18T23:05:52+08:00",
+      "keywords": [
+        "OffRouter",
+        "Wick",
+        "Hush",
+        "Pons",
+        "Robinhood Chain",
+        "AI Agent",
+        "一键发币"
+      ],
+      "summary": "@OffRouter 宣布在其隐私链上代理平台 Hush（hush.offrouter.org）上线新代理 Wick，直接集成 Robinhood Chain 发射台 @ponsdotfamily（Pons）。用户只需在聊天界面直接询问「Pons 上刚发了什么新币」、执行买卖，或一句话指令创建新代币并自动生成 Logo，通过自托管钱包卡片一键确认上链（仅需少量 Robinhood Chain ETH 作为 Gas）。",
+      "whyWatch": "踩中 Robinhood Chain + Pons 新链生态与 AI Agent 链上执行两条主线，把「扫新链发射台 + 买卖 + 对话式发币」封装进自托管隐私代理前端，属于新链生态上的早期工具型新事物。非 NFT，不计入 20% 配额。",
+      "volume": "刚刚发布（东八区 23:00 官宣）：@OffRouter 官宣主帖 16 赞 / 5 转发，功能演示帖 7 赞，已有 6+ 独立社区账号（@thacanadianeh、@euricius_ 等）互动讨论。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "项目极早期（官号仅约 1,344 粉），尚未核验合约与前端代码安全；使用自托管代理执行链上交易与发币前建议先用小额测试钱包，谨防签名授权风险。",
+      "keyTweets": [
+        {
+          "id": "2133940353447399861",
+          "author": "OffRouter",
+          "createdAt": "2026-12-18T23:00:01+08:00"
+        },
+        {
+          "id": "2133940354215006671",
+          "author": "OffRouter",
+          "createdAt": "2026-12-18T23:00:01+08:00"
+        },
+        {
+          "id": "2133940354558853185",
+          "author": "OffRouter",
+          "createdAt": "2026-12-18T23:00:01+08:00"
+        }
+      ]
+    },
     {
       "isNftOffering": false,
       "restricted": false,
@@ -285,7 +424,7 @@
       "type": "新机制/新发射台",
       "status": "值得盯",
       "firstSeen": "2026-12-16T20:44:43+08:00",
-      "latestAt": "2026-12-18T06:09:38+08:00",
+      "latestAt": "2026-12-18T19:44:25+08:00",
       "keywords": [
         "DarkHorse",
         "RGBHorse",
@@ -297,9 +436,14 @@
       ],
       "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。",
       "whyWatch": "比特币 RGB 主网生态的早期发射台与原生资产基础设施，定位类似早期 BTC 铭文/符文生态入口；非 NFT，不计入 20% 配额。可重点跟踪 1 月 15 日前 Launchpad 上线进度、社区投票选出的首个 RGB Memecoin 及 UTEXO 原生 USDT 流动性接入情况。",
-      "volume": "过去 36 小时及本窗口内中文 BTC 生态与英文社区多账号独立讨论（逾 25 条相关帖）：@Bitcoin_RGB 原帖 47 赞 / 13 转发，@yuanpin29599 14 赞，@8x8x8_x（约 2.7 万粉）在 12 月 18 日 06:00 日报头题报道，@DennisYao0306、@yzq6868、@future123_ip、@elviz131 等均有跟进。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "volume": "过去 36 小时及本窗口内中文 BTC 生态与英文社区多账号独立讨论（逾 25 条相关帖）：@Bitcoin_RGB 原帖 47 赞 / 13 转发，@yuanpin29599 14 赞，@8x8x8_x（约 2.7 万粉）在 12 月 18 日 06:00 日报头题报道，@DennisYao0306、@yzq6868、@future123_ip、@elviz131 等均有跟进。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。 12月18日19:44 @zenyield（24 赞）同步确认钱包应用已在主网运行，发射台暂定 1 月 15 日开放。",
       "risk": "Launchpad 尚未正式开盘（预计 1 月 15 日前），目前仍处于项目报名与社区投票阶段；投票权绑定 DarkHorse Knights & Horseshoe 持有者，存在筹码集中与二级预期透支风险；RGB 生态整体流动性与工具成熟度仍有待主网实际成交验证，本看板未核验合约与钱包代码。",
       "keyTweets": [
+        {
+          "id": "2133891130618191935",
+          "author": "zenyield",
+          "createdAt": "2026-12-18T19:44:25+08:00"
+        },
         {
           "id": "2133683720335073400",
           "author": "8x8x8_x",
@@ -4565,7 +4709,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-03T06:50:00+08:00",
       "firstSeen": "2026-12-03T00:00:04+08:00",
-      "latestAt": "2026-12-09T16:59:40+08:00",
+      "latestAt": "2026-12-18T16:43:16+08:00",
       "kolScore": 10,
       "keywords": [
         "LOOP",
@@ -4586,6 +4730,12 @@
         }
       ],
       "keyTweets": [
+        {
+          "id": "2133845542757429388",
+          "author": "AKAKAY04",
+          "createdAt": "2026-12-18T16:43:16+08:00",
+          "kolScore": 10
+        },
         {
           "id": "2130588177530527751",
           "author": "AKAKAY04",
@@ -4636,7 +4786,7 @@
       ],
       "summary": "LOOP（官号 @looplabsmeme，样本约 3.04 万粉）仍是 BNB Chain 上的社区驱动发射台跟踪项，上一轮已记录其仍在预注册、自称限制上币频率，并会先做筛查。本窗口用户重点关注 @AKAKAY04 在 12 月 4 日 22:50（Asia/Shanghai）发帖（5 赞）写「搞一下这个。邮箱注册就行」，链接指向 https://join.looplabs.meme 邀请页；该页卡片文案提到「现在注册 LOOP，可参与平台币空投，也有机会进入首发 MEME 的 NFT 白名单」，这是邀请页自己的营销表述，不是官号在本窗口宣布铸造或空投已经开放，本看板也不把空投写成可领取的机会。官号在 11:07 发帖（18 赞）称最近太兴奋、向团队请了三天假休息；12:00 另发 #LOOP #BNB #MEME 短帖（37 赞），没有新的注册数字或开盘时间。官号还回复 @DEVDAOOfficial 称达成合作，具体协作内容未见展开。截止本轮仍未见发射开始。KOL 加权更新为 10（用户重点关注 @AKAKAY04 +10）。这是代币发射台/积分机制，不是以白名单为核心的 NFT 发行，不计入 20% 配额。 12 月 9 日官方公布首发 meme 规则：以 300U 的 MEME-NFT（3,000 枚）换取 bonding curve 优先轮资格，毕业后用合约内资金持续回购销毁（帖文口径）。核心仍是发射台与 meme 代币，NFT 是参与凭证，暂不计为 NFT 发行类，但其 NFT 销售部分需留意。",
       "whyWatch": "仍是可核对的具体标的：BNB Chain 上的社区发射台，仍在预注册。本窗口用户重点关注 @AKAKAY04 转发了邮箱注册/邀请页，官号没有宣布发射已经开始，还发帖说团队要休息三天。邀请页文案提到平台币空投和首发 MEME 的 NFT 白名单，这是落地页口径，不是已经开放的铸造或已确认的空投。继续观察，不要写成已经可打新的确认机会。",
-      "volume": "12 月 9 日更新：用户重点关注 @AKAKAY04 在 16:59（Asia/Shanghai）发帖（47 赞），称 LOOP 首发 meme 规则已公布：MEME-NFT 共 3,000 枚（白名单 2,500、公开 500），mint 提前 3 天开放，持 NFT 可优先进入 bonding curve；初始市值 4.2 万、毕业 66.6 万，分优先轮与公开轮间隔 1 小时，单钱包限购 0.2%，交易税 bonding 阶段 10%、毕业后 2%，帖文称主要用于回购销毁与慈善，NFT mint 资金进合约、毕业后自动每 10 秒回购销毁 300 美元；并提到与 @Four_FORM_ 合作联名 NFT、45% $LOOP 挖矿权。华语区 @tangyuan131419（约 3.5 万粉，50 赞，08:42）、@Mulight（约 1.8 万粉，16:28，写单价 300U）、@qmmmike、@mjhuo888、@Hovz0217（写截止 12 月 15 日）同日跟进。以上参数均为帖文口径。KOL 加权仍为 10（@AKAKAY04 已计入，不重复叠加）。 用户重点关注 @AKAKAY04（约 1.62 万粉）在 22:50（Asia/Shanghai）发帖「搞一下这个。邮箱注册就行」（5 赞），指向 https://join.looplabs.meme 的邀请页。官号 @looplabsmeme 现约 3.04 万粉；本窗口互动较高的是 12:00 的 #LOOP 短帖约 37 赞，以及 11:07 称请三天假休息的帖约 18 赞。另有官号回复 @DEVDAOOfficial 称达成合作。KOL 加权 10：用户重点关注 @AKAKAY04 +10。"
+      "volume": "12 月 9 日更新：用户重点关注 @AKAKAY04 在 16:59（Asia/Shanghai）发帖（47 赞），称 LOOP 首发 meme 规则已公布：MEME-NFT 共 3,000 枚（白名单 2,500、公开 500），mint 提前 3 天开放，持 NFT 可优先进入 bonding curve；初始市值 4.2 万、毕业 66.6 万，分优先轮与公开轮间隔 1 小时，单钱包限购 0.2%，交易税 bonding 阶段 10%、毕业后 2%，帖文称主要用于回购销毁与慈善，NFT mint 资金进合约、毕业后自动每 10 秒回购销毁 300 美元；并提到与 @Four_FORM_ 合作联名 NFT、45% $LOOP 挖矿权。华语区 @tangyuan131419（约 3.5 万粉，50 赞，08:42）、@Mulight（约 1.8 万粉，16:28，写单价 300U）、@qmmmike、@mjhuo888、@Hovz0217（写截止 12 月 15 日）同日跟进。以上参数均为帖文口径。KOL 加权仍为 10（@AKAKAY04 已计入，不重复叠加）。 用户重点关注 @AKAKAY04（约 1.62 万粉）在 22:50（Asia/Shanghai）发帖「搞一下这个。邮箱注册就行」（5 赞），指向 https://join.looplabs.meme 的邀请页。官号 @looplabsmeme 现约 3.04 万粉；本窗口互动较高的是 12:00 的 #LOOP 短帖约 37 赞，以及 11:07 称请三天假休息的帖约 18 赞。另有官号回复 @DEVDAOOfficial 称达成合作。KOL 加权 10：用户重点关注 @AKAKAY04 +10。 12月18日16:43 用户重点关注 @AKAKAY04 跟进称预注册积分已开放兑换（创世666 NFT 30000分 / 首发MEME白名单 5000分 / 平台代币 10分=50个，官方称后续按1分=0.1U回购）。"
     },
     {
       "name": "Note Systems（@notesystems）",
@@ -8834,7 +8984,7 @@
       "restricted": false,
       "addedAt": "2026-12-17T16:22:36+08:00",
       "firstSeen": "2026-12-17T10:02:36+08:00",
-      "latestAt": "2026-12-17T16:15:56+08:00",
+      "latestAt": "2026-12-18T20:03:43+08:00",
       "kolScore": 10,
       "kolMentions": [
         {
@@ -8859,13 +9009,18 @@
       ],
       "summary": "用户重点关注 @CG_BRC20 北京时间 12 月 17 日 10:02 的「12.17 饼子热点信息整理」第 4 条提到「纳卡创始人用 Brok 做了个链上问答 ORDOK」。@ShieldedNakaCN（作者账号）15:24 发帖称 ORDOK 已在比特币上线，铭文编号 128,252,585：模型在浏览器里运行，权重从比特币加载，不需要 API 密钥或作者服务器；能读取最新区块、展示最近铭刻的图片、查询交易、回答 Bitcoin/Ordinals 问题。底层是 Brok 的 15.7M 参数 Transformer 加秩为 12 的 LoRA。作者还提到 KENOBI（铭文间 WebRTC 通信）以及接入更大模型节点的计划，称节点大脑尚未接入。",
       "whyWatch": "延续 Brok「把小模型刻进比特币」的链上 AI 叙事，这次是可交互、可升级的链上 AI 终端，属于有明确名称和铭文编号的新东西。由用户重点关注博主点名。",
-      "volume": "本轮约 11 条相关帖：@CG_BRC20 热点整理、@0x7776「12.17 饼子雷达」、作者上线帖、@Frog_Prince_007 16:15 的中文长文介绍，以及若干围绕社区 $ORDOK 符文/代币「哪个是真」的争论帖（@mrsats_、@BitmapDaily 等）。用户重点关注 @CG_BRC20 提及，KOL 加权 +10。",
+      "volume": "本轮约 11 条相关帖：@CG_BRC20 热点整理、@0x7776「12.17 饼子雷达」、作者上线帖、@Frog_Prince_007 16:15 的中文长文介绍，以及若干围绕社区 $ORDOK 符文/代币「哪个是真」的争论帖（@mrsats_、@BitmapDaily 等）。用户重点关注 @CG_BRC20 提及，KOL 加权 +10。 12月18日20:03 @ShieldedNakaCN 更新称 ORDOK 已在比特币上完成链上自我升级（仍为铭文 #128,252,585，无新铸造/无服务器，支持查询任意 1.28 亿以内铭文与读取整块区块）。",
       "risk": "社区 $ORDOK 符文/代币与 ORDOK 本身不是一回事，多方在争「唯一真币」，作者未确认代币，谨防仿盘。作者称节点接入仍是计划，可能不再推进。链上 AI 模型很小，功能有限。没有市值数据。",
       "keyTweets": [
         {
           "id": "2133382320925372680",
           "author": "CG_BRC20",
           "createdAt": "2026-12-17T10:02:36+08:00"
+        },
+        {
+          "id": "2133895985273479283",
+          "author": "ShieldedNakaCN",
+          "createdAt": "2026-12-18T20:03:43+08:00"
         },
         {
           "id": "2133463217603002453",
@@ -10181,7 +10336,7 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-18T16:28:00+08:00",
+    "updatedAt": "2026-12-18T23:25:00+08:00",
     "dataCutoffAt": "2026-12-18T16:28:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
@@ -10195,7 +10350,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 185,
+    "activeNonNft": 188,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
