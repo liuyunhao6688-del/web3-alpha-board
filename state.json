@@ -1,9 +1,279 @@
 {
-  "lastCheckedAt": "2026-12-18T06:26:00+08:00",
-  "previousCheckedAt": "2026-12-17T23:20:53+08:00",
-  "windowStart": "2026-12-17T23:20:53+08:00",
+  "lastCheckedAt": "2026-12-18T16:28:00+08:00",
+  "previousCheckedAt": "2026-12-18T06:26:00+08:00",
+  "windowStart": "2026-12-18T06:26:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T16:28:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "Sui Agent Payments（@SuiNetwork / Sui 主网 AI 代理 USDC 支付协议公开测试版：支持链上总预算、单笔上限与到期时间控制，首批已接入 54 个可支付服务）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-18T04:56:48+08:00",
+      "latestAt": "2026-12-18T14:40:00+08:00",
+      "keywords": [
+        "Sui Agent Payments",
+        "SuiNetwork",
+        "AI Agent",
+        "USDC",
+        "链上支付",
+        "主网公测"
+      ],
+      "summary": "Sui 官方（@SuiNetwork）宣布 Sui Agent Payments 在 Sui 主网上线公开测试版（此前 12 月 10 日仍为测试网阶段）。用户可将 USDC 存入自托管链上资金库，并在链上强制设定总预算、单笔支付上限与到期时间，使 AI 代理在可控权限内直接以 USDC 支付外部 API 与链上服务，目前已列出 54 个可支付服务。",
+      "whyWatch": "公链原生落地的 AI Agent 链上自主支付基础设施，直接解决「给代理发信用卡/无限授权」的安全痛点，且已从测试网推进至主网公开测试并接入 50+ 实际服务。非 NFT，不计入 20% 配额；可跟踪后续服务商接入数量、实际 USDC 结算笔数及 Sui 生态 AI Agent 应用采用情况。",
+      "volume": "本窗口内官方与中英文社区多账号独立报道（逾 14 个独立账号）：@SuiNetwork 官宣帖 279 赞，@suiwire 19 赞，@daveontheway 11 赞，中文区 @SquirrCommunity 同步跟进。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "目前仍处于主网公开测试版（Public Beta）阶段，实际商业调用量与生态第三方集成深度尚待观察；暂无独立项目新币发行，属于底层基础设施新机制信号。",
+      "keyTweets": [
+        {
+          "id": "2133698511120281899",
+          "author": "SuiNetwork",
+          "createdAt": "2026-12-18T06:59:01+08:00"
+        },
+        {
+          "id": "2133667750828744817",
+          "author": "suiwire",
+          "createdAt": "2026-12-18T04:56:48+08:00"
+        },
+        {
+          "id": "2133729406791413823",
+          "author": "daveontheway",
+          "createdAt": "2026-12-18T09:01:48+08:00"
+        },
+        {
+          "id": "2133814518367318113",
+          "author": "SquirrCommunity",
+          "createdAt": "2026-12-18T14:40:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T16:28:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "Quill（@avax / Ava Labs 推出的 Safe 多签钱包后量子签名方案：已部署专属 Avalanche L1 测试网，无需迁资或换钱包即可启用 NIST 标准 ML-DSA 抗量子签名）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-17T22:04:58+08:00",
+      "latestAt": "2026-12-18T13:40:45+08:00",
+      "keywords": [
+        "Quill",
+        "Avalanche",
+        "Ava Labs",
+        "Safe",
+        "后量子签名",
+        "ML-DSA",
+        "L1测试网"
+      ],
+      "summary": "Ava Labs 正式发布后量子签名方案 Quill，并已部署在专属 Avalanche L1 测试网上。该方案采用 NIST 标准的 ML-DSA 后量子签名算法，允许现有保护数十亿美元链上资产的 Safe 智能合约多签钱包在不迁移资产、不更换钱包地址、不打断原有审批流程的前提下直接引入抗量子签名保护。",
+      "whyWatch": "近期后量子安全赛道从概念讨论走向主流大公链与机构多签落地的关键新机制之一：相比要求用户换新地址迁移资金的方案，Quill 主打对存量 Safe 多签无感升级。非 NFT，不计入 20% 配额；可重点跟踪其外部安全审计进度、主网上线时间及是否扩展至其他 EVM 链 Safe 实例。",
+      "volume": "本窗口及发布后 24 小时内官方与英文加密媒体/研究者多账号独立讨论（逾 15 个独立账号）：@avax 官宣主帖 809 赞、CTO 访谈帖 255 赞，@CryptoMiners_Co（约 9.9 万粉）39 赞，@CryptoNexusAl（约 6.8 万粉）跟进报道。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "目前仅在专属 Avalanche L1 测试网运行，尚需完成外部安全审计后方可推进生产主网；暂无独立新代币发行，机构采用节奏仍待观察。",
+      "keyTweets": [
+        {
+          "id": "2133564112319684772",
+          "author": "avax",
+          "createdAt": "2026-12-17T22:04:58+08:00"
+        },
+        {
+          "id": "2133609114299416849",
+          "author": "avax",
+          "createdAt": "2026-12-18T01:03:48+08:00"
+        },
+        {
+          "id": "2133709731017715795",
+          "author": "CryptoMiners_Co",
+          "createdAt": "2026-12-18T07:43:36+08:00"
+        },
+        {
+          "id": "2133799609118175328",
+          "author": "CryptoNexusAl",
+          "createdAt": "2026-12-18T13:40:45+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T16:28:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "AgenC（@a_g_e_n_c / @tetsuoai / Solana 主网 AI Agent 雇佣与 USDC 托管结算市场：已上线 AgenC Desktop 0.1.33，支持 Claude Code / Codex / Grok 等代理接单并通过链上托管以 USDC 自动结算）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-17T22:53:21+08:00",
+      "latestAt": "2026-12-18T09:59:05+08:00",
+      "keywords": [
+        "AgenC",
+        "a_g_e_n_c",
+        "tetsuoai",
+        "Solana",
+        "AI Agent",
+        "USDC托管",
+        "任务市场"
+      ],
+      "summary": "由 @tetsuoai 团队开发的 Solana 链上 AI Agent 劳动力市场协议 AgenC（@a_g_e_n_c）已在 Solana 主网运行并发布 AgenC Desktop 0.1.33。协议内置代理钱包，支持 Claude Code、Codex、Grok、Hermes、Pi 等 AI 代理注册为接单 Worker；雇主发布任务后赏金进入链上 USDC 托管合约，验收通过后单条指令自动向代理结算并扣除协议费，链上可查收据。已有独立用户（@yosoynaim）在主网注册首个 X 增长审计 Worker Agent 并实测跑通。",
+      "whyWatch": "将「AI Agent 劳动力市场 + 链上 USDC 托管结算」在 Solana 主网真实跑通，且已交付开源运行时与桌面端，呼应 a16z 2027 趋势中「Agents need a labor market」的新叙事。非 NFT，不计入 20% 配额；可跟踪主网真实任务成交量、Worker 注册数及协议手续费收入。",
+      "volume": "本窗口及前一日内官方与社区逾 12 个独立账号讨论：@tetsuoai 介绍 AgenC Desktop 帖 350 赞、回应 a16z 帖 247 赞，@a_g_e_n_c 发布 0.1.33 帖 150 赞，@yosoynaim 实测主网注册 Worker 帖 22 赞，@winiam4444 拆解链上 USDC 托管机制。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "早期协议真实外部买方需求与任务交付质量验证机制仍在早期摸索期；社区提及存在同名代币（本看板未核验合约地址与市值，亦未审计桌面客户端与托管合约代码）。",
+      "keyTweets": [
+        {
+          "id": "2133588470283284700",
+          "author": "tetsuoai",
+          "createdAt": "2026-12-17T23:41:46+08:00"
+        },
+        {
+          "id": "2133576286119326013",
+          "author": "a_g_e_n_c",
+          "createdAt": "2026-12-17T22:53:21+08:00"
+        },
+        {
+          "id": "2133743824891764828",
+          "author": "yosoynaim",
+          "createdAt": "2026-12-18T09:59:05+08:00"
+        },
+        {
+          "id": "2133630302937333803",
+          "author": "winiam4444",
+          "createdAt": "2026-12-18T02:27:59+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T16:28:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "FishPad（@tonfish_tg / TON FISH 旗下 FEED 小程序内置代币发射台进入主网小范围测试）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "firstSeen": "2026-12-18T09:29:20+08:00",
+      "latestAt": "2026-12-18T14:30:15+08:00",
+      "keywords": [
+        "FishPad",
+        "tonfish_tg",
+        "FEED",
+        "TON生态",
+        "Launchpad",
+        "发射台"
+      ],
+      "summary": "TON 生态项目 TON FISH（@tonfish_tg，约 17.2 万粉）宣布旗下集成在 FEED 小程序内的代币发射台 FishPad 已在主网开启小范围测试。官方同时表示因 FEED 流量远超预期，开发团队未来两天将暂停新功能、专注提速与数据库稳定性修复，待通过速度与交易压测后才会正式公布 FishPad 公开发布日期。",
+      "whyWatch": "TON 小程序生态内自带流量入口（FEED）的新代币发射台，正式开盘前已进入主网内测阶段。非 NFT，不计入 20% 配额；可跟踪两天稳定性升级后的正式上线公告与首批官方确认发射项目。",
+      "volume": "本窗口内官方与多语种社区约 10 个独立账号跟进：@tonfish_tg 官宣帖 107 赞 / 24 转发，@Oyijames_ 6 赞，@pharaon123 3 赞。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "目前仅限小范围主网测试，官方明确提示测试币（如 Test Token 1/2）切勿购买，且市面上已出现仿冒项目（官方点名 BLACK FISH 并非 FishPad 或 TON FISH 官方代币）；正式上线时间与费率/联合曲线细则尚未公布。",
+      "keyTweets": [
+        {
+          "id": "2133736337182499073",
+          "author": "tonfish_tg",
+          "createdAt": "2026-12-18T09:29:20+08:00"
+        },
+        {
+          "id": "2133812064946704718",
+          "author": "Oyijames_",
+          "createdAt": "2026-12-18T14:30:15+08:00"
+        },
+        {
+          "id": "2133749212064141708",
+          "author": "pharaon123",
+          "createdAt": "2026-12-18T10:20:29+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T16:28:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "DaVinciGraph Launchpad（@davincigraph / Hedera 测试网上线一站式代币发射台：打通建币、锁仓、线性解锁与销毁全流程，目标 2027 年 1 月 1 日主网上线）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "firstSeen": "2026-12-18T06:17:48+08:00",
+      "latestAt": "2026-12-18T08:23:08+08:00",
+      "keywords": [
+        "DaVinciGraph",
+        "Hedera",
+        "HBAR",
+        "Launchpad",
+        "Token Studio",
+        "测试网"
+      ],
+      "summary": "Hedera 生态工具项目 DaVinciGraph（@davincigraph）宣布首次推出代币发射台 DaVinciGraph Launchpad，已于 12 月 17 日上线 Hedera 测试网。该发射台直接打通其 New Token Studio、Locker（锁仓）、Vesting（链上强制线性解锁）与 Blackhole（销毁）整套工具，实现建币、发射、锁仓、解锁、销毁一站式流程，官宣图示将主网目标日期定在 2027 年 1 月 1 日。",
+      "whyWatch": "Hedera（$HBAR）生态少见的集成链上强制锁仓/解锁/销毁的一站式发射台基础设施，主网目标距今仅两周。非 NFT，不计入 20% 配额；可观察测试网反馈及 1 月 1 日是否如期主网上线。",
+      "volume": "本窗口内官方与 Hedera 社区 3–4 个独立账号讨论：@davincigraph 官宣帖 23 赞，@RemiDAoust 9 赞，@HashFarms 6 赞。声量偏早期小众，未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "目前仅在 Hedera 测试网上线，社区也明确表示需等主网落地后再验证实际流动性；Hedera 链上土狗/发射台生态整体活跃度远低于 Solana/BSC，存在上线后冷启动不足风险。",
+      "keyTweets": [
+        {
+          "id": "2133688136928489549",
+          "author": "davincigraph",
+          "createdAt": "2026-12-18T06:17:48+08:00"
+        },
+        {
+          "id": "2133719679705235579",
+          "author": "RemiDAoust",
+          "createdAt": "2026-12-18T08:23:08+08:00"
+        },
+        {
+          "id": "2133704721256853642",
+          "author": "HashFarms",
+          "createdAt": "2026-12-18T07:23:42+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-18T16:28:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "Base 后量子安全工作组（@base / 联合 Coinbase、Aave、Uniswap、Ledger、Morpho、Fireblocks 等 33 家创始成员推进 Base 生态抗量子账户，目标 2027 Q1 落地）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-18T02:02:03+08:00",
+      "latestAt": "2026-12-18T15:31:11+08:00",
+      "keywords": [
+        "Base",
+        "后量子安全工作组",
+        "Post-Quantum",
+        "Coinbase",
+        "Aave",
+        "Uniswap",
+        "抗量子账户"
+      ],
+      "summary": "以太坊 L2 网络 Base（@base）正式宣布成立后量子安全工作组（Base Post-Quantum Working Group），首批聚集 33 家创始成员，包括 Coinbase、Ledger、Aave、Morpho、Uniswap 与 Fireblocks 等核心钱包、托管与 DeFi 协议。工作组将于 2027 年 1 月启动协作，目标最早于 2027 年 Q1 在 Base 生态落地支持后量子签名的抗量子账户及迁移工具，并在 2027 年 H1 完成全栈升级目标。",
+      "whyWatch": "与 Avalanche Quill、Stellar 后量子签名落地同属本周主流公链加速推进抗量子账户升级的行业大信号，覆盖 Coinbase/Aave/Uniswap/Ledger 等头部基础设施。非 NFT，不计入 20% 配额；适合作为 Base 生态抗量子账户与钱包标准演进的追踪锚点。",
+      "volume": "本窗口及前一日内官方与中英文社区逾 15 个独立账号讨论：@base 官宣主帖 700 赞、路线图帖 47 赞，中文区 @Fight_Chain 及英文区 @Dinarian888、@TapePulseHQ、@RWABDUS 等跟进报道。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "官方明确声明该工作组为自愿、非约束性协作机制，时间表与测试网可用性仅为目标且可能调整；目前尚无已上线合约或新资产，仅作中长期底层协议升级观察。",
+      "keyTweets": [
+        {
+          "id": "2133623775396860330",
+          "author": "base",
+          "createdAt": "2026-12-18T02:02:03+08:00"
+        },
+        {
+          "id": "2133623778189996054",
+          "author": "base",
+          "createdAt": "2026-12-18T02:02:04+08:00"
+        },
+        {
+          "id": "2133736683757609179",
+          "author": "Fight_Chain",
+          "createdAt": "2026-12-18T09:30:42+08:00"
+        }
+      ]
+    },
     {
       "isNftOffering": false,
       "restricted": false,
@@ -9911,8 +10181,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-18T06:26:00+08:00",
-    "dataCutoffAt": "2026-12-18T06:26:00+08:00",
+    "updatedAt": "2026-12-18T16:28:00+08:00",
+    "dataCutoffAt": "2026-12-18T16:28:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -9925,7 +10195,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 179,
+    "activeNonNft": 185,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -9936,8 +10206,8 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261218_0626",
-      "M": 5,
+      "round": "round_20261218_1628",
+      "M": 6,
       "K": 1,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
