@@ -1,9 +1,219 @@
 {
-  "lastCheckedAt": "2026-12-18T23:25:00+08:00",
-  "previousCheckedAt": "2026-12-18T16:28:00+08:00",
-  "windowStart": "2026-12-18T16:28:00+08:00",
+  "lastCheckedAt": "2026-12-19T06:26:00+08:00",
+  "previousCheckedAt": "2026-12-18T23:25:00+08:00",
+  "windowStart": "2026-12-18T23:25:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T06:26:00+08:00",
+      "kolScore": 9,
+      "kolMentions": [
+        {
+          "username": "laurashin",
+          "score": 9,
+          "boards": {
+            "全球": 31,
+            "英文区": 21
+          },
+          "label": "全球 #31 / 英文区 #21",
+          "tweetId": "2134002690774413596"
+        }
+      ],
+      "websites": [
+        "https://wallet.shieldedcsv.com/",
+        "https://ideal.group/shielded-csv"
+      ],
+      "name": "ShieldedCSV（@ShieldedCSV / @idealgroup / wallet.shieldedcsv.com / 比特币无需软分叉的抗量子客户端验证隐私支付协议主网实验版上线）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-18T17:32:44+08:00",
+      "latestAt": "2026-12-19T05:51:00+08:00",
+      "keywords": [
+        "ShieldedCSV",
+        "比特币隐私",
+        "抗量子",
+        "CSV",
+        "Glass Coins",
+        "SHA3",
+        "Bitcoin"
+      ],
+      "summary": "由 @idealgroup（关联 Robin Linus、Liam Eagen、Jonas Nick、Ying Tong 等比特币密码学研究者）推出的客户端验证（Client-Side Validation）隐私支付协议 Shielded CSV，在比特币主网开启实验性公开版本（wallet.shieldedcsv.com / ideal.group/shielded-csv），链上已出现被称作「Glass Coins」的主网交易。方案无需比特币软分叉，基于 MORPS 与纯 SHA3 实现抗量子（PQAI）客户端零知识证明，数据与证明留在本地，链上仅发布极紧凑载荷（约 64 字节）。",
+      "whyWatch": "比特币原生层隐私 + 抗量子双叙事的主网实操落地：在不改 BTC 共识规则的前提下实现接近 Zcash 级别的隐私支付与客户端验证，已获 XHunt 榜内 KOL @laurashin（全球 #31 / 英文区 #21）报道。非 NFT，不计入 20% 配额；适合持续跟踪比特币隐私新协议生态、钱包体验与后续资产标准演化。",
+      "volume": "48 小时内 17+ 独立账号、24+ 条推文讨论：XHunt 榜内 @laurashin（全球 #31 / 英文区 #21）发文报道（12 赞 + 9 赞）；@idealgroup 官方主网上线帖 94 赞 / 32 转发；@mononautical 链上发现帖 22 赞；@matthewvuk2 23 赞；@_miguelmedeiros 104 秒视频拆解 10 赞；中文区 @kennygao2046 跟进拆解。KOL 加权 +9。",
+      "risk": "官方明确标注为「experimental launch（实验性主网发布）」，存在客户端证明、钱包实现与资金安全风险；目前无官方发币信息，警惕借 ShieldedCSV 或 Glass Coins 名义的仿盘代币。",
+      "keyTweets": [
+        {
+          "id": "2134002690774413596",
+          "author": "laurashin",
+          "createdAt": "2026-12-19T03:07:43+08:00"
+        },
+        {
+          "id": "2133960044064788842",
+          "author": "idealgroup",
+          "createdAt": "2026-12-19T00:18:16+08:00"
+        },
+        {
+          "id": "2133960045897621798",
+          "author": "idealgroup",
+          "createdAt": "2026-12-19T00:18:16+08:00"
+        },
+        {
+          "id": "2133974013659734052",
+          "author": "_miguelmedeiros",
+          "createdAt": "2026-12-19T01:13:46+08:00"
+        },
+        {
+          "id": "2134043975959093442",
+          "author": "kennygao2046",
+          "createdAt": "2026-12-19T05:51:47+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T06:26:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://hourglassgpu.com"
+      ],
+      "name": "Hourglass（@hourglass_gpu / $HRGL 0x4e25…f086 / hourglassgpu.com / Robinhood Chain + Pons 上的链上 GPU 算力小时代币与零手续费二级市场）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "firstSeen": "2026-12-18T17:59:16+08:00",
+      "latestAt": "2026-12-19T05:50:48+08:00",
+      "keywords": [
+        "Hourglass",
+        "HRGL",
+        "Robinhood Chain",
+        "Pons",
+        "GPU",
+        "算力代币",
+        "USDG"
+      ],
+      "summary": "构建在 Robinhood Chain 并经 @ponsdotfamily 发行的算力资产协议 Hourglass（官网 hourglassgpu.com，代币 $HRGL，合约 0x4e25fc4ca42f79d59c5076d5c944ef69a111f086）在主网上线「Hour Market」二级交易市场。用户可用 USDG 按当日价格铸造预付 GPU 算力小时代币（RTX 4090 / A100 / H100，有效期 30/90/180 天），支持开机按分钟计费并退回未用时长，或在零手续费合约市场以 0.01 小时粒度与持有人点对点挂单成交；官方称 Session #0 已在真实 RTX 4090 上链结算，并披露销毁 1,300 万枚 $HRGL（占总量 1.3%）。",
+      "whyWatch": "贴合 Robinhood Chain + Pons 早期新链生态的差异化新资产实验：把标准化 GPU 算力小时做成可铸造、可折价流通、可到期兑换的链上票据，而非纯空气 Meme。非 NFT，不计入 20% 配额；目前极早期，先列为观察，重点验证真实算力交付与链上成交。",
+      "volume": "过去 24 小时官号 @hourglass_gpu（92 粉丝）连发 11 条产品与链上进展帖，最高单帖 36 赞 / 4 转发，主网 Hour Market 上线帖 12 赞 / 7 转发，另有少量早期围观与喊单回复。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "官号体量极小（92 粉丝），合约代码、真实 GPU 集群供给、USDG 托管及未用时长赎回机制均未经第三方审计或独立实测；评论区已有营销号回复，存在高波动与履约风险，列为观察。",
+      "keyTweets": [
+        {
+          "id": "2134029244619477298",
+          "author": "hourglass_gpu",
+          "createdAt": "2026-12-19T04:53:14+08:00"
+        },
+        {
+          "id": "2133983526928191620",
+          "author": "hourglass_gpu",
+          "createdAt": "2026-12-19T01:51:34+08:00"
+        },
+        {
+          "id": "2133932494726795522",
+          "author": "hourglass_gpu",
+          "createdAt": "2026-12-18T22:28:47+08:00"
+        },
+        {
+          "id": "2133987291337003418",
+          "author": "hourglass_gpu",
+          "createdAt": "2026-12-19T02:06:32+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T06:26:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://launch.trynoah.ai"
+      ],
+      "name": "Noah Public Markets（@TryNoahAI / $NOAH 5ncj…MYt / launch.trynoah.ai / Solana 上基于 Raydium LaunchLab 的 AI 链上业务发射台）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-19T00:20:33+08:00",
+      "latestAt": "2026-12-19T04:31:05+08:00",
+      "keywords": [
+        "Noah Public Markets",
+        "NOAH",
+        "TryNoahAI",
+        "Solana",
+        "Raydium LaunchLab",
+        "AI",
+        "Launchpad"
+      ],
+      "summary": "Solana 生态 AI 应用构建平台 @TryNoahAI（代币 $NOAH，合约 5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt）正式发布 Noah Public Markets（launch.trynoah.ai），底层基于 @Raydium LaunchLab 并集成 @sunrise API 扩展多计价资产。主打「用 AI 构建链上业务 → 无许可发币 → 用创作者手续费反哺业务增长」的新发射模式，官方称首个纯实用型（utility only）Spotlight 项目与 Noah Flywheel 机制即将上线。",
+      "whyWatch": "把 AI 建站/建产品工具与 Solana 无许可资本市场（Raydium LaunchLab）接通，尝试用创作者手续费替代传统融资，属于 Solana 上「AI 创业 + 发币飞轮」的新发射台叙事。非 NFT，不计入 20% 配额；可重点跟踪首个 Spotlight 项目质量与真实交易量。",
+      "volume": "本窗口内 @TryNoahAI 官宣帖 159 赞 / 34 转发，配套 X 长文帖 105 赞 / 17 转发，48 小时内 23 个独立账号讨论（含中文区早期追踪）。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "AI 发射台赛道竞争激烈，无许可发币易混入低质盘与短线炒作；$NOAH 已有二级市场流通，实际项目留存与 Flywheel 价值捕获尚待首个 Spotlight 上线后验证。",
+      "keyTweets": [
+        {
+          "id": "2133960620596945149",
+          "author": "TryNoahAI",
+          "createdAt": "2026-12-19T00:20:33+08:00"
+        },
+        {
+          "id": "2133960644223537426",
+          "author": "TryNoahAI",
+          "createdAt": "2026-12-19T00:20:39+08:00"
+        },
+        {
+          "id": "2134014684999332037",
+          "author": "TryNoahAI",
+          "createdAt": "2026-12-19T03:55:23+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T06:26:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "Canton Network 原生 USDC（@CantonNetwork × @circle / 机构级隐私结算网络上线 Circle 直接发行的 GENIUS 与 MiCA 合规原生 USDC）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "firstSeen": "2026-12-18T22:34:31+08:00",
+      "latestAt": "2026-12-19T02:23:19+08:00",
+      "keywords": [
+        "Canton Network",
+        "USDC",
+        "Circle",
+        "隐私结算",
+        "RWA",
+        "机构链",
+        "CC"
+      ],
+      "summary": "机构隐私区块链 @CantonNetwork（$CC）与 @circle 宣布原生 $USDC 正式上线 Canton 主网。该版本由 Circle 通过 Circle Mint 直接铸造与赎回，省去此前经由以太坊 xReserve 跨链桥的中转步骤，并同时满足美国 GENIUS 法案与欧洲 MiCA 监管要求，支持受监管金融机构在 Canton 上以隐私方式持有、划转与结算美元稳定币。",
+      "whyWatch": "机构级 RWA / 隐私结算新链拿到 Circle 原生直发合规 USDC，意味着链上美元流动性与华尔街机构结算通道正式打通，官方并预告下一步推进抗量子安全升级。非 NFT，不计入 20% 配额；可跟踪 Canton 生态代币化股票、机构 DeFi 与原生 USDC 供应量增长。",
+      "volume": "过去 12 小时内 21+ 独立账号报道：@CantonNetwork 官宣帖 265 赞 / 59 转发，@Genfinity 速报 92 赞 / 20 转发，@CantonNetwork 后续解读帖 35 赞 / 6 转发，@saintthechamp / @CryptoSignalUK 等英文区账号跟进拆解。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "Canton 偏机构许可/合规结算网络，散户直接参与门槛较高；短期利好或已被部分计价，具体链上 USDC 铸造规模与生态外溢效应仍需后续数据验证。",
+      "keyTweets": [
+        {
+          "id": "2133933936988353003",
+          "author": "CantonNetwork",
+          "createdAt": "2026-12-18T22:34:31+08:00"
+        },
+        {
+          "id": "2133943231897370709",
+          "author": "Genfinity",
+          "createdAt": "2026-12-18T23:11:27+08:00"
+        },
+        {
+          "id": "2133991515932266815",
+          "author": "CantonNetwork",
+          "createdAt": "2026-12-19T02:23:19+08:00"
+        },
+        {
+          "id": "2133990165760585903",
+          "author": "CryptoSignalUK",
+          "createdAt": "2026-12-19T02:17:57+08:00"
+        }
+      ]
+    },
     {
       "isNftOffering": false,
       "restricted": false,
@@ -10336,8 +10546,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-18T23:25:00+08:00",
-    "dataCutoffAt": "2026-12-18T16:28:00+08:00",
+    "updatedAt": "2026-12-19T06:26:00+08:00",
+    "dataCutoffAt": "2026-12-19T06:26:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -10350,7 +10560,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 188,
+    "activeNonNft": 192,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -10361,8 +10571,8 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261218_1628",
-      "M": 6,
+      "round": "round_20261219_0626",
+      "M": 4,
       "K": 1,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
