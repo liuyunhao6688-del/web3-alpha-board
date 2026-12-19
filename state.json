@@ -1,9 +1,190 @@
 {
-  "lastCheckedAt": "2026-12-19T23:18:00+08:00",
-  "previousCheckedAt": "2026-12-19T16:20:00+08:00",
-  "windowStart": "2026-12-19T16:20:00+08:00",
+  "lastCheckedAt": "2026-12-20T06:24:00+08:00",
+  "previousCheckedAt": "2026-12-19T23:18:00+08:00",
+  "windowStart": "2026-12-19T23:18:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T06:24:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://krakt.fun",
+        "https://krakt.fun/inkx",
+        "https://krakt.fun/docs/contracts"
+      ],
+      "name": "Krakt（@kraktdotfun / krakt.fun / $KRAKT / $INKX / Kraken 旗下 Ink 链原生代币发射台：支持永久 Uniswap V4 流动性、xStocks 代币化美股交易对，并推出涵盖 13 只 xStocks 与生态代币的复合收益指数代币 $INKX）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-19T06:38:48+08:00",
+      "latestAt": "2026-12-20T04:36:33+08:00",
+      "keywords": [
+        "Krakt",
+        "KRAKT",
+        "INKX",
+        "Ink",
+        "Kraken",
+        "launchpad",
+        "xStocks",
+        "Uniswap V4"
+      ],
+      "summary": "Kraken 旗下 L2 网络 Ink 的原生代币发射台 @kraktdotfun（krakt.fun）上线并公开合约文档，主打永久 Uniswap V4 流动性、持币者分红、社交发币及 xStocks 代币化美股交易对；本窗口进一步推出生态复合收益指数代币 $INKX（持有可获取 13 只 xStocks、Ink 生态币与 Krakt 发射台代币收益，10% 买入 $KRAKT 分给持币者、10% 回购销毁 $INKX）。",
+      "whyWatch": "对标 Robinhood Chain 的 Pons 与 Solana 的 Pump.fun，抢占 Kraken 旗下 Ink 链的「默认发币工厂 + 代币化美股交易对」生态位，且已上线完整网站、合约文档与 $INKX 飞轮设计。非 NFT，不计入 20% 配额。",
+      "volume": "48 小时内 8+ 独立账号讨论：官号 @kraktdotfun 生态对接帖 54 赞 / 12 转发 / 3,395 浏览，$INKX 发布帖 27 赞 / 7 转发；社区 @memeson_soul、@fomocryptoton 等将其对标 Robinhood Chain 的 PONS。KOL 加权 —。",
+      "risk": "官号粉丝仅 360+，仍处早期冷启动阶段，尚未获得 Ink 官方正式背书或 Ink Points 集成确认，智能合约审计与真实锁仓流动性需进一步链上核验。",
+      "keyTweets": [
+        {
+          "id": "2134387431730495909",
+          "author": "kraktdotfun",
+          "createdAt": "2026-12-20T04:36:33+08:00"
+        },
+        {
+          "id": "2134055808031699010",
+          "author": "kraktdotfun",
+          "createdAt": "2026-12-19T06:38:48+08:00"
+        },
+        {
+          "id": "2134307388299821154",
+          "author": "fomocryptoton",
+          "createdAt": "2026-12-19T23:18:29+08:00"
+        },
+        {
+          "id": "2134279642915954878",
+          "author": "memeson_soul",
+          "createdAt": "2026-12-19T21:28:14+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T06:24:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://www.anychain.pro"
+      ],
+      "name": "Anychain（@anychainpro / anychain.pro / $ANY / 基于 Pump.fun 与 Relay 的跨链创作者分成发射台：在 Solana 发币并将创作者手续费自动路由至 Bitcoin 等异构链，同步上线每 5 小时用 50% 平台收入回购销毁 $ANY 仪表盘）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-19T23:20:41+08:00",
+      "latestAt": "2026-12-20T04:48:13+08:00",
+      "keywords": [
+        "Anychain",
+        "ANY",
+        "Pump.fun",
+        "Relay",
+        "Solana",
+        "Bitcoin",
+        "跨链分成",
+        "launchpad"
+      ],
+      "summary": "新上线的跨链代币发射台 @anychainpro（anychain.pro）基于 Pump.fun 与 Relay 构建，支持在 Solana 发币但将创作者交易手续费自动跨链路由至指定异构链地址（已有用户发行 $SATOSHI 将 100% 创作者费用指向中本聪比特币创世地址）；本窗口同步上线 $ANY 自动回购销毁仪表盘，计划每 5 小时用平台累计 SOL 收入的 50% 回购并销毁 $ANY。",
+      "whyWatch": "切入「Solana 流动性发射 + 跨链创作者经济」的机制创新（Launch on Solana, Earn across chains），无需留在 Solana 即可通过 Relay 跨链结算分成，实盘已有 $37K 早期成交与完整仪表盘落地。非 NFT，不计入 20% 配额。",
+      "volume": "窗口内官号 @anychainpro 多条进展帖均获 19–46 赞、4–8 转发、1,300–2,080 浏览；$SATOSHI 跨链路由案例与 $ANY 回购销毁更新引发早期讨论（同时需剔除评论区批量营销机器人）。KOL 加权 —。",
+      "risk": "官号粉丝不到 200，当前平台成交量仅约 $37K 属极早期，跨链手续费路由依赖 Relay 桥接且回购销毁合约尚未公开第三方审计，需防范早期发射台流动性枯竭与合约风险。",
+      "keyTweets": [
+        {
+          "id": "2134390366426005740",
+          "author": "anychainpro",
+          "createdAt": "2026-12-20T04:48:13+08:00"
+        },
+        {
+          "id": "2134325162430411164",
+          "author": "anychainpro",
+          "createdAt": "2026-12-20T00:29:07+08:00"
+        },
+        {
+          "id": "2134307941356339612",
+          "author": "anychainpro",
+          "createdAt": "2026-12-19T23:20:41+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T06:24:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://kosmoprotocol.com"
+      ],
+      "name": "Kosmo Protocol（@KosmoProtocol / kosmoprotocol.com / 支持 Robinhood Chain、Ink、Base、Solana 等 7 条链的一键式多链代币发射台：全量筹码自动进入 Uniswap v4 锁仓流动性，内置每笔交易自动回购销毁与创作者自动分账）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-18T04:44:21+08:00",
+      "latestAt": "2026-12-20T01:52:49+08:00",
+      "keywords": [
+        "Kosmo Protocol",
+        "KosmoProtocol",
+        "Robinhood Chain",
+        "Ink",
+        "Uniswap v4",
+        "多链发射台",
+        "buy & burn"
+      ],
+      "summary": "多链代币发射台 @KosmoProtocol（kosmoprotocol.com）宣布已在 Robinhood Chain、Ethereum、BNB Chain、Base、Ink、Elysium 与 Solana 7 条链上线：支持单笔交易完成发币，全量代币直接注入 Uniswap v4 锁定流动性，并内建每笔交易自动回购销毁与创作者免手动领取自动分账机制。",
+      "whyWatch": "一次性同时覆盖 Robinhood Chain 与 Ink 两大近期热门新链，将「全量进 Uniswap v4 锁池 + 交易自动回购销毁 + 自动创作者分成」封装成标准发币模板。非 NFT，不计入 20% 配额。",
+      "volume": "72 小时内 9 个独立账号参与互动，官号 @KosmoProtocol 介绍帖获 18 赞 / 12 转发，机制更新帖获 7 赞 / 4 转发，当前仍处极早期扩散阶段。KOL 加权 —。",
+      "risk": "官号粉丝仅约 170，尚未见大额真实发行案例、链上 TVL 或第三方合约安全审计报告，暂列「观察」等待实盘成交验证。",
+      "keyTweets": [
+        {
+          "id": "2134346227403899287",
+          "author": "KosmoProtocol",
+          "createdAt": "2026-12-20T01:52:49+08:00"
+        },
+        {
+          "id": "2133664621194313952",
+          "author": "KosmoProtocol",
+          "createdAt": "2026-12-18T04:44:21+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T06:24:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "TranscendX（@transcendxmcp / $TDRX / Robinhood Chain 面向 AI Agent 的只读 MCP 链上情报基础设施：无需交出钱包私钥即可调用链上数据，并陆续上线预测市场复盘 Resolution Replay 与美债收益率曲线图谱）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-20T01:52:40+08:00",
+      "latestAt": "2026-12-20T06:10:47+08:00",
+      "keywords": [
+        "TranscendX",
+        "TDRX",
+        "MCP",
+        "Robinhood Chain",
+        "AI Agent",
+        "预测市场"
+      ],
+      "summary": "部署在 Robinhood Chain 生态的 AI Agent 基础设施 @transcendxmcp（$TDRX）主打只读 MCP 链上情报接口，让 AI Agent 无需获取钱包私钥即可实时查询 Robinhood Chain 与宏观/预测市场数据；本窗口连续上线预测市场结算前 7 天赔率复盘工具 Resolution Replay、Prediction Market Lens 及美债 1M–30Y 曲线对比工具 Treasury Curve Atlas。",
+      "whyWatch": "紧扣「Robinhood Chain + AI Agent MCP 工具层」组合叙事，解决 Agent 接入链上实时情报但不想暴露私钥的痛点，且产品迭代频率高。非 NFT，不计入 20% 配额。",
+      "volume": "5.1 万粉丝博主 @LyvoCrypto 发文拆解 $TDRX MCP 获 44 赞 / 5,296 浏览；官号 @transcendxmcp 窗口内连续发布 3 个功能上线帖。KOL 加权 —。",
+      "risk": "官号粉丝仅 140+，评论区可见部分模板化喊单账号，$TDRX 代币经济与 MCP 实际付费调用需求尚待独立核验，先列「观察」。",
+      "keyTweets": [
+        {
+          "id": "2134346876069769633",
+          "author": "LyvoCrypto",
+          "createdAt": "2026-12-20T01:55:24+08:00"
+        },
+        {
+          "id": "2134411146459226154",
+          "author": "transcendxmcp",
+          "createdAt": "2026-12-20T06:10:47+08:00"
+        },
+        {
+          "id": "2134346191437783090",
+          "author": "transcendxmcp",
+          "createdAt": "2026-12-20T01:52:40+08:00"
+        }
+      ]
+    },
     {
       "isNftOffering": false,
       "restricted": false,
@@ -11008,8 +11189,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-19T23:18:00+08:00",
-    "dataCutoffAt": "2026-12-19T23:18:00+08:00",
+    "updatedAt": "2026-12-20T06:24:00+08:00",
+    "dataCutoffAt": "2026-12-20T06:24:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -11022,7 +11203,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 202,
+    "activeNonNft": 206,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -11033,12 +11214,12 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261219_2320",
-      "M": 5,
+      "round": "round_20261220_0624",
+      "M": 4,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0242
+    "activeRatio": 0.0237
   }
 }
