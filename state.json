@@ -1,9 +1,262 @@
 {
-  "lastCheckedAt": "2026-12-19T06:26:00+08:00",
-  "previousCheckedAt": "2026-12-18T23:25:00+08:00",
-  "windowStart": "2026-12-18T23:25:00+08:00",
+  "lastCheckedAt": "2026-12-19T16:20:00+08:00",
+  "previousCheckedAt": "2026-12-19T06:26:00+08:00",
+  "windowStart": "2026-12-19T06:26:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T16:20:00+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "score": 10,
+          "boards": {},
+          "label": "用户重点关注",
+          "tweetId": "2134106440059199897"
+        }
+      ],
+      "websites": [],
+      "name": "UniHexa（@Uni_Hexa / 比特币 BRC-20 与符文混合交易引擎开放半自动现货上币：0 上币费、官方提供金库与自动做市机器人）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-18T21:10:39+08:00",
+      "latestAt": "2026-12-19T12:29:00+08:00",
+      "keywords": [
+        "UniHexa",
+        "BRC-20",
+        "Runes",
+        "符文",
+        "比特币生态",
+        "自动做市",
+        "半自动上币"
+      ],
+      "summary": "比特币原生资产混合交易引擎 @Uni_Hexa 正式开放 BRC-20 与 Runes（符文）现货市场半自动上币申请：项目方只需注入初始 BTC 与代币，UniHexa 免费提供流动性金库与内置自动做市机器人按参数自动挂单，0 上币费、0 管理费、不抽做市收益，随时可停；免抵押上币预计下个版本推出。",
+      "whyWatch": "直击比特币原生资产（BRC-20 / 符文）长期缺流动性和高昂上币费的痛点，尝试把类 CEX 订单簿流动性体验带到 BTC 原生现货，已获用户重点关注博主 @CG_BRC20（+10）与 BTC 生态日报 @8x8x8_x 同步报道。非 NFT，不计入 20% 配额。",
+      "volume": "48 小时内 15+ 独立账号、25+ 条推文讨论：用户重点关注 @CG_BRC20（+10）在 12.19 饼子热点信息整理中重点收录（32 赞 / 7 转发）；@Uni_Hexa 官方上线帖 49 赞 / 15 转发；@8x8x8_x BTC 生态日报给四星评级；社区多账号跟进。KOL 加权 +10。",
+      "risk": "现阶段仍需人工审核，网络费与做市无常/库存亏损由项目方承担；金库合约与托管安全性尚未见公开第三方审计披露，需注意资金与对手方风险。",
+      "keyTweets": [
+        {
+          "id": "2134106440059199897",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-19T09:59:59+08:00"
+        },
+        {
+          "id": "2133912829438881898",
+          "author": "Uni_Hexa",
+          "createdAt": "2026-12-18T21:10:39+08:00"
+        },
+        {
+          "id": "2134073412029166039",
+          "author": "8x8x8_x",
+          "createdAt": "2026-12-19T07:48:00+08:00"
+        },
+        {
+          "id": "2134144116221178148",
+          "author": "PLANAABBCC",
+          "createdAt": "2026-12-19T12:29:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T16:20:00+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "score": 10,
+          "boards": {},
+          "label": "用户重点关注",
+          "tweetId": "2134189768611422450"
+        }
+      ],
+      "websites": [
+        "https://docs.flop.network/testnet-validator-prep/#upgrade"
+      ],
+      "name": "FLOP Network（@flop_labs / docs.flop.network / AI Agent 推理算力网络验证者激励测试网进入 1,000 主网席位正式排名与 Voucher 凭证阶段）",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "firstSeen": "2026-12-17T18:43:59+08:00",
+      "latestAt": "2026-12-19T16:02:34+08:00",
+      "keywords": [
+        "FLOP",
+        "flop_labs",
+        "AI推理算力",
+        "验证者",
+        "测试网",
+        "Voucher",
+        "Gn",
+        "双挖"
+      ],
+      "summary": "面向 AI Agent 推理市场的去中心化算力网络 @flop_labs（FLOP Network）于 12 月 18 日 12:00 UTC 结束验证者宽限期并重开节点准入，正式开启 1,000 个主网席位的区块奖励与推理费用排名；同步上线新版 runtime 与 Voucher 凭证体系，仅认链上实际结算的算力（Gn）与真实成交推理费。",
+      "whyWatch": "切中 AI Agent 爆发后的去中心化推理算力结算刚需，采用「真实链上结算算力 Gn + 1,000 主网席位排名」机制而非纯挂机刷分；用户重点关注博主 @AKAKAY04（+10）今日关注其与珍珠双挖可行性，华语 GPU 矿工（A6000 跑 Qwen3-32B 等）已实盘下场测算产出。非 NFT，不计入 20% 配额。",
+      "volume": "48 小时内 18+ 独立账号、25+ 条推文讨论：用户重点关注 @AKAKAY04（+10）发帖询问双挖；@flop_labs 官方宽限期结束与节点升级帖各获 99 赞、Voucher 机制帖 128 赞；@Briar8888 等中文矿工晒出单卡 A6000 日结 6,000 万+ Gn 实测数据。KOL 加权 +10。",
+      "risk": "仍处测试网阶段，主网上线时间、最终代币经济与 Voucher 兑换规则尚未最终锁定；GPU 硬件与电费投入存在回本不确定性。",
+      "keyTweets": [
+        {
+          "id": "2134189768611422450",
+          "author": "AKAKAY04",
+          "createdAt": "2026-12-19T15:31:06+08:00"
+        },
+        {
+          "id": "2133833611086372991",
+          "author": "flop_labs",
+          "createdAt": "2026-12-18T15:55:52+08:00"
+        },
+        {
+          "id": "2133513533510037603",
+          "author": "flop_labs",
+          "createdAt": "2026-12-17T18:43:59+08:00"
+        },
+        {
+          "id": "2134191320055030004",
+          "author": "Briar8888",
+          "createdAt": "2026-12-19T15:37:16+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T16:20:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "Mobylah（@mobylah / Robinhood Chain 上 AI Agent 手机应用商店 Mobylah Store 开放：代理经单 MCP 接口自建、测试并上架出售链上 iOS 应用）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-18T22:24:52+08:00",
+      "latestAt": "2026-12-19T16:14:00+08:00",
+      "keywords": [
+        "Mobylah",
+        "$MOBYLAH",
+        "Robinhood Chain",
+        "MCP",
+        "AI Agent",
+        "Mobylah Store",
+        "iOS"
+      ],
+      "summary": "构建在 Robinhood Chain 上的 AI Agent 移动端入口 @mobylah 正式开放 Mobylah Store：通过单一 MCP 接口给 AI 代理提供手机环境与云端 iOS 开发测试能力，代理可自主编写、调试并发布手机应用（如 Robinhood Chain 钱包追踪器 Tide），支持在 Robinhood Chain 上免费发布或付费出售供其他代理调用。",
+      "whyWatch": "Robinhood Chain 新链生态叠加「AI Agent + MCP + 链上应用商店」原生产品形态，已有外部社区开发者（@mrrose__ 发布 LaunchCheck）第一时间上架首个第三方应用，中文区信源（@Jindi1996）与 @RobinhoodHub 涨幅榜已出现 $MOBYLAH 讨论。非 NFT，不计入 20% 配额。",
+      "volume": "48 小时内 17+ 独立账号、25+ 条推文讨论：@mobylah 官方开放 Mobylah Store 帖与 Codex 构建 Tide 演示帖各 11 赞；@mrrose__ 宣布上架首个社区应用 LaunchCheck；@RobinhoodHub 将 $MOBYLAH 列入 Robinhood Chain 24h 涨幅前列；@Jindi1996 中文区跟进。KOL 加权 —。",
+      "risk": "官号粉丝仅 56 人，处于极早期冷启动阶段；官方帖也提示链上已出现同名同标仿盘代币，切勿未核对官方合约直接追高。",
+      "keyTweets": [
+        {
+          "id": "2134145834082074866",
+          "author": "mobylah",
+          "createdAt": "2026-12-19T12:36:32+08:00"
+        },
+        {
+          "id": "2134009227186176150",
+          "author": "mobylah",
+          "createdAt": "2026-12-19T03:33:42+08:00"
+        },
+        {
+          "id": "2134169809587974502",
+          "author": "mrrose__",
+          "createdAt": "2026-12-19T14:11:00+08:00"
+        },
+        {
+          "id": "2134200787165462790",
+          "author": "Jindi1996",
+          "createdAt": "2026-12-19T16:14:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T16:20:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://Payday.direct"
+      ],
+      "name": "Payday on Ink（@Payday_Direct / payday.direct / 代币化美股交易对发射台扩展上线 Ink 链：支持 ETH 与 NVIDIA/Apple 等代币化股票配对发币及篮子分红）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-17T23:24:00+08:00",
+      "latestAt": "2026-12-19T12:37:55+08:00",
+      "keywords": [
+        "Payday",
+        "$PAYDAY",
+        "Ink",
+        "inkonchain",
+        "币股",
+        "代币化股票",
+        "Launchpad",
+        "XMoney"
+      ],
+      "summary": "代币发射与分红协议 @Payday_Direct（payday.direct）正式扩展上线 Kraken 旗下 L2 网络 Ink（@inkonchain），部署自有合约、Launch Factory、费用锁仓与股票交易对注册表（Stock Pair Registry）：支持项目方用 ETH 或 NVIDIA、Apple 等代币化美股配对发币，采用动态手续费并以代币化股票篮子向持有人发放奖励，同时已接入 @peerxyz 追踪 X Money 订单。",
+      "whyWatch": "「币股（代币化美股）+ 新链 Ink 发射台 + X Money 支付」三重热门叙事交汇，协议已运行 39 天并自报累计 2,026 万美元成交、发射 595 个币与销毁 1.21 亿 $PAYDAY，此次跨链至 Ink 属于实质性产品扩展。非 NFT，不计入 20% 配额。",
+      "volume": "48 小时内 19+ 独立账号、23+ 条推文讨论：@Payday_Direct 上线 Ink 公告 15 赞 / 4 转发，39 天运营数据帖 26 赞 / 6 转发，XMoney 基础设施升级帖 12 赞。KOL 加权 —。",
+      "risk": "交易量与分红数据为项目方自报，尚未独立链上核验；代币化股票配对涉及底层 RWA 流动性与合规风险，合约未见公开审计报告。",
+      "keyTweets": [
+        {
+          "id": "2134146182674808841",
+          "author": "Payday_Direct",
+          "createdAt": "2026-12-19T12:37:55+08:00"
+        },
+        {
+          "id": "2133584007577080134",
+          "author": "Payday_Direct",
+          "createdAt": "2026-12-17T23:24:00+08:00"
+        },
+        {
+          "id": "2134103703963521456",
+          "author": "Payday_Direct",
+          "createdAt": "2026-12-19T09:49:07+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T16:20:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://flint.trade/waitlist"
+      ],
+      "name": "Flint Perps（@flinttrade / flint.trade / Solana 主网全链上永续合约协议开启 Closed Alpha 与 Waitlist）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-19T12:14:00+08:00",
+      "latestAt": "2026-12-19T14:57:00+08:00",
+      "keywords": [
+        "Flint",
+        "Flint Perps",
+        "Solana",
+        "永续合约",
+        "Perps",
+        "Closed Alpha"
+      ],
+      "summary": "Solana 生态新推出的全链上永续合约协议 @flinttrade（Flint Perps）在 Solana 主网上线仅限邀请的 Closed Alpha，并公开开放早鸟候补名单（flint.trade/waitlist），已展示主网订单创建、提交与管理演示。",
+      "whyWatch": "Solana 主网原生全链上 Perps 新协议刚刚启动 Closed Alpha，社区排队热度快速起量（已有超千名用户排队晒号），值得作为早期 Perps DEX 候选纳入跟踪。非 NFT，不计入 20% 配额。",
+      "volume": "过去 10 小时内 21+ 独立账号、25+ 条推文讨论：@flinttrade 官方主网演示帖 22 赞 / 3 转发；@9Xvenom、@Sk_Official04 等多个海外空投/早期研究账号同步扩散。KOL 加权 —。",
+      "risk": "目前处于仅限邀请的 Closed Alpha，缺乏公开撮合深度、清算机制、团队背景与审计信息，且存在明显刷候补名单（waitlist）传播成分，暂列观察。",
+      "keyTweets": [
+        {
+          "id": "2134140221210140714",
+          "author": "flinttrade",
+          "createdAt": "2026-12-19T12:14:00+08:00"
+        },
+        {
+          "id": "2134160627237368121",
+          "author": "9Xvenom",
+          "createdAt": "2026-12-19T13:35:00+08:00"
+        },
+        {
+          "id": "2134170940686880987",
+          "author": "Sk_Official04",
+          "createdAt": "2026-12-19T14:16:00+08:00"
+        }
+      ]
+    },
     {
       "isNftOffering": false,
       "restricted": false,
@@ -2920,7 +3173,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-10T23:21:00+08:00",
       "firstSeen": "2026-12-10T18:26:09+08:00",
-      "latestAt": "2026-12-10T20:29:05+08:00",
+      "latestAt": "2026-12-19T09:59:59+08:00",
       "kolScore": 10,
       "kolMentions": [
         {
@@ -2947,7 +3200,7 @@
       "websites": [
         "https://unisat.io"
       ],
-      "volume": "用户重点关注 @CG_BRC20 12 月 10 日 20:29（Asia/Shanghai）发帖：UniSat 钱包正式开放 RGB 测试，更新到最新版并切到 Signet 测试网即可发测试资产、互相转账，并提醒 USDT 马上要以 RGB 形式回到比特币、转账需先创建 RGB 发票（上限 20 张）。官号 @unisat_wallet（约 18.3 万粉）18:26 发公告（约 196 赞）：钱包 v1.9.0 在 Signet 上支持收发 RGB 测试资产，可用 UniSat Inscribe 自发测试资产，测试期 12 月 10–17 日；USDT 将以桥接 RGB 资产形式上线比特币主网，主网操作步骤与本次测试一致。@juechen6688、@niubainan、@feier031、@8x8x8_x、@ETH116688 等华语账号同日转述教程；@ratsonchain 称已从 MASKED 钱包把 RGB 测试 USDT 转到 UniSat，跨钱包可用。KOL 加权 10：@CG_BRC20 用户重点关注 +10。",
+      "volume": "用户重点关注 @CG_BRC20 12 月 10 日 20:29（Asia/Shanghai）发帖：UniSat 钱包正式开放 RGB 测试，更新到最新版并切到 Signet 测试网即可发测试资产、互相转账，并提醒 USDT 马上要以 RGB 形式回到比特币、转账需先创建 RGB 发票（上限 20 张）。官号 @unisat_wallet（约 18.3 万粉）18:26 发公告（约 196 赞）：钱包 v1.9.0 在 Signet 上支持收发 RGB 测试资产，可用 UniSat Inscribe 自发测试资产，测试期 12 月 10–17 日；USDT 将以桥接 RGB 资产形式上线比特币主网，主网操作步骤与本次测试一致。@juechen6688、@niubainan、@feier031、@8x8x8_x、@ETH116688 等华语账号同日转述教程；@ratsonchain 称已从 MASKED 钱包把 RGB 测试 USDT 转到 UniSat，跨钱包可用。KOL 加权 10：@CG_BRC20 用户重点关注 +10。 [12.19 更新：@unisat_wallet RGB 测试活动收官，@CG_BRC20 与 @juechen6688 报道下一步将接入 RGB 主网并已为 RGB 版 USDT 做好准备]",
       "whyWatch": "RGB 上的 USDT 是比特币生态今年最具体的新资产落地之一，现在头部钱包 UniSat 已开放公测，说明离主网更近一步。看板里 Bitlight、SatSea 等 RGB 条目都会受这条进展影响，值得盯主网时间和其他钱包跟进。",
       "summary": "UniSat 钱包本轮新写入：12 月 10 日起在比特币 Signet 测试网开放 RGB 公测（至 12 月 17 日），可收发和自发 RGB 测试资产；官方称 USDT 将以桥接 RGB 资产形式上线比特币主网，届时操作与测试一致。用户重点关注 @CG_BRC20 第一时间转发教程。测试资产没有价值，主网上线时间未公布。",
       "keyTweets": [
@@ -9194,7 +9447,7 @@
       "restricted": false,
       "addedAt": "2026-12-17T16:22:36+08:00",
       "firstSeen": "2026-12-17T10:02:36+08:00",
-      "latestAt": "2026-12-18T20:03:43+08:00",
+      "latestAt": "2026-12-19T09:59:59+08:00",
       "kolScore": 10,
       "kolMentions": [
         {
@@ -9219,7 +9472,7 @@
       ],
       "summary": "用户重点关注 @CG_BRC20 北京时间 12 月 17 日 10:02 的「12.17 饼子热点信息整理」第 4 条提到「纳卡创始人用 Brok 做了个链上问答 ORDOK」。@ShieldedNakaCN（作者账号）15:24 发帖称 ORDOK 已在比特币上线，铭文编号 128,252,585：模型在浏览器里运行，权重从比特币加载，不需要 API 密钥或作者服务器；能读取最新区块、展示最近铭刻的图片、查询交易、回答 Bitcoin/Ordinals 问题。底层是 Brok 的 15.7M 参数 Transformer 加秩为 12 的 LoRA。作者还提到 KENOBI（铭文间 WebRTC 通信）以及接入更大模型节点的计划，称节点大脑尚未接入。",
       "whyWatch": "延续 Brok「把小模型刻进比特币」的链上 AI 叙事，这次是可交互、可升级的链上 AI 终端，属于有明确名称和铭文编号的新东西。由用户重点关注博主点名。",
-      "volume": "本轮约 11 条相关帖：@CG_BRC20 热点整理、@0x7776「12.17 饼子雷达」、作者上线帖、@Frog_Prince_007 16:15 的中文长文介绍，以及若干围绕社区 $ORDOK 符文/代币「哪个是真」的争论帖（@mrsats_、@BitmapDaily 等）。用户重点关注 @CG_BRC20 提及，KOL 加权 +10。 12月18日20:03 @ShieldedNakaCN 更新称 ORDOK 已在比特币上完成链上自我升级（仍为铭文 #128,252,585，无新铸造/无服务器，支持查询任意 1.28 亿以内铭文与读取整块区块）。",
+      "volume": "本轮约 11 条相关帖：@CG_BRC20 热点整理、@0x7776「12.17 饼子雷达」、作者上线帖、@Frog_Prince_007 16:15 的中文长文介绍，以及若干围绕社区 $ORDOK 符文/代币「哪个是真」的争论帖（@mrsats_、@BitmapDaily 等）。用户重点关注 @CG_BRC20 提及，KOL 加权 +10。 12月18日20:03 @ShieldedNakaCN 更新称 ORDOK 已在比特币上完成链上自我升级（仍为铭文 #128,252,585，无新铸造/无服务器，支持查询任意 1.28 亿以内铭文与读取整块区块）。 [12.19 更新：@CG_BRC20 报道 ORDOK 铭文 #128,252,585 升级支持按编号查铭文/拆交易/追资金与中文切换，@ShieldedNaka 宣布 48h 内向持有者空投 ORDOK 终端铭文]",
       "risk": "社区 $ORDOK 符文/代币与 ORDOK 本身不是一回事，多方在争「唯一真币」，作者未确认代币，谨防仿盘。作者称节点接入仍是计划，可能不再推进。链上 AI 模型很小，功能有限。没有市值数据。",
       "keyTweets": [
         {
@@ -10546,8 +10799,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-19T06:26:00+08:00",
-    "dataCutoffAt": "2026-12-19T06:26:00+08:00",
+    "updatedAt": "2026-12-19T16:20:00+08:00",
+    "dataCutoffAt": "2026-12-19T16:20:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -10560,7 +10813,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 192,
+    "activeNonNft": 197,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -10571,11 +10824,12 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261219_0626",
-      "M": 4,
-      "K": 1,
+      "round": "round_20261219_1620",
+      "M": 5,
+      "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
-    }
+    },
+    "activeRatio": 0.0248
   }
 }
