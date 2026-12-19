@@ -1,9 +1,213 @@
 {
-  "lastCheckedAt": "2026-12-19T16:20:00+08:00",
-  "previousCheckedAt": "2026-12-19T06:26:00+08:00",
-  "windowStart": "2026-12-19T06:26:00+08:00",
+  "lastCheckedAt": "2026-12-19T23:18:00+08:00",
+  "previousCheckedAt": "2026-12-19T16:20:00+08:00",
+  "windowStart": "2026-12-19T16:20:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T23:18:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://fairhatch.com"
+      ],
+      "name": "FairHatch（@FairHatch / fairhatch.com / Robinhood Chain 反机器人公平代币发射台主网页面已上线，发币与交易开盘时间锁定于 12 月 24 日 03:20 UTC+8）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-19T18:12:30+08:00",
+      "latestAt": "2026-12-19T21:00:55+08:00",
+      "keywords": [
+        "FairHatch",
+        "Robinhood Chain",
+        "发射台",
+        "launchpad",
+        "fair launch",
+        "反机器人"
+      ],
+      "summary": "Robinhood Chain 上的反机器人公平代币发射台 @FairHatch 正式上线主网页面（fairhatch.com），公告代币创建与交易功能将于北京时间 2026-12-24 03:20（Dec 23 19:20 UTC）开放，且开盘时间已写死在合约内；明确测试网代币无价值且不迁移至主网。",
+      "whyWatch": "紧扣 Robinhood Chain 新链早期基础设施主线，公开测试网迭代数月后落地主网发射台，并将发币开盘时间锁定在合约中避免偷跑。非 NFT，不计入 20% 配额。",
+      "volume": "48 小时内 12+ 独立账号、25+ 条推文讨论：官号 @FairHatch 主网上线帖 24 赞 / 9 转发；开发者 @seyitorh 披露合约锁时细节（12 赞 / 9 转发）；社区 @candydev01、@Lambajr01、@Darknode_3 等同步跟进。KOL 加权 —。",
+      "risk": "官号仅百余粉丝，发币与交易尚未正式开盘，合约代码与安全审计未见公开第三方复验，需防范新链早期发射台合约漏洞与流动性风险。",
+      "keyTweets": [
+        {
+          "id": "2134230385232114158",
+          "author": "FairHatch",
+          "createdAt": "2026-12-19T18:12:30+08:00"
+        },
+        {
+          "id": "2134233194207543789",
+          "author": "seyitorh",
+          "createdAt": "2026-12-19T18:23:40+08:00"
+        },
+        {
+          "id": "2134242137109561750",
+          "author": "candydev01",
+          "createdAt": "2026-12-19T18:59:12+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T23:18:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://www.hoodbaskets.online/"
+      ],
+      "name": "HoodBaskets（@Hoodbaskets / hoodbaskets.online / Robinhood Chain 链上代币化美股指数篮子协议：一键铸造/赎回与预言机自动再平衡，测试网已上线）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-19T19:38:09+08:00",
+      "latestAt": "2026-12-19T22:39:16+08:00",
+      "keywords": [
+        "HoodBaskets",
+        "Robinhood Chain",
+        "代币化美股",
+        "指数协议",
+        "tokenized equities",
+        "篮子"
+      ],
+      "summary": "面向 Robinhood Chain 的链上代币化美股指数协议 @Hoodbaskets（hoodbaskets.online）宣布测试网已上线：可将多只代币化股票打包为单一指数代币实现一键铸造/赎回，支持预言机驱动的自动再平衡、无许可自定义篮子与自托管金库，首批推出 AI & Compute、Mega-Cap Growth、US Equity Core 三个旗舰篮子。",
+      "whyWatch": "同时踩中「币股/代币化美股」与「Robinhood Chain 新链生态」两条主线，把单股代币进一步抽象为可组合链上 ETF/指数篮子，产品定位清晰。非 NFT，不计入 20% 配额。",
+      "volume": "48 小时内 16+ 独立账号、25+ 条推文互动：官号 @Hoodbaskets 首发长文获 30 赞 / 3 转发，多家社区账号与 KOL 留言对接合作。KOL 加权 —。",
+      "risk": "官号于 2026-12-17 刚注册（仅 35 粉），目前仍处测试网阶段，底层美股资产流动性、预言机喂价与合约审计均未见公开第三方验证。",
+      "keyTweets": [
+        {
+          "id": "2134251940208939070",
+          "author": "Hoodbaskets",
+          "createdAt": "2026-12-19T19:38:09+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T23:18:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "name": "STAC（Securitize × BNY × Injective 链上代币化 AAA 级 CLO 基金正式上线：支持用作链上交易与借贷抵押品）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "firstSeen": "2026-12-19T06:17:19+08:00",
+      "latestAt": "2026-12-19T21:45:24+08:00",
+      "keywords": [
+        "STAC",
+        "Securitize",
+        "BNY",
+        "Injective",
+        "CLO",
+        "RWA",
+        "代币化基金"
+      ],
+      "summary": "SEC 注册过户代理 Securitize 联合资管规模 2.2 万亿美元的纽约梅隆银行（BNY）在 Injective 链上推出代币化 AAA 级 CLO（担保贷款凭证）基金 STAC，由 BNY 担任托管并投资于无杠杆美元 AAA 级 CLO 分层，且可直接作为链上交易与借贷抵押品使用。",
+      "whyWatch": "传统万亿级托管银行与合规发行平台把 AAA 级信用资产带入公链 DeFi 抵押场景，属于机构 RWA 资产向链上可组合金融推进的新形态。非 NFT，不计入 20% 配额。",
+      "volume": "48 小时内 25+ 独立账号同步传播：@0xphoenix01（33 赞）、@AdamP_341（12 赞）、@yedita66883（12 赞）、@TTT_News_ 及多语言社区密集报道。KOL 加权 —。",
+      "risk": "合格投资者门槛与 KYC 合规限制较高，散户直接参与路径有限；链上实际 TVL 与二级流动性尚待观察。",
+      "keyTweets": [
+        {
+          "id": "2134283964731060558",
+          "author": "AdamP_341",
+          "createdAt": "2026-12-19T21:45:24+08:00"
+        },
+        {
+          "id": "2134172168791740485",
+          "author": "0xphoenix01",
+          "createdAt": "2026-12-19T14:21:10+08:00"
+        },
+        {
+          "id": "2134083541067550907",
+          "author": "TTT_News_",
+          "createdAt": "2026-12-19T08:29:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T23:18:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "http://Antseed.com"
+      ],
+      "name": "Antseed（@Antseed / antseed.com / $ANTS / 去中心化 P2P AI 算力与模型供应网络：家用电脑可直售 AI 推理并完成无预挖公平发射）",
+      "type": "Fair mint/铸造/打新",
+      "status": "值得盯",
+      "firstSeen": "2026-12-18T17:19:39+08:00",
+      "latestAt": "2026-12-19T22:27:21+08:00",
+      "keywords": [
+        "Antseed",
+        "$ANTS",
+        "fair launch",
+        "去中心化AI",
+        "P2P",
+        "算力网络"
+      ],
+      "summary": "去中心化 P2P AI 供应网络 @Antseed（antseed.com）允许普通用户用家用 Mac 等设备直接出售 AI 模型推理并向买家收款；其代币 $ANTS 采用无预挖公平发射（fair launch），团队公开披露并拒绝了要求分币的交易所与做市商协议，称发币前已有付费用户使用网络。",
+      "whyWatch": "真实可用的 P2P AI 推理供给市场 + 无预挖且公开拒绝传统做市商抽成的公平发射机制，获 Bankless 播客专访及加密 AI 研究账号关注。非 NFT，不计入 20% 配额。",
+      "volume": "48 小时内 17+ 独立账号、25+ 条推文讨论：@Only1temmy（3.98 万粉）将其列入 2027 重点关注 AI 加密清单（95 赞 / 9 转发）；@DinchThe 长文解读其公平发射与 Bankless 访谈（12 赞）；官号 @Antseed（1.44 万粉）持续活跃互动。KOL 加权 —。",
+      "risk": "代币已进入二级交易阶段，短期价格波动较大；去中心化推理网络的实际付费规模、隐私与服务稳定性尚未独立核验。",
+      "keyTweets": [
+        {
+          "id": "2134257055435264148",
+          "author": "DinchThe",
+          "createdAt": "2026-12-19T19:58:29+08:00"
+        },
+        {
+          "id": "2133982783127052718",
+          "author": "Only1temmy",
+          "createdAt": "2026-12-19T01:48:37+08:00"
+        },
+        {
+          "id": "2134294425056764131",
+          "author": "Antseed",
+          "createdAt": "2026-12-19T22:26:58+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-19T23:18:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://www.zguard.tech/"
+      ],
+      "name": "zGuard（@zguard_rhc / zguard.tech / Robinhood Chain 上基于 Groth16 证明与原生 x402 检查的 AI Agent 支付交易防火墙 Guard Console）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-19T15:46:16+08:00",
+      "latestAt": "2026-12-19T16:23:46+08:00",
+      "keywords": [
+        "zGuard",
+        "Robinhood Chain",
+        "x402",
+        "Groth16",
+        "AI Agent",
+        "交易防火墙"
+      ],
+      "summary": "部署面向 Robinhood Chain 的 AI Agent 支付安全层 @zguard_rhc（zguard.tech）预告即将开放 Guard Console（/v1/guard）：采用与 Zcash 同源的 Groth16 证明与原生 x402 支付校验，在 AI Agent 签名前拦截收款地址篡改、股票代币隐藏无限 approve() 及不可解码 calldata（默认 fail-closed 拦截）。",
+      "whyWatch": "瞄准 Robinhood Chain 上「股票代币 + AI Agent x402 自主支付」的新安全细分痛点，场景具体。非 NFT，不计入 20% 配额。",
+      "volume": "48 小时内 15+ 账号互动：官号 @zguard_rhc 预告 Guard Console 获 22 赞、愿景帖获 14 赞 / 5 转发；但评论区以营销号为主，独立开发者实测较少。KOL 加权 —。",
+      "risk": "官号仅 81 粉，Guard Console 尚未随 Robinhood Chain 主网公测开放，缺少开源代码与第三方实测背书，先列观察。",
+      "keyTweets": [
+        {
+          "id": "2134203022658224287",
+          "author": "zguard_rhc",
+          "createdAt": "2026-12-19T16:23:46+08:00"
+        },
+        {
+          "id": "2134193584853410000",
+          "author": "zguard_rhc",
+          "createdAt": "2026-12-19T15:46:16+08:00"
+        }
+      ]
+    },
     {
       "isNftOffering": false,
       "restricted": false,
@@ -2202,7 +2406,7 @@
       "restricted": false,
       "addedAt": "2026-12-15T06:36:00+08:00",
       "firstSeen": "2026-12-15T01:12:00+08:00",
-      "latestAt": "2026-12-15T05:14:00+08:00",
+      "latestAt": "2026-12-19T22:33:32+08:00",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -2217,11 +2421,16 @@
         "XerisSol"
       ],
       "websites": [],
-      "summary": "官号 @xeriscoin（约 3,354 粉）12 月 14 日 11:45 宣布 Xeris 主网 12 月 18 日发布，并称 70% 的主网访问代币已从 Solana 上的 XerisSol 迁移到原生 XRS。社区号 @XerisDaily（约 467 粉）12 月 15 日 01:12 发帖称 12 月 18 日将脱离 Solana、正式上线 Xeris 主网。其 12 月 14 日 21:46 起的长帖介绍：三重共识（PoH 排序、PoW 出块、PoS 选 leader），约 4 秒一个块、最高 1 万 TPS、64 个块后最终确认；从创世块起强制使用 Ed25519 + ML-DSA-65 混合签名；协议内置 DEX、发射台和无需 keeper 的条件单；可为房地产、股权、债务发行带持有人白名单的链上权益；称经 CertiK 社区审计、得分 88.9。另有账号称同一天主网上线社区币 $TWAX。列为观察：主网尚未上线。",
+      "summary": "官号 @xeriscoin（约 3,354 粉）12 月 14 日 11:45 宣布 Xeris 主网 12 月 18 日发布，并称 70% 的主网访问代币已从 Solana 上的 XerisSol 迁移到原生 XRS。社区号 @XerisDaily（约 467 粉）12 月 15 日 01:12 发帖称 12 月 18 日将脱离 Solana、正式上线 Xeris 主网。其 12 月 14 日 21:46 起的长帖介绍：三重共识（PoH 排序、PoW 出块、PoS 选 leader），约 4 秒一个块、最高 1 万 TPS、64 个块后最终确认；从创世块起强制使用 Ed25519 + ML-DSA-65 混合签名；协议内置 DEX、发射台和无需 keeper 的条件单；可为房地产、股权、债务发行带持有人白名单的链上权益；称经 CertiK 社区审计、得分 88.9。另有账号称同一天主网上线社区币 $TWAX。列为观察：主网尚未上线。12.19 进展：@XerisDaily 宣布独立主网已正式上线（三重合共识 PoW+PoS+PoH、4 秒出块、共识层抗量子）。",
       "whyWatch": "有可指出的官号、代币符号和明确上线日期：一条即将脱离 Solana 独立运行的新 L1，主打三重共识与创世起强制的后量子混合签名。属于新链/主网，非 NFT，不计入 20% 配额。但讨论以项目方和社区喊单为主，适合放观察，等 12 月 18 日主网真正上线后再看。",
-      "volume": "本窗口及稍早，官号 @xeriscoin 与社区号 @XerisDaily 多次发主网日期和迁移进度；第三方提及包括 @Alexdee3737（约 23 粉）两条回复、@zoomkins232（约 3,153 粉）两条、@Crotonerc 一条喊单、@rajesh_gn 称已迁移代币。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "volume": "本窗口及稍早，官号 @xeriscoin 与社区号 @XerisDaily 多次发主网日期和迁移进度；第三方提及包括 @Alexdee3737（约 23 粉）两条回复、@zoomkins232（约 3,153 粉）两条、@Crotonerc 一条喊单、@rajesh_gn 称已迁移代币。未见用户重点关注 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号点名，KOL 加权为 0；12.19 主网上线帖（@XerisDaily 29 赞 / 13 转发）及社区首个宣称抗量子 meme $TWAX 持续发酵。",
       "risk": "主网尚未上线，性能、审计、迁移比例均为项目方口径。存在 Solana 版本代币与主网代币的迁移环节，注意仿冒迁移链接。社区帖有「1000x」之类喊单。不要写成已确认机会。",
       "keyTweets": [
+        {
+          "id": "2134296075028910425",
+          "author": "XerisDaily",
+          "createdAt": "2026-12-19T22:33:32+08:00"
+        },
         {
           "id": "2132321001518330074",
           "author": "xeriscoin",
@@ -10799,8 +11008,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-19T16:20:00+08:00",
-    "dataCutoffAt": "2026-12-19T16:20:00+08:00",
+    "updatedAt": "2026-12-19T23:18:00+08:00",
+    "dataCutoffAt": "2026-12-19T23:18:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -10813,7 +11022,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 197,
+    "activeNonNft": 202,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -10824,12 +11033,12 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261219_1620",
+      "round": "round_20261219_2320",
       "M": 5,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0248
+    "activeRatio": 0.0242
   }
 }
