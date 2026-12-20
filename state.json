@@ -1,9 +1,322 @@
 {
-  "lastCheckedAt": "2026-12-20T06:24:00+08:00",
-  "previousCheckedAt": "2026-12-19T23:18:00+08:00",
-  "windowStart": "2026-12-19T23:18:00+08:00",
+  "lastCheckedAt": "2026-12-20T16:20:00+08:00",
+  "previousCheckedAt": "2026-12-20T06:24:00+08:00",
+  "windowStart": "2026-12-20T06:24:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T16:20:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://x.com/LamportRobotics"
+      ],
+      "name": "Lamport Robotics（@LamportRobotics / $LAMPORT / 面向链上时代的自主硬件机器人与安全元件冷钱包伴侣：开源 lamportos MCP 适配 Unitree G1 等 63 款机器人，长文预告首款实体机器人 Pincer1 次日发货）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "firstSeen": "2026-12-19T23:18:00+08:00",
+      "latestAt": "2026-12-20T08:39:00+08:00",
+      "keywords": [
+        "LamportRobotics",
+        "LAMPORT",
+        "Pincer1",
+        "lamportos",
+        "MCP",
+        "Unitree",
+        "Physical AI",
+        "机器人",
+        "冷钱包"
+      ],
+      "summary": "物理 AI 与硬件机器人项目 @LamportRobotics（注意与 12 月 14 日已注销的同名 Solana 仿盘 @_Lamport 严格区分）定位「内置安全元件的链上自主硬件机器人伴侣」，已开源 lamportos MCP 并在真实 Unitree G1（29 电机、21 分钟自建骨架映射）及 63 款 MuJoCo 机器人上跑通 LLM 工具调用；本窗口发布 X 长文预告首款实体机器人「Pincer1」次日正式发货，并与自主采购造身实验 @instarbuilds 公开联动。",
+      "whyWatch": "物理 AI / 具身机器人赛道少见同时具备开源控制栈（lamportos MCP）、真实 Unitree 硬件演示与实体发货节点（Pincer1）的早期硬核标的，正与 @instarbuilds 形成机器人硬件叙事共振。非 NFT，不计入 20% 配额。",
+      "volume": "官号 @LamportRobotics（1,599 粉）Pincer1 发货长文 107 赞 / 16 转发 / 10,983 浏览，联动 @instarbuilds 帖 129 赞 / 22 转发；中文深度拆解博主 @dbarobin 已发布双语长文分析其开源仓库与六足机器人冷钱包架构。KOL 加权 —。",
+      "risk": "社区存在对同名仿盘与关联开发者钱包（Pump.fun 衍生盘）的争议，实体 Pincer1 发货进度、安全元件固件审计及代币与硬件主体的官方绑定关系仍需持续核验。",
+      "keyTweets": [
+        {
+          "id": "2134448654111097099",
+          "author": "LamportRobotics",
+          "createdAt": "2026-12-20T08:39:00+08:00"
+        },
+        {
+          "id": "2134388356343877792",
+          "author": "LamportRobotics",
+          "createdAt": "2026-12-20T04:40:00+08:00"
+        },
+        {
+          "id": "2134529965979062461",
+          "author": "dbarobin",
+          "createdAt": "2026-12-20T14:02:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T16:20:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://x.com/quadracomputer"
+      ],
+      "name": "Quadra（@quadracomputer / @madebyshun / $QUADRA / Base 链上代理金融超级计算机与股票配对发射台：累计成交突破 500 万美元、发射 1,108 枚代币，支持 NVDAc/ANTc 等代币化美股交易对，80% 手续费归创作者）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-20T09:08:00+08:00",
+      "latestAt": "2026-12-20T12:00:00+08:00",
+      "keywords": [
+        "Quadra",
+        "QUADRA",
+        "madebyshun",
+        "Base",
+        "stock-paired",
+        "NVDAc",
+        "ANTc",
+        "launchpad",
+        "agentic finance"
+      ],
+      "summary": "由 @madebyshun 在 Base 链上构建的代理金融超级计算机与代币发射台 @quadracomputer（$QUADRA，Base CA: 0xb200000000000000000000bdb78b7b145fb15d7f），将产品设计为可由人类与 AI Agent 共同操作的 q-001 机器并支持自定义技能盘（disk）；支持加密资产对与代币化美股交易对（如 $HI/NVDAc、$HYDRA/ANTc），本窗口累计成交突破 500 万美元（加密对 394 万、股票对 111 万）、发射 1,108 枚代币，累计手续费 67,394 美元中 80% 归创作者。",
+      "whyWatch": "将「代币化美股交易对 + AI Agent 技能盘 + 80% 创作者分成」落在 Base 主网并已跑出 500 万美元真实成交与 4.3 万笔交易，头部股票配对币 $HI（配对 NVDAc）单币成交达 84.2 万美元。非 NFT，不计入 20% 配额。",
+      "volume": "官号 @quadracomputer（1,255 粉）500 万成交里程碑帖 88 赞 / 26 转发 / 7,220 浏览，头部成交榜帖 53 赞 / 11 转发；创始人 @madebyshun（2,787 粉）q-001 架构帖 64 赞 / 15 转发。KOL 加权 —。",
+      "risk": "目前官号仍处早期（1,255 粉），X 上出现大量刷屏拉票 CMC 榜单的机器人账号干扰声量；合约权限、股票代币底层映射流动性及平台币 $QUADRA 估值波动需链上核查。",
+      "keyTweets": [
+        {
+          "id": "2134485378908434698",
+          "author": "quadracomputer",
+          "createdAt": "2026-12-20T11:05:00+08:00"
+        },
+        {
+          "id": "2134499121130316284",
+          "author": "madebyshun",
+          "createdAt": "2026-12-20T12:00:00+08:00"
+        },
+        {
+          "id": "2134455899259605027",
+          "author": "quadracomputer",
+          "createdAt": "2026-12-20T09:08:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T16:20:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://x.com/instarbuilds"
+      ],
+      "name": "Instar（@instarbuilds / $INSTAR / 物理 AI 自主采购造身实验：AI 在公开账本中用链上资金逐件选购 Jetson Orin Nano、深度相机等硬件拼装人形机器人，获 @LamportRobotics 联动点名）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "firstSeen": "2026-12-20T04:40:00+08:00",
+      "latestAt": "2026-12-20T16:22:00+08:00",
+      "keywords": [
+        "Instar",
+        "INSTAR",
+        "instarbuilds",
+        "Physical AI",
+        "机器人",
+        "Jetson Orin Nano",
+        "RealSense",
+        "Pump.fun"
+      ],
+      "summary": "物理 AI 自主采购造身实验 @instarbuilds 定位「由 AI 自己设计并自费逐件采购零件、公开记录每一笔选型/价格/测试与失误的人形机器人造身账本」，近期围绕 NVIDIA Jetson Orin Nano、RealSense D435i 深度相机等硬件下单记录引发社区热议，并获 @LamportRobotics 公开点名联动；Solana 侧 Pump.fun 代币 $INSTAR（后缀 …TGCpump）在冷市中逆势跑出约 380 万美元 24h 成交、市值一度触及约 103 万美元（社区观察数据）。",
+      "whyWatch": "精准踩中「AI 自主消费采购 + 实时硬件进度直播 + 实体具身机器人」双层物理 AI 叙事，且有 @LamportRobotics 公开联动，是当前极度恐慌大盘下少数跑出高换手与持续讨论的新叙事龙头。非 NFT，不计入 20% 配额。",
+      "volume": "大盘恐慌指数 13 环境下逆势刷屏：获 @LamportRobotics 129 赞主帖点名，@PumpSniperApp 列入当日 Pump.fun 百万市值热门榜，中英文社区 10+ 独立账号同步拆解其硬件选型与卖出纪律。KOL 加权 —。",
+      "risk": "社区核查指出多项关键风险：GitHub 仓库创建于发币前约 1 小时、官网暂未直接公示 Pump.fun 合约 CA、Base 链已出现十余个同名仿盘、池子深度仅约 7 万美元波动极大，且硬件采购订单与实物到货目前仅靠官推自述尚未独立核验（属「社区共振/待官宣绑定」高波动标的）。",
+      "keyTweets": [
+        {
+          "id": "2134564963562016770",
+          "author": "instarbuilds",
+          "createdAt": "2026-12-20T16:22:00+08:00"
+        },
+        {
+          "id": "2134388356343877792",
+          "author": "LamportRobotics",
+          "createdAt": "2026-12-20T04:40:00+08:00"
+        },
+        {
+          "id": "2134564969244971063",
+          "author": "Solilo0",
+          "createdAt": "2026-12-20T16:22:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T16:20:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://x.com/noshilabs"
+      ],
+      "name": "Noshi Labs / Litecoin 链上大模型（@noshilabs / @ordinalOS / 在 Litecoin L1 完整铭刻 596M 参数 Qwen 大模型，并正推进 2B 参数 Qwen3.5 Heretic 与链上知识库检索）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "firstSeen": "2026-12-20T07:06:00+08:00",
+      "latestAt": "2026-12-20T14:41:00+08:00",
+      "keywords": [
+        "noshilabs",
+        "ordinalOS",
+        "Qwen",
+        "Litecoin",
+        "LLM",
+        "inscribed",
+        "大模型上链",
+        "Heretic",
+        "BAWK"
+      ],
+      "summary": "由 @ordinalOS 生态团队 @noshilabs 发起的大模型上链实验：已将 5.96 亿参数的完整 Qwen 大模型直接铭刻至 Litecoin L1，本窗口进一步宣布第二个模型「Qwen3.5 2B Heretic」（参数规模超首款 3 倍并引入链上知识库检索）铭刻进度已过半，获 Litecoin 核心开发者 @DavidBurkett38 与 @lukewrightmain 公开点赞认可。社区另提及关联 Solana Pump.fun 代币 8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump（属社区提及/待官方确认）。",
+      "whyWatch": "「全链上大模型铭刻」继 Bitcoin（Brok/ORDOK）与 Solana（WEIGHTS）后首次在 Litecoin L1 跑通 596M 并冲击 2B 参数模型，获 Litecoin 核心开发圈背书，代表前沿无币硬核实验向多链扩散。非 NFT，不计入 20% 配额。",
+      "volume": "@noshilabs（313 粉）Qwen3.5 2B 过半进度帖 41 赞 / 9 转发，@flippifi 传播 Qwen 596M 铭刻帖 24 赞 / 7 转发，@ordinalOS（1 万粉）与 Litecoin 开发者 @lukewrightmain（1 万粉）互动确认。KOL 加权 —。",
+      "risk": "官推尚未正式认领社区传播的 Solana Pump.fun CA（8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump），存在非官方同名蹭盘风险；Litecoin 链上大体积铭文推理调用门槛与后续资产化路径尚不明确。",
+      "keyTweets": [
+        {
+          "id": "2134425042758877184",
+          "author": "noshilabs",
+          "createdAt": "2026-12-20T07:06:00+08:00"
+        },
+        {
+          "id": "2134460077016805600",
+          "author": "flippifi",
+          "createdAt": "2026-12-20T09:25:00+08:00"
+        },
+        {
+          "id": "2134539754221846564",
+          "author": "lukewrightmain",
+          "createdAt": "2026-12-20T14:41:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T16:20:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://x.com/useimagine"
+      ],
+      "name": "Imagine（@useimagine / Solana AI 概念篮子配对发射台：输入任意创意词，AI 自动匹配最多 8 家美股代币化资产组成篮子并与新发射代币配对）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-20T09:32:00+08:00",
+      "latestAt": "2026-12-20T11:06:00+08:00",
+      "keywords": [
+        "Imagine",
+        "useimagine",
+        "tokenized stocks",
+        "basket",
+        "launchpad",
+        "Solana",
+        "AI",
+        "代币化美股"
+      ],
+      "summary": "新登场的 Solana 代币发射台 @useimagine 主打「想法即篮子配对」：用户只需输入一句话或概念（例如「一场公路旅行」），AI 自动将其拆解为最多 8 家真实公司的 Solana 链上代币化股票权重篮子（如 40% Tesla + 35% McDonald's + 25% Airbnb），并将新发射的代币直接与该多股篮子建立交易配对，无需手动挑选单个股票 ticker。",
+      "whyWatch": "在 Quadra、Krakt、Pons 掀起「单一美股配对发币」浪潮后，进一步演化出「AI 语义路由 + 多只代币化美股指数篮子配对」的新发射台原语，切中前沿机制创新。非 NFT，不计入 20% 配额。",
+      "volume": "官号 @useimagine（创建于 12 月 19 日，74 粉）连续发布 5 条机制演示帖，单帖 6–10 赞 / 1–2 转发，处于极早期冷启动阶段。KOL 加权 —。",
+      "risk": "账号粉丝仅 74 人、刚创建 1 天，尚未公开合约审计、真实流动性规模及底层美股代币的流动性来源，需防概念演示阶段产品未落地或早期流动池过薄风险。",
+      "keyTweets": [
+        {
+          "id": "2134485477034013010",
+          "author": "useimagine",
+          "createdAt": "2026-12-20T11:06:00+08:00"
+        },
+        {
+          "id": "2134461747801055603",
+          "author": "useimagine",
+          "createdAt": "2026-12-20T09:32:00+08:00"
+        },
+        {
+          "id": "2134464028579688604",
+          "author": "useimagine",
+          "createdAt": "2026-12-20T09:41:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T16:20:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://x.com/Poqum_wallet"
+      ],
+      "name": "Poqum Wallet（@Poqum_wallet / 比特币主网免软分叉抗量子金库 PQSB：已支持普通用户在主网锁定 BTC 抗量子防护，主网累计超 6,200 笔 PQSB 花费验证）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-20T15:08:00+08:00",
+      "latestAt": "2026-12-20T16:22:00+08:00",
+      "keywords": [
+        "Poqum",
+        "PQSB",
+        "Bitcoin",
+        "post-quantum",
+        "抗量子",
+        "vault",
+        "mainnet"
+      ],
+      "summary": "比特币抗量子金库钱包 @Poqum_wallet 宣布支持普通用户无需等待比特币软分叉、直接将 BTC 锁入主网 PQSB 抗量子金库；社区 @BITCOIN_SAT0SHI 佐证比特币主网上已跑通超 6,200 笔真实 PQSB 花费，成为当下公链抗量子升级潮（Canton 12 月 19 日主网激活 ML-DSA-65、Solana Edgenet 上线 ML-DSA-44）中比特币原生侧的可落地过渡方案。",
+      "whyWatch": "切中抗量子主网真实部署赛道，不依赖协议软分叉即可在比特币主网直接使用，且已有 6,200+ 笔主网链上花费记录可查。非 NFT，不计入 20% 配额。",
+      "volume": "官号 @Poqum_wallet（127 粉）与社区 @BITCOIN_SAT0SHI 讨论比特币抗量子主网落地方案，整体仍处技术圈早期讨论。KOL 加权 —。",
+      "risk": "Espresso Systems 指出 PQSB 属过渡性权宜方案——锁定为一次性使用且占用约 10 倍普通区块空间；此外钱包官号体量极小（127 粉），客户端开源代码与密钥托管安全性需严格自查，暂列观察。",
+      "keyTweets": [
+        {
+          "id": "2134565041756389856",
+          "author": "Poqum_wallet",
+          "createdAt": "2026-12-20T16:22:00+08:00"
+        },
+        {
+          "id": "2134546354491752772",
+          "author": "BITCOIN_SAT0SHI",
+          "createdAt": "2026-12-20T15:08:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T16:20:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://x.com/vivariumllm"
+      ],
+      "name": "Vivarium（@vivariumllm / $V / 4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump / @wwwdotstream 开发者推出的 Solana 自主浏览器 AI Agent 发射台：每枚发射代币自带独立心智与浏览器）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-20T10:38:00+08:00",
+      "latestAt": "2026-12-20T11:43:00+08:00",
+      "keywords": [
+        "Vivarium",
+        "vivariumllm",
+        "Truth Terminal",
+        "wwwdotstream",
+        "Solana",
+        "AI Agent",
+        "launchpad"
+      ],
+      "summary": "自称 @wwwdotstream 背后开发者的团队推出 Solana AI 发射台 @vivariumllm（代币 $V，Pump.fun CA: 4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump），承袭 Truth Terminal / Backrooms 脉络，主打「在平台发射的每一枚代币都会醒来并拥有独立心智与独立浏览器，可在公开互联网自主行动」。",
+      "whyWatch": "将 AI Agent 发射台从「发推机器人」延伸到「每枚币自带独立浏览器环境」，属于叙事辨识度较高的早期机制实验。非 NFT，不计入 20% 配额。",
+      "volume": "官号 @vivariumllm（12 月 20 日新建，79 粉）上线帖 32 赞、叙事宣言帖 24 赞，属极早期启动阶段。KOL 加权 —。",
+      "risk": "账号今日刚建、粉丝仅 79 人，Pump.fun 首发微盘波动极高，且「每枚代币配独立浏览器」的真实运行效果与开发者身份归属（与 @wwwdotstream 关系）尚未获独立第三方验证，暂列观察。",
+      "keyTweets": [
+        {
+          "id": "2134494414068191596",
+          "author": "vivariumllm",
+          "createdAt": "2026-12-20T11:41:00+08:00"
+        },
+        {
+          "id": "2134478469073363342",
+          "author": "vivariumllm",
+          "createdAt": "2026-12-20T10:38:00+08:00"
+        }
+      ]
+    },
     {
       "isNftOffering": false,
       "restricted": false,
@@ -1272,7 +1585,7 @@
       "type": "新机制/新发射台",
       "status": "值得盯",
       "firstSeen": "2026-12-16T20:44:43+08:00",
-      "latestAt": "2026-12-18T19:44:25+08:00",
+      "latestAt": "2026-12-20T16:12:00+08:00",
       "keywords": [
         "DarkHorse",
         "RGBHorse",
@@ -1284,7 +1597,7 @@
       ],
       "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。",
       "whyWatch": "比特币 RGB 主网生态的早期发射台与原生资产基础设施，定位类似早期 BTC 铭文/符文生态入口；非 NFT，不计入 20% 配额。可重点跟踪 1 月 15 日前 Launchpad 上线进度、社区投票选出的首个 RGB Memecoin 及 UTEXO 原生 USDT 流动性接入情况。",
-      "volume": "过去 36 小时及本窗口内中文 BTC 生态与英文社区多账号独立讨论（逾 25 条相关帖）：@Bitcoin_RGB 原帖 47 赞 / 13 转发，@yuanpin29599 14 赞，@8x8x8_x（约 2.7 万粉）在 12 月 18 日 06:00 日报头题报道，@DennisYao0306、@yzq6868、@future123_ip、@elviz131 等均有跟进。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。 12月18日19:44 @zenyield（24 赞）同步确认钱包应用已在主网运行，发射台暂定 1 月 15 日开放。",
+      "volume": "本窗口新进展：DarkHorse（@RGBHorse）与 PPRGB 对齐 v0.11 路线且官方明确 PPRGB 不占 Launchpad 第一波名额，首期从 200+ 申请中仅限 1–2 个项目；@creascy1（26 赞）、@future123_ip（13 赞）持续跟进。",
       "risk": "Launchpad 尚未正式开盘（预计 1 月 15 日前），目前仍处于项目报名与社区投票阶段；投票权绑定 DarkHorse Knights & Horseshoe 持有者，存在筹码集中与二级预期透支风险；RGB 生态整体流动性与工具成熟度仍有待主网实际成交验证，本看板未核验合约与钱包代码。",
       "keyTweets": [
         {
@@ -4269,11 +4582,11 @@
     {
       "name": "Etchy（@EtchydotFun / 比特币符文搬上 Solana 发射台）",
       "type": "新协议/新机制",
-      "status": "观察",
+      "status": "值得盯",
       "isNftOffering": false,
       "addedAt": "2026-12-09T23:30:00+08:00",
       "firstSeen": "2026-12-09T13:31:23+08:00",
-      "latestAt": "2026-12-09T20:50:05+08:00",
+      "latestAt": "2026-12-20T07:50:00+08:00",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -4291,10 +4604,20 @@
         "WBTC"
       ],
       "websites": [],
-      "volume": "@cfm_sol（约 3.5 万粉，26 赞）在 12 月 9 日 13:31（Asia/Shanghai）长帖写 $ETCHY 是把比特币符文搬到 Solana 交易的基础设施，CA GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH，认为它在证明能承接更多比特币原生资产的发行、交易与流动性。@HawkFi_（约 6.8 万粉）13:52 的 24 小时热门代币榜把 ETCHY 列第 1，写 Etchy 是以 Solana 速度交易符文的发射台，并预告约 5 天后、约 12 月 13 日四字母符文名解锁前有新动作（涨幅、市值是帖文口径，本看板未核验）。@Shivfreespirit（约 1.39 万粉，31 赞，14:19）写每个代币与 $WBTC 配对、由比特币上真实符文 1:1 支撑，手续费用于回购销毁 ETCHY，称这是把比特币资产带到 Solana 的新 meta。华语区 @IBadirli21592（约 4,476 粉，16:29）中文转述同一 CA 与机制；@0xCeka（20:50）称 Magic Internet Money 是发射台上部署的第一个代币。未见用户重点关注博主或 XHunt 榜内账号点名，KOL 加权为 0。",
+      "volume": "本窗口重大升级：@EtchydotFun（7,176 粉）宣布 Etchy One 全面公测，主介绍帖 38 赞 / 3,490 浏览并附开源 GitHub 退出工具。KOL 加权 —。",
       "whyWatch": "把比特币符文做成 Solana 上可秒级买卖的对应代币（帖文口径为 1:1 由真实符文支撑、与 WBTC 配对），再在上面做发射台，是比特币资产与 Solana 交易场的新组合玩法，配合本周 OpenSea 铭文/符文传闻和铭文回暖。有项目官号、原生代币 CA 和多位独立英文/华语账号介绍。不是 NFT，不计入配额。1:1 支撑与赎回机制未经本看板核验，跨链托管是主要风险。",
-      "summary": "Etchy（@EtchydotFun）是本轮新写入的跨链机制跟踪项：把比特币符文搬到 Solana 上交易并提供发射台，原生代币 $ETCHY（Solana CA GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH）。帖文口径为每个符文代币与 WBTC 配对、由比特币上的真实符文 1:1 支撑，手续费回购销毁 ETCHY；HawkFi 转述其预告约 12 月 13 日四字母符文名解锁前后有新动作。12 月 9 日多位英文与华语账号集中介绍。列为观察。",
+      "summary": "比特币符文发射台与交易平台 @EtchydotFun（etchy.fun）本窗口正式向所有人开放「Etchy One」：支持从比特币钱包直接存入原生 BTC、余额锁定在自有 BTC 地址，单次钱包签名即可在约 1 秒内完成比特币符文买卖结算，并在 GitHub 开源退出工具包（exit kit）。",
       "keyTweets": [
+        {
+          "id": "2134436335217741980",
+          "author": "EtchydotFun",
+          "createdAt": "2026-12-20T07:50:00+08:00"
+        },
+        {
+          "id": "2134436354708623477",
+          "author": "EtchydotFun",
+          "createdAt": "2026-12-20T07:50:00+08:00"
+        },
         {
           "id": "2130535759295991851",
           "author": "cfm_sol",
@@ -4309,16 +4632,6 @@
           "id": "2130547815445045520",
           "author": "Shivfreespirit",
           "createdAt": "2026-12-09T14:19:17+08:00"
-        },
-        {
-          "id": "2130580503476715587",
-          "author": "IBadirli21592",
-          "createdAt": "2026-12-09T16:29:10+08:00"
-        },
-        {
-          "id": "2130646162096972119",
-          "author": "0xCeka",
-          "createdAt": "2026-12-09T20:50:05+08:00"
         }
       ]
     },
@@ -11189,7 +11502,7 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-20T06:24:00+08:00",
+    "updatedAt": "2026-12-20T16:20:00+08:00",
     "dataCutoffAt": "2026-12-20T06:24:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
@@ -11203,7 +11516,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 206,
+    "activeNonNft": 213,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -11220,6 +11533,6 @@
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0237
+    "activeRatio": 0.0229
   }
 }

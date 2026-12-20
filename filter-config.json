@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T06:24:00+08:00",
-  "dataCutoffAt": "2026-12-20T06:24:00+08:00",
+  "updatedAt": "2026-12-20T16:20:00+08:00",
+  "dataCutoffAt": "2026-12-20T16:20:00+08:00",
   "nftQuota": {
-    "updatedAt": "2026-12-20T06:24:00+08:00",
-    "dataCutoffAt": "2026-12-20T06:24:00+08:00",
+    "updatedAt": "2026-12-20T16:20:00+08:00",
+    "dataCutoffAt": "2026-12-20T16:20:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -17,7 +17,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 206,
+    "activeNonNft": 213,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -28,13 +28,13 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261220_0624",
-      "M": 4,
+      "round": "round_20261220_1620",
+      "M": 7,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0237
+    "activeRatio": 0.0229
   },
   "notes": "后续例行刷新应先按原标准收录非NFT条目，再对NFT/白名单类按优先级降权精选，使活跃集满足 K/(非NFT+K)<=20%。归档进 archivedSignals，保留 addedAt 与去重记录（reportedNames / reportedTweetIds）。不要把代币公平铸造、fair mint、铭文算进配额。不要改 kolScore 来表示降权。默认展示仍按 addedAt 倒序。",
   "priorityKols": {
@@ -53,5 +53,115 @@
       }
     ],
     "rule": "每次运行主动抓取上述账号自上次检查以来的新推文，并纳入标的名定向检索；命中任一位按 +10 计入 KOL 加权（与 XHunt 榜内分数累加，不在刷新 kol-boards.json 时丢失），在关键介绍靠前展示并标注「用户重点关注」。"
+  },
+  "alphaResonanceWatchlist": {
+    "updatedAt": "2026-12-20T14:35:00+08:00",
+    "label": "阿尔法多号共振观察",
+    "combinedOrQuery": true,
+    "accounts": [
+      "shanshan521",
+      "bitfish",
+      "juesaiquan",
+      "0xliuxing",
+      "zx_hey",
+      "0xweiqigaoshou",
+      "xlhtzyy",
+      "zzc_ae",
+      "BitCloutCat",
+      "8x8x8_x"
+    ],
+    "resonanceRule": "与 priorityKols（@AKAKAY04、@CG_BRC20）共同计入共振判断：同一具体新标的被 2 个及以上观察账号提及，或 @BitCloutCat + 任 1 个观察账号共振时，优先进「值得盯」并在关键介绍标注「多号共振」；剔除明显广告软文。"
+  },
+  "frontierNarratives": {
+    "updatedAt": "2026-12-20T14:35:00+08:00",
+    "tracks": [
+      "新发射台/铭刻平台及其官方平台币与无合约早期新资产创造方式",
+      "大模型上链/全链上 AI 模型（如 Brok、ORDOK、BAWK、ChatEVM 等）",
+      "物理 AI/具身机器人/机器经济两层追踪（实体机器/peaqOS/股权众筹 + 链上账本/实时采购仿真直播/AI自主消费闭环）",
+      "抗量子（Post-Quantum）主网进展与周边金库/铭文抢筹（仅盯一级与部署，不报二级地板）",
+      "链上 IPO/代币化 IPO 与代币化美股（严格区分二级代币化股票与一级待批 IPO）",
+      "子币/新实验反哺老母币（创作者分成/手续费回购母币）联动监控"
+    ],
+    "platformQuickChecks": [
+      "Etchy (etchy.fun)",
+      "Machine.fun (@machinedotfun)",
+      "Ignix (ignix.bot / @Ignixbot, 仅官方新模式)",
+      "Bitcoin RGB (DarkHorse / UniSat / SatSea / GOAT)"
+    ],
+    "practicalFilters": [
+      "放弃高门槛 ASIC/高配显卡 PoW 矿币",
+      "区分空壳刷量与事件驱动高换手（先查新子产品/代码/事件催化，不单凭换手率一刀切）",
+      "严格区分官方/大号点名 vs KOL 推测 vs 同名蹭盘",
+      "剔除已死/休眠无量纯二级微盘（如市值 < $5 万且无真实成交与人气；无合约早期新事物不受此限）与已知非官方蹭盘（非官方 $IGNIX 0x0c9535416fd3b772646c4575e0664fd65afeeeee、不存在的 Machine.fun 平台币 $MACH、EHI/agents.game、TapeOut 资金占用模式、休眠 INGOT/POW）"
+    ]
+  },
+  "builderAndLaunchpadWatchlist": {
+    "updatedAt": "2026-12-20T16:20:00+08:00",
+    "label": "一线构建者与新发射台直拉",
+    "combinedOrQuery": true,
+    "dynamicExpand": true,
+    "accounts": [
+      "EtchydotFun",
+      "quadracomputer",
+      "LamportRobotics",
+      "machinedotfun",
+      "tetsuoai",
+      "madebyshun",
+      "Ignixbot",
+      "Ob1_Wan_Satoshi",
+      "noshilabs",
+      "instarbuilds"
+    ],
+    "rule": "每次运行用合并 OR 查询直拉上述构建者与新发射台自上次检查以来的新帖；发现新的高潜发射台或硬核构建者账号时动态追加进此列表。"
+  },
+  "earlyHunterWatchlist": {
+    "updatedAt": "2026-12-20T15:25:00+08:00",
+    "label": "早期猎手与生态日报直拉",
+    "combinedOrQuery": true,
+    "accounts": [
+      "8x8x8_x",
+      "BTC_Lab",
+      "0x7776",
+      "ExtraordinalBTC",
+      "WendlerTill",
+      "defi_dru",
+      "chiefdom28"
+    ],
+    "rule": "弥补 XHunt Top 100 偏大号/滞后盲区，每次运行合并 OR 扫描这批早期猎手与细分生态日报号，与 priorityKols、alphaResonanceWatchlist 共同参与多号共振（≥2 个账号提及优先进值得盯）。"
+  },
+  "builderPhraseQueries": {
+    "updatedAt": "2026-12-20T15:25:00+08:00",
+    "queries": [
+      "(\"is live on\" OR \"now live on\" OR \"introducing\") (launchpad OR rune OR runes OR inscription OR inscribed OR robot OR model) -is:retweet",
+      "(\"language model\" OR LLM) (bitcoin OR inscribed OR onchain OR solana) -is:retweet",
+      "(\"stock-paired\" OR \"paired with\" OR \"tokenized stocks\") (launchpad OR launch) -is:retweet",
+      "(robot OR robotics OR \"physical AI\" OR 机器人) (solana OR onchain OR token OR launchpad) -is:retweet"
+    ],
+    "launchpadFingerprints": [
+      {
+        "platform": "Etchy",
+        "domain": "etchy.fun",
+        "caSuffix": "ETCH",
+        "query": "(\"etchy.fun\" OR \"ETCH\" OR \"@EtchydotFun\") -is:retweet"
+      },
+      {
+        "platform": "Machine.fun",
+        "domain": "machine.fun",
+        "caSuffix": "mfun",
+        "query": "(\"machine.fun\" OR \"@machinedotfun\" OR \"mfun\") -is:retweet"
+      }
+    ]
+  },
+  "candidateLedgerRule": {
+    "updatedAt": "2026-12-20T15:25:00+08:00",
+    "file": "/workspace/web3-x-monitor/candidates.json",
+    "promotionThreshold": 2,
+    "xArticleUnpack": true,
+    "rule": "每轮初筛未入库但含新项目/新账号/新合约/X Article 链接的帖子不再直接丢弃为 NO_ENTITY，写入 candidates.json（按 handle/name/ca 建键，记录 firstSeenRound 与 seenCount）。同一候选跨轮出现 >=2 次，或出自 builder/launchpad 账号，自动晋升为「观察」；遇到仅含 X Article 链接的帖文必须读取标题与正文再判断。"
+  },
+  "narrativeToTokenRule": {
+    "updatedAt": "2026-12-20T15:25:00+08:00",
+    "windowHours": 24,
+    "rule": "当无币硬核实验/技术原型（如模型上链、机器人硬件、新协议）起势时，不得直接以「不是代币发行」结案；须在 24 小时内顺查同名发射台代币与 CA 后缀指纹（如 ETCH/mfun/pump），并严格三层标注「官方发行 / 社区共振 / 非官方蹭盘」。同时所有标的必须绑定 handle + CA 消歧，避免同名误并（如已注销的 Solana 仿盘 @_Lamport 与正牌 @LamportRobotics）。"
   }
 }
