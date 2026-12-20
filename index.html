@@ -56,6 +56,20 @@
   .signals tbody tr.research th { box-shadow: inset 4px 0 0 var(--red); }
   .signals tbody tr.watchlist th { box-shadow: inset 4px 0 0 var(--amber); }
   .signals tbody tr.small th { box-shadow: inset 4px 0 0 var(--blue); }
+  .sync-pill { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.8rem; padding: 0.2rem 0.7rem; margin: 0.1rem 0 0.4rem; background: #fff; }
+  .sync-pill::before { content: ""; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: #b9ab9a; }
+  .sync-pill.ok::before { background: var(--green); }
+  .sync-pill.busy::before { background: var(--amber); }
+  .sync-pill.error::before { background: var(--red); }
+  .sync-panel { margin-top: 0.6rem; }
+  .sync-panel h3 { font-size: 1rem; margin: 0 0 0.4rem; }
+  .sync-panel input[type="password"], .sync-panel input[type="text"] { width: 100%; border: 1px solid var(--line); border-radius: 10px; padding: 0.45rem 0.6rem; background: white; font: inherit; }
+  .sync-panel .token-row { display: flex; gap: 0.4rem; align-items: center; }
+  .sync-panel .token-row input { flex: 1 1 auto; min-width: 0; }
+  .sync-panel .token-row button { flex: 0 0 auto; white-space: nowrap; }
+  .sync-panel .sync-msg { margin-top: 0.5rem; }
+  .sync-panel .sync-msg.error { color: var(--red); }
+  .sync-panel code { word-break: break-all; }
   @media (max-width: 640px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } h1 { font-size: 1.45rem; } }
 </style>
 </head>
@@ -2817,13 +2831,14 @@
     return blob.includes(query);
   }
   function emptyRatings() {
-    return { kind: "web3-alpha-ratings", version: 1, note: "手动评级只属于这个浏览器。文件不含监控正文，导入后也不会同步到其他设备。", ratings: {} };
+    return { kind: "web3-alpha-ratings", version: 1, note: "手动评级保存在浏览器本地；连接多设备云端同步后会同步到你的私有 GitHub Gist。文件不含监控正文，也不含任何 Token。", ratings: {}, deleted: {} };
   }
   function loadRatings() {
     try {
       const parsed = JSON.parse(localStorage.getItem(RATINGS_KEY) || "");
       if (!parsed || typeof parsed.ratings !== "object") return emptyRatings();
-      return { ...emptyRatings(), ratings: parsed.ratings };
+      const deleted = parsed.deleted && typeof parsed.deleted === "object" && !Array.isArray(parsed.deleted) ? parsed.deleted : {};
+      return { ...emptyRatings(), ratings: parsed.ratings, deleted };
     } catch {
       return emptyRatings();
     }
@@ -2831,6 +2846,354 @@
   function saveRatings() {
     localStorage.setItem(RATINGS_KEY, JSON.stringify(ratings));
   }
+
+  // ---- 多设备云端同步（私有 GitHub Gist）----
+  const SYNC_KEY = "web3-alpha-gist-sync-v1";
+  const GIST_FILE = "web3-alpha-ratings.json";
+  const GIST_DESC = "web3-alpha-board ratings sync";
+  const GIST_API = "https://api.github.com";
+  const GRADE_KEYS = ["research", "watchlist", "small"];
+
+  function loadSyncConfig() {
+    try {
+      const parsed = JSON.parse(localStorage.getItem(SYNC_KEY) || "null");
+      if (parsed && typeof parsed === "object" && typeof parsed.token === "string" && parsed.token) {
+        return { token: parsed.token, gistId: typeof parsed.gistId === "string" ? parsed.gistId : "", lastSyncedAt: typeof parsed.lastSyncedAt === "string" ? parsed.lastSyncedAt : "" };
+      }
+    } catch {}
+    return null;
+  }
+  function saveSyncConfig() {
+    if (!syncConfig) { localStorage.removeItem(SYNC_KEY); return; }
+    localStorage.setItem(SYNC_KEY, JSON.stringify({ token: syncConfig.token, gistId: syncConfig.gistId || "", lastSyncedAt: syncConfig.lastSyncedAt || "" }));
+  }
+
+  let syncConfig = loadSyncConfig();
+  let syncState = syncConfig ? "idle" : "off";
+  let syncError = "";
+  let syncMessage = "";
+  let syncOpen = !syncConfig;
+  let syncTokenDraft = "";
+  let syncGistDraft = "";
+  let syncShowToken = false;
+  let syncTimer = null;
+  let syncRunning = null;
+  let syncRerun = false;
+
+  function toRatingsData(data) {
+    const out = { ratings: {}, deleted: {} };
+    if (!data || typeof data !== "object") return out;
+    if (data.ratings && typeof data.ratings === "object" && !Array.isArray(data.ratings)) {
+      for (const [id, record] of Object.entries(data.ratings)) {
+        if (!id || !record || typeof record !== "object" || !GRADE_KEYS.includes(record.grade)) continue;
+        out.ratings[id] = {
+          grade: record.grade,
+          updatedAt: typeof record.updatedAt === "string" ? record.updatedAt : "",
+          nameAtRating: typeof record.nameAtRating === "string" && record.nameAtRating ? record.nameAtRating : id,
+          aliases: unique([record.nameAtRating, ...(Array.isArray(record.aliases) ? record.aliases : [])]),
+        };
+      }
+    }
+    if (data.deleted && typeof data.deleted === "object" && !Array.isArray(data.deleted)) {
+      for (const [id, value] of Object.entries(data.deleted)) {
+        if (!id) continue;
+        const at = typeof value === "string" ? value : value && typeof value === "object" && typeof value.deletedAt === "string" ? value.deletedAt : "";
+        out.deleted[id] = at;
+      }
+    }
+    return out;
+  }
+  function timeValue(value) {
+    const t = Date.parse(value || "");
+    return Number.isNaN(t) ? -Infinity : t;
+  }
+  function mergeRatingsData(localData, remoteData) {
+    const local = toRatingsData(localData);
+    const remote = toRatingsData(remoteData);
+    const ids = new Set([...Object.keys(local.ratings), ...Object.keys(local.deleted), ...Object.keys(remote.ratings), ...Object.keys(remote.deleted)]);
+    const merged = { ratings: {}, deleted: {} };
+    for (const id of ids) {
+      // 每个事件：[时间, 是否为删除, 记录]
+      const events = [];
+      if (local.ratings[id]) events.push([timeValue(local.ratings[id].updatedAt), false, local.ratings[id]]);
+      if (remote.ratings[id]) events.push([timeValue(remote.ratings[id].updatedAt), false, remote.ratings[id]]);
+      if (id in local.deleted) events.push([timeValue(local.deleted[id]), true, null]);
+      if (id in remote.deleted) events.push([timeValue(remote.deleted[id]), true, null]);
+      let best = null;
+      for (const event of events) {
+        if (!best) { best = event; continue; }
+        if (event[0] > best[0]) { best = event; continue; }
+        if (event[0] < best[0]) continue;
+        // 时间相同：删除不算“严格更新”，评级优先；两条评级相同时按等级名取稳定结果
+        if (best[1] && !event[1]) { best = event; continue; }
+        if (!best[1] && !event[1] && String(event[2].grade) < String(best[2].grade)) best = event;
+      }
+      if (!best) continue;
+      if (best[1]) {
+        const stamps = [id in local.deleted ? local.deleted[id] : null, id in remote.deleted ? remote.deleted[id] : null].filter((v) => v !== null);
+        stamps.sort((a, b) => timeValue(b) - timeValue(a));
+        merged.deleted[id] = stamps[0] || "";
+        continue;
+      }
+      const records = [local.ratings[id], remote.ratings[id]].filter(Boolean);
+      const nameSource = records.find((record) => record.grade === best[2].grade && record.nameAtRating && record.nameAtRating !== id) || best[2];
+      merged.ratings[id] = {
+        grade: best[2].grade,
+        updatedAt: best[2].updatedAt || "",
+        nameAtRating: nameSource.nameAtRating || id,
+        aliases: unique(records.flatMap((record) => [record.nameAtRating, ...(record.aliases || [])])),
+      };
+    }
+    return merged;
+  }
+  try { window.mergeRatingsData = mergeRatingsData; } catch (error) {}
+
+  function ratingsSignature(data) {
+    const norm = toRatingsData(data);
+    const sortObj = (obj) => Object.keys(obj).sort().map((key) => [key, obj[key]]);
+    return JSON.stringify({
+      ratings: sortObj(norm.ratings).map(([key, record]) => [key, record.grade, record.updatedAt, record.nameAtRating, [...record.aliases].sort()]),
+      deleted: sortObj(norm.deleted),
+    });
+  }
+  function ratingsPayload() {
+    const norm = toRatingsData(ratings);
+    return {
+      kind: "web3-alpha-ratings",
+      version: 2,
+      note: "Web3 新事物 Alpha 监控的手动评级（含删除记录，用于多设备同步）。不含任何 GitHub Token。",
+      updatedAt: new Date().toISOString(),
+      ratings: norm.ratings,
+      deleted: norm.deleted,
+    };
+  }
+  function applyMerged(merged) {
+    const changed = ratingsSignature(merged) !== ratingsSignature(ratings);
+    ratings = { ...ratings, ratings: merged.ratings, deleted: merged.deleted };
+    saveRatings();
+    return changed;
+  }
+  function markDeleted(id, at) {
+    if (!ratings.deleted || typeof ratings.deleted !== "object") ratings.deleted = {};
+    ratings.deleted[id] = at || new Date().toISOString();
+  }
+
+  function gistError(status, body) {
+    const message = body && typeof body.message === "string" ? body.message : "";
+    if (status === 401) return "GitHub Token 无效或已过期（401），请重新生成并粘贴。本地评级不受影响。";
+    if (status === 403 && /rate limit/i.test(message)) return "GitHub 接口请求太频繁（403），稍后再点「立即同步」。本地评级不受影响。";
+    if (status === 403) return "GitHub 拒绝访问（403），请确认 Token 勾选了 gist 权限。本地评级不受影响。";
+    if (status === 404) return "云端 Gist 不存在或已被删除（404）。可点「断开云同步」后重新「连接并同步」，会自动找回或新建私有 Gist。本地评级不受影响。";
+    if (status === 422) return "GitHub 拒绝了写入内容（422）。本地评级不受影响。";
+    return "GitHub 返回错误（" + status + (message ? "：" + message : "") + "）。本地评级不受影响。";
+  }
+  async function gistFetch(path, options) {
+    const opts = options || {};
+    let res;
+    try {
+      res = await fetch(path.startsWith("http") ? path : GIST_API + path, {
+        method: opts.method || "GET",
+        headers: {
+          Authorization: "Bearer " + opts.token,
+          Accept: "application/vnd.github+json",
+          "X-GitHub-Api-Version": "2022-11-28",
+          ...(opts.body ? { "Content-Type": "application/json" } : {}),
+        },
+        body: opts.body ? JSON.stringify(opts.body) : undefined,
+        cache: "no-store",
+      });
+    } catch (error) {
+      throw new Error("网络异常，连不上 GitHub。本地评级不受影响，联网后点「立即同步」即可。");
+    }
+    let json = null;
+    try { json = await res.json(); } catch (error) { json = null; }
+    if (!res.ok) {
+      const err = new Error(gistError(res.status, json));
+      err.status = res.status;
+      throw err;
+    }
+    return json;
+  }
+  async function readGistRatings(token, id) {
+    const gist = await gistFetch("/gists/" + encodeURIComponent(id), { token });
+    const file = gist && gist.files && gist.files[GIST_FILE];
+    if (!file) return { gist, data: null };
+    let content = typeof file.content === "string" ? file.content : "";
+    if (file.truncated && file.raw_url) {
+      try {
+        const rawRes = await fetch(file.raw_url, { cache: "no-store" });
+        if (rawRes.ok) content = await rawRes.text();
+      } catch (error) {}
+    }
+    if (!content.trim()) return { gist, data: null };
+    try {
+      return { gist, data: JSON.parse(content) };
+    } catch (error) {
+      return { gist, data: null };
+    }
+  }
+  async function findExistingGist(token) {
+    const candidates = [];
+    for (let page = 1; page <= 10; page++) {
+      const list = await gistFetch("/gists?per_page=100&page=" + page, { token });
+      if (!Array.isArray(list) || !list.length) break;
+      for (const gist of list) {
+        if (gist && gist.files && gist.files[GIST_FILE]) candidates.push(gist);
+      }
+      if (list.length < 100) break;
+    }
+    if (!candidates.length) return null;
+    const preferred = candidates.filter((gist) => gist.description === GIST_DESC);
+    const pool = preferred.length ? preferred : candidates;
+    pool.sort((a, b) => compareTime(b.updated_at, a.updated_at));
+    return pool[0];
+  }
+  async function createSecretGist(token) {
+    const created = await gistFetch("/gists", {
+      token,
+      method: "POST",
+      body: { description: GIST_DESC, public: false, files: { [GIST_FILE]: { content: JSON.stringify(ratingsPayload(), null, 2) } } },
+    });
+    return created.id;
+  }
+  async function patchGist(token, id, data) {
+    await gistFetch("/gists/" + encodeURIComponent(id), {
+      token,
+      method: "PATCH",
+      body: { files: { [GIST_FILE]: { content: JSON.stringify(data, null, 2) } } },
+    });
+  }
+  // 拉取 → 合并 → 有差异才写回，避免两台设备互相覆盖
+  async function pullMergePatch(token, id) {
+    const { data } = await readGistRatings(token, id);
+    if (!data) {
+      await patchGist(token, id, ratingsPayload());
+      return false;
+    }
+    const remoteNorm = toRatingsData(data);
+    const merged = mergeRatingsData(ratings, remoteNorm);
+    const changed = applyMerged(merged);
+    if (ratingsSignature(merged) !== ratingsSignature(remoteNorm)) await patchGist(token, id, ratingsPayload());
+    return changed;
+  }
+  function syncTimeLabel(iso) {
+    const full = formatCaptured(iso);
+    return full === "未知" ? "" : full.slice(11);
+  }
+  function syncPillClass() {
+    if (syncState === "syncing") return "busy";
+    if (syncState === "error") return "error";
+    if (syncConfig && syncConfig.gistId) return "ok";
+    return "";
+  }
+  function syncPillText() {
+    if (!syncConfig) return "云端同步：未连接";
+    if (syncState === "syncing") return "同步中…";
+    if (syncState === "error") return "同步异常";
+    if (syncConfig.lastSyncedAt) return "云端已同步 " + syncTimeLabel(syncConfig.lastSyncedAt);
+    return "云端同步：待同步";
+  }
+  function updateSyncStatusDom() {
+    const pill = document.getElementById("gist-sync-pill");
+    if (pill) {
+      pill.className = "sync-pill " + syncPillClass();
+      pill.textContent = syncPillText();
+    }
+  }
+  async function runSync(reason) {
+    if (!syncConfig || !syncConfig.token) return;
+    if (syncRunning) { syncRerun = true; return syncRunning; }
+    syncState = "syncing";
+    syncError = "";
+    updateSyncStatusDom();
+    syncRunning = (async () => {
+      let changed = false;
+      try {
+        if (!syncConfig.gistId) {
+          const found = await findExistingGist(syncConfig.token);
+          syncConfig.gistId = found ? found.id : await createSecretGist(syncConfig.token);
+          saveSyncConfig();
+        }
+        changed = await pullMergePatch(syncConfig.token, syncConfig.gistId);
+        syncConfig.lastSyncedAt = new Date().toISOString();
+        saveSyncConfig();
+        syncState = "ok";
+        if (reason === "manual") syncMessage = "已同步到云端（" + syncTimeLabel(syncConfig.lastSyncedAt) + " 东八区）。";
+      } catch (error) {
+        syncState = "error";
+        syncError = error && error.message ? error.message : "同步失败。本地评级不受影响。";
+      } finally {
+        syncRunning = null;
+      }
+      if (changed || syncState === "error" || reason === "manual" || reason === "connect") render();
+      else updateSyncStatusDom();
+      if (syncRerun) { syncRerun = false; scheduleSync(200); }
+    })();
+    return syncRunning;
+  }
+  function scheduleSync(delay) {
+    if (!syncConfig || !syncConfig.token) return;
+    if (syncTimer) clearTimeout(syncTimer);
+    syncTimer = setTimeout(() => { syncTimer = null; runSync("auto"); }, typeof delay === "number" ? delay : 600);
+  }
+  async function connectSync() {
+    const tokenInput = document.getElementById("gist-token");
+    const idInput = document.getElementById("gist-id");
+    const typed = tokenInput ? tokenInput.value.trim() : "";
+    const token = typed || (syncConfig && syncConfig.token) || "";
+    const manualId = idInput ? idInput.value.trim() : "";
+    if (!token) { syncMessage = ""; syncError = "请先粘贴 GitHub Token。"; render(); return; }
+    const previous = syncConfig;
+    syncConfig = { token, gistId: manualId || (previous && previous.token === token ? previous.gistId : ""), lastSyncedAt: "" };
+    syncTokenDraft = "";
+    syncGistDraft = "";
+    syncMessage = "";
+    syncError = "";
+    syncOpen = true;
+    saveSyncConfig();
+    await runSync("connect");
+    if (syncState === "ok") {
+      syncMessage = "已连接私有 Gist，并完成同步（" + syncTimeLabel(syncConfig.lastSyncedAt) + " 东八区）。其他设备粘贴同一个 Token 即可自动找到它。";
+      render();
+    }
+  }
+  function disconnectSync() {
+    if (syncTimer) { clearTimeout(syncTimer); syncTimer = null; }
+    syncConfig = null;
+    saveSyncConfig();
+    syncState = "off";
+    syncError = "";
+    syncTokenDraft = "";
+    syncGistDraft = "";
+    syncMessage = "已断开云同步。本机评级和云端私有 Gist 都没有删除。";
+    syncOpen = true;
+    render();
+  }
+  function syncPanelHtml() {
+    const connected = !!(syncConfig && syncConfig.gistId);
+    const gistShown = syncGistDraft || (syncConfig && syncConfig.gistId) || "";
+    const statusLine = !syncConfig
+      ? "当前：未连接。评级只保存在这个浏览器里。"
+      : syncState === "syncing" ? "当前：同步中…"
+      : syncState === "error" ? "当前：同步异常"
+      : "当前：已连接" + (syncConfig.lastSyncedAt ? "，上次同步 " + formatCaptured(syncConfig.lastSyncedAt) + "（东八区）" : "");
+    return '<details class="note sync-panel" id="gist-sync-panel"' + (syncOpen ? " open" : "") + '>'
+      + '<summary><strong>多设备云端同步（私有 GitHub Gist）</strong> · ' + esc(syncPillText()) + '</summary>'
+      + '<p>① 点这个链接：<a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=web3-alpha-board-sync" target="_blank" rel="noopener">生成只含 gist 权限的 GitHub Token</a>（已自动勾好 <code>gist</code> 权限，拉到底点 Generate token，复制后贴到下面）；② 新设备贴同一个 Token，会自动找到同一个私有 Gist，不用手动填 Gist ID。</p>'
+      + '<p class="meta">' + esc(statusLine) + ' Token 只保存在这台设备的浏览器里，不会写进导出文件或网页仓库。</p>'
+      + '<label>GitHub Token<span class="token-row"><input id="gist-token" type="' + (syncShowToken ? "text" : "password") + '" autocomplete="off" spellcheck="false" value="' + esc(syncTokenDraft) + '" placeholder="' + (syncConfig ? "已保存 Token（要更换时再贴新的）" : "粘贴 ghp_ 或 github_pat_ 开头的 Token") + '"><button type="button" id="gist-toggle-token">' + (syncShowToken ? "隐藏" : "显示") + '</button></span></label>'
+      + '<label>Gist ID（可选，连接后自动显示）<input id="gist-id" type="text" autocomplete="off" spellcheck="false" value="' + esc(gistShown) + '" placeholder="留空即可，自动查找或新建"></label>'
+      + '<div class="row">'
+      + '<button type="button" id="gist-connect">' + (connected && !syncTokenDraft ? "重新连接并同步" : "连接并同步") + '</button>'
+      + '<button type="button" id="gist-sync-now"' + (syncConfig ? "" : " disabled") + '>立即同步</button>'
+      + '<button type="button" id="gist-disconnect"' + (syncConfig ? "" : " disabled") + '>断开云同步</button>'
+      + '</div>'
+      + (syncError ? '<p class="sync-msg error">' + esc(syncError) + '</p>' : "")
+      + (syncMessage ? '<p class="sync-msg">' + esc(syncMessage) + '</p>' : "")
+      + '<p class="meta">评级、清除、迁移和导入后会自动同步；打开页面时也会自动拉取合并。在一台设备清除的评级，会同步清除其他设备上的同一条。</p>'
+      + '</details>';
+  }
+
   function loadSnapshot() {
     try {
       const parsed = JSON.parse(localStorage.getItem(SNAPSHOT_KEY) || "");
@@ -2875,7 +3238,9 @@
       const project = projects.find((item) => item.id === projectId);
       if (!record || !project) continue;
       delete ratings.ratings[oldId];
-      ratings.ratings[projectId] = { ...record, nameAtRating: project.name, aliases: unique([record.nameAtRating, ...(record.aliases || []), project.name, ...project.aliases, oldId]) };
+      markDeleted(oldId);
+      if (ratings.deleted) delete ratings.deleted[projectId];
+      ratings.ratings[projectId] = { ...record, updatedAt: new Date().toISOString(), nameAtRating: project.name, aliases: unique([record.nameAtRating, ...(record.aliases || []), project.name, ...project.aliases, oldId]) };
       migrations.push(`${project.name} 从 ${oldId} 接到 ${projectId}`);
     }
     for (const project of projects) {
@@ -2885,6 +3250,7 @@
     }
     if (migrations.length) banner = `评级已按项目身份接上：${migrations.join("；")}。`;
     saveRatings();
+    if (migrations.length) scheduleSync();
   }
   function setGrade(signal, grade) {
     const previous = ratings.ratings[signal.id];
@@ -2894,20 +3260,26 @@
       nameAtRating: signal.name,
       aliases: unique([...(previous?.aliases || []), previous?.nameAtRating, signal.name, ...signal.aliases]),
     };
+    if (ratings.deleted) delete ratings.deleted[signal.id];
     saveRatings();
     render();
+    scheduleSync();
   }
   function clearGrade(id) {
     delete ratings.ratings[id];
+    markDeleted(id);
     saveRatings();
     render();
+    scheduleSync();
   }
   function moveRating(fromId, toId, project) {
     const record = ratings.ratings[fromId];
     if (!record) return "找不到这条评级。";
     if (ratings.ratings[toId]) return "目标项目已经有评级。先清除目标上的评级，再迁移。";
     delete ratings.ratings[fromId];
-    ratings.ratings[toId] = { ...record, nameAtRating: project.name, aliases: unique([record.nameAtRating, ...(record.aliases || []), project.name, ...project.aliases, fromId]) };
+    markDeleted(fromId);
+    if (ratings.deleted) delete ratings.deleted[toId];
+    ratings.ratings[toId] = { ...record, updatedAt: new Date().toISOString(), nameAtRating: project.name, aliases: unique([record.nameAtRating, ...(record.aliases || []), project.name, ...project.aliases, fromId]) };
     saveRatings();
     return "";
   }
@@ -3015,6 +3387,10 @@
   }
 
   function render() {
+    const activeEl = document.activeElement;
+    const focusInfo = activeEl && (activeEl.id === "gist-token" || activeEl.id === "gist-id")
+      ? { id: activeEl.id, start: activeEl.selectionStart, end: activeEl.selectionEnd }
+      : null;
     const parsed = current();
     const root = document.getElementById("app");
     if (!parsed.ok) {
@@ -3041,10 +3417,11 @@
       <header>
         <p class="kicker">个人研究记录 · 不连接钱包 · 不是交易所或项目官网</p>
         <h1>Web3 新事物 Alpha 监控</h1>
+        <button type="button" id="gist-sync-pill" class="sync-pill ${syncPillClass()}" title="多设备云端同步设置">${esc(syncPillText())}</button>
         <p>看完一条信号后可以手动评一档：马上研究、观察列表或小机会。三档只能选一个，可以改，也可以清除。默认未评级。这个评级和自动状态、KOL 加分分开保存。</p>
         <div class="note">
-          <p>打开或刷新这个网页时，会自动拉取最新监控。评级写在这个浏览器本地，不会被覆盖。</p>
-          <p>换浏览器、换电脑、无痕窗口或清除站点数据后，要用导出的评级 JSON 才能找回。如果之前在本地文件里评过级，也请把那份备份导进来。</p>
+          <p>打开或刷新这个网页时，会自动拉取最新监控。评级写在这个浏览器本地，不会被监控数据覆盖。</p>
+          <p>想在手机和电脑上共用同一批评级：点顶部的「云端同步」，按提示连接你自己的私有 GitHub Gist，之后评级会自动多设备同步。没连接时，换浏览器、换电脑或清除站点数据后，要用导出的评级 JSON 才能找回。</p>
         </div>
       </header>
       <section class="stats">
@@ -3065,6 +3442,7 @@
       ${activeView.length ? signalTable(activeView, snapshot, false) : `<p class="empty">活跃列表里没有符合筛选的项目。${archivedView.length ? ` 归档里有 ${archivedView.length} 条。` : ""}</p>`}
       <details class="archive"><summary>归档 ${archivedView.length} 条，默认收起</summary>${archivedView.length ? signalTable(archivedView, snapshot, true) : `<p class="empty">归档里没有符合筛选的项目。</p>`}</details>
       ${orphans.length ? `<section class="note"><h2>评级还在，但当前快照没有相同 id</h2>${orphans.map(([id, record]) => `<div class="orphan"><p>${esc(gradeName(record.grade))} · ${esc(record.nameAtRating || id)}<br><span class="meta">${esc(id)}</span></p><select data-orphan="${esc(id)}"><option value="">选择要接上的项目</option>${projects.map((project) => `<option value="${esc(project.id)}">${esc(project.name)}</option>`).join("")}</select><button type="button" data-action="attach" data-id="${esc(id)}">接到所选项目</button><button type="button" data-action="drop" data-id="${esc(id)}">删除这条评级</button></div>`).join("")}</section>` : ""}
+      ${syncPanelHtml()}
       <section class="tools">
         <h2>数据与评级</h2>
         <div class="row">
@@ -3077,13 +3455,30 @@
         <label class="check"><input id="pin-import" type="checkbox" ${pinImport ? "checked" : ""}>固定这份导入。之后打开这个文件时，不用内嵌快照替换它。</label>
         <label>导入评级备份<input id="import-ratings" type="file" accept="application/json,.json"></label>
         <label class="check"><input id="replace-ratings" type="checkbox" ${replaceRatings ? "checked" : ""}>用备份替换全部评级。不勾选时，同一项目保留较新的一次。</label>
-        <p class="meta">线上数据每天 06:00 / 23:00（Asia/Shanghai）更新。原文件没有项目 id，页面按名称中的 @handle，否则按名称，派生 id。以后的监控文件如果自带 id，就以那个 id 为准。手动导入新的 state.json 只替换信号，不改已有评级。</p>
+        <p class="meta">线上数据每天 06:00 / 16:00 / 23:00（Asia/Shanghai）更新。原文件没有项目 id，页面按名称中的 @handle，否则按名称，派生 id。以后的监控文件如果自带 id，就以那个 id 为准。手动导入新的 state.json 只替换信号，不改已有评级。</p>
       </section>`;
+    if (focusInfo) {
+      const el = document.getElementById(focusInfo.id);
+      if (el) {
+        el.focus();
+        try { if (focusInfo.start !== null) el.setSelectionRange(focusInfo.start, focusInfo.end); } catch (error) {}
+      }
+    }
   }
 
   document.getElementById("app").addEventListener("click", (event) => {
     const button = event.target.closest("button");
     if (!button) return;
+    if (button.id === "gist-sync-pill") {
+      syncOpen = true;
+      const panel = document.getElementById("gist-sync-panel");
+      if (panel) { panel.open = true; panel.scrollIntoView({ behavior: "smooth", block: "start" }); }
+      return;
+    }
+    if (button.id === "gist-toggle-token") { syncShowToken = !syncShowToken; render(); return; }
+    if (button.id === "gist-connect") { connectSync(); return; }
+    if (button.id === "gist-sync-now") { syncMessage = ""; runSync("manual"); return; }
+    if (button.id === "gist-disconnect") { disconnectSync(); return; }
     if (button.dataset.filter) {
       const value = button.dataset.value;
       if (button.dataset.filter === "type") {
@@ -3108,6 +3503,7 @@
       const error = moveRating(button.dataset.id, target.id, target);
       banner = error || `已把评级接到「${target.name}」。`;
       render();
+      if (!error) scheduleSync();
     }
     if (button.id === "refresh-live") {
       refreshLive(false);
@@ -3122,7 +3518,12 @@
       render();
     }
   });
+  document.getElementById("app").addEventListener("toggle", (event) => {
+    if (event.target && event.target.id === "gist-sync-panel") syncOpen = event.target.open;
+  }, true);
   document.getElementById("app").addEventListener("input", (event) => {
+    if (event.target.id === "gist-token") { syncTokenDraft = event.target.value; return; }
+    if (event.target.id === "gist-id") { syncGistDraft = event.target.value; return; }
     if (event.target.id !== "query") return;
     filters.query = event.target.value;
     const start = event.target.selectionStart;
@@ -3152,14 +3553,23 @@
     }
     if (json.signals || json.archivedSignals) { banner = "这是监控数据，不是评级备份。请用「更新监控数据」。"; render(); return; }
     if (!json.ratings || typeof json.ratings !== "object") { banner = "评级文件里没有 ratings 对象。"; render(); return; }
-    if (replaceRatings) ratings = { ...emptyRatings(), ratings: {} };
-    for (const [id, record] of Object.entries(json.ratings)) {
-      if (!record || !["research", "watchlist", "small"].includes(record.grade)) continue;
-      const existing = ratings.ratings[id];
-      if (!replaceRatings && existing && existing.updatedAt && (!record.updatedAt || compareTime(record.updatedAt, existing.updatedAt) < 0)) continue;
-      ratings.ratings[id] = { grade: record.grade, updatedAt: record.updatedAt || "", nameAtRating: record.nameAtRating || id, aliases: unique([record.nameAtRating, ...(record.aliases || [])]) };
+    if (replaceRatings) {
+      const incoming = toRatingsData(json);
+      const now = new Date().toISOString();
+      const deleted = { ...incoming.deleted };
+      for (const id of Object.keys(ratings.ratings || {})) {
+        if (!incoming.ratings[id] && !deleted[id]) deleted[id] = now;
+      }
+      for (const id of Object.keys(ratings.deleted || {})) {
+        if (!incoming.ratings[id] && !deleted[id]) deleted[id] = ratings.deleted[id];
+      }
+      ratings = { ...emptyRatings(), ratings: incoming.ratings, deleted };
+    } else {
+      const merged = mergeRatingsData(ratings, json);
+      ratings = { ...ratings, ratings: merged.ratings, deleted: merged.deleted };
     }
     saveRatings();
+    scheduleSync();
     banner = replaceRatings ? `已用 ${file.name} 替换这个浏览器里的评级。` : `已把 ${file.name} 并入这个浏览器里的评级。`;
     render();
   });
@@ -3169,6 +3579,10 @@
   origin = initial.origin;
   render();
   refreshLive(true);
+  if (syncConfig && syncConfig.token) runSync("load");
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && syncConfig && syncConfig.token && !syncRunning) scheduleSync(300);
+  });
 })();
 
 </script>
