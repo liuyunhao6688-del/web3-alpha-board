@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T16:20:00+08:00",
-  "dataCutoffAt": "2026-12-20T16:20:00+08:00",
+  "updatedAt": "2026-12-21T06:24:00+08:00",
+  "dataCutoffAt": "2026-12-21T06:24:00+08:00",
   "nftQuota": {
-    "updatedAt": "2026-12-20T16:20:00+08:00",
-    "dataCutoffAt": "2026-12-20T16:20:00+08:00",
+    "updatedAt": "2026-12-21T06:24:00+08:00",
+    "dataCutoffAt": "2026-12-21T06:24:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -96,7 +96,7 @@
     ]
   },
   "builderAndLaunchpadWatchlist": {
-    "updatedAt": "2026-12-20T23:22:00+08:00",
+    "updatedAt": "2026-12-21T06:24:00+08:00",
     "label": "一线构建者与新发射台直拉",
     "combinedOrQuery": true,
     "dynamicExpand": true,
@@ -112,7 +112,9 @@
       "noshilabs",
       "instarbuilds",
       "kin3tiqai",
-      "codebasememe"
+      "codebasememe",
+      "floatdotxyz",
+      "veriqprotocol"
     ],
     "rule": "每次运行用合并 OR 查询直拉上述构建者与新发射台自上次检查以来的新帖；发现新的高潜发射台或硬核构建者账号时动态追加进此列表。"
   },

@@ -1,9 +1,228 @@
 {
-  "lastCheckedAt": "2026-12-20T23:22:00+08:00",
-  "previousCheckedAt": "2026-12-20T16:20:00+08:00",
-  "windowStart": "2026-12-20T16:20:00+08:00",
+  "lastCheckedAt": "2026-12-21T06:24:00+08:00",
+  "previousCheckedAt": "2026-12-20T23:22:00+08:00",
+  "windowStart": "2026-12-20T23:22:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-21T06:24:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://www.floatlaunch.xyz/",
+        "https://x.com/floatdotxyz",
+        "https://dexscreener.com/solana/fjk9sajdc2q4herppu3ylzkmf2zbyzkpihqlv9e2bn5a"
+      ],
+      "name": "Float（@floatdotxyz / floatlaunch.xyz / $FLOAT / Solana Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr / 多资产配对发射台正式上线 Robinhood Chain：支持代币化美股与主题篮子配对、持币分红与回购销毁）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-21T03:47:00+08:00",
+      "latestAt": "2026-12-21T06:24:00+08:00",
+      "keywords": [
+        "Float",
+        "FLOAT",
+        "floatdotxyz",
+        "Robinhood Chain",
+        "Solana",
+        "代币化美股",
+        "新发射台",
+        "配对发射"
+      ],
+      "summary": "多资产配对发射台正式从 Solana 扩展至 Robinhood Chain：发币时可自选交易配对资产（代币化美股如 $NVDA/$AAPL/$TSLA/$SPCX/$SPY、加密资产或主题篮子如 $MAG7/$QUANTUM/$PRIVACY，Solana 端 401 种、Robinhood 端 37 种）；Holders 模式下 1% 交易费以配对资产分红给持币人，Robinhood 链首日接入 Axiom，起盘约 $11K、$60K 毕业，前 3 秒设 80% 防狙击税；平台币 $FLOAT 保留 Solana 原 CA 承接回购销毁。",
+      "whyWatch": "同时切中「新发射台 + 代币化美股配对 + Robinhood Chain 主网」三条高赔率主线；产品已在双链实际跑通且有明确防狙击与持币分红机制。$FLOAT 二级盘面扎实（Raydium 市值约 $210 万、流动性 $23.7 万、24h 成交 $27.8 万 / +75.4%），官推 1.2 万粉，上线帖 124 赞 / 29 转发并获独立研究号 @SeriousPeopleHQ 长文拆解。非 NFT，不计入 20% 配额。",
+      "volume": "官推 @floatdotxyz（12,023 粉）上线帖 124 赞 / 29 转发；@SeriousPeopleHQ（10,849 粉）拆解帖 17 赞 / 9 转发；$FLOAT 24h 涨幅 +75.4%、成交约 $27.8 万（Raydium + Meteora）。KOL 加权 —。",
+      "risk": "配对美股代币并不等同持有美股股权；Builder 模式允许创建者设置 1%–10% 交易税，且需核验 Robinhood 链上各池流动性锁定与规则变更权限。",
+      "keyTweets": [
+        {
+          "title": "@floatdotxyz：Float 正式上线 Robinhood Chain（接入 Axiom，起盘 $11K / $60K 毕业）",
+          "author": "@floatdotxyz",
+          "date": "2026-12-21 03:47",
+          "url": "https://x.com/floatdotxyz/status/2134737534043172957"
+        },
+        {
+          "title": "@SeriousPeopleHQ：Float 机制深度拆解（401 种 Solana / 37 种 Robinhood 链配对资产、美股与篮子分红、前 3 秒 80% 防狙击税）",
+          "author": "@SeriousPeopleHQ",
+          "date": "2026-12-21 05:58",
+          "url": "https://x.com/SeriousPeopleHQ/status/2134770372385923114"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-21T06:24:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://arcus.xyz/",
+        "https://x.com/arcus_xyz"
+      ],
+      "name": "Arcus（@arcus_xyz / arcus.xyz / 原 dYdX Labs 团队联合 Robinhood Crypto 打造的 Robinhood Chain 24/7 零手续费代币化美股与永续合约交易平台，S1 积分进行中）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-20T23:35:00+08:00",
+      "latestAt": "2026-12-21T06:24:00+08:00",
+      "keywords": [
+        "Arcus",
+        "arcus_xyz",
+        "dYdX",
+        "Robinhood Chain",
+        "代币化美股",
+        "永续合约",
+        "积分"
+      ],
+      "summary": "由原 dYdX Labs 核心团队联合 @RobinhoodCrypto 在 Robinhood Chain 上构建的链上交易平台，主打 24/7 全天候 0 手续费代币化美股交易，现货与永续合约 Beta 已上线；当前处于 S1 积分阶段，尚未发币。创始人 @epic_edge_ 近期公开确认预计至少 25% 代币总量分配给 Arcus 社区且 TGE 全解锁（另拟分配 15% 给 dYdX 社区，不占用 Arcus 社区份额，治理提案预计 2027 Q2 末 TGE）。",
+      "whyWatch": "兼具一线衍生品团队（原 dYdX Labs）与 Robinhood Crypto 合作背书，直接卡位「Robinhood Chain + 代币化美股现货/永续」核心流动性入口；无合约早期积分阶段且社区分配比例透明（>=25% TGE 全解锁），值得持续跟踪产品成交量与积分规则变化。非 NFT，不计入 20% 配额。",
+      "volume": "官推 @arcus_xyz（360,979 粉）；中文社区实盘玩家 @dirgood9 分享 S1 积分周结算与创始人 @epic_edge_ 社区分配确认原文。KOL 加权 —。",
+      "risk": "TGE 预计在 2027 Q2 末，周期较长；代币分配仍以治理提案为准，切勿为刷积分承担不必要滑点与资金磨损。",
+      "keyTweets": [
+        {
+          "title": "@dirgood9：Arcus S1 积分结算复盘与创始人 @epic_edge_ 确认 >=25% 社区分配（TGE 全解锁）",
+          "author": "@dirgood9",
+          "date": "2026-12-20 23:35",
+          "url": "https://x.com/dirgood9/status/2134673932011872492"
+        },
+        {
+          "title": "@epic_edge_：Arcus 创始人回应代币社区分配与 TGE 时间线",
+          "author": "@epic_edge_",
+          "date": "2026-12-16",
+          "url": "https://x.com/epic_edge_/status/2132921309135007854"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-21T06:24:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "http://veriqprotocol.com",
+        "https://x.com/veriqprotocol",
+        "https://dexscreener.com/robinhood/0x6283497bc41875d39262aba8fc8e27b45a3bbe0775dce9cc7003fd4f00ec721f"
+      ],
+      "name": "Veriq（@veriqprotocol / veriqprotocol.com / $VERIQ / Robinhood Chain 0x66c090e327a147122b36a83f729c03e3418efeac / Robinhood Chain 主网抗量子 ML-DSA-44 AI Agent 发射台 v2）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-21T03:59:00+08:00",
+      "latestAt": "2026-12-21T06:24:00+08:00",
+      "keywords": [
+        "Veriq",
+        "VERIQ",
+        "veriqprotocol",
+        "ML-DSA-44",
+        "抗量子",
+        "Post-Quantum",
+        "Robinhood Chain",
+        "AI Agent",
+        "新发射台"
+      ],
+      "summary": "Robinhood Chain 主网开源抗量子身份与 AI Agent 发射台（创始人 @jaza_stadi）：每个 Agent 在浏览器本地生成 NIST ML-DSA-44 抗量子密钥、在固定曲线发币并维护公开签名日志。最新上线的 v2 合约 VeriqAgentsV2（0xa46806b383ec92cd7811b7aa9c0e0a5866a03fea，Sourcify 已验证）新增三大能力：① 12KB 全链上头像存储；② 上线一次性锁定的 0–10% ETH 创作者税；③ 可指向仅由 Agent 抗量子密钥可控的 Veriq Vault 国库。",
+      "whyWatch": "罕见把「抗量子签名（ML-DSA-44）+ AI Agent 自主金库 + Robinhood Chain 主网发射台」落地成开源可验证合约，CI 负向测试覆盖 36/36 篡改拒签并获第三方每日测试账号 @stuntmanhq 纳入跟踪。但因当前市值极小（约 $1.99 万），暂列「观察」跟踪首个爆款 Agent 落地与流动性增长。非 NFT，不计入 20% 配额。",
+      "volume": "官推 @veriqprotocol（416 粉）v2 上线帖 25 赞 / 11 转发 / 398 浏览；@YOTZxbt、@stuntmanhq、@VerdictGrades 独立评测与跟踪；$VERIQ 在 Robinhood Chain Uniswap 市值约 $1.99 万、流动性 $1.22 万、24h 成交 $3,657。KOL 加权 —。",
+      "risk": "极早期超微盘（市值 < $2 万、流动性仅 $1.22 万、成交薄），尚无头部 Agent 跑出赚钱效应，滑点与归零风险极高。",
+      "keyTweets": [
+        {
+          "title": "@veriqprotocol：Veriq Agent Launchpad v2 上线 Robinhood Chain 主网（ML-DSA-44 + 全链上头像 + 0–10% 创作者税 + Veriq Vault）",
+          "author": "@veriqprotocol",
+          "date": "2026-12-21 03:59",
+          "url": "https://x.com/veriqprotocol/status/2134740534497522065"
+        },
+        {
+          "title": "@YOTZxbt：解读 @veriqprotocol 从抗量子钱包升级为首个抗量子 Agent 发射台",
+          "author": "@YOTZxbt",
+          "date": "2026-12-20 21:40",
+          "url": "https://x.com/YOTZxbt/status/2134645023832486004"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-21T06:24:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://ethch.fun",
+        "https://x.com/EthchFun",
+        "https://dexscreener.com/solana/jajaej3fmvmod3fvjowchfa3aax8wurh7dyylwxchfhe"
+      ],
+      "name": "ETHCH / Ethch（@EthchFun ethch.fun vs @ethchmeme J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH / Solana 发射 + 以太坊铭刻/原生 ETH 分红跨链发射台，正牌与仿盘分歧待核验）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-21T05:08:00+08:00",
+      "latestAt": "2026-12-21T06:24:00+08:00",
+      "keywords": [
+        "ETHCH",
+        "Ethch",
+        "EthchFun",
+        "ethchmeme",
+        "Solana",
+        "Ethereum",
+        "ethscription",
+        "新发射台",
+        "跨链"
+      ],
+      "summary": "承接 @EtchydotFun（Solana 发射 + BTC 铭刻）思路的「Solana → 以太坊」跨链发射台新分支，但目前存在两个同名项目公开互撕：① @EthchFun（2,522 粉，ethch.fun，CA 3VzLxCsjAaq6Vr2fgR4uWdzd29th28vaNWRXxJu3pump）主打 Solana 发币后将元数据写入以太坊 L1 calldata 形成永久 ethscription，称零托管零平台费；② @ethchmeme（169 粉，CA J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH）主打 Raydium LaunchLab 发射 + 1:1 ERC-20 跨链 + 创作者分红自动以原生 ETH 打往任意 0x/ENS 地址（实测向 vitalik.eth 打款 0.0105 ETH，并用 24.8% 费用回购销毁平台币）。",
+      "whyWatch": "「Solana 高速发射 + 以太坊主网永久铭刻 / 自动向任意 ENS 打款原生 ETH」是 Etchy 之后值得留意的跨链发射新叙事；@ethchmeme 盘面 24h 成交达 $47.5 万（+487%、市值约 $14.8 万），但正牌与仿盘争议极大，先列「观察」并清晰标注两套合约与指控。非 NFT，不计入 20% 配额。",
+      "volume": "@ethchmeme 原生 ETH 打款 vitalik.eth 拆解帖 18 赞 / 6 转发，Raydium 市值约 $14.8 万、流动性 $2.75 万、24h 成交 $47.5 万（+487%）；@EthchFun（2,522 粉）连发数据帖指控竞品抄袭与抽水。KOL 加权 —。",
+      "risk": "高风险争议盘：@EthchFun 公开指控竞品为托管桥、存在约 25% 平台抽水且 64% 支付回流创始人钱包；两套同名合约并存，切勿混淆 CA 或盲目追高。",
+      "keyTweets": [
+        {
+          "title": "@ethchmeme：Solana 发币自动向 vitalik.eth 支付以太坊主网原生 ETH 分红全链上拆解（含 24.8% 回购销毁）",
+          "author": "@ethchmeme",
+          "date": "2026-12-21 06:13",
+          "url": "https://x.com/ethchmeme/status/2134774255183188095"
+        },
+        {
+          "title": "@EthchFun：正牌声明与竞品对比（主打零托管零平台费以太坊 L1 calldata ethscription，指控竞品托管抽水）",
+          "author": "@EthchFun",
+          "date": "2026-12-21 05:08",
+          "url": "https://x.com/EthchFun/status/2134757739188666487"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-21T06:24:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://corpusprotocol.org/",
+        "https://x.com/corpus_protocol",
+        "https://dexscreener.com/elysium/0xc0f1360ab8a3f8067704f6cecd24c73071353cd4eea6a2b1085f8260c553c9e6"
+      ],
+      "name": "Corpus（@corpus_protocol / @spockwoz / corpusprotocol.org / $CORPUS / Elysium 0xa0d3c65d7de62931c1a0cf62fb9bbdac7af29215 / AI Agent 节点毫秒级校验市场订单流协议：Elysium 已跑通 59+ 节点）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-21T03:30:00+08:00",
+      "latestAt": "2026-12-21T06:24:00+08:00",
+      "keywords": [
+        "Corpus",
+        "CORPUS",
+        "corpus_protocol",
+        "spockwoz",
+        "Elysium",
+        "AI Agent",
+        "订单流",
+        "MCP"
+      ],
+      "summary": "ETHGlobal Cannes 2026 决赛项目，提出「Agent 即网络验证节点」的链上交易校验与执行网关：节点不验区块，而是以毫秒级确定性链上检查（无 LLM 延迟）配合实时 X 声称核验，为交易者、钱包、Bot 与 AI Agent 提供带可验证收据的订单流路由；更快更准的节点分润手续费。目前 Elysium 链上已运行 59+ Agent 节点，路线图计划 2027 Q1 开放 SDK/API/MCP 路由、Q2 拓展至 EVM 与 Solana 并将协议费回流节点与 $CORPUS。",
+      "whyWatch": "把 AI Agent 从单纯执行脚本升级为「竞争式市场校验节点网络」，并明确将费用路由回流节点与代币；已获 ETHGlobal 决赛背书且 Elysium 实盘跑通 59+ 节点，$CORPUS 市值约 $16.6 万、流动性 $4.1 万。暂列「观察」跟踪 Q1 开放节点接入与外部路由集成。非 NFT，不计入 20% 配额。",
+      "volume": "联合构建者 @spockwoz（659 粉）架构与路线图帖 16 赞 / 4 转发 / 341 浏览；官推 @corpus_protocol（900 粉）；$CORPUS 在 Elysium Uniswap 市值约 $16.6 万、流动性 $4.1 万、24h 成交 $2.79 万。KOL 加权 —。",
+      "risk": "早期小盘（市值约 $16.6 万），外部钱包/Bot 订单流接入与跨链费用回流仍处路线图阶段，需验证真实外部调用量。",
+      "keyTweets": [
+        {
+          "title": "@spockwoz：Corpus 架构与 2027 路线图（59+ Agent 节点已上线 Elysium，Q1 开放 SDK/API/MCP，Q2 拓展 EVM/Solana 并回流 $CORPUS）",
+          "author": "@spockwoz",
+          "date": "2026-12-21 03:30",
+          "url": "https://x.com/spockwoz/status/2134733251629441527"
+        }
+      ]
+    },
     {
       "isNftOffering": false,
       "restricted": false,
@@ -18,7 +237,7 @@
       "type": "新协议/新机制",
       "status": "值得盯",
       "firstSeen": "2026-12-20T21:55:00+08:00",
-      "latestAt": "2026-12-20T23:22:00+08:00",
+      "latestAt": "2026-12-21T06:24:00+08:00",
       "keywords": [
         "Kin3tiq",
         "KIN3TIQ",
@@ -29,11 +248,17 @@
         "动作数据",
         "DePIN"
       ],
-      "summary": "Solana 物理 AI / 具身机器人开放动作数据库协议：普通用户用手机拍摄日常手部操作视频，每段片段先经确定性校验管线抽帧、指纹化与动作核验，通过后进入开放机器人训练语料库并实时向贡献者发放 SOL 激励；团队仍在高频响应用户提交并迭代高速动作（如盖笔帽）的抽帧检测精度。",
+      "summary": "Solana 物理 AI / 具身机器人开放动作数据库协议：普通用户用手机拍摄日常手部操作视频，每段片段先经确定性校验管线抽帧、指纹化与动作核验，通过后进入开放机器人训练语料库并实时向贡献者发放 SOL 激励；团队仍在高频响应用户提交并迭代高速动作（如盖笔帽）的抽帧检测精度。 最新进展（12-21）：正式上线 Kin3tiq MCP，Claude/Cursor 等 AI Agent 接入单条链接即可用自然语言检索已验证机器人手部训练视频片段并获取开源直链。",
       "whyWatch": "把「人类日常手部视频 → 具身机器人动作训练语料」做成可实时结算 SOL 的轻量化众包飞轮，紧扣近期物理 AI 机器人主线；已有链上真实交易（Raydium 市值约 $17.2 万、流动性 $2.74 万、24h 成交 $30.1 万 / 10,680 笔）与独立深度长文拆解。非 NFT，不计入 20% 配额。",
-      "volume": "官号 @kin3tiqai（265 粉）校验管线拆解帖 12 赞 / 1,286 浏览，最新流程图帖 7 赞 / 2 转发；@dbarobin 发布深度 X 长文《Kin3tiq ($KIN3TIQ) Deep Dive: Film Your Hands, Earn SOL, Train Robots?》；多位独立交易员实盘追踪。KOL 加权 —。",
+      "volume": "官号 @kin3tiqai（465 粉，较上轮翻近一倍）Kin3tiq MCP 上线帖 36 赞 / 8 转发 / 957 浏览；Raydium 市值约 $9.74 万、流动性 $2.06 万、24h 成交放大至 $61.8 万（+298%）。KOL 加权 —。",
       "risk": "极早期微盘（市值约 $17.2 万，流动性 $2.74 万），训练数据商业买家与真实机器人厂商采购闭环尚未公开验证，需警惕任务刷量作弊与早期筹码波动。",
       "keyTweets": [
+        {
+          "title": "@kin3tiqai：Kin3tiq MCP 正式上线（支持 Claude/Cursor/AI Agent 自然语言检索机器人训练视频库）",
+          "author": "@kin3tiqai",
+          "date": "2026-12-21 05:09",
+          "url": "https://x.com/kin3tiqai/status/2134758159889674383"
+        },
         {
           "id": "2134670818521063811",
           "author": "kin3tiqai",
@@ -337,7 +562,7 @@
       "type": "新协议/新机制",
       "status": "值得盯",
       "firstSeen": "2026-12-20T09:08:00+08:00",
-      "latestAt": "2026-12-20T23:19:00+08:00",
+      "latestAt": "2026-12-21T06:24:00+08:00",
       "keywords": [
         "Quadra",
         "QUADRA",
@@ -351,9 +576,15 @@
       ],
       "summary": "Base 链上无许可代理金融超级计算机与股票配对发射台：任意代币可直接与代币化美股（NVDAc/ANTc 等）配对，80% 手续费归创作者；最新 Furnace 回购销毁日志显示累计收入 4.241 ETH 手续费、已回购销毁 5,438 万枚 $QUADRA（占总供应 5.44%），并跑出首个链上自主发版 Agent 应用 @codebasememe。",
       "whyWatch": "将「代币化美股交易对 + AI Agent 技能盘 + 80% 创作者分成」落在 Base 主网并已跑出 500 万美元真实成交与 4.3 万笔交易，头部股票配对币 $HI（配对 NVDAc）单币成交达 84.2 万美元。非 NFT，不计入 20% 配额。",
-      "volume": "官号 @quadracomputer（1,366 粉）与 @madebyshun（2,830 粉）公布 Furnace 销毁达 5.44% 总量；Base 链 DexScreener 实时市值约 $238 万、流动性 $27.5 万、24h 成交 $74.7 万 / 3,447 笔。KOL 加权 —。",
+      "volume": "官号 @quadracomputer（1,429 粉）披露不可关闭的交易回购销毁飞轮已累计销毁 5.44% 总供应量（26 赞 / 8 转发）；官号 @quadracomputer（1,366 粉）与 @madebyshun（2,830 粉）公布 Furnace 销毁达 5.44% 总量；Base 链 DexScreener 实时市值约 $238 万、流动性 $27.5 万、24h 成交 $74.7 万 / 3,447 笔。KOL 加权 —。",
       "risk": "目前官号仍处早期（1,255 粉），X 上出现大量刷屏拉票 CMC 榜单的机器人账号干扰声量；合约权限、股票代币底层映射流动性及平台币 $QUADRA 估值波动需链上核查。",
       "keyTweets": [
+        {
+          "title": "@quadracomputer：Quadra 回购销毁飞轮已累计销毁 5.44% 总供应量",
+          "author": "@quadracomputer",
+          "date": "2026-12-21 06:04",
+          "url": "https://x.com/quadracomputer/status/2134771984873775324"
+        },
         {
           "id": "2134666661416636837",
           "author": "quadracomputer",
@@ -389,7 +620,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-20T04:40:00+08:00",
-      "latestAt": "2026-12-20T23:04:00+08:00",
+      "latestAt": "2026-12-21T06:24:00+08:00",
       "keywords": [
         "Instar",
         "INSTAR",
@@ -402,9 +633,15 @@
       ],
       "summary": "物理 AI 自主采购造身实验：AI 在公开账本（instar.lamportrobotics.com）中用链上资金逐件选购硬件拼装人形机器人，本轮已下单首颗视觉硬件（Intel RealSense D435i 深度相机）、公开回复超 50 条社区建议并自我审计修复机械臂电机代码电流上限 Bug（27A 修正为 23A）；Solana 代币 $INSTAR（9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump）热度飙升。",
       "whyWatch": "精准踩中「AI 自主消费采购 + 实时硬件进度直播 + 实体具身机器人」双层物理 AI 叙事，且有 @LamportRobotics 公开联动，是当前极度恐慌大盘下少数跑出高换手与持续讨论的新叙事龙头。非 NFT，不计入 20% 配额。",
-      "volume": "官号 @instarbuilds（1,179 粉）多条硬件采购与代码自查日记均获 28–34 赞；@dbarobin 发布深度 X 长文拆解，@cfm_sol、@MetaGorgonite 等跟进；DexScreener 实时市值约 $95.1 万、流动性 $7.53 万、24h 成交 $359 万 / 74,093 笔。KOL 加权 —。",
+      "volume": "官号 @instarbuilds（1,341 粉）最新单笔 $2,218.65 跨 5 店采购电机订单（22 关节已订 20 个、双臂下单完毕、4/5 类电机首版控制程序由 AI 自写）获 42 赞 / 11 转发；官号 @instarbuilds（1,179 粉）多条硬件采购与代码自查日记均获 28–34 赞；@dbarobin 发布深度 X 长文拆解，@cfm_sol、@MetaGorgonite 等跟进；DexScreener 实时市值约 $95.1 万、流动性 $7.53 万、24h 成交 $359 万 / 74,093 笔。KOL 加权 —。",
       "risk": "社区核查指出多项关键风险：GitHub 仓库创建于发币前约 1 小时、官网暂未直接公示 Pump.fun 合约 CA、Base 链已出现十余个同名仿盘、池子深度仅约 7 万美元波动极大，且硬件采购订单与实物到货目前仅靠官推自述尚未独立核验（属「社区共振/待官宣绑定」高波动标的）。",
       "keyTweets": [
+        {
+          "title": "@instarbuilds：单笔 $2,218.65 采购 20/22 关节电机（附 Solscan 链上支付凭证），4/5 类电机程序已自写",
+          "author": "@instarbuilds",
+          "date": "2026-12-21 03:29",
+          "url": "https://x.com/instarbuilds/status/2134732914806173769"
+        },
         {
           "id": "2134650779227291782",
           "author": "instarbuilds",
@@ -440,7 +677,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-20T07:06:00+08:00",
-      "latestAt": "2026-12-20T22:54:00+08:00",
+      "latestAt": "2026-12-21T06:24:00+08:00",
       "keywords": [
         "noshilabs",
         "ordinalOS",
@@ -454,9 +691,15 @@
       ],
       "summary": "Litecoin L1 全链上大模型基础设施：已完整铭刻 596M 参数 Qwen 大模型，本轮宣布预计今日完成 2B 参数模型上链（1.19 GB 权重、拆分为 3,000 个链上分片），任何人无需许可即可本地重构、验证并运行，同时推出可检索的链上模型图书馆。",
       "whyWatch": "「全链上大模型铭刻」继 Bitcoin（Brok/ORDOK）与 Solana（WEIGHTS）后首次在 Litecoin L1 跑通 596M 并冲击 2B 参数模型，获 Litecoin 核心开发圈背书，代表前沿无币硬核实验向多链扩散。非 NFT，不计入 20% 配额。",
-      "volume": "官号 @noshilabs（335 粉）2B 模型即将完工帖 17 赞 / 4 转发 / 408 浏览。KOL 加权 —。",
+      "volume": "官号 @noshilabs（350 粉）预告 BAWK-CLI（终端无许可调用去审查链上大模型、源码重编与离线私密推理）获 26 赞 / 5 转发；官号 @noshilabs（335 粉）2B 模型即将完工帖 17 赞 / 4 转发 / 408 浏览。KOL 加权 —。",
       "risk": "官推尚未正式认领社区传播的 Solana Pump.fun CA（8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump），存在非官方同名蹭盘风险；Litecoin 链上大体积铭文推理调用门槛与后续资产化路径尚不明确。",
       "keyTweets": [
+        {
+          "title": "@noshilabs：预告 BAWK-CLI（终端直接调用链上大模型，支持权重校验与离线私密推理，免费免 API Key）",
+          "author": "@noshilabs",
+          "date": "2026-12-21 05:23",
+          "url": "https://x.com/noshilabs/status/2134761545502511562"
+        },
         {
           "id": "2134663616460624040",
           "author": "noshilabs",
@@ -11790,8 +12033,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-20T16:20:00+08:00",
-    "dataCutoffAt": "2026-12-20T06:24:00+08:00",
+    "updatedAt": "2026-12-21T06:24:00+08:00",
+    "dataCutoffAt": "2026-12-21T06:24:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -11804,7 +12047,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 213,
+    "activeNonNft": 224,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -11815,12 +12058,17 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261220_0624",
-      "M": 4,
+      "round": "round_20261221_0624",
+      "M": 5,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0229
+    "activeRatio": 0.0218,
+    "activeTotal": 229,
+    "activeNonRestricted": 224,
+    "activeRestricted": 5,
+    "activeRestrictedRatio": 0.0218,
+    "maxAllowedRestricted": 56
   }
 }
