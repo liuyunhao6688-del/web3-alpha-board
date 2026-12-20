@@ -1,9 +1,282 @@
 {
-  "lastCheckedAt": "2026-12-20T16:20:00+08:00",
-  "previousCheckedAt": "2026-12-20T06:24:00+08:00",
-  "windowStart": "2026-12-20T06:24:00+08:00",
+  "lastCheckedAt": "2026-12-20T23:22:00+08:00",
+  "previousCheckedAt": "2026-12-20T16:20:00+08:00",
+  "windowStart": "2026-12-20T16:20:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T23:22:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://x.com/kin3tiqai",
+        "https://dexscreener.com/solana/h1vvuzv4z3hr1gv7yu8zbbezbxpgu4syorzhfghtxddm"
+      ],
+      "name": "Kin3tiq（@kin3tiqai / $KIN3TIQ / 9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY / Solana 具身机器人视觉动作数据众包协议：手机拍摄手部日常操作经逐帧确定性校验后入库训练语料并实时赚取 SOL）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-20T21:55:00+08:00",
+      "latestAt": "2026-12-20T23:22:00+08:00",
+      "keywords": [
+        "Kin3tiq",
+        "KIN3TIQ",
+        "kin3tiqai",
+        "Solana",
+        "Physical AI",
+        "具身机器人",
+        "动作数据",
+        "DePIN"
+      ],
+      "summary": "Solana 物理 AI / 具身机器人开放动作数据库协议：普通用户用手机拍摄日常手部操作视频，每段片段先经确定性校验管线抽帧、指纹化与动作核验，通过后进入开放机器人训练语料库并实时向贡献者发放 SOL 激励；团队仍在高频响应用户提交并迭代高速动作（如盖笔帽）的抽帧检测精度。",
+      "whyWatch": "把「人类日常手部视频 → 具身机器人动作训练语料」做成可实时结算 SOL 的轻量化众包飞轮，紧扣近期物理 AI 机器人主线；已有链上真实交易（Raydium 市值约 $17.2 万、流动性 $2.74 万、24h 成交 $30.1 万 / 10,680 笔）与独立深度长文拆解。非 NFT，不计入 20% 配额。",
+      "volume": "官号 @kin3tiqai（265 粉）校验管线拆解帖 12 赞 / 1,286 浏览，最新流程图帖 7 赞 / 2 转发；@dbarobin 发布深度 X 长文《Kin3tiq ($KIN3TIQ) Deep Dive: Film Your Hands, Earn SOL, Train Robots?》；多位独立交易员实盘追踪。KOL 加权 —。",
+      "risk": "极早期微盘（市值约 $17.2 万，流动性 $2.74 万），训练数据商业买家与真实机器人厂商采购闭环尚未公开验证，需警惕任务刷量作弊与早期筹码波动。",
+      "keyTweets": [
+        {
+          "id": "2134670818521063811",
+          "author": "kin3tiqai",
+          "createdAt": "2026-12-20T23:22:00+08:00"
+        },
+        {
+          "id": "2134643831328903456",
+          "author": "kin3tiqai",
+          "createdAt": "2026-12-20T21:35:00+08:00"
+        },
+        {
+          "id": "2134656089354559909",
+          "author": "dbarobin",
+          "createdAt": "2026-12-20T22:24:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T23:22:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://www.codebase.meme",
+        "https://dexscreener.com/base/0x3a47ab6796acb726f4e5993fa086312a33de419b8d4d65794e14c65696652218"
+      ],
+      "name": "Codebase（@codebasememe / codebase.meme / $CODE / Base 0xb2000000000000000000004142e2a7f3734b2487 / 基于 Quadra 池子的「一币一自主开发 Agent」应用发射台：交易手续费驱动 AI 持续迭代版本并公开对比）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "firstSeen": "2026-12-20T16:41:00+08:00",
+      "latestAt": "2026-12-20T23:10:00+08:00",
+      "keywords": [
+        "Codebase",
+        "CODE",
+        "codebasememe",
+        "Quadra",
+        "Base",
+        "AI Agent",
+        "发射台",
+        "应用迭代"
+      ],
+      "summary": "部署在 Base 链 Quadra 发射台（0xb200… 靓号合约）上的「每枚代币自带专属编码 Agent」发射平台：创作者发射时可附带最多 4 份图片/PDF/文本参考草图，代币交易手续费持续资助 AI 代理自动迭代线上应用（已跑出 $BEAT v5 鼓机混音器、$FLAPPY v15 飞行学校小游戏），并通过 Tape 页面支持相邻版本并排对比。",
+      "whyWatch": "获得 Quadra 官推（@quadracomputer）与创始人 @madebyshun 双双转发点赞肯定（「fees in, versions out — nice to see an agent ship on a quadra pool」）；合约已验证、0% 税、池子流动性/市值比高达 57%（市值约 $6.43 万、流动性 $3.67 万、24h 成交 $7.07 万）。非 NFT，不计入 20% 配额。",
+      "volume": "官号 @codebasememe（86 粉）发射教程帖 15 赞，获 @quadracomputer（1,366 粉）与 @madebyshun（2,830 粉）官方点名互动，Base 链 24h 成交 973 笔。KOL 加权 —。",
+      "risk": "项目刚上线约 15 小时、市值约 $6.43 万仍属超早期微盘，需观察除官方演示（$BEAT/$FLAPPY）外第三方创作者发射应用的真实留存与手续费闭环。",
+      "keyTweets": [
+        {
+          "id": "2134633456290459945",
+          "author": "quadracomputer",
+          "createdAt": "2026-12-20T20:54:00+08:00"
+        },
+        {
+          "id": "2134583118010999197",
+          "author": "codebasememe",
+          "createdAt": "2026-12-20T17:34:00+08:00"
+        },
+        {
+          "id": "2134667837465645074",
+          "author": "codebasememe",
+          "createdAt": "2026-12-20T23:10:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T23:22:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://x.com/tetsuoai",
+        "https://agenc.ag"
+      ],
+      "name": "TETSUO WAVE（@tetsuoai / Solana 全链上「声波绘图」AI 模型：63,254 笔交易完成完整模型权重上链，输入提示词生成双声道 WAV 音频直接驱动实体示波器绘制动画）",
+      "type": "新资产/新叙事",
+      "status": "值得盯",
+      "firstSeen": "2026-12-20T20:04:00+08:00",
+      "latestAt": "2026-12-20T20:04:00+08:00",
+      "keywords": [
+        "TETSUO WAVE",
+        "tetsuoai",
+        "Solana",
+        "全链上AI模型",
+        "声波绘图",
+        "示波器",
+        "Brok"
+      ],
+      "summary": "此前将语言模型 Brok 刻上比特币的硬核团队 @tetsuoai 公布最新全链上 AI 模型实验 TETSUO WAVE：通过 63,254 笔已最终确认的 Solana 交易将整套模型权重写入链上；用户输入提示词后，模型预测动态矢量笔画并转为双声道 WAV 音频（左声道控 X 轴、右声道控 Y 轴），接入实体示波器即可直接「用声音画出动画」。",
+      "whyWatch": "继比特币链上 LLM（Brok）之后，@tetsuoai 把「全链上 AI 模型」拓展到 Solana 多模态声波绘图（6.3 万+ 链上交易实锤上链），且同步汇总 AgenC 协议与整个全链上 AI 矩阵，属于无独立新合约但叙事稀缺度极高的硬核构建者首发实验。非 NFT，不计入 20% 配额。",
+      "volume": "官号 @tetsuoai（27.7 万粉）TETSUO WAVE 拆解帖 85 赞 / 25 转发 / 3,127 浏览，同日 Brok 复盘帖 105 赞 / 25 转发，AgenC 全家桶总览帖 262 赞 / 63 转发 / 14,844 浏览。KOL 加权 —。",
+      "risk": "TETSUO WAVE 本身为无独立新合约的链上技术实验，严防二级市场出现非官方同名蹭盘（须严格区分官方发行、社区共振与非官方仿盘）。",
+      "keyTweets": [
+        {
+          "id": "2134621015254700140",
+          "author": "tetsuoai",
+          "createdAt": "2026-12-20T20:04:00+08:00"
+        },
+        {
+          "id": "2134620072048312716",
+          "author": "tetsuoai",
+          "createdAt": "2026-12-20T20:01:00+08:00"
+        },
+        {
+          "id": "2134615012102824304",
+          "author": "tetsuoai",
+          "createdAt": "2026-12-20T19:41:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T23:22:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://cas.arq.fyi",
+        "https://dexscreener.com/robinhood/0x42ce003822cbaa9eb94e9e07ef8d988e5a998ded86b189fd4f3e25b68f001d01"
+      ],
+      "name": "CASP3R（@llmgh0st / cas.arq.fyi / $GH0ST / Robinhood Chain 0x2eb2849cde7957b86d0dfd4b59e450a9f9d15559 / 以太坊主网 EVM 链上 LLM 推理协议与懒铭刻分片权重实验）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-20T20:23:00+08:00",
+      "latestAt": "2026-12-20T22:53:00+08:00",
+      "keywords": [
+        "CASP3R",
+        "llmgh0st",
+        "GH0ST",
+        "Ethereum",
+        "Robinhood Chain",
+        "链上LLM",
+        "eth_call",
+        "懒铭刻"
+      ],
+      "summary": "宣称在以太坊主网实现全链上 LLM 推理的实验协议：免费对话通过以太坊节点 eth_call 模拟执行，付费推理则在主网交易中直接于 EVM 内计算并将回复永久记录在交易日志里，权重采用随使用量增长逐步分片写入的「懒铭刻」思路；关联代币 $GH0ST 部署在 Robinhood Chain（市值约 $11.4 万、流动性 $2.54 万），另附带仅付 Gas 的 Day One 纪念像素 NFT。",
+      "whyWatch": "踩中「全链上大模型 + Robinhood 新链」双前沿叙事，且已有可查的主网交易日志回复与 $11.4 万市值 / $2.54 万流动性的真实二级盘面。核心为链上 LLM 推理协议而非纯 NFT 发行，不计入 20% NFT 配额。",
+      "volume": "官号 @llmgh0st（648 粉）主帖 11 赞 / 2 转发 / 347 浏览，Robinhood Chain Uniswap 24h 成交 $1.71 万 / 250 笔。KOL 加权 —。",
+      "risk": "「100 亿参数懒铭刻进 EVM」在 Gas 与算力层面技术声明跨度极大，目前缺乏独立安全/技术审计与完整开源权重验证，先列观察、切勿盲信。",
+      "keyTweets": [
+        {
+          "id": "2134625692574957932",
+          "author": "llmgh0st",
+          "createdAt": "2026-12-20T20:23:00+08:00"
+        },
+        {
+          "id": "2134662551342571568",
+          "author": "llmgh0st",
+          "createdAt": "2026-12-20T22:49:00+08:00"
+        },
+        {
+          "id": "2134663473372205399",
+          "author": "llmgh0st",
+          "createdAt": "2026-12-20T22:53:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T23:22:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://darius.gold",
+        "https://darius.gold/docs"
+      ],
+      "name": "Darius（@UseDarius / darius.gold / Robinhood Chain 集中流动性、部落池、发射台与美股交易台一体化协议）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-20T16:20:00+08:00",
+      "latestAt": "2026-12-20T23:09:00+08:00",
+      "keywords": [
+        "Darius",
+        "UseDarius",
+        "DARIUS",
+        "Robinhood Chain",
+        "集中流动性",
+        "发射台",
+        "美股交易台"
+      ],
+      "summary": "部署在 Robinhood Chain 的综合 DeFi 与社交交易应用，整合集中流动性池、64 席位部落池（Clans）、世界地图、固定总量 DariusCoin 发射台及 Stocks Desk 美股交易台，主打全功能移动端直连与公开合约文档（darius.gold/docs）。",
+      "whyWatch": "由跨轮候选台账 candidates.json 连续两轮追踪自动晋升（seenCount=2）：属于 Robinhood Chain 新链生态中少见同时覆盖发射台、部落流动性与美股交易台的原生全栈协议。非 NFT，不计入 20% 配额。",
+      "volume": "官号 @UseDarius（299 粉）持续答疑并公开文档与移动端功能演示，暂缺高声量 KOL 覆盖。KOL 加权 —。",
+      "risk": "早期生态协议，合约审计与真实 TVL / 流动性数据尚待独立核验，先列观察跟踪链上采用。",
+      "keyTweets": [
+        {
+          "id": "2134657070548803924",
+          "author": "UseDarius",
+          "createdAt": "2026-12-20T22:28:00+08:00"
+        },
+        {
+          "id": "2134667891723374611",
+          "author": "UseDarius",
+          "createdAt": "2026-12-20T23:09:00+08:00"
+        }
+      ]
+    },
+    {
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-20T23:22:00+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://prismprotocol.tech",
+        "https://dexscreener.com/robinhood/0xde85acd22444a570f110591192007409c2e4c29ec965de5e5c17381343bdc2f9"
+      ],
+      "name": "PRISM（@prismprotocolhq / prismprotocol.tech / Robinhood Chain 0x5fd0489393f1219c36d24df9452a1016b03919ed / Robinhood Chain 模拟优先安全钱包与销毁代币换 API 额度工具）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-20T16:20:00+08:00",
+      "latestAt": "2026-12-20T23:00:00+08:00",
+      "keywords": [
+        "PRISM",
+        "prismprotocolhq",
+        "Robinhood Chain",
+        "安全钱包",
+        "交易模拟",
+        "销毁换API"
+      ],
+      "summary": "Robinhood Chain 生态早期交易模拟与安全工具：提供首尾近似地址投毒预警、多路径链上实时滑点报价，并于本轮正式上线首个代币实用场景——用户直接从钱包销毁 1,000 枚 PRISM 兑换 1 点 PRISM Console API 额度，同步通过 fomo 官方 Team 认证标签。",
+      "whyWatch": "由跨轮候选台账 candidates.json 连续两轮追踪自动晋升（seenCount=2）：团队两轮内连续交付真实安全功能与销毁换 API 额度闭环，具备 Robinhood Chain 基础设施工具属性。非 NFT，不计入 20% 配额。",
+      "volume": "官号 @prismprotocolhq（48 粉，较上轮 11 粉增长）连续发布功能更新，Robinhood Chain Uniswap 24h 成交约 $6,964 / 228 笔。KOL 加权 —。",
+      "risk": "极早期超微盘（当前市值仅约 $4,797、流动性约 $4,495），流动性极浅、随时面临归零或剧烈滑点风险，仅作 Robinhood Chain 生态工具追踪，切勿盲目追高。",
+      "keyTweets": [
+        {
+          "id": "2134665141010538835",
+          "author": "prismprotocolhq",
+          "createdAt": "2026-12-20T23:00:00+08:00"
+        },
+        {
+          "id": "2134653214113038740",
+          "author": "prismprotocolhq",
+          "createdAt": "2026-12-20T22:13:00+08:00"
+        },
+        {
+          "id": "2134642479152632242",
+          "author": "prismprotocolhq",
+          "createdAt": "2026-12-20T21:30:00+08:00"
+        }
+      ]
+    },
     {
       "isNftOffering": false,
       "restricted": false,
@@ -64,7 +337,7 @@
       "type": "新协议/新机制",
       "status": "值得盯",
       "firstSeen": "2026-12-20T09:08:00+08:00",
-      "latestAt": "2026-12-20T12:00:00+08:00",
+      "latestAt": "2026-12-20T23:19:00+08:00",
       "keywords": [
         "Quadra",
         "QUADRA",
@@ -76,11 +349,16 @@
         "launchpad",
         "agentic finance"
       ],
-      "summary": "由 @madebyshun 在 Base 链上构建的代理金融超级计算机与代币发射台 @quadracomputer（$QUADRA，Base CA: 0xb200000000000000000000bdb78b7b145fb15d7f），将产品设计为可由人类与 AI Agent 共同操作的 q-001 机器并支持自定义技能盘（disk）；支持加密资产对与代币化美股交易对（如 $HI/NVDAc、$HYDRA/ANTc），本窗口累计成交突破 500 万美元（加密对 394 万、股票对 111 万）、发射 1,108 枚代币，累计手续费 67,394 美元中 80% 归创作者。",
+      "summary": "Base 链上无许可代理金融超级计算机与股票配对发射台：任意代币可直接与代币化美股（NVDAc/ANTc 等）配对，80% 手续费归创作者；最新 Furnace 回购销毁日志显示累计收入 4.241 ETH 手续费、已回购销毁 5,438 万枚 $QUADRA（占总供应 5.44%），并跑出首个链上自主发版 Agent 应用 @codebasememe。",
       "whyWatch": "将「代币化美股交易对 + AI Agent 技能盘 + 80% 创作者分成」落在 Base 主网并已跑出 500 万美元真实成交与 4.3 万笔交易，头部股票配对币 $HI（配对 NVDAc）单币成交达 84.2 万美元。非 NFT，不计入 20% 配额。",
-      "volume": "官号 @quadracomputer（1,255 粉）500 万成交里程碑帖 88 赞 / 26 转发 / 7,220 浏览，头部成交榜帖 53 赞 / 11 转发；创始人 @madebyshun（2,787 粉）q-001 架构帖 64 赞 / 15 转发。KOL 加权 —。",
+      "volume": "官号 @quadracomputer（1,366 粉）与 @madebyshun（2,830 粉）公布 Furnace 销毁达 5.44% 总量；Base 链 DexScreener 实时市值约 $238 万、流动性 $27.5 万、24h 成交 $74.7 万 / 3,447 笔。KOL 加权 —。",
       "risk": "目前官号仍处早期（1,255 粉），X 上出现大量刷屏拉票 CMC 榜单的机器人账号干扰声量；合约权限、股票代币底层映射流动性及平台币 $QUADRA 估值波动需链上核查。",
       "keyTweets": [
+        {
+          "id": "2134666661416636837",
+          "author": "quadracomputer",
+          "createdAt": "2026-12-20T23:06:00+08:00"
+        },
         {
           "id": "2134485378908434698",
           "author": "quadracomputer",
@@ -111,7 +389,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-20T04:40:00+08:00",
-      "latestAt": "2026-12-20T16:22:00+08:00",
+      "latestAt": "2026-12-20T23:04:00+08:00",
       "keywords": [
         "Instar",
         "INSTAR",
@@ -122,11 +400,16 @@
         "RealSense",
         "Pump.fun"
       ],
-      "summary": "物理 AI 自主采购造身实验 @instarbuilds 定位「由 AI 自己设计并自费逐件采购零件、公开记录每一笔选型/价格/测试与失误的人形机器人造身账本」，近期围绕 NVIDIA Jetson Orin Nano、RealSense D435i 深度相机等硬件下单记录引发社区热议，并获 @LamportRobotics 公开点名联动；Solana 侧 Pump.fun 代币 $INSTAR（后缀 …TGCpump）在冷市中逆势跑出约 380 万美元 24h 成交、市值一度触及约 103 万美元（社区观察数据）。",
+      "summary": "物理 AI 自主采购造身实验：AI 在公开账本（instar.lamportrobotics.com）中用链上资金逐件选购硬件拼装人形机器人，本轮已下单首颗视觉硬件（Intel RealSense D435i 深度相机）、公开回复超 50 条社区建议并自我审计修复机械臂电机代码电流上限 Bug（27A 修正为 23A）；Solana 代币 $INSTAR（9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump）热度飙升。",
       "whyWatch": "精准踩中「AI 自主消费采购 + 实时硬件进度直播 + 实体具身机器人」双层物理 AI 叙事，且有 @LamportRobotics 公开联动，是当前极度恐慌大盘下少数跑出高换手与持续讨论的新叙事龙头。非 NFT，不计入 20% 配额。",
-      "volume": "大盘恐慌指数 13 环境下逆势刷屏：获 @LamportRobotics 129 赞主帖点名，@PumpSniperApp 列入当日 Pump.fun 百万市值热门榜，中英文社区 10+ 独立账号同步拆解其硬件选型与卖出纪律。KOL 加权 —。",
+      "volume": "官号 @instarbuilds（1,179 粉）多条硬件采购与代码自查日记均获 28–34 赞；@dbarobin 发布深度 X 长文拆解，@cfm_sol、@MetaGorgonite 等跟进；DexScreener 实时市值约 $95.1 万、流动性 $7.53 万、24h 成交 $359 万 / 74,093 笔。KOL 加权 —。",
       "risk": "社区核查指出多项关键风险：GitHub 仓库创建于发币前约 1 小时、官网暂未直接公示 Pump.fun 合约 CA、Base 链已出现十余个同名仿盘、池子深度仅约 7 万美元波动极大，且硬件采购订单与实物到货目前仅靠官推自述尚未独立核验（属「社区共振/待官宣绑定」高波动标的）。",
       "keyTweets": [
+        {
+          "id": "2134650779227291782",
+          "author": "instarbuilds",
+          "createdAt": "2026-12-20T22:03:00+08:00"
+        },
         {
           "id": "2134564963562016770",
           "author": "instarbuilds",
@@ -157,7 +440,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-20T07:06:00+08:00",
-      "latestAt": "2026-12-20T14:41:00+08:00",
+      "latestAt": "2026-12-20T22:54:00+08:00",
       "keywords": [
         "noshilabs",
         "ordinalOS",
@@ -169,11 +452,16 @@
         "Heretic",
         "BAWK"
       ],
-      "summary": "由 @ordinalOS 生态团队 @noshilabs 发起的大模型上链实验：已将 5.96 亿参数的完整 Qwen 大模型直接铭刻至 Litecoin L1，本窗口进一步宣布第二个模型「Qwen3.5 2B Heretic」（参数规模超首款 3 倍并引入链上知识库检索）铭刻进度已过半，获 Litecoin 核心开发者 @DavidBurkett38 与 @lukewrightmain 公开点赞认可。社区另提及关联 Solana Pump.fun 代币 8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump（属社区提及/待官方确认）。",
+      "summary": "Litecoin L1 全链上大模型基础设施：已完整铭刻 596M 参数 Qwen 大模型，本轮宣布预计今日完成 2B 参数模型上链（1.19 GB 权重、拆分为 3,000 个链上分片），任何人无需许可即可本地重构、验证并运行，同时推出可检索的链上模型图书馆。",
       "whyWatch": "「全链上大模型铭刻」继 Bitcoin（Brok/ORDOK）与 Solana（WEIGHTS）后首次在 Litecoin L1 跑通 596M 并冲击 2B 参数模型，获 Litecoin 核心开发圈背书，代表前沿无币硬核实验向多链扩散。非 NFT，不计入 20% 配额。",
-      "volume": "@noshilabs（313 粉）Qwen3.5 2B 过半进度帖 41 赞 / 9 转发，@flippifi 传播 Qwen 596M 铭刻帖 24 赞 / 7 转发，@ordinalOS（1 万粉）与 Litecoin 开发者 @lukewrightmain（1 万粉）互动确认。KOL 加权 —。",
+      "volume": "官号 @noshilabs（335 粉）2B 模型即将完工帖 17 赞 / 4 转发 / 408 浏览。KOL 加权 —。",
       "risk": "官推尚未正式认领社区传播的 Solana Pump.fun CA（8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump），存在非官方同名蹭盘风险；Litecoin 链上大体积铭文推理调用门槛与后续资产化路径尚不明确。",
       "keyTweets": [
+        {
+          "id": "2134663616460624040",
+          "author": "noshilabs",
+          "createdAt": "2026-12-20T22:54:00+08:00"
+        },
         {
           "id": "2134425042758877184",
           "author": "noshilabs",
