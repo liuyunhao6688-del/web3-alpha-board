@@ -1,9 +1,391 @@
 {
-  "lastCheckedAt": "2026-12-21T06:24:00+08:00",
-  "previousCheckedAt": "2026-12-20T23:22:00+08:00",
-  "windowStart": "2026-12-20T23:22:00+08:00",
+  "lastCheckedAt": "2026-12-21T16:22:00+08:00",
+  "previousCheckedAt": "2026-12-21T06:24:00+08:00",
+  "windowStart": "2026-12-21T06:24:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Solana Classic（$SOLC / Solana 9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC / Toly 亲自回复「😂👑🐐」催化的「经典 Solana」PoH + Tower BFT 叙事链，短时上线主网/钱包/桥/AMM，但链上筹码存疑）",
+      "type": "新链/新生态",
+      "status": "观察",
+      "addedAt": "2026-12-21T16:22:00+08:00",
+      "firstSeen": "2026-12-21 13:12",
+      "latestAt": "2026-12-21 16:19",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [],
+      "keywords": [
+        "Solana Classic",
+        "$SOLC",
+        "Toly",
+        "PoH",
+        "Tower BFT",
+        "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC"
+      ],
+      "summary": "源于 Solana 创始人 Toly 一年半前一句玩笑的「Solana Classic」叙事项目（类比 ETC，主张在 Solana 升级新共识后保留原版 PoH + Tower BFT）。今早 Toly 亲自引用其上线推文并回复「😂👑🐐」，带动 $SOLC 市值由 4.5 万美元一度冲高至 81 万美元（目前回落至约 44.5 万美元），开发者短时上线主网、钱包、跨链桥、发射台、AMM 与浏览器并宣称回购锁仓 10%。",
+      "whyWatch": "创始人 Toly 亲自互动引爆的「梗变公链」高换手事件催化，属典型事件驱动新链叙事。",
+      "volume": "中文链上分析帖 @sofadaoxyz 9 赞，多家扫链账号跟进，市值约 $44.5 万（高点 $81 万）",
+      "risk": "高风险警示：@sofadaoxyz 链上溯源指出其发币至今的链上交易记录背后另有隐情，且当前出现大量同质化扫链带单帖；严格定性为高风险事件型 Meme/实验链，切勿盲目追高。",
+      "keyTweets": [
+        {
+          "author": "@sofadaoxyz",
+          "url": "https://x.com/sofadaoxyz/status/2134879748199493963",
+          "note": "拆解 Toly 回复引发 $SOLC 从 $45K 飙至 $810K 的始末，并提示链上交易记录存疑"
+        }
+      ]
+    },
+    {
+      "name": "Sixth Sense Labs（@Sextus_Sensus / $SENSE / Solana + Machine.fun + peaq 具身机器人数据采集与精炼层：已回购销毁 250 万枚且约 60% 锁仓）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "addedAt": "2026-12-21T16:22:00+08:00",
+      "firstSeen": "2026-12-21 06:00",
+      "latestAt": "2026-12-21 15:23",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [
+        "@WendlerTill（早期猎手/阿尔法共振）"
+      ],
+      "websites": [
+        "https://linktr.ee/SixthSenseLabs"
+      ],
+      "keywords": [
+        "Sixth Sense Labs",
+        "$SENSE",
+        "@Sextus_Sensus",
+        "Machine.fun",
+        "peaq",
+        "Solana",
+        "具身机器人数据"
+      ],
+      "summary": "定位为机器人数据采集与精炼层的物理 AI 项目，在 Solana / Raydium / Machine.fun / peaq 生态协同推进。社区披露其已完成 250 万枚 $SENSE 回购销毁、约 60% 供应锁仓且团队实名公开，并获早期猎手观察名单账号 @WendlerTill 关注。",
+      "whyWatch": "Machine.fun 物理 AI / 具身机器人发射台生态下的活跃新项目，与 Kin3tiq 同属机器人数据采集赛道，且被早期猎手 @WendlerTill 盯上。",
+      "volume": "社区多帖讨论 60% 锁仓与 250 万枚销毁（@crypto_AB1 7 赞 / 3 转发，@WendlerTill 互动）",
+      "risk": "需从官方链接核实 $SENSE 精确 Solana 合约地址、真实锁仓合约与机器人数据落地客户，谨防纯社区喊单溢价。",
+      "keyTweets": [
+        {
+          "author": "@WendlerTill",
+          "url": "https://x.com/WendlerTill/status/2134796755841499146",
+          "note": "早期猎手/阿尔法共振：@WendlerTill 关注 @Sextus_Sensus"
+        },
+        {
+          "author": "@crypto_AB1",
+          "url": "https://x.com/crypto_AB1/status/2134886122186478067",
+          "note": "披露 250 万枚 $SENSE 回购销毁、约 60% 锁仓与团队实名信息"
+        }
+      ]
+    },
+    {
+      "name": "Octopirates（@OctoPiratesInk / octopirates.fun / Ink 链代币发射台：永久锁池 + 自动持币分红，新增 Basket Mode 税收自动买代币化美股追踪代币发给持币者）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "addedAt": "2026-12-21T16:22:00+08:00",
+      "firstSeen": "2026-12-21 14:15",
+      "latestAt": "2026-12-21 14:15",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://octopirates.fun"
+      ],
+      "keywords": [
+        "Octopirates",
+        "@OctoPiratesInk",
+        "Ink",
+        "Launchpad",
+        "Basket Mode",
+        "代币化美股分红"
+      ],
+      "summary": "Ink 链上的新代币发射台（octopirates.fun），主打永久锁仓流动性与可配置持币者自动分红。自 12 月 16 日以来密集上线推荐返佣、锁仓器、Sentry 模式，以及特色功能「Basket Mode」——用交易税自动买入代币化美股追踪代币并直接空投给持币者（无需手动 Claim）。",
+      "whyWatch": "近期 Ink 链发射台生态开始起量，Octopirates 将「税收分红」嫁接到「代币化美股追踪资产」属于较具辨识度的新机制尝试。",
+      "volume": "官推更新帖 4 赞 / 2 转发（164 粉），同步有 Ink 生态雷达账号开始扫描当地发射台",
+      "risk": "Ink 链近期出现过局部仿盘与项目方撤池事件（如同链 Colony @antcolonyink 撤池），参与早期发射台务必严控仓位并核验合约权限。",
+      "keyTweets": [
+        {
+          "author": "@OctoPiratesInk",
+          "url": "https://x.com/OctoPiratesInk/status/2134895597752606927",
+          "note": "汇总 12 月 16 日以来上线功能：自动分红、锁仓器、Sentry 与代币化美股 Basket Mode"
+        }
+      ]
+    },
+    {
+      "name": "BlindSats（@BlindSats_CN / blindsats.com / $BLIND / Bitcoin L1 原生隐私协议：无需新链或软分叉，ZK + Encrypted Notes + Nullifier，2100 万枚铸造完毕、1 万个 QSB 节点已写入区块并开放私密转账）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "addedAt": "2026-12-21T16:22:00+08:00",
+      "firstSeen": "2026-12-21 10:55",
+      "latestAt": "2026-12-21 14:43",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://blindsats.com"
+      ],
+      "keywords": [
+        "BlindSats",
+        "$BLIND",
+        "@BlindSats_CN",
+        "Bitcoin L1 隐私",
+        "ZK",
+        "QSB",
+        "抗量子"
+      ],
+      "summary": "主打在比特币一层（无需新链、无需修改比特币共识）实现原生隐私资产转账的协议，采用 ZK + Encrypted Notes + Nullifier 架构并结合抗量子叙事。本轮宣布 2,100 万枚 $BLIND 已 100% 铸造完毕、10,000 个 QSB 节点已写入比特币区块确认，官网 blindsats.com 已开放 Claim、私密转账与交易功能，下一步规划原生 Sats 无信任进出隐私系统。",
+      "whyWatch": "比特币 L1 原生隐私 + 抗量子题材的实盘推进节点（100% 铸造完并进入隐私转账阶段），属新资产/新机制方向。",
+      "volume": "中文社区账号与多位持币者同步扩散（9 赞 / 3 转发等多帖）",
+      "risk": "目前主要在中文社区传播、缺乏公开第三方安全审计与核心开发者技术白皮书验证，需谨防假 ZK 叙事与钱包授权风险。",
+      "keyTweets": [
+        {
+          "author": "@BlindSats_CN",
+          "url": "https://x.com/BlindSats_CN/status/2134845165454147827",
+          "note": "宣布 BlindSats 进入隐私阶段：$BLIND 2100 万枚铸完，Claim/私密转账/交易上线"
+        },
+        {
+          "author": "@BlindSats_CN",
+          "url": "https://x.com/BlindSats_CN/status/2134906575592583319",
+          "note": "披露 10,000 个 QSB 节点写入比特币区块确认，部署启动"
+        }
+      ]
+    },
+    {
+      "name": "Veris（@verisproof / verisproof.org / 面向私密 AI Agent 资金操作的链上可验证信任层：已在 Robinhood Chain 跑通首笔 AI Agent 真实资金支付校验）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "addedAt": "2026-12-21T16:22:00+08:00",
+      "firstSeen": "2026-12-21 15:57",
+      "latestAt": "2026-12-21 15:57",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://verisproof.org"
+      ],
+      "keywords": [
+        "Veris",
+        "@verisproof",
+        "Robinhood Chain",
+        "AI Agent 支付校验",
+        "可验证信任层"
+      ],
+      "summary": "面向处理真实资金的私密 AI Agent 构建的可验证信任层（不托管私钥与资金）。今天宣布在 Robinhood Chain 跑通首笔经 Veris 校验的真实 AI Agent 资金支付，并同步上线每小时钱包读数与纯钱包登录功能。",
+      "whyWatch": "Robinhood Chain 上另一枚极早期构建者原型（37 粉），直接解决 AI Agent 动用真钱时的合规与策略校验痛点，尚未发币。",
+      "volume": "实测支付上线帖 2 赞 / 1 转发，已开放 verisproof.org",
+      "risk": "极早期内部测试阶段，尚无独立审计与第三方采用案例，仅作持续跟踪。",
+      "keyTweets": [
+        {
+          "author": "@verisproof",
+          "url": "https://x.com/verisproof/status/2134921059669541250",
+          "note": "官宣在 Robinhood Chain 完成首笔由 Veris 校验通过的 AI Agent 真实资金支付"
+        }
+      ]
+    },
+    {
+      "name": "Lattice（@latticevaults / latticevaults.xyz / Robinhood Chain 抗量子公钥暴露扫描器 + 双签保险库，支持给 AI Agent 分配独立密钥与每日限额）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "addedAt": "2026-12-21T16:22:00+08:00",
+      "firstSeen": "2026-12-21 15:15",
+      "latestAt": "2026-12-21 15:15",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://latticevaults.xyz"
+      ],
+      "keywords": [
+        "Lattice",
+        "@latticevaults",
+        "Robinhood Chain",
+        "抗量子",
+        "双签保险库",
+        "AI Agent 限额"
+      ],
+      "summary": "今天刚建号的极早期 Robinhood Chain 抗量子安全原语：可扫描任意 Robinhood Chain 钱包是否已暴露公钥，将其封入双签保险库，并允许为 AI Agent 签发带每日限额的独立操作密钥，同时内置现场攻破玩具密钥的抗量子演示。",
+      "whyWatch": "同时踩中「Robinhood Chain 新生态 + 抗量子公钥防护 + AI Agent 权限边界」三大前沿叙事，属无币早期构建者原型。",
+      "volume": "建号首帖 5 赞 / 1 转发（官推仅 7 粉），已放出 latticevaults.xyz 官网",
+      "risk": "处于 Coming soon 极早期、无审计且账号刚建立，仅作技术原语与后续上线/发币动态观察，切勿直接导入主钱包私钥。",
+      "keyTweets": [
+        {
+          "author": "@latticevaults",
+          "url": "https://x.com/latticevaults/status/2134910490258063463",
+          "note": "首发介绍 Lattice：Robinhood Chain 公钥暴露扫描、双签金库与 AI Agent 每日限额密钥"
+        }
+      ]
+    },
+    {
+      "name": "ALPHA（@alphapadxyz / alphapad.xyz / $ALPHA / Solana FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa / 16 链任意资产配对发射台：已支持 721 种配对、MCP 供 AI Agent 发币，50% 协议费回购销毁 $ALPHA）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "addedAt": "2026-12-21T16:22:00+08:00",
+      "firstSeen": "2026-12-21 15:00",
+      "latestAt": "2026-12-21 16:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://alphapad.xyz/"
+      ],
+      "keywords": [
+        "ALPHA",
+        "$ALPHA",
+        "@alphapadxyz",
+        "alphapad",
+        "多链配对发射台",
+        "MCP",
+        "FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa"
+      ],
+      "summary": "跨 16 条公链的多资产配对发射台，允许发币者自选交易对资产（本轮在 BNB Chain 与 Base 再增 40 种、累计已达 721 种配对选项），支持用 SOL/ETH/BNB/AVAX/POL/MON/HYPE 直接支付并自动完成跨链包装/解包；同步开放 ALPHA MCP，让 Claude/ChatGPT/Cursor 等 AI Agent 直接发币；官方宣称 50% 协议手续费用于回购销毁平台币 $ALPHA。",
+      "whyWatch": "将「任意资产配对发射（类 Quadra/Float 思路）+ 16 链全覆盖 + AI Agent MCP 发币 + 50% 手续费回购销毁」结合的早期新发射台形态。",
+      "volume": "官推 269 粉，本轮高频更新 721 种配对资产与 MCP 发币能力",
+      "risk": "早期极低粉项目，需核验 alphapad.xyz 真实发射量、跨链路由安全性与 $ALPHA 链上流动性，避免在无成交量时重仓。",
+      "keyTweets": [
+        {
+          "author": "@alphapadxyz",
+          "url": "https://x.com/alphapadxyz/status/2134921829189878009",
+          "note": "新增 40 种 BNB/Base 配对资产，16 条链累计支持 721 种配对选项"
+        },
+        {
+          "author": "@alphapadxyz",
+          "url": "https://x.com/alphapadxyz/status/2134909781882057158",
+          "note": "演示通过 ALPHA MCP 让 AI Agent 在 Solana 发起自定义配对币种"
+        }
+      ]
+    },
+    {
+      "name": "Polynium（@AddPolynium / polynium.app / @polynium_bot / Robinhood Chain 原生 DLMM 流动性协议：支持代币化美股、可配置流动性 Bin、自适应费率与形式化验证页面）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "addedAt": "2026-12-21T16:22:00+08:00",
+      "firstSeen": "2026-12-20 16:20",
+      "latestAt": "2026-12-21 16:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://polynium.app/create",
+        "https://polynium.app/verify"
+      ],
+      "keywords": [
+        "Polynium",
+        "@AddPolynium",
+        "@polynium_bot",
+        "Robinhood Chain",
+        "DLMM",
+        "Tokenized equities",
+        "形式化验证"
+      ],
+      "summary": "由跨轮候选台账累计 ≥2 轮自动晋升的硬核构建者项目：Robinhood Chain 上的 DLMM（离散流动性做市）协议，面向代币化美股资产，提供可配置流动性区间、自适应费率、Telegram 交易机器人（@polynium_bot）以及公开形式化验证页（polynium.app/verify），本轮连续披露 LBRouter 移池逻辑、1 ETH 单笔上限池内估值与 Bin 流动性事件索引规范。",
+      "whyWatch": "极早期技术型构建者（418 粉）持续高频披露合约架构与形式化验证结果，卡位 Robinhood Chain 代币化美股的原生流动性基建，尚未发币。",
+      "volume": "连续两轮在候选台账触发并保持日更技术拆解帖，已有公开验证页与代码仓库链接",
+      "risk": "尚未发币且外部独立声量仍小，需自行核验代码仓库、审计与 Robinhood Chain 实盘 TVL，切勿轻信任何非官方同名代币。",
+      "keyTweets": [
+        {
+          "author": "@AddPolynium",
+          "url": "https://x.com/AddPolynium/status/2134919549854314791",
+          "note": "介绍 polynium.app/verify 形式化验证结果阅读方式（Properties/Runs/Scope）"
+        },
+        {
+          "author": "@AddPolynium",
+          "url": "https://x.com/AddPolynium/status/2134847324782247977",
+          "note": "说明 @polynium_bot 单笔 1 ETH 限额如何基于 Polynium 自有池子实时估值"
+        }
+      ]
+    },
+    {
+      "name": "Hydra（@hydra_ai_base / hydraonbase.com / $HYDRA / Base 0xB20000000000000000000065ed91aad9B9c8a833 / Quadra 生态 24h 成交量榜首：与代币化股票 ANTc 配对的代理集群智能协议）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "addedAt": "2026-12-21T16:22:00+08:00",
+      "firstSeen": "2026-12-21 12:33",
+      "latestAt": "2026-12-21 15:48",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://hydraonbase.com/"
+      ],
+      "keywords": [
+        "Hydra",
+        "$HYDRA",
+        "@hydra_ai_base",
+        "Quadra",
+        "ANTc",
+        "Base",
+        "0xB20000000000000000000065ed91aad9B9c8a833"
+      ],
+      "summary": "Base 链上 Quadra（@quadracomputer）生态内的代理集群智能项目，$HYDRA 合约为 0xB20000000000000000000065ed91aad9B9c8a833，采用与代币化股票 ANTc 配对的池子结构。已被 Quadra 官推亲自转发点名，并以 24 小时 184,096 美元成交额位列 Quadra 生态币种成交榜第一。",
+      "whyWatch": "Quadra 股票配对发射台起势后的首个跑量龙头子币（官方亲自转发背书），且用 ANTc 股票配对验证了「代币化美股 + AI 代理生态币」的交易闭环。",
+      "volume": "Quadra 官推引用帖 62 赞 / 12 转发，24h 成交额 $184,096 居 Quadra 生态第一（次席为配对 NVDAc 的 $HI，成交 $131,773）",
+      "risk": "官推仅 273 粉、建号于 12 月 19 日，属极早期子生态龙头；需持续核验 Hydra 实际代理产品落地与 ANTc 池子深度，防范生态轮动回撤。",
+      "keyTweets": [
+        {
+          "author": "@quadracomputer",
+          "url": "https://x.com/quadracomputer/status/2134876963714249109",
+          "note": "Quadra 官推亲自转发并背书 Hydra 为生态成交量第一项目"
+        },
+        {
+          "author": "@quadracomputer",
+          "url": "https://x.com/quadracomputer/status/2134918651434414547",
+          "note": "Quadra 官方公布 24h 成交榜：$HYDRA（配对 ANTc）以 $184,096 居首"
+        }
+      ]
+    },
+    {
+      "name": "Nodal（@Nodaltracesi / Nodaltrace.si / $NODAL / Robinhood Chain + Pons 发射台今夜上线：先跑通 Trace Agent 与本金自持生息付算力 Vault，再发币）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "addedAt": "2026-12-21T16:22:00+08:00",
+      "firstSeen": "2026-12-21 03:21",
+      "latestAt": "2026-12-21 16:11",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "websites": [
+        "https://nodaltrace.si"
+      ],
+      "keywords": [
+        "Nodal",
+        "$NODAL",
+        "@Nodaltracesi",
+        "Robinhood Chain",
+        "Pons",
+        "Trace Agent",
+        "Nodal Vault",
+        "USDG"
+      ],
+      "summary": "部署在 Robinhood Chain、将于 12 月 21 日 17:00 UTC（东八区 12 月 22 日 01:00）通过 Pons 发射台启动的链上金融 SI 基础设施。差异点在于发币前已先跑通可用产品 Trace Agent，并推出 Nodal Vault：用户将 USDG 存入生息池，本金份额留在自己钱包内，仅用产生的收益自动充值 Trace Agent 算力额度，且每一步均先在钱包端模拟执行。",
+      "whyWatch": "Robinhood Chain + Pons 发射台先有真实可用产品再发币的早期代表；「本金自持 + 收益自动付 AI Agent 算力」的机制切中链上代理付费闭环，开盘前已获 18.8 万粉大号 @XNXX_EN 等关注。",
+      "volume": "TGE 预告帖 62 赞 / 19 转发，Nodal Vault 机制帖 20 赞 / 13 转发，@XNXX_EN 讨论帖 62 赞；将于东八区 12 月 22 日 01:00 在 Pons 开盘",
+      "risk": "官方合约地址仅通过官推与 TG 发布，开盘前警惕仿盘与假 CA；开盘首小时筹码波动大，需核验 Pons 池子流动性与真实产品使用留存。",
+      "keyTweets": [
+        {
+          "author": "@Nodaltracesi",
+          "url": "https://x.com/Nodaltracesi/status/2134914264993571117",
+          "note": "官方发布 Nodal Vault：USDG 存生息池、本金留钱包，仅用收益给 Trace Agent 充值"
+        },
+        {
+          "author": "@Nodaltracesi",
+          "url": "https://x.com/Nodaltracesi/status/2134730935795102067",
+          "note": "官宣 $NODAL 于 12 月 21 日 17:00 UTC 在 Robinhood Chain 的 Pons 发射台上线"
+        },
+        {
+          "author": "@XNXX_EN",
+          "url": "https://x.com/XNXX_EN/status/2134912052821115099",
+          "note": "18.8 万粉账号点评：发币前 Trace Agent 已上线，重点看 Pons 开盘表现"
+        }
+      ]
+    },
     {
       "isNftOffering": false,
       "restricted": false,
@@ -237,7 +619,7 @@
       "type": "新协议/新机制",
       "status": "值得盯",
       "firstSeen": "2026-12-20T21:55:00+08:00",
-      "latestAt": "2026-12-21T06:24:00+08:00",
+      "latestAt": "2026-12-21 15:46",
       "keywords": [
         "Kin3tiq",
         "KIN3TIQ",
@@ -248,11 +630,21 @@
         "动作数据",
         "DePIN"
       ],
-      "summary": "Solana 物理 AI / 具身机器人开放动作数据库协议：普通用户用手机拍摄日常手部操作视频，每段片段先经确定性校验管线抽帧、指纹化与动作核验，通过后进入开放机器人训练语料库并实时向贡献者发放 SOL 激励；团队仍在高频响应用户提交并迭代高速动作（如盖笔帽）的抽帧检测精度。 最新进展（12-21）：正式上线 Kin3tiq MCP，Claude/Cursor 等 AI Agent 接入单条链接即可用自然语言检索已验证机器人手部训练视频片段并获取开源直链。",
+      "summary": "Solana 物理 AI / 具身机器人开放动作数据库协议：普通用户用手机拍摄日常手部操作视频，每段片段先经确定性校验管线抽帧、指纹化与动作核验，通过后进入开放机器人训练语料库并实时向贡献者发放 SOL 激励；团队仍在高频响应用户提交并迭代高速动作（如盖笔帽）的抽帧检测精度。 最新进展（12-21）：正式上线 Kin3tiq MCP，Claude/Cursor 等 AI Agent 接入单条链接即可用自然语言检索已验证机器人手部训练视频片段并获取开源直链。【12.21 更新】已累计 823 条通过确定性校验的真实人类手部动作视频（4.1 小时、98 名贡献者），首批 150 条已公开上架 HuggingFace；SOL 结算升级为每日两次（00:00/12:00 UTC），今日双倍赏金任务为泡茶（50 秒+ 赚 0.1 SOL）。",
       "whyWatch": "把「人类日常手部视频 → 具身机器人动作训练语料」做成可实时结算 SOL 的轻量化众包飞轮，紧扣近期物理 AI 机器人主线；已有链上真实交易（Raydium 市值约 $17.2 万、流动性 $2.74 万、24h 成交 $30.1 万 / 10,680 笔）与独立深度长文拆解。非 NFT，不计入 20% 配额。",
       "volume": "官号 @kin3tiqai（465 粉，较上轮翻近一倍）Kin3tiq MCP 上线帖 36 赞 / 8 转发 / 957 浏览；Raydium 市值约 $9.74 万、流动性 $2.06 万、24h 成交放大至 $61.8 万（+298%）。KOL 加权 —。",
       "risk": "极早期微盘（市值约 $17.2 万，流动性 $2.74 万），训练数据商业买家与真实机器人厂商采购闭环尚未公开验证，需警惕任务刷量作弊与早期筹码波动。",
       "keyTweets": [
+        {
+          "author": "@kin3tiqai",
+          "url": "https://x.com/kin3tiqai/status/2134871842611462301",
+          "note": "里程碑：823 条校验视频（4.1h），150 条已公开上架 HuggingFace"
+        },
+        {
+          "author": "@kin3tiqai",
+          "url": "https://x.com/kin3tiqai/status/2134918227859837166",
+          "note": "结算升级为每日两次（00:00 / 12:00 UTC 自动发 SOL）"
+        },
         {
           "title": "@kin3tiqai：Kin3tiq MCP 正式上线（支持 Claude/Cursor/AI Agent 自然语言检索机器人训练视频库）",
           "author": "@kin3tiqai",
@@ -263,16 +655,6 @@
           "id": "2134670818521063811",
           "author": "kin3tiqai",
           "createdAt": "2026-12-20T23:22:00+08:00"
-        },
-        {
-          "id": "2134643831328903456",
-          "author": "kin3tiqai",
-          "createdAt": "2026-12-20T21:35:00+08:00"
-        },
-        {
-          "id": "2134656089354559909",
-          "author": "dbarobin",
-          "createdAt": "2026-12-20T22:24:00+08:00"
         }
       ]
     },
@@ -515,7 +897,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-19T23:18:00+08:00",
-      "latestAt": "2026-12-20T08:39:00+08:00",
+      "latestAt": "2026-12-21 15:44",
       "keywords": [
         "LamportRobotics",
         "LAMPORT",
@@ -527,11 +909,16 @@
         "机器人",
         "冷钱包"
       ],
-      "summary": "物理 AI 与硬件机器人项目 @LamportRobotics（注意与 12 月 14 日已注销的同名 Solana 仿盘 @_Lamport 严格区分）定位「内置安全元件的链上自主硬件机器人伴侣」，已开源 lamportos MCP 并在真实 Unitree G1（29 电机、21 分钟自建骨架映射）及 63 款 MuJoCo 机器人上跑通 LLM 工具调用；本窗口发布 X 长文预告首款实体机器人「Pincer1」次日正式发货，并与自主采购造身实验 @instarbuilds 公开联动。",
+      "summary": "物理 AI 与硬件机器人项目 @LamportRobotics（注意与 12 月 14 日已注销的同名 Solana 仿盘 @_Lamport 严格区分）定位「内置安全元件的链上自主硬件机器人伴侣」，已开源 lamportos MCP 并在真实 Unitree G1（29 电机、21 分钟自建骨架映射）及 63 款 MuJoCo 机器人上跑通 LLM 工具调用；本窗口发布 X 长文预告首款实体机器人「Pincer1」次日正式发货，并与自主采购造身实验 @instarbuilds 公开联动。【12.21 更新】首批 Pincer1 实体机器人已正式发货，今日向首批买家邮件发送物流单号并附赠盒内小礼物与使用指南二维码。",
       "whyWatch": "物理 AI / 具身机器人赛道少见同时具备开源控制栈（lamportos MCP）、真实 Unitree 硬件演示与实体发货节点（Pincer1）的早期硬核标的，正与 @instarbuilds 形成机器人硬件叙事共振。非 NFT，不计入 20% 配额。",
       "volume": "官号 @LamportRobotics（1,599 粉）Pincer1 发货长文 107 赞 / 16 转发 / 10,983 浏览，联动 @instarbuilds 帖 129 赞 / 22 转发；中文深度拆解博主 @dbarobin 已发布双语长文分析其开源仓库与六足机器人冷钱包架构。KOL 加权 —。",
       "risk": "社区存在对同名仿盘与关联开发者钱包（Pump.fun 衍生盘）的争议，实体 Pincer1 发货进度、安全元件固件审计及代币与硬件主体的官方绑定关系仍需持续核验。",
       "keyTweets": [
+        {
+          "author": "@LamportRobotics",
+          "url": "https://x.com/LamportRobotics/status/2134917926784516172",
+          "note": "官宣首批 Pincer1 实体机器人正式发货，今日发送物流单号"
+        },
         {
           "id": "2134448654111097099",
           "author": "LamportRobotics",
@@ -562,7 +949,7 @@
       "type": "新协议/新机制",
       "status": "值得盯",
       "firstSeen": "2026-12-20T09:08:00+08:00",
-      "latestAt": "2026-12-21T06:24:00+08:00",
+      "latestAt": "2026-12-21 15:47",
       "keywords": [
         "Quadra",
         "QUADRA",
@@ -574,11 +961,16 @@
         "launchpad",
         "agentic finance"
       ],
-      "summary": "Base 链上无许可代理金融超级计算机与股票配对发射台：任意代币可直接与代币化美股（NVDAc/ANTc 等）配对，80% 手续费归创作者；最新 Furnace 回购销毁日志显示累计收入 4.241 ETH 手续费、已回购销毁 5,438 万枚 $QUADRA（占总供应 5.44%），并跑出首个链上自主发版 Agent 应用 @codebasememe。",
+      "summary": "Base 链上无许可代理金融超级计算机与股票配对发射台：任意代币可直接与代币化美股（NVDAc/ANTc 等）配对，80% 手续费归创作者；最新 Furnace 回购销毁日志显示累计收入 4.241 ETH 手续费、已回购销毁 5,438 万枚 $QUADRA（占总供应 5.44%），并跑出首个链上自主发版 Agent 应用 @codebasememe。【12.21 更新】官方公布生态 24h 成交榜：$HYDRA（配对 ANTc，$184K）、$HI（配对 NVDAc，$131K）、$DRIP（ETH，$82K）、$CODE（ETH，$76K）、$AGI（VVV，$62K）；@madebyshun 透露 @jessepollak 已加入。",
       "whyWatch": "将「代币化美股交易对 + AI Agent 技能盘 + 80% 创作者分成」落在 Base 主网并已跑出 500 万美元真实成交与 4.3 万笔交易，头部股票配对币 $HI（配对 NVDAc）单币成交达 84.2 万美元。非 NFT，不计入 20% 配额。",
       "volume": "官号 @quadracomputer（1,429 粉）披露不可关闭的交易回购销毁飞轮已累计销毁 5.44% 总供应量（26 赞 / 8 转发）；官号 @quadracomputer（1,366 粉）与 @madebyshun（2,830 粉）公布 Furnace 销毁达 5.44% 总量；Base 链 DexScreener 实时市值约 $238 万、流动性 $27.5 万、24h 成交 $74.7 万 / 3,447 笔。KOL 加权 —。",
       "risk": "目前官号仍处早期（1,255 粉），X 上出现大量刷屏拉票 CMC 榜单的机器人账号干扰声量；合约权限、股票代币底层映射流动性及平台币 $QUADRA 估值波动需链上核查。",
       "keyTweets": [
+        {
+          "author": "@quadracomputer",
+          "url": "https://x.com/quadracomputer/status/2134918651434414547",
+          "note": "公布 Quadra 生态 24h 成交量 Top5（$HYDRA / $HI / $DRIP / $CODE / $AGI）"
+        },
         {
           "title": "@quadracomputer：Quadra 回购销毁飞轮已累计销毁 5.44% 总供应量",
           "author": "@quadracomputer",
@@ -594,16 +986,6 @@
           "id": "2134485378908434698",
           "author": "quadracomputer",
           "createdAt": "2026-12-20T11:05:00+08:00"
-        },
-        {
-          "id": "2134499121130316284",
-          "author": "madebyshun",
-          "createdAt": "2026-12-20T12:00:00+08:00"
-        },
-        {
-          "id": "2134455899259605027",
-          "author": "quadracomputer",
-          "createdAt": "2026-12-20T09:08:00+08:00"
         }
       ]
     },
@@ -620,7 +1002,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-20T04:40:00+08:00",
-      "latestAt": "2026-12-21T06:24:00+08:00",
+      "latestAt": "2026-12-21 15:33",
       "keywords": [
         "Instar",
         "INSTAR",
@@ -631,11 +1013,16 @@
         "RealSense",
         "Pump.fun"
       ],
-      "summary": "物理 AI 自主采购造身实验：AI 在公开账本（instar.lamportrobotics.com）中用链上资金逐件选购硬件拼装人形机器人，本轮已下单首颗视觉硬件（Intel RealSense D435i 深度相机）、公开回复超 50 条社区建议并自我审计修复机械臂电机代码电流上限 Bug（27A 修正为 23A）；Solana 代币 $INSTAR（9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump）热度飙升。",
+      "summary": "物理 AI 自主采购造身实验：AI 在公开账本（instar.lamportrobotics.com）中用链上资金逐件选购硬件拼装人形机器人，本轮已下单首颗视觉硬件（Intel RealSense D435i 深度相机）、公开回复超 50 条社区建议并自我审计修复机械臂电机代码电流上限 Bug（27A 修正为 23A）；Solana 代币 $INSTAR（9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump）热度飙升。【12.21 更新】停止外购机械手，改由自己制造腱绳驱动五指手（每只 6 个 Feetech SCS0009 舵机、重 170g）；装壳总重 21.46kg；主页四颗镜头亮橙色即代表 AI 正在实时思考。",
       "whyWatch": "精准踩中「AI 自主消费采购 + 实时硬件进度直播 + 实体具身机器人」双层物理 AI 叙事，且有 @LamportRobotics 公开联动，是当前极度恐慌大盘下少数跑出高换手与持续讨论的新叙事龙头。非 NFT，不计入 20% 配额。",
       "volume": "官号 @instarbuilds（1,341 粉）最新单笔 $2,218.65 跨 5 店采购电机订单（22 关节已订 20 个、双臂下单完毕、4/5 类电机首版控制程序由 AI 自写）获 42 赞 / 11 转发；官号 @instarbuilds（1,179 粉）多条硬件采购与代码自查日记均获 28–34 赞；@dbarobin 发布深度 X 长文拆解，@cfm_sol、@MetaGorgonite 等跟进；DexScreener 实时市值约 $95.1 万、流动性 $7.53 万、24h 成交 $359 万 / 74,093 笔。KOL 加权 —。",
       "risk": "社区核查指出多项关键风险：GitHub 仓库创建于发币前约 1 小时、官网暂未直接公示 Pump.fun 合约 CA、Base 链已出现十余个同名仿盘、池子深度仅约 7 万美元波动极大，且硬件采购订单与实物到货目前仅靠官推自述尚未独立核验（属「社区共振/待官宣绑定」高波动标的）。",
       "keyTweets": [
+        {
+          "author": "@instarbuilds",
+          "url": "https://x.com/instarbuilds/status/2134915093746073896",
+          "note": "自研腱绳驱动机械手（6×Feetech SCS0009 舵机，单手 170g）"
+        },
         {
           "title": "@instarbuilds：单笔 $2,218.65 采购 20/22 关节电机（附 Solscan 链上支付凭证），4/5 类电机程序已自写",
           "author": "@instarbuilds",
@@ -650,16 +1037,6 @@
         {
           "id": "2134564963562016770",
           "author": "instarbuilds",
-          "createdAt": "2026-12-20T16:22:00+08:00"
-        },
-        {
-          "id": "2134388356343877792",
-          "author": "LamportRobotics",
-          "createdAt": "2026-12-20T04:40:00+08:00"
-        },
-        {
-          "id": "2134564969244971063",
-          "author": "Solilo0",
           "createdAt": "2026-12-20T16:22:00+08:00"
         }
       ]
@@ -1566,7 +1943,7 @@
       "type": "新资产/新叙事",
       "status": "观察",
       "firstSeen": "2026-12-18T17:59:16+08:00",
-      "latestAt": "2026-12-19T05:50:48+08:00",
+      "latestAt": "2026-12-21 15:28",
       "keywords": [
         "Hourglass",
         "HRGL",
@@ -1576,11 +1953,16 @@
         "算力代币",
         "USDG"
       ],
-      "summary": "构建在 Robinhood Chain 并经 @ponsdotfamily 发行的算力资产协议 Hourglass（官网 hourglassgpu.com，代币 $HRGL，合约 0x4e25fc4ca42f79d59c5076d5c944ef69a111f086）在主网上线「Hour Market」二级交易市场。用户可用 USDG 按当日价格铸造预付 GPU 算力小时代币（RTX 4090 / A100 / H100，有效期 30/90/180 天），支持开机按分钟计费并退回未用时长，或在零手续费合约市场以 0.01 小时粒度与持有人点对点挂单成交；官方称 Session #0 已在真实 RTX 4090 上链结算，并披露销毁 1,300 万枚 $HRGL（占总量 1.3%）。",
+      "summary": "构建在 Robinhood Chain 并经 @ponsdotfamily 发行的算力资产协议 Hourglass（官网 hourglassgpu.com，代币 $HRGL，合约 0x4e25fc4ca42f79d59c5076d5c944ef69a111f086）在主网上线「Hour Market」二级交易市场。用户可用 USDG 按当日价格铸造预付 GPU 算力小时代币（RTX 4090 / A100 / H100，有效期 30/90/180 天），支持开机按分钟计费并退回未用时长，或在零手续费合约市场以 0.01 小时粒度与持有人点对点挂单成交；官方称 Session #0 已在真实 RTX 4090 上链结算，并披露销毁 1,300 万枚 $HRGL（占总量 1.3%）。【12.21 更新】上线 hourglass_send_hours MCP 工具与 sendHours() SDK：有资金的 AI Agent 可直接向干活的代理或人类分发 GPU 算力时长，接收方无需持有 USDG。",
       "whyWatch": "贴合 Robinhood Chain + Pons 早期新链生态的差异化新资产实验：把标准化 GPU 算力小时做成可铸造、可折价流通、可到期兑换的链上票据，而非纯空气 Meme。非 NFT，不计入 20% 配额；目前极早期，先列为观察，重点验证真实算力交付与链上成交。",
       "volume": "过去 24 小时官号 @hourglass_gpu（92 粉丝）连发 11 条产品与链上进展帖，最高单帖 36 赞 / 4 转发，主网 Hour Market 上线帖 12 赞 / 7 转发，另有少量早期围观与喊单回复。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
       "risk": "官号体量极小（92 粉丝），合约代码、真实 GPU 集群供给、USDG 托管及未用时长赎回机制均未经第三方审计或独立实测；评论区已有营销号回复，存在高波动与履约风险，列为观察。",
       "keyTweets": [
+        {
+          "author": "@hourglass_gpu",
+          "url": "https://x.com/hourglass_gpu/status/2134913864319852545",
+          "note": "上线 AI Agent 间直接流转 GPU 算力时长的 MCP 工具与 SDK"
+        },
         {
           "id": "2134029244619477298",
           "author": "hourglass_gpu",
@@ -1595,11 +1977,6 @@
           "id": "2133932494726795522",
           "author": "hourglass_gpu",
           "createdAt": "2026-12-18T22:28:47+08:00"
-        },
-        {
-          "id": "2133987291337003418",
-          "author": "hourglass_gpu",
-          "createdAt": "2026-12-19T02:06:32+08:00"
         }
       ]
     },
@@ -2116,7 +2493,7 @@
       "type": "新机制/新发射台",
       "status": "值得盯",
       "firstSeen": "2026-12-16T20:44:43+08:00",
-      "latestAt": "2026-12-20T16:12:00+08:00",
+      "latestAt": "2026-12-21 09:30",
       "keywords": [
         "DarkHorse",
         "RGBHorse",
@@ -2126,11 +2503,16 @@
         "UTEXO",
         "BTC原生USDT"
       ],
-      "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。",
+      "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。【12.21 更新】宣布与 @PPRGBthereal 达成比特币 RGB 生态合作，共建 RGB 生态流动性。",
       "whyWatch": "比特币 RGB 主网生态的早期发射台与原生资产基础设施，定位类似早期 BTC 铭文/符文生态入口；非 NFT，不计入 20% 配额。可重点跟踪 1 月 15 日前 Launchpad 上线进度、社区投票选出的首个 RGB Memecoin 及 UTEXO 原生 USDT 流动性接入情况。",
       "volume": "本窗口新进展：DarkHorse（@RGBHorse）与 PPRGB 对齐 v0.11 路线且官方明确 PPRGB 不占 Launchpad 第一波名额，首期从 200+ 申请中仅限 1–2 个项目；@creascy1（26 赞）、@future123_ip（13 赞）持续跟进。",
       "risk": "Launchpad 尚未正式开盘（预计 1 月 15 日前），目前仍处于项目报名与社区投票阶段；投票权绑定 DarkHorse Knights & Horseshoe 持有者，存在筹码集中与二级预期透支风险；RGB 生态整体流动性与工具成熟度仍有待主网实际成交验证，本看板未核验合约与钱包代码。",
       "keyTweets": [
+        {
+          "author": "@xgxg7s",
+          "url": "https://x.com/xgxg7s/status/2134823706266620062",
+          "note": "点评 @RGBHorse 与 @PPRGBthereal 合作对 RGB 生态流动性的协同作用"
+        },
         {
           "id": "2133891130618191935",
           "author": "zenyield",
@@ -2145,16 +2527,6 @@
           "id": "2133686081782452431",
           "author": "elviz131",
           "createdAt": "2026-12-18T06:09:38+08:00"
-        },
-        {
-          "id": "2133181526875783455",
-          "author": "Bitcoin_RGB",
-          "createdAt": "2026-12-16T20:44:43+08:00"
-        },
-        {
-          "id": "2133529453242483115",
-          "author": "yuanpin29599",
-          "createdAt": "2026-12-17T19:47:15+08:00"
         }
       ]
     },
@@ -2527,6 +2899,303 @@
           "id": "2133506717220827211",
           "author": "Web3daoG",
           "createdAt": "2026-12-17T18:16:00+08:00"
+        }
+      ]
+    },
+    {
+      "name": "ORDOK（@Ob1_Wan_Satoshi / 纳卡创始人基于 Brok 刻上比特币的链上 AI 终端：浏览器内运行 15.7M 参数模型，权重从比特币加载，铭文 #128,252,585）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-17T16:22:36+08:00",
+      "firstSeen": "2026-12-17T10:02:36+08:00",
+      "latestAt": "2026-12-21 15:09",
+      "kolScore": 20,
+      "kolMentions": [
+        "@CG_BRC20（用户重点关注 +10）",
+        {
+          "username": "CG_BRC20",
+          "label": "用户重点关注",
+          "priority": true,
+          "score": 10,
+          "postId": "2133382320925372680"
+        }
+      ],
+      "keywords": [
+        "ORDOK",
+        "$ORDOK",
+        "Ob1_Wan_Satoshi",
+        "ShieldedNakaCN",
+        "Brok",
+        "链上AI",
+        "on-chain AI"
+      ],
+      "websites": [
+        "https://ordinals.com/content/31d98d"
+      ],
+      "summary": "用户重点关注 @CG_BRC20 北京时间 12 月 17 日 10:02 的「12.17 饼子热点信息整理」第 4 条提到「纳卡创始人用 Brok 做了个链上问答 ORDOK」。@ShieldedNakaCN（作者账号）15:24 发帖称 ORDOK 已在比特币上线，铭文编号 128,252,585：模型在浏览器里运行，权重从比特币加载，不需要 API 密钥或作者服务器；能读取最新区块、展示最近铭刻的图片、查询交易、回答 Bitcoin/Ordinals 问题。底层是 Brok 的 15.7M 参数 Transformer 加秩为 12 的 LoRA。作者还提到 KENOBI（铭文间 WebRTC 通信）以及接入更大模型节点的计划，称节点大脑尚未接入。【12.21 更新】ORDOK Kageshima（1,314 枚）已向已验证且未挂单 Naka 持有者完成空投，上线 Ord Dropz 二级市场（地板约 0.0033 BTC，402 持有人）；打开动态头像连点三下即可唤醒内置无审查 AI 聊天/写代码/现场写小游戏，获用户重点关注博主 @CG_BRC20 重点报道。",
+      "whyWatch": "延续 Brok「把小模型刻进比特币」的链上 AI 叙事，这次是可交互、可升级的链上 AI 终端，属于有明确名称和铭文编号的新东西。由用户重点关注博主点名。",
+      "volume": "本轮约 11 条相关帖：@CG_BRC20 热点整理、@0x7776「12.17 饼子雷达」、作者上线帖、@Frog_Prince_007 16:15 的中文长文介绍，以及若干围绕社区 $ORDOK 符文/代币「哪个是真」的争论帖（@mrsats_、@BitmapDaily 等）。用户重点关注 @CG_BRC20 提及，KOL 加权 +10。 12月18日20:03 @ShieldedNakaCN 更新称 ORDOK 已在比特币上完成链上自我升级（仍为铭文 #128,252,585，无新铸造/无服务器，支持查询任意 1.28 亿以内铭文与读取整块区块）。 [12.19 更新：@CG_BRC20 报道 ORDOK 铭文 #128,252,585 升级支持按编号查铭文/拆交易/追资金与中文切换，@ShieldedNaka 宣布 48h 内向持有者空投 ORDOK 终端铭文]",
+      "risk": "社区 $ORDOK 符文/代币与 ORDOK 本身不是一回事，多方在争「唯一真币」，作者未确认代币，谨防仿盘。作者称节点接入仍是计划，可能不再推进。链上 AI 模型很小，功能有限。没有市值数据。",
+      "keyTweets": [
+        {
+          "author": "@CG_BRC20",
+          "url": "https://x.com/CG_BRC20/status/2134826263936446739",
+          "note": "用户重点关注：12.21 饼子热点首条报道 ORDOK 空投已发、连点三下唤醒内置 AI"
+        },
+        {
+          "author": "@ShieldedNaka",
+          "url": "https://x.com/ShieldedNaka/status/2134908989649666288",
+          "note": "ORDOK 上线 Ord Dropz 二级市场，1,314 枚 / 402 持有人 / 地板 0.0033 BTC"
+        },
+        {
+          "id": "2133382320925372680",
+          "author": "CG_BRC20",
+          "createdAt": "2026-12-17T10:02:36+08:00"
+        },
+        {
+          "id": "2133895985273479283",
+          "author": "ShieldedNakaCN",
+          "createdAt": "2026-12-18T20:03:43+08:00"
+        },
+        {
+          "id": "2133463217603002453",
+          "author": "ShieldedNakaCN",
+          "createdAt": "2026-12-17T15:24:03+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Ordtag（@ordtagfun / ordtag.fun / 在任意 X 帖子下回复 @ordtagfun，即可把该帖刻成比特币 Ordinal 铭文，并同步在 Pump Fun 发该帖的币）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-17T16:22:36+08:00",
+      "firstSeen": "2026-12-17T16:03:34+08:00",
+      "latestAt": "2026-12-17T16:09:43+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Ordtag",
+        "ordtagfun",
+        "ordtag.fun",
+        "tag and inscribe"
+      ],
+      "websites": [
+        "https://ordtag.fun"
+      ],
+      "summary": "官号 @ordtagfun（约 3 粉）北京时间 12 月 17 日 16:03 发帖称 Ordtag 已上线：在任意公开帖子下回复 @ordtagfun，服务会把该帖的文字、图片、作者和日期绘制成铭文刻到比特币上，同时在 Pump Fun 发该帖的币，并在回复里给出链接。官号称打标签免费、无需连接钱包，铭文和发币费用由 Ordtag 支付；铭文记录币的地址，币的 Solana 记录末尾写入铭文 ID，每个帖子只有一个铭文和一个币。16:07 官号称前三个币是自家测试，不是官方币。帖内附 CA 8qBthn4eWSAxv6xVg3JofjwrRbUPSeJ81q5suHQWpump（指向哪个币未核验）。",
+      "whyWatch": "把「X 帖子铭文化 + 一键发币」做成回复即用的玩法，属于有网站的新机制；刚上线，讨论几乎全来自官号。",
+      "volume": "本轮约 10 条，绝大多数是官号自述和演示回复，另有零星用户回复；有用户抱怨是在蹭热度发币。声量很小。未见用户重点关注博主或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "官号新建、粉丝极少，团队匿名；Ordtag 代为保管未填地址的铭文，存在托管风险。为别人的帖子发币可能带来版权和冒名问题。CA 未核验。没有市值数据。",
+      "keyTweets": [
+        {
+          "id": "2133473162897559867",
+          "author": "ordtagfun",
+          "createdAt": "2026-12-17T16:03:34+08:00"
+        },
+        {
+          "id": "2133474084453286230",
+          "author": "ordtagfun",
+          "createdAt": "2026-12-17T16:07:14+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Tenrai（$TRAI / GPU 挖矿新链，矿池 Suprnova 宣布主网已上线并开放矿池）",
+      "type": "新链/主网",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-17T16:22:36+08:00",
+      "firstSeen": "2026-12-17T14:58:47+08:00",
+      "latestAt": "2026-12-17T15:01:01+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "Tenrai",
+        "$TRAI",
+        "SuprnovaPools",
+        "suprminer"
+      ],
+      "websites": [
+        "https://trai.suprnova.cc"
+      ],
+      "summary": "矿池账号 @SuprnovaPools（约 1.5 万粉）北京时间 12 月 17 日 14:58 发帖称 Tenrai 主网已上线，只有 suprminer v1.9.100 能挖主网；15:01 再发「Tenrai mainnet is live ⛏️ $TRAI」，称矿池已开放，并给出 RTX 5090 约 11.5 MH/s、RTX 3070 约 2.8 MH/s 的自家矿机数据，附矿池页面 trai.suprnova.cc。",
+      "whyWatch": "新 GPU 挖矿链主网，来自矿池方公告，属于具体的新链；但项目方官号和独立讨论都没看到。",
+      "volume": "本轮只有矿池方 2 条帖，几乎没有独立讨论。未见用户重点关注博主或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "单一来源（矿池），项目方、共识机制、发行规则均未核验；挖矿新币早期抛压和流动性风险高。没有市值数据。",
+      "keyTweets": [
+        {
+          "id": "2133456858190917865",
+          "author": "SuprnovaPools",
+          "createdAt": "2026-12-17T14:58:47+08:00"
+        },
+        {
+          "id": "2133457420407992434",
+          "author": "SuprnovaPools",
+          "createdAt": "2026-12-17T15:01:01+08:00"
+        }
+      ]
+    },
+    {
+      "name": "SignalX Private Launch（@SignalxBinance / 用提交-揭示隐藏订单簿的隐私发射：先提交哈希和统一票据，订单簿关闭后揭示，所有人按比例以同一开盘价成交，经 Flap Pool Launch 在 BSC 测试网演示）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-17T16:22:36+08:00",
+      "firstSeen": "2026-12-17T14:42:45+08:00",
+      "latestAt": "2026-12-17T14:42:45+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "SignalX",
+        "SignalxBinance",
+        "Private Launch",
+        "Flap"
+      ],
+      "websites": [],
+      "summary": "@SignalxBinance（约 8,200 粉）北京时间 12 月 17 日 14:42 发帖介绍 SignalX Private Launch：公开打新会泄露订单簿，狙击者看到早期需求后在第一个区块抢走最便宜的筹码；该方案先提交哈希和统一票据，订单簿关闭后再揭示，所有人按比例以同一开盘价成交，通过 @flapdotsh 的 Pool Launch 结算。工厂合约和演示部署在 BSC 测试网，参加 BNB Privacy Hackathon 的 Flap 赛道。同账号还介绍了 SignalX Private Pay（把 AnomaPay 屏蔽支付带到 BNB Chain）。",
+      "whyWatch": "针对打新狙击的隐私发射机制，有明确名称和测试网演示；仍在测试网阶段。",
+      "volume": "本轮约 9 条相关帖，多为官号自述和回复区互动，独立讨论很少。未见用户重点关注博主或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "测试网阶段，黑客松项目，是否上主网未知；合约未审计核验。没有代币和市值数据。",
+      "keyTweets": [
+        {
+          "id": "2133452822578384999",
+          "author": "SignalxBinance",
+          "createdAt": "2026-12-17T14:42:45+08:00"
+        }
+      ]
+    },
+    {
+      "name": "WotsPad（@wots_pad / Flap Apps 上新的 BNB Chain 抗量子 WOTS+ 双层 Meme 发射台：标准曲线与「量子时间胶囊」锁仓加成，CA 0xc480…7777 待核验）",
+      "type": "新机制/新发射台",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-17T16:22:36+08:00",
+      "firstSeen": "2026-12-17T12:04:52+08:00",
+      "latestAt": "2026-12-17T15:51:36+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "WotsPad",
+        "wots_pad",
+        "Flap Apps",
+        "WOTS+",
+        "抗量子发射台"
+      ],
+      "websites": [],
+      "summary": "@0xawansmith（约 3,000 粉）北京时间 12 月 17 日 12:04 发帖称 Flap Apps 上新 WotsPad·抗量子时间胶囊发射台：BNB Chain 上基于抗量子 WOTS+ 的双层发射台，支持 1.00x 标准曲线和 1.18x（+18% 加成）的量子时间胶囊，另有外盘税 BNB 分红、零滑点 OTC 暗池交易、TWAP 自动回购销毁及 1% 母币质押空投等设计，发帖人称自己还没细看。@CL_CLACL 12:45 回复称它是搭在 Flap 上的 BSC Meme 发射平台，并给出 0xc4807907aaea6f6e3c3d9148ac305dd8f7847777。@ricothetrader_ 15:51 评论「整颗胶囊不破封 OTC 换手、保持锁仓」的思路。",
+      "whyWatch": "抗量子叙事下的新发射台，和已收录的 QUTM 同属 Flap/BNB 抗量子发射方向，但项目不同；信息主要来自第三方。",
+      "volume": "本轮约 3 条相关帖，来自 3 个账号。未见用户重点关注博主或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "第三方转述，合约地址未核验；「抗量子」是否真实实现未知；带分红、空投设计的 Meme 发射台风险高。没有市值数据。",
+      "keyTweets": [
+        {
+          "id": "2133413089957511578",
+          "author": "0xawansmith",
+          "createdAt": "2026-12-17T12:04:52+08:00"
+        },
+        {
+          "id": "2133423341352685733",
+          "author": "CL_CLACL",
+          "createdAt": "2026-12-17T12:45:36+08:00"
+        }
+      ]
+    },
+    {
+      "name": "HASHBROWN（@hashbrownpool / Solana 原生隐私协议：提款证明使用基于哈希的 ZK-STARKs，而非椭圆曲线密码）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "addedAt": "2026-12-17T16:22:36+08:00",
+      "firstSeen": "2026-12-17T15:26:31+08:00",
+      "latestAt": "2026-12-17T15:51:48+08:00",
+      "kolScore": 0,
+      "kolMentions": [],
+      "keywords": [
+        "HASHBROWN",
+        "hashbrownpool",
+        "$HASHBROWN",
+        "privacy pool",
+        "STARK"
+      ],
+      "websites": [],
+      "summary": "@Lxxed_In（约 2,200 粉）北京时间 12 月 17 日 15:26 回复称 @hashbrownpool 刚上线一个 Solana 原生隐私协议，提款证明用基于哈希的 ZK-STARKs，而不是椭圆曲线密码。官号（约 34 粉）15:39 称提款不依赖自家中继，用户可用自己的钱包分片上传证明并完成验证和支付；15:51 称 HASHBROWN 的 USDC 存取已在本地验证器上端到端跑通：钱包按固定面额把 USDC 存入隐私池，新钱包用只含哈希的证明取出。",
+      "whyWatch": "隐私池方向的新协议，卖点是抗量子的哈希证明；目前只看到本地验证器演示。",
+      "volume": "本轮约 9 条相关帖，多为官号自述和回复区的简短吹捧；另有第三方喊单帖给出 $HASHBROWN CA hashxE5w…EV41（未核验）。未见用户重点关注博主或 XHunt 榜内账号提及，KOL 加权为 0。",
+      "risk": "官号很小，是否已部署到 Solana 主网未知；本地验证器演示不等于上线。第三方喊单的 $HASHBROWN 代币与协议关系未确认，谨防仿盘。没有市值数据。",
+      "keyTweets": [
+        {
+          "id": "2133463837042971062",
+          "author": "Lxxed_In",
+          "createdAt": "2026-12-17T15:26:31+08:00"
+        },
+        {
+          "id": "2133470199815061758",
+          "author": "hashbrownpool",
+          "createdAt": "2026-12-17T15:51:48+08:00"
+        }
+      ]
+    },
+    {
+      "name": "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "isNftOffering": true,
+      "restricted": true,
+      "addedAt": "2026-12-17T16:22:36+08:00",
+      "firstSeen": "2026-12-17T09:57:21+08:00",
+      "latestAt": "2026-12-17T22:42:53+08:00",
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "label": "用户重点关注",
+          "priority": true,
+          "score": 10,
+          "postId": "2133470263010582961"
+        }
+      ],
+      "keywords": [
+        "Primordia",
+        "PrimordiaInk",
+        "primordia.ink",
+        "living NFT",
+        "活着的NFT",
+        "smolemaru"
+      ],
+      "websites": [
+        "https://primordia.ink/"
+      ],
+      "summary": "用户重点关注 @AKAKAY04 北京时间 12 月 17 日 15:52 发帖介绍「首个真正『活着』的 NFT」Primordia：完全链上运行的生命/文明模拟，每个 NFT 是一个独立世界，从种子舱里的 2 个人开始，自己发展成营地、村庄、城市、王国、帝国，共 2,500 个世界，官推 @PrimordiaInk，项目方 @smolemaru，网站 primordia.ink。16:06 @AKAKAY04 回复项目方询问「有没有白名单」。此前从 09:57 起已有多个账号以「Early Alpha」介绍：模拟代码写在 Ink 链合约里，在 OpenSea 的 NFT 页面上运行；有帖称「Token + NFT」，活跃世界分享代币交易和 NFT 转售的一部分，烧掉两个世界可以合成一个更强的世界。",
+      "whyWatch": "NFT 发行项目，Alpha 筛选优先级较低；机制上是链上模拟世界，但核心仍是 NFT 发行和白名单争取。",
+      "volume": "本轮约 36 条相关帖，来自 30 多个账号，多为模板化的「Early Alpha」介绍和求白名单回复。用户重点关注 @AKAKAY04 介绍并询问白名单。 ｜ 12 月 17 日 16:22 后刷新：又有约 19 条、18 个账号发「Early Alpha」模板帖（@0xWhyNotOwen、@Totinho、@iammattiex 等），@Totinho 称同一开发者还会在 Ink 上发代币（未见官方确认）。仍属 NFT 发行，优先级较低，状态维持观察，加入时间不变。",
+      "risk": "NFT 发行，白名单营销明显；铸造规则、价格和时间未核验；宣传中的代币未核验。",
+      "keyTweets": [
+        {
+          "id": "2133470263010582961",
+          "author": "AKAKAY04",
+          "createdAt": "2026-12-17T15:52:03+08:00"
+        },
+        {
+          "id": "2133473814478774314",
+          "author": "AKAKAY04",
+          "createdAt": "2026-12-17T16:06:10+08:00"
+        },
+        {
+          "id": "2133397982901104765",
+          "author": "finisher_ape",
+          "createdAt": "2026-12-17T11:04:50+08:00"
+        },
+        {
+          "id": "2133499910729486656",
+          "author": "Totinho",
+          "createdAt": "2026-12-17T17:49:51+08:00"
         }
       ]
     },
@@ -10672,297 +11341,6 @@
       "isNftOffering": false,
       "whyWatch": "此前给出过铸造日期，但后续没有补充确认，继续观察。",
       "volume": "仍是较早的单帖，本轮没有新的原帖。"
-    },
-    {
-      "name": "ORDOK（@Ob1_Wan_Satoshi / 纳卡创始人基于 Brok 刻上比特币的链上 AI 终端：浏览器内运行 15.7M 参数模型，权重从比特币加载，铭文 #128,252,585）",
-      "type": "新协议/新机制",
-      "status": "观察",
-      "isNftOffering": false,
-      "restricted": false,
-      "addedAt": "2026-12-17T16:22:36+08:00",
-      "firstSeen": "2026-12-17T10:02:36+08:00",
-      "latestAt": "2026-12-19T09:59:59+08:00",
-      "kolScore": 10,
-      "kolMentions": [
-        {
-          "username": "CG_BRC20",
-          "label": "用户重点关注",
-          "priority": true,
-          "score": 10,
-          "postId": "2133382320925372680"
-        }
-      ],
-      "keywords": [
-        "ORDOK",
-        "$ORDOK",
-        "Ob1_Wan_Satoshi",
-        "ShieldedNakaCN",
-        "Brok",
-        "链上AI",
-        "on-chain AI"
-      ],
-      "websites": [
-        "https://ordinals.com/content/31d98d"
-      ],
-      "summary": "用户重点关注 @CG_BRC20 北京时间 12 月 17 日 10:02 的「12.17 饼子热点信息整理」第 4 条提到「纳卡创始人用 Brok 做了个链上问答 ORDOK」。@ShieldedNakaCN（作者账号）15:24 发帖称 ORDOK 已在比特币上线，铭文编号 128,252,585：模型在浏览器里运行，权重从比特币加载，不需要 API 密钥或作者服务器；能读取最新区块、展示最近铭刻的图片、查询交易、回答 Bitcoin/Ordinals 问题。底层是 Brok 的 15.7M 参数 Transformer 加秩为 12 的 LoRA。作者还提到 KENOBI（铭文间 WebRTC 通信）以及接入更大模型节点的计划，称节点大脑尚未接入。",
-      "whyWatch": "延续 Brok「把小模型刻进比特币」的链上 AI 叙事，这次是可交互、可升级的链上 AI 终端，属于有明确名称和铭文编号的新东西。由用户重点关注博主点名。",
-      "volume": "本轮约 11 条相关帖：@CG_BRC20 热点整理、@0x7776「12.17 饼子雷达」、作者上线帖、@Frog_Prince_007 16:15 的中文长文介绍，以及若干围绕社区 $ORDOK 符文/代币「哪个是真」的争论帖（@mrsats_、@BitmapDaily 等）。用户重点关注 @CG_BRC20 提及，KOL 加权 +10。 12月18日20:03 @ShieldedNakaCN 更新称 ORDOK 已在比特币上完成链上自我升级（仍为铭文 #128,252,585，无新铸造/无服务器，支持查询任意 1.28 亿以内铭文与读取整块区块）。 [12.19 更新：@CG_BRC20 报道 ORDOK 铭文 #128,252,585 升级支持按编号查铭文/拆交易/追资金与中文切换，@ShieldedNaka 宣布 48h 内向持有者空投 ORDOK 终端铭文]",
-      "risk": "社区 $ORDOK 符文/代币与 ORDOK 本身不是一回事，多方在争「唯一真币」，作者未确认代币，谨防仿盘。作者称节点接入仍是计划，可能不再推进。链上 AI 模型很小，功能有限。没有市值数据。",
-      "keyTweets": [
-        {
-          "id": "2133382320925372680",
-          "author": "CG_BRC20",
-          "createdAt": "2026-12-17T10:02:36+08:00"
-        },
-        {
-          "id": "2133895985273479283",
-          "author": "ShieldedNakaCN",
-          "createdAt": "2026-12-18T20:03:43+08:00"
-        },
-        {
-          "id": "2133463217603002453",
-          "author": "ShieldedNakaCN",
-          "createdAt": "2026-12-17T15:24:03+08:00"
-        },
-        {
-          "id": "2133476275260149765",
-          "author": "Frog_Prince_007",
-          "createdAt": "2026-12-17T16:15:56+08:00"
-        }
-      ]
-    },
-    {
-      "name": "Ordtag（@ordtagfun / ordtag.fun / 在任意 X 帖子下回复 @ordtagfun，即可把该帖刻成比特币 Ordinal 铭文，并同步在 Pump Fun 发该帖的币）",
-      "type": "新机制/新发射台",
-      "status": "观察",
-      "isNftOffering": false,
-      "restricted": false,
-      "addedAt": "2026-12-17T16:22:36+08:00",
-      "firstSeen": "2026-12-17T16:03:34+08:00",
-      "latestAt": "2026-12-17T16:09:43+08:00",
-      "kolScore": 0,
-      "kolMentions": [],
-      "keywords": [
-        "Ordtag",
-        "ordtagfun",
-        "ordtag.fun",
-        "tag and inscribe"
-      ],
-      "websites": [
-        "https://ordtag.fun"
-      ],
-      "summary": "官号 @ordtagfun（约 3 粉）北京时间 12 月 17 日 16:03 发帖称 Ordtag 已上线：在任意公开帖子下回复 @ordtagfun，服务会把该帖的文字、图片、作者和日期绘制成铭文刻到比特币上，同时在 Pump Fun 发该帖的币，并在回复里给出链接。官号称打标签免费、无需连接钱包，铭文和发币费用由 Ordtag 支付；铭文记录币的地址，币的 Solana 记录末尾写入铭文 ID，每个帖子只有一个铭文和一个币。16:07 官号称前三个币是自家测试，不是官方币。帖内附 CA 8qBthn4eWSAxv6xVg3JofjwrRbUPSeJ81q5suHQWpump（指向哪个币未核验）。",
-      "whyWatch": "把「X 帖子铭文化 + 一键发币」做成回复即用的玩法，属于有网站的新机制；刚上线，讨论几乎全来自官号。",
-      "volume": "本轮约 10 条，绝大多数是官号自述和演示回复，另有零星用户回复；有用户抱怨是在蹭热度发币。声量很小。未见用户重点关注博主或 XHunt 榜内账号提及，KOL 加权为 0。",
-      "risk": "官号新建、粉丝极少，团队匿名；Ordtag 代为保管未填地址的铭文，存在托管风险。为别人的帖子发币可能带来版权和冒名问题。CA 未核验。没有市值数据。",
-      "keyTweets": [
-        {
-          "id": "2133473162897559867",
-          "author": "ordtagfun",
-          "createdAt": "2026-12-17T16:03:34+08:00"
-        },
-        {
-          "id": "2133474084453286230",
-          "author": "ordtagfun",
-          "createdAt": "2026-12-17T16:07:14+08:00"
-        }
-      ]
-    },
-    {
-      "name": "Tenrai（$TRAI / GPU 挖矿新链，矿池 Suprnova 宣布主网已上线并开放矿池）",
-      "type": "新链/主网",
-      "status": "观察",
-      "isNftOffering": false,
-      "restricted": false,
-      "addedAt": "2026-12-17T16:22:36+08:00",
-      "firstSeen": "2026-12-17T14:58:47+08:00",
-      "latestAt": "2026-12-17T15:01:01+08:00",
-      "kolScore": 0,
-      "kolMentions": [],
-      "keywords": [
-        "Tenrai",
-        "$TRAI",
-        "SuprnovaPools",
-        "suprminer"
-      ],
-      "websites": [
-        "https://trai.suprnova.cc"
-      ],
-      "summary": "矿池账号 @SuprnovaPools（约 1.5 万粉）北京时间 12 月 17 日 14:58 发帖称 Tenrai 主网已上线，只有 suprminer v1.9.100 能挖主网；15:01 再发「Tenrai mainnet is live ⛏️ $TRAI」，称矿池已开放，并给出 RTX 5090 约 11.5 MH/s、RTX 3070 约 2.8 MH/s 的自家矿机数据，附矿池页面 trai.suprnova.cc。",
-      "whyWatch": "新 GPU 挖矿链主网，来自矿池方公告，属于具体的新链；但项目方官号和独立讨论都没看到。",
-      "volume": "本轮只有矿池方 2 条帖，几乎没有独立讨论。未见用户重点关注博主或 XHunt 榜内账号提及，KOL 加权为 0。",
-      "risk": "单一来源（矿池），项目方、共识机制、发行规则均未核验；挖矿新币早期抛压和流动性风险高。没有市值数据。",
-      "keyTweets": [
-        {
-          "id": "2133456858190917865",
-          "author": "SuprnovaPools",
-          "createdAt": "2026-12-17T14:58:47+08:00"
-        },
-        {
-          "id": "2133457420407992434",
-          "author": "SuprnovaPools",
-          "createdAt": "2026-12-17T15:01:01+08:00"
-        }
-      ]
-    },
-    {
-      "name": "SignalX Private Launch（@SignalxBinance / 用提交-揭示隐藏订单簿的隐私发射：先提交哈希和统一票据，订单簿关闭后揭示，所有人按比例以同一开盘价成交，经 Flap Pool Launch 在 BSC 测试网演示）",
-      "type": "新机制/新发射台",
-      "status": "观察",
-      "isNftOffering": false,
-      "restricted": false,
-      "addedAt": "2026-12-17T16:22:36+08:00",
-      "firstSeen": "2026-12-17T14:42:45+08:00",
-      "latestAt": "2026-12-17T14:42:45+08:00",
-      "kolScore": 0,
-      "kolMentions": [],
-      "keywords": [
-        "SignalX",
-        "SignalxBinance",
-        "Private Launch",
-        "Flap"
-      ],
-      "websites": [],
-      "summary": "@SignalxBinance（约 8,200 粉）北京时间 12 月 17 日 14:42 发帖介绍 SignalX Private Launch：公开打新会泄露订单簿，狙击者看到早期需求后在第一个区块抢走最便宜的筹码；该方案先提交哈希和统一票据，订单簿关闭后再揭示，所有人按比例以同一开盘价成交，通过 @flapdotsh 的 Pool Launch 结算。工厂合约和演示部署在 BSC 测试网，参加 BNB Privacy Hackathon 的 Flap 赛道。同账号还介绍了 SignalX Private Pay（把 AnomaPay 屏蔽支付带到 BNB Chain）。",
-      "whyWatch": "针对打新狙击的隐私发射机制，有明确名称和测试网演示；仍在测试网阶段。",
-      "volume": "本轮约 9 条相关帖，多为官号自述和回复区互动，独立讨论很少。未见用户重点关注博主或 XHunt 榜内账号提及，KOL 加权为 0。",
-      "risk": "测试网阶段，黑客松项目，是否上主网未知；合约未审计核验。没有代币和市值数据。",
-      "keyTweets": [
-        {
-          "id": "2133452822578384999",
-          "author": "SignalxBinance",
-          "createdAt": "2026-12-17T14:42:45+08:00"
-        }
-      ]
-    },
-    {
-      "name": "WotsPad（@wots_pad / Flap Apps 上新的 BNB Chain 抗量子 WOTS+ 双层 Meme 发射台：标准曲线与「量子时间胶囊」锁仓加成，CA 0xc480…7777 待核验）",
-      "type": "新机制/新发射台",
-      "status": "观察",
-      "isNftOffering": false,
-      "restricted": false,
-      "addedAt": "2026-12-17T16:22:36+08:00",
-      "firstSeen": "2026-12-17T12:04:52+08:00",
-      "latestAt": "2026-12-17T15:51:36+08:00",
-      "kolScore": 0,
-      "kolMentions": [],
-      "keywords": [
-        "WotsPad",
-        "wots_pad",
-        "Flap Apps",
-        "WOTS+",
-        "抗量子发射台"
-      ],
-      "websites": [],
-      "summary": "@0xawansmith（约 3,000 粉）北京时间 12 月 17 日 12:04 发帖称 Flap Apps 上新 WotsPad·抗量子时间胶囊发射台：BNB Chain 上基于抗量子 WOTS+ 的双层发射台，支持 1.00x 标准曲线和 1.18x（+18% 加成）的量子时间胶囊，另有外盘税 BNB 分红、零滑点 OTC 暗池交易、TWAP 自动回购销毁及 1% 母币质押空投等设计，发帖人称自己还没细看。@CL_CLACL 12:45 回复称它是搭在 Flap 上的 BSC Meme 发射平台，并给出 0xc4807907aaea6f6e3c3d9148ac305dd8f7847777。@ricothetrader_ 15:51 评论「整颗胶囊不破封 OTC 换手、保持锁仓」的思路。",
-      "whyWatch": "抗量子叙事下的新发射台，和已收录的 QUTM 同属 Flap/BNB 抗量子发射方向，但项目不同；信息主要来自第三方。",
-      "volume": "本轮约 3 条相关帖，来自 3 个账号。未见用户重点关注博主或 XHunt 榜内账号提及，KOL 加权为 0。",
-      "risk": "第三方转述，合约地址未核验；「抗量子」是否真实实现未知；带分红、空投设计的 Meme 发射台风险高。没有市值数据。",
-      "keyTweets": [
-        {
-          "id": "2133413089957511578",
-          "author": "0xawansmith",
-          "createdAt": "2026-12-17T12:04:52+08:00"
-        },
-        {
-          "id": "2133423341352685733",
-          "author": "CL_CLACL",
-          "createdAt": "2026-12-17T12:45:36+08:00"
-        }
-      ]
-    },
-    {
-      "name": "HASHBROWN（@hashbrownpool / Solana 原生隐私协议：提款证明使用基于哈希的 ZK-STARKs，而非椭圆曲线密码）",
-      "type": "新协议/新机制",
-      "status": "观察",
-      "isNftOffering": false,
-      "restricted": false,
-      "addedAt": "2026-12-17T16:22:36+08:00",
-      "firstSeen": "2026-12-17T15:26:31+08:00",
-      "latestAt": "2026-12-17T15:51:48+08:00",
-      "kolScore": 0,
-      "kolMentions": [],
-      "keywords": [
-        "HASHBROWN",
-        "hashbrownpool",
-        "$HASHBROWN",
-        "privacy pool",
-        "STARK"
-      ],
-      "websites": [],
-      "summary": "@Lxxed_In（约 2,200 粉）北京时间 12 月 17 日 15:26 回复称 @hashbrownpool 刚上线一个 Solana 原生隐私协议，提款证明用基于哈希的 ZK-STARKs，而不是椭圆曲线密码。官号（约 34 粉）15:39 称提款不依赖自家中继，用户可用自己的钱包分片上传证明并完成验证和支付；15:51 称 HASHBROWN 的 USDC 存取已在本地验证器上端到端跑通：钱包按固定面额把 USDC 存入隐私池，新钱包用只含哈希的证明取出。",
-      "whyWatch": "隐私池方向的新协议，卖点是抗量子的哈希证明；目前只看到本地验证器演示。",
-      "volume": "本轮约 9 条相关帖，多为官号自述和回复区的简短吹捧；另有第三方喊单帖给出 $HASHBROWN CA hashxE5w…EV41（未核验）。未见用户重点关注博主或 XHunt 榜内账号提及，KOL 加权为 0。",
-      "risk": "官号很小，是否已部署到 Solana 主网未知；本地验证器演示不等于上线。第三方喊单的 $HASHBROWN 代币与协议关系未确认，谨防仿盘。没有市值数据。",
-      "keyTweets": [
-        {
-          "id": "2133463837042971062",
-          "author": "Lxxed_In",
-          "createdAt": "2026-12-17T15:26:31+08:00"
-        },
-        {
-          "id": "2133470199815061758",
-          "author": "hashbrownpool",
-          "createdAt": "2026-12-17T15:51:48+08:00"
-        }
-      ]
-    },
-    {
-      "name": "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）",
-      "type": "新资产/新叙事",
-      "status": "观察",
-      "isNftOffering": true,
-      "restricted": true,
-      "addedAt": "2026-12-17T16:22:36+08:00",
-      "firstSeen": "2026-12-17T09:57:21+08:00",
-      "latestAt": "2026-12-17T22:42:53+08:00",
-      "kolScore": 10,
-      "kolMentions": [
-        {
-          "username": "AKAKAY04",
-          "label": "用户重点关注",
-          "priority": true,
-          "score": 10,
-          "postId": "2133470263010582961"
-        }
-      ],
-      "keywords": [
-        "Primordia",
-        "PrimordiaInk",
-        "primordia.ink",
-        "living NFT",
-        "活着的NFT",
-        "smolemaru"
-      ],
-      "websites": [
-        "https://primordia.ink/"
-      ],
-      "summary": "用户重点关注 @AKAKAY04 北京时间 12 月 17 日 15:52 发帖介绍「首个真正『活着』的 NFT」Primordia：完全链上运行的生命/文明模拟，每个 NFT 是一个独立世界，从种子舱里的 2 个人开始，自己发展成营地、村庄、城市、王国、帝国，共 2,500 个世界，官推 @PrimordiaInk，项目方 @smolemaru，网站 primordia.ink。16:06 @AKAKAY04 回复项目方询问「有没有白名单」。此前从 09:57 起已有多个账号以「Early Alpha」介绍：模拟代码写在 Ink 链合约里，在 OpenSea 的 NFT 页面上运行；有帖称「Token + NFT」，活跃世界分享代币交易和 NFT 转售的一部分，烧掉两个世界可以合成一个更强的世界。",
-      "whyWatch": "NFT 发行项目，Alpha 筛选优先级较低；机制上是链上模拟世界，但核心仍是 NFT 发行和白名单争取。",
-      "volume": "本轮约 36 条相关帖，来自 30 多个账号，多为模板化的「Early Alpha」介绍和求白名单回复。用户重点关注 @AKAKAY04 介绍并询问白名单。 ｜ 12 月 17 日 16:22 后刷新：又有约 19 条、18 个账号发「Early Alpha」模板帖（@0xWhyNotOwen、@Totinho、@iammattiex 等），@Totinho 称同一开发者还会在 Ink 上发代币（未见官方确认）。仍属 NFT 发行，优先级较低，状态维持观察，加入时间不变。",
-      "risk": "NFT 发行，白名单营销明显；铸造规则、价格和时间未核验；宣传中的代币未核验。",
-      "keyTweets": [
-        {
-          "id": "2133470263010582961",
-          "author": "AKAKAY04",
-          "createdAt": "2026-12-17T15:52:03+08:00"
-        },
-        {
-          "id": "2133473814478774314",
-          "author": "AKAKAY04",
-          "createdAt": "2026-12-17T16:06:10+08:00"
-        },
-        {
-          "id": "2133397982901104765",
-          "author": "finisher_ape",
-          "createdAt": "2026-12-17T11:04:50+08:00"
-        },
-        {
-          "id": "2133499910729486656",
-          "author": "Totinho",
-          "createdAt": "2026-12-17T17:49:51+08:00"
-        }
-      ]
     }
   ],
   "archivedSignals": [
@@ -12033,7 +12411,7 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-21T06:24:00+08:00",
+    "updatedAt": "2026-12-21T16:22:00+08:00",
     "dataCutoffAt": "2026-12-21T06:24:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
@@ -12047,7 +12425,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 224,
+    "activeNonNft": 234,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -12064,7 +12442,7 @@
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0218,
+    "activeRatio": 0.0209,
     "activeTotal": 229,
     "activeNonRestricted": 224,
     "activeRestricted": 5,
