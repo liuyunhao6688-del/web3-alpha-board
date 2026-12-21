@@ -1,9 +1,227 @@
 {
-  "lastCheckedAt": "2026-12-21T23:25:00+08:00",
-  "previousCheckedAt": "2026-12-21T16:22:00+08:00",
-  "windowStart": "2026-12-21T16:22:00+08:00",
+  "lastCheckedAt": "2026-12-22T06:20:00+08:00",
+  "previousCheckedAt": "2026-12-21T23:25:00+08:00",
+  "windowStart": "2026-12-21T23:25:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Metric（@metricxyz / metric.xyz / Base 链主动锚定真实价格现货 DEX 上线：支持代币化美股、外汇 FX 与加密资产池、交易/LP/积分与自建池）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "addedAt": "2026-12-22T06:20:00+08:00",
+      "firstSeen": "2026-12-21 23:30（Asia/Shanghai）",
+      "latestAt": "2026-12-22 06:02（Asia/Shanghai）",
+      "latestSort": "2026-12-22T06:02:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://metric.xyz",
+        "https://x.com/metricxyz"
+      ],
+      "keywords": [
+        "Metric",
+        "@metricxyz",
+        "Base",
+        "代币化美股",
+        "FX",
+        "主动价格池",
+        "现货DEX",
+        "积分"
+      ],
+      "summary": "主动锚定真实外部价格的现货 DEX 协议 Metric（@metricxyz，metric.xyz）于 12 月 21 日晚正式上线 Base 主网，支持代币化美股、外汇（FX）与加密资产池，开放现货交易、LP 做市、积分激励及无许可自建池，上线即引发 Base 链美股配对生态（如 @ononepad NVDA 配对发币）联动讨论。",
+      "whyWatch": "切中「链上代币化美股 + 新型 AMM/主动价格池」双主线，且处于 Base 主网首发与早期 LP 积分窗口期；2.2 万粉官推首发 3 万浏览、276 赞，已有社区独立长文评测与生态发射台联动。",
+      "volume": "官推主网上线帖 276 赞 / 31 转发 / 3.03 万浏览（2.22 万粉官推）；@ononepad、@smthxaa（X 长文）、@binscout_xyz 同窗口独立跟进",
+      "risk": "尚未发币且积分规则与最终代币分配尚未公开；主动锚定真实价格池在大额资金涌入与美股休市时段的价格偏离、资本效率与无常损失表现仍需实战检验。",
+      "keyTweets": [
+        {
+          "title": "@metricxyz：官宣 Metric 正式上线 Base 主网，开放美股/FX/加密主动价格池、LP 积分与自建池",
+          "site": "X (@metricxyz)",
+          "date": "2026-12-21 23:30",
+          "href": "https://x.com/metricxyz/status/2135035117647311225"
+        },
+        {
+          "title": "@smthxaa：撰写 X 长文拆解 Metric 上线 Base 后的机制与现货 DEX 竞争格局",
+          "site": "X (@smthxaa)",
+          "date": "2026-12-22 05:27",
+          "href": "https://x.com/smthxaa/status/2135125099451728341"
+        },
+        {
+          "title": "@ononepad：借势 Metric 上线 Base，推出推特一键发与 NVDA 配对的 Base 代币",
+          "site": "X (@ononepad)",
+          "date": "2026-12-22 06:02",
+          "href": "https://x.com/ononepad/status/2135133824795410599"
+        }
+      ]
+    },
+    {
+      "name": "Aptos AIP-137 抗量子主网激活（@Aptos / @AptosLabs / Proposal 208 全票通过：主网账户正式启用 NIST FIPS 205 SLH-DSA-SHA2-128s 可选抗量子签名）",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "addedAt": "2026-12-22T06:20:00+08:00",
+      "firstSeen": "2026-12-22 00:00（Asia/Shanghai）",
+      "latestAt": "2026-12-22 06:14（Asia/Shanghai）",
+      "latestSort": "2026-12-22T06:14:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://x.com/Aptos",
+        "https://x.com/AptosLabs"
+      ],
+      "keywords": [
+        "Aptos",
+        "AIP-137",
+        "SLH-DSA",
+        "抗量子",
+        "NIST FIPS 205",
+        "主网激活",
+        "Proposal 208"
+      ],
+      "summary": "Aptos 治理提案 Proposal 208 以 3.099 亿 APT 赞成、0 票反对全票执行，AIP-137 正式在 Aptos 主网激活，成为头部公链中率先在主网原生启用 NIST FIPS 205 标准哈希抗量子签名（SLH-DSA-SHA2-128s）的方案；现有账户可通过单笔密钥轮换无感升级，地址与资产无需迁移。",
+      "whyWatch": "抗量子主线从测试网/路线图进入主流 L1 主网实装阶段（继 BNB Chapel 测试网与 Canton 之后），后续可重点跟踪 Aptos 生态原生抗量子钱包、铭刻或一级抢筹资产是否借势起势。",
+      "volume": "@Aptos 官宣帖 392 赞 / 56 转发 / 2.27 万浏览；@AptosLabs 技术解读帖 118 赞 / 8,348 浏览；多语种媒体与社区广泛扩散",
+      "risk": "属于主网基础设施升级而非独立新币发行；基准测试显示 SLH-DSA 验证耗时约 294µs（约为 Ed25519 的 5 倍），小算力硬件钱包签名较慢，生态应用跟进节奏仍待观察。",
+      "keyTweets": [
+        {
+          "title": "@Aptos：官宣 AIP-137 抗量子签名在 Aptos 主网正式激活，原地址与资产无感保留",
+          "site": "X (@Aptos)",
+          "date": "2026-12-22 00:00",
+          "href": "https://x.com/Aptos/status/2135042651049398429"
+        },
+        {
+          "title": "@AptosLabs：详解 AIP-137 采用基于 SHA2-256 的 NIST FIPS 205 SLH-DSA-SHA2-128s 方案",
+          "site": "X (@AptosLabs)",
+          "date": "2026-12-22 00:00",
+          "href": "https://x.com/AptosLabs/status/2135042671869911305"
+        }
+      ]
+    },
+    {
+      "name": "Draft ERC-8551 & Sekisho（@LucidComputing / sekisho.xyz / 联合 @ethereumfndn 与 @SuccinctLabs 推出可验证 AI 推理与动作门控标准草案及首个跨链桥安全原型）",
+      "type": "新协议/新机制",
+      "status": "值得盯",
+      "addedAt": "2026-12-22T06:20:00+08:00",
+      "firstSeen": "2026-12-22 01:16（Asia/Shanghai）",
+      "latestAt": "2026-12-22 04:51（Asia/Shanghai）",
+      "latestSort": "2026-12-22T04:51:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://sekisho.xyz",
+        "https://x.com/LucidComputing"
+      ],
+      "keywords": [
+        "ERC-8551",
+        "Sekisho",
+        "LucidComputing",
+        "Ethereum Foundation",
+        "Succinct",
+        "可验证AI推理",
+        "链上AI"
+      ],
+      "summary": "AI 验证研究团队 Lucid Computing（@LucidComputing）联合以太坊基金会（@ethereumfndn）与 Succinct Labs（@SuccinctLabs）正式发布 ERC-8551 草案（可验证推理与动作门控标准）及首个端到端演示原型 Sekisho（sekisho.xyz）：智能合约在放行跨链桥提款前，必须收到经核验的密码学证明，确认指定 LLM 已完成风控筛查。",
+      "whyWatch": "直击「链上 AI / Agent 自主风控与资金执行」的核心信任缺口，具备以太坊基金会与 Succinct 联合背书，属极早期无币硬核协议标准，值得持续跟踪其生态落地与衍生标的。",
+      "volume": "@LucidComputing 首发帖 52 赞 / 7,124 浏览（837 粉研究号）；@frogmonkee（1.36 万粉）独立引用解读",
+      "risk": "目前处于 ERC 草案与概念验证（PoC）阶段，无官方代币发行计划；需警惕二级市场出现非官方同名蹭盘，并持续观察以太坊社区采纳进度。",
+      "keyTweets": [
+        {
+          "title": "@LucidComputing：联合 @ethereumfndn 与 @SuccinctLabs 发布 ERC-8551 草案与 Sekisho 跨链桥安全原型",
+          "site": "X (@LucidComputing)",
+          "date": "2026-12-22 01:16",
+          "href": "https://x.com/LucidComputing/status/2135061826161287610"
+        },
+        {
+          "title": "@frogmonkee：拆解 Sekisho 如何用可验证 LLM 推理证明为链上跨链桥提款加装门控",
+          "site": "X (@frogmonkee)",
+          "date": "2026-12-22 04:51",
+          "href": "https://x.com/frogmonkee/status/2135116013855215925"
+        }
+      ]
+    },
+    {
+      "name": "Inktus（@inktusxyz / inktus.xyz / Ink 链主网上线：支持与代币化美股、ETH、稳定币配对的代币发射台，官方代币次日发布）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "addedAt": "2026-12-22T06:20:00+08:00",
+      "firstSeen": "2026-12-22 02:26（Asia/Shanghai）",
+      "latestAt": "2026-12-22 02:26（Asia/Shanghai）",
+      "latestSort": "2026-12-22T02:26:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://www.inktus.xyz/launch",
+        "https://x.com/inktusxyz"
+      ],
+      "keywords": [
+        "Inktus",
+        "@inktusxyz",
+        "Ink",
+        "发射台",
+        "代币化美股",
+        "stock-paired"
+      ],
+      "summary": "新发射台 Inktus（@inktusxyz，inktus.xyz）宣布正式上线 Ink 链（@inkonchain）主网，主打支持将新发行代币与代币化美股、ETH 或稳定币配对交易，并预告官方平台代币将于次日上线。",
+      "whyWatch": "命中「新发射台 + 代币化美股配对 + 未发币早期平台币窗口」三重前沿特征；已纳入一线构建者追踪名单，待观察官方发币合约与真实链上成交。",
+      "volume": "主网上线帖 8 赞 / 370 浏览（极早期新号，仅 17 粉），尚无第三方大号背书",
+      "risk": "账号极新且粉丝极少，合约代码、流动性机制、团队背景与审计均未核验；切勿在未核实官方合约与真实深度前盲目参与次日发币。",
+      "keyTweets": [
+        {
+          "title": "@inktusxyz：官宣 Inktus 上线 Ink 主网，支持美股/ETH/稳定币配对发币并预告次日发官方代币",
+          "site": "X (@inktusxyz)",
+          "date": "2026-12-22 02:26",
+          "href": "https://x.com/inktusxyz/status/2135079416661512555"
+        }
+      ]
+    },
+    {
+      "name": "QubitFun（@qubitfun / qubitfun.xyz / Starknet 生态抗量子叙事发射台获 @StarknetEco 正式收录：首区块直入 Ekubo 池、毕业永久锁池、创作者 70% 分成）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "addedAt": "2026-12-22T06:20:00+08:00",
+      "firstSeen": "2026-12-22 02:23（Asia/Shanghai）",
+      "latestAt": "2026-12-22 02:23（Asia/Shanghai）",
+      "latestSort": "2026-12-22T02:23:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://qubitfun.xyz",
+        "https://www.starknet-ecosystem.com/en/projects/7021858f-de56-4614-aa9f-81f4fb259930"
+      ],
+      "keywords": [
+        "QubitFun",
+        "@qubitfun",
+        "Starknet",
+        "Ekubo",
+        "抗量子",
+        "发射台"
+      ],
+      "summary": "Starknet 生态主打抗量子叙事的新代币发射台 QubitFun（@qubitfun，qubitfun.xyz）正式获 @StarknetEco 新设的 Launchpad 分类收录；机制上每个新币从首区块即在 Ekubo 原生池交易，毕业后永久锁仓流动性，创作者获得 70% 手续费分成。",
+      "whyWatch": "结合「Starknet 抗量子叙事 + Ekubo 原生池发射台」的细分生态新入口，已获 Starknet 生态目录收录，适合先入观察并跟踪首批跑出的龙头资产。",
+      "volume": "官宣收录帖 1 赞 / 26 浏览（113 粉早期构建者号），已在 starknet-ecosystem.com 挂牌",
+      "risk": "目前社区声量与链上真实活跃度仍很低，需继续观察实际发币数量、交易量及合约安全审计情况。",
+      "keyTweets": [
+        {
+          "title": "@qubitfun：官宣 QubitFun 获 @StarknetEco Launchpad 分类收录并公布 Ekubo 池与 70% 创作者分成机制",
+          "site": "X (@qubitfun)",
+          "date": "2026-12-22 02:23",
+          "href": "https://x.com/qubitfun/status/2135078634884923429"
+        }
+      ]
+    },
     {
       "name": "XMAQUINA RCM Series 01（@xmaquina / $DEUS / 具身机器人一级股权上链众筹首期上线：首期标的为 NEO 人形机器人开发商 1X Technologies）",
       "type": "新资产/新叙事",
@@ -541,7 +759,7 @@
       "status": "观察",
       "addedAt": "2026-12-21T16:22:00+08:00",
       "firstSeen": "2026-12-21 15:15",
-      "latestAt": "2026-12-21 15:15",
+      "latestAt": "2026-12-22 00:10（Asia/Shanghai）",
       "isNftOffering": false,
       "restricted": false,
       "kolScore": 0,
@@ -559,15 +777,22 @@
       ],
       "summary": "今天刚建号的极早期 Robinhood Chain 抗量子安全原语：可扫描任意 Robinhood Chain 钱包是否已暴露公钥，将其封入双签保险库，并允许为 AI Agent 签发带每日限额的独立操作密钥，同时内置现场攻破玩具密钥的抗量子演示。",
       "whyWatch": "同时踩中「Robinhood Chain 新生态 + 抗量子公钥防护 + AI Agent 权限边界」三大前沿叙事，属无币早期构建者原型。",
-      "volume": "建号首帖 5 赞 / 1 转发（官推仅 7 粉），已放出 latticevaults.xyz 官网",
+      "volume": "已在 Robinhood Chain 上线（CA: 0xe255c62c5a3173eda207a9fe096f1cb51d3ff606，官推增至 25 粉），但 DexScreener 暂未抓到公开交易池深度",
       "risk": "处于 Coming soon 极早期、无审计且账号刚建立，仅作技术原语与后续上线/发币动态观察，切勿直接导入主钱包私钥。",
       "keyTweets": [
+        {
+          "title": "@latticevaults：官宣 LATTICE 上线 Robinhood Chain（CA 0xe255...f606），支持钱包公钥暴露扫描与双签抗量子保险库",
+          "site": "X (@latticevaults)",
+          "date": "2026-12-21 23:59",
+          "href": "https://x.com/latticevaults/status/2135042589451759648"
+        },
         {
           "author": "@latticevaults",
           "url": "https://x.com/latticevaults/status/2134910490258063463",
           "note": "首发介绍 Lattice：Robinhood Chain 公钥暴露扫描、双签金库与 AI Agent 每日限额密钥"
         }
-      ]
+      ],
+      "latestSort": "2026-12-22T00:10:00+08:00"
     },
     {
       "name": "ALPHA（@alphapadxyz / alphapad.xyz / $ALPHA / Solana FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa / 16 链任意资产配对发射台：已支持 721 种配对、MCP 供 AI Agent 发币，50% 协议费回购销毁 $ALPHA）",
@@ -696,7 +921,7 @@
       "status": "值得盯",
       "addedAt": "2026-12-21T16:22:00+08:00",
       "firstSeen": "2026-12-21 03:21",
-      "latestAt": "2026-12-21 21:00（Asia/Shanghai）",
+      "latestAt": "2026-12-22 01:52（Asia/Shanghai）",
       "isNftOffering": false,
       "restricted": false,
       "kolScore": 0,
@@ -716,9 +941,15 @@
       ],
       "summary": "部署在 Robinhood Chain、将于 12 月 21 日 17:00 UTC（东八区 12 月 22 日 01:00）通过 Pons 发射台启动的链上金融 SI 基础设施。差异点在于发币前已先跑通可用产品 Trace Agent，并推出 Nodal Vault：用户将 USDG 存入生息池，本金份额留在自己钱包内，仅用产生的收益自动充值 Trace Agent 算力额度，且每一步均先在钱包端模拟执行。",
       "whyWatch": "Robinhood Chain + Pons 发射台先有真实可用产品再发币的早期代表；「本金自持 + 收益自动付 AI Agent 算力」的机制切中链上代理付费闭环，开盘前已获 18.8 万粉大号 @XNXX_EN 等关注。",
-      "volume": "开盘前假币预警帖 43 赞 / 17 转发；确认东八区 12 月 22 日 01:00（17:00 UTC）在 Robinhood Chain 的 Pons 发射台正式上线",
+      "volume": "已在 Robinhood Chain 开盘交易（CA: 0x810546c660dc6ebd7e64325f12acabf2e29111f4），DexScreener 已上线，24h 成交约 $10.59 万（1,471 笔），当前市值约 $6.2k / 流动性 $5.7k；3,000 万枚（3%）开发者买入已销毁，同步披露 ML-DSA-65 抗量子保险库开发进展",
       "risk": "官方合约地址仅通过官推与 TG 发布，开盘前警惕仿盘与假 CA；开盘首小时筹码波动大，需核验 Pons 池子流动性与真实产品使用留存。",
       "keyTweets": [
+        {
+          "title": "@Nodaltracesi：$NODAL 已在 Robinhood Chain 正式开盘（CA 0x8105...11f4），Pons 锁池并销毁 3% 开发者份额，披露 ML-DSA-65 Post-Quantum Vault 进展",
+          "site": "X (@Nodaltracesi)",
+          "date": "2026-12-22 01:12",
+          "href": "https://x.com/Nodaltracesi/status/2135060829372387804"
+        },
         {
           "title": "@Nodaltracesi：开盘前紧急提醒：目前市面上所有 $NODAL 均为假币，官方于 17:00 UTC 通过 Pons 上线",
           "site": "X (@Nodaltracesi)",
@@ -734,14 +965,9 @@
           "author": "@Nodaltracesi",
           "url": "https://x.com/Nodaltracesi/status/2134730935795102067",
           "note": "官宣 $NODAL 于 12 月 21 日 17:00 UTC 在 Robinhood Chain 的 Pons 发射台上线"
-        },
-        {
-          "author": "@XNXX_EN",
-          "url": "https://x.com/XNXX_EN/status/2134912052821115099",
-          "note": "18.8 万粉账号点评：发币前 Trace Agent 已上线，重点看 Pons 开盘表现"
         }
       ],
-      "latestSort": "2026-12-21T21:00:00+08:00"
+      "latestSort": "2026-12-22T01:52:00+08:00"
     },
     {
       "isNftOffering": false,
@@ -12789,8 +13015,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-21T23:25:00+08:00",
-    "dataCutoffAt": "2026-12-21T23:25:00+08:00",
+    "updatedAt": "2026-12-22T06:20:00+08:00",
+    "dataCutoffAt": "2026-12-22T06:20:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -12803,7 +13029,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 242,
+    "activeNonNft": 247,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -12814,17 +13040,17 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261221_2325",
-      "M": 8,
+      "round": "round_20261222_0620",
+      "M": 5,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0202,
-    "activeTotal": 229,
-    "activeNonRestricted": 224,
+    "activeRatio": 0.0198,
+    "activeTotal": 252,
+    "activeNonRestricted": 247,
     "activeRestricted": 5,
-    "activeRestrictedRatio": 0.0218,
-    "maxAllowedRestricted": 56
+    "activeRestrictedRatio": 0.0198,
+    "maxAllowedRestricted": 61
   }
 }
