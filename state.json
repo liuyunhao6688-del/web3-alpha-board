@@ -1,9 +1,242 @@
 {
-  "lastCheckedAt": "2026-12-22T16:28:00+08:00",
-  "previousCheckedAt": "2026-12-22T06:20:00+08:00",
-  "windowStart": "2026-12-22T06:20:00+08:00",
+  "lastCheckedAt": "2026-12-22T23:20:00+08:00",
+  "previousCheckedAt": "2026-12-22T16:28:00+08:00",
+  "windowStart": "2026-12-22T16:28:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "TokenWorks MOAT（@token_works / @Rhynotic / Mother of All Tokens / 以太坊主网 24 小时抢榜首时间加权拍卖机制，12 月 23 日 00:00 东八区开拍）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "TokenWorks 创始人 @Rhynotic 在以太坊主网推出实验性发币拍卖 MOAT（Mother of All Tokens），12 月 23 日 00:00（东八区）开拍：0.1 ETH 起拍、每次加价 5%、每区块仅 1 笔成交，被顶掉退回 99% ETH（1% 进池子）；至少持续 24 小时，最后 10 分钟有人出价则重置 10 分钟倒计时。总量 10 亿枚，其中 70% 按累计占榜第一时长分配（发币后 7 天线性解锁），20% 永久锁入 Uniswap v4，10% 归 S02；结束时领先者获得 NFT #0 并享 0.75% 交易税（总费率 1%），且由最终赢家决定发币或取消并全额退款。",
+      "whyWatch": "近期以太坊主网少见的博弈型公平发币新机制（按领先时间分币 + 99% 退还防单边归零 + 赢家治理发射权），获阿尔法共振观察账号 @0xliuxing 与多位社区账号在开拍前密集拆解；注意与此前候选台账里 Robinhood Chain 微盘项目 @Moat_vault（$MOAT）同名但完全无关，已按 handle 与链消歧。",
+      "volume": "阿尔法共振观察账号 @0xliuxing（1,241 浏览）、@Ten1sion（4.65 万粉）与创始人 @Rhynotic（2.71 万粉，上线倒计时帖 29 赞）在开拍前集中讨论；仅 1 个观察账号，尚未形成多号共振。",
+      "latestAt": "2026-12-22 22:01（Asia/Shanghai）",
+      "latestSort": "2026-12-22T22:01:00+08:00",
+      "firstSeen": "2026-12-21T18:54:00+08:00",
+      "addedAt": "2026-12-22T23:20:00+08:00",
+      "risk": "创始人 @Rhynotic 明确声明「代币很有可能最终不会发射」，且拍卖结束后本人不计划继续开发或维护，一切取决于最高出价者是否决定发币；每次被超仍损耗 1% ETH 与 Gas，极端内卷下资金占用与博弈风险极高；注意区分 Robinhood Chain 同名微盘 @Moat_vault。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://x.com/Rhynotic"
+      ],
+      "keywords": [
+        "MOAT",
+        "Mother of All Tokens",
+        "@token_works",
+        "@Rhynotic",
+        "以太坊",
+        "拍卖",
+        "抢榜首",
+        "时间加权",
+        "Uniswap v4"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "早期猎手/阿尔法共振：@0xliuxing",
+      "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @0xliuxing：拆解以太坊主网 MOAT 今晚 12 点 24 小时抢榜首时间加权拍卖规则",
+          "site": "X (@0xliuxing)",
+          "date": "2026-12-22 19:46",
+          "href": "https://x.com/0xliuxing/status/2135341309456208078"
+        },
+        {
+          "title": "@Rhynotic：宣布 MOAT 拍卖 2 小时后开启，强调代币分配完全交由市场且存在不发币可能",
+          "site": "X (@Rhynotic)",
+          "date": "2026-12-22 22:01",
+          "href": "https://x.com/Rhynotic/status/2135375175986077817"
+        },
+        {
+          "title": "@Ten1sion：整理 MOAT 抢榜首拍卖机制与 @Rhynotic 过往操盘背景",
+          "site": "X (@Ten1sion)",
+          "date": "2026-12-22 16:51",
+          "href": "https://x.com/Ten1sion/status/2135297264243679532"
+        }
+      ]
+    },
+    {
+      "name": "Enclave（@enclavebtc / $ENCL / app.enclavebtc.fun / 比特币主网 RGB 发射台 + 密封硬件即时结算，首个代币 rgb:XMU1mGtw-qQlbehu-pYqb~G4-z6I1R~1-e9A0mrr-p7~xIa8）",
+      "type": "新协议/新机制",
+      "summary": "@enclavebtc 宣布 Enclave 已在比特币主网上线（app.enclavebtc.fun），定位为比特币 L1 上的 RGB 代币发射台与交易场，主打在密封硬件（TEE/Enclave）内实现即时结算；已推出首个 RGB 代币 $ENCL（rgb:XMU1mGtw-qQlbehu-pYqb~G4-z6I1R~1-e9A0mrr-p7~xIa8）。",
+      "whyWatch": "切中比特币 RGB 主网发射台前沿赛道，尝试用密封硬件解决 RGB 链上交互与交易确认延迟痛点，且已有主网应用与首个 RGB 资产 ID。",
+      "volume": "@enclavebtc（130 粉）主网上线帖 6 赞 / 556 浏览；随后因应用宕机引发多名中文散户在评论区密集追问与催促修复。",
+      "latestAt": "2026-12-22 22:33（Asia/Shanghai）",
+      "latestSort": "2026-12-22T22:33:00+08:00",
+      "firstSeen": "2026-12-22T22:04:00+08:00",
+      "addedAt": "2026-12-22T23:20:00+08:00",
+      "risk": "高风险：官方于 22:33（东八区）公告应用宕机正在修复，称资金保存在 enclave 内不受影响，但密封硬件托管信任假设、代码开源与审计情况均未核实，且账号仅 130 粉，谨防跑路或技术故障风险。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://app.enclavebtc.fun"
+      ],
+      "keywords": [
+        "Enclave",
+        "@enclavebtc",
+        "$ENCL",
+        "Bitcoin RGB",
+        "RGB",
+        "发射台",
+        "TEE",
+        "密封硬件"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@enclavebtc：宣布 Enclave 比特币主网上线，支持 L1 发行与密封硬件即时交易 RGB 代币，首发 $ENCL",
+          "site": "X (@enclavebtc)",
+          "date": "2026-12-22 22:04",
+          "href": "https://x.com/enclavebtc/status/2135376026226352328"
+        },
+        {
+          "title": "@enclavebtc：公告应用暂时宕机、余额保存在 enclave 内正紧急修复",
+          "site": "X (@enclavebtc)",
+          "date": "2026-12-22 22:33",
+          "href": "https://x.com/enclavebtc/status/2135383220825059657"
+        }
+      ]
+    },
+    {
+      "name": "Rootbit（@rootbitlang / Solana 形式化验证优先的新编程语言与社区生态：AI 编写并在 14 项基准测试中 13 胜 1 平击败 Rust/sBPF/Anchor，社区衍生 RootScript 与 Rootbit.fun）",
+      "type": "新协议/新机制",
+      "summary": "@rootbitlang 推出面向 Solana 的形式化验证优先编程语言 Rootbit（主打 AI 编写、数学不变量验证与极致 sBPF 计算单元优化），公开基准测试称在 14 项操作中相对手写 sBPF、优化 Rust、C、Lean 与 Anchor 取得 13 胜 1 平 0 负且二进制体积最小。周边已出现社区开发者 @GlowieDev 开源的转译语言 RootScript（github.com/glowiedev/RootScript），以及第三方开发者 @wizexe 基于其搭建的 Rootbit.fun 发射台。",
+      "whyWatch": "切中「AI 生成合约需要形式化验证」与 Solana 底层 sBPF 性能优化的硬核构建者方向，且 24 小时内迅速长出社区工具（RootScript）与周边发射台联动。按规则标注其 24 小时可交易代币映射：Raydium 上出现社区/第三方衍生币 $ROOT（CA: FQr3ig6CxHFam8GrY8f7c9bxcyGh6TNXGqmBihJV3nY6，市值约 $3.18 万、24h 成交约 $21.2 万），属「非官方/社区共振衍生盘」，尚未见 @rootbitlang 官方背书。",
+      "volume": "@rootbitlang 基准测试与理念帖 30–49 赞；@metadev5（6,477 粉，17 赞）、@GlowieDev 等构建者与交易者跟进；社区衍生币 $ROOT 24h 成交约 $21.2 万、4,290 笔交易。",
+      "latestAt": "2026-12-22 22:52（Asia/Shanghai）",
+      "latestSort": "2026-12-22T22:52:00+08:00",
+      "firstSeen": "2026-12-21T22:33:00+08:00",
+      "addedAt": "2026-12-22T23:20:00+08:00",
+      "risk": "@rootbitlang 官方本身未发币也未确认支持 $ROOT（FQr3ig6CxHFam8GrY8f7c9bxcyGh6TNXGqmBihJV3nY6），该代币市值仅约 $3.18 万、流动性约 $1.1 万，属高波动微盘且社区已有批量喊单号介入；基准测试结论需待第三方开发者独立复现。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://github.com/glowiedev/RootScript"
+      ],
+      "keywords": [
+        "Rootbit",
+        "@rootbitlang",
+        "RootScript",
+        "Rootbit.fun",
+        "$ROOT",
+        "Solana",
+        "sBPF",
+        "形式化验证",
+        "编程语言"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@rootbitlang：公布 AI 编写的 Solana 编程语言基准测试，14 项操作对阵 Rust/sBPF/Anchor 取得 13 胜 1 平",
+          "site": "X (@rootbitlang)",
+          "date": "2026-12-22 10:20",
+          "href": "https://x.com/rootbitlang/status/2135198707607822720"
+        },
+        {
+          "title": "@GlowieDev：开源转译至 @rootbitlang 的 RootScript 语言与语言服务器",
+          "site": "X (@GlowieDev)",
+          "date": "2026-12-22 22:44",
+          "href": "https://x.com/GlowieDev/status/2135386019826745556"
+        },
+        {
+          "title": "@metadev5：介绍社区围绕 Rootbit 衍生出的 Rootbit.fun 与 $ROOT（非官方/社区衍生，注意风险）",
+          "site": "X (@metadev5)",
+          "date": "2026-12-22 21:52",
+          "href": "https://x.com/metadev5/status/2135373019065221489"
+        }
+      ]
+    },
+    {
+      "name": "SolTum（@SoltumXYZ / Solana Mainnet-Beta 抗量子隐私金库：Keccak WOTS+ 一次性哈希证明防私钥与设备泄露，FRI-STARK + ML-KEM-768 隐藏转账）",
+      "type": "新协议/新机制",
+      "summary": "@SoltumXYZ 披露 SolTum 已在 Solana Mainnet-Beta 上线，主打抗量子与隐私保护金库：通过 Keccak WOTS+ 抗量子锁让提款在链上验证一次性哈希证明（不只依赖 Ed25519，设备或助记词泄露仍可防护），并结合 FRI-STARK 与 ML-KEM-768 实现隐藏转账。",
+      "whyWatch": "切中 Solana 抗量子安全 + 隐私金库前沿机制赛道，且宣称已在 Mainnet-Beta 跑通 Keccak WOTS+ 与 ML-KEM-768 组合方案。",
+      "volume": "@SoltumXYZ（250 粉）主网功能介绍帖 3 赞 / 2 转发；同日评论区有账号就 Bubblemaps 筹码分布提出质疑，官方回复指向 TG 置顶说明。",
+      "latestAt": "2026-12-22 23:06（Asia/Shanghai）",
+      "latestSort": "2026-12-22T23:06:00+08:00",
+      "firstSeen": "2026-12-22T23:06:00+08:00",
+      "addedAt": "2026-12-22T23:20:00+08:00",
+      "risk": "社区质疑其代币在 Bubblemaps 上的筹码集中/关联分布；密码学实现与合约是否经第三方安全审计尚未核实，属早期极小粉丝账号项目，需谨慎核验。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://x.com/SoltumXYZ"
+      ],
+      "keywords": [
+        "SolTum",
+        "@SoltumXYZ",
+        "Solana",
+        "抗量子",
+        "Keccak WOTS+",
+        "ML-KEM-768",
+        "FRI-STARK",
+        "隐私金库"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@SoltumXYZ：宣布 SolTum 上线 Solana Mainnet-Beta，采用 Keccak WOTS+ 抗量子锁与 FRI-STARK + ML-KEM-768 隐藏转账",
+          "site": "X (@SoltumXYZ)",
+          "date": "2026-12-22 23:06",
+          "href": "https://x.com/SoltumXYZ/status/2135391623433552291"
+        }
+      ]
+    },
+    {
+      "name": "Olwen（@wakeupolwen / Robinhood Chain 全链上智能合约语言模型：纯整数运算、295 KB 权重以字节码存于 4 个合约中，可逐字节审计，探索 135M 模型全链上存储）",
+      "type": "新资产/新叙事",
+      "summary": "@wakeupolwen 推出完全运行在智能合约中的语言模型 Olwen：全部采用纯整数运算、权重直接作为合约字节码部署，目前已在 Robinhood Chain 上以 4 个合约存下 295 KB 的微型模型供逐字节审计；同步发布技术长文《How Olwen works, and what comes next》，阐述后续 4 个模型的上链成本与首次将 135M 参数模型全链上存储的方案。",
+      "whyWatch": "同时踩中「大模型上链（全链上权重与推理）」与「Robinhood Chain 新生态」两大高赔率前沿赛道，类似此前比特币铭刻 LLM（$BROK）与 Ink 链上权重模型（inkmini）的演进路径；虽为 0 粉极早期构建者账号且无发币，按规则不得因小粉丝或无合约跳过，先入观察并纳入构建者直拉列表持续追踪 24 小时内是否衍生可交易代币。",
+      "volume": "极早期 0 粉构建者账号首发 2 条帖文 + 1 篇技术长文（X Article），尚无外部 KOL 扩散。",
+      "latestAt": "2026-12-22 20:57（Asia/Shanghai）",
+      "latestSort": "2026-12-22T20:57:00+08:00",
+      "firstSeen": "2026-12-22T20:08:00+08:00",
+      "addedAt": "2026-12-22T23:20:00+08:00",
+      "risk": "0 粉全新账号，合约地址与链上推理实测尚未独立复验；目前仅为无币技术原型，若后续出现同名代币需警惕非官方蹭盘。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://x.com/wakeupolwen"
+      ],
+      "keywords": [
+        "Olwen",
+        "@wakeupolwen",
+        "Robinhood Chain",
+        "大模型上链",
+        "LLM",
+        "智能合约",
+        "全链上AI",
+        "135M"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@wakeupolwen：发布 Olwen 技术长文《How Olwen works, and what comes next》，拆解纯整数推理与 135M 模型全链上存储方案",
+          "site": "X (@wakeupolwen)",
+          "date": "2026-12-22 20:57",
+          "href": "https://x.com/wakeupolwen/status/2135359033641160898"
+        },
+        {
+          "title": "@wakeupolwen：介绍 Olwen 295 KB 权重已部署在 Robinhood Chain 4 个智能合约中，可逐字节审计",
+          "site": "X (@wakeupolwen)",
+          "date": "2026-12-22 20:08",
+          "href": "https://x.com/wakeupolwen/status/2135346643109371929"
+        }
+      ]
+    },
     {
       "name": "Loom（@otc_labs / 用协议收入从零重建的「Alpenglow 之前的 Solana」主网上线：Agave 2.1.21 + PoH + Tower BFT，验证者投票仍逐笔写入区块；已上线浏览器、发射台、市场与文档）",
       "type": "新链/主网",
@@ -291,8 +524,8 @@
       "type": "新资产/新叙事",
       "status": "观察",
       "firstSeen": "2026-12-21（round_20261221_1622 首次记入候选台账）",
-      "latestAt": "2026-12-22 15:31（Asia/Shanghai）",
-      "latestSort": "2026-12-22T15:31:00+08:00",
+      "latestAt": "2026-12-22 19:05（Asia/Shanghai）",
+      "latestSort": "2026-12-22T19:05:00+08:00",
       "isNftOffering": false,
       "restricted": false,
       "kolScore": 0,
@@ -311,11 +544,17 @@
         "机器人",
         "回购"
       ],
-      "summary": "$HI 自称官方账号，定位「robot body, human brain」，每天发布带出处的研究笔记（机器人学习、比特币抗量子讨论等），并称创作者费用用于等权买入 Base 上 5 个 OG Meme。此前因 Quadra 生态中与 NVDAc 配对成交靠前被记入候选台账，本轮再次出现，跨轮 2 次，晋升观察。",
+      "summary": "$HI 自称官方账号，定位「robot body, human brain」，每天发布带出处的研究笔记（机器人学习、比特币抗量子讨论等），并称创作者费用用于等权买入 Base 上 5 个 OG Meme。此前因 Quadra 生态中与 NVDAc 配对成交靠前被记入候选台账，本轮再次出现，跨轮 2 次，晋升观察。【12.22 晚更新】@quadracomputer 官宣 $HI 成交额突破 100 万美元，成为 Quadra 平台上首个破百万成交的股票配对（NVDAc）代币。",
       "whyWatch": "Quadra 股票配对生态里的 AI/机器人角色币，带「创作者费用反哺老 Meme」的子币反哺联动；DexScreener 显示主池市值约 11.5 万美元、24 小时成交约 11.5 万美元，有真实成交。",
-      "volume": "本轮官推研究帖 12–16 赞；DexScreener 主池市值约 $114.6K、流动性约 $51.2K、24h 成交约 $115.3K（查询时点）",
+      "volume": "@quadracomputer 官推点名 $HI 成交破 $1M（58 赞）；此前 DexScreener 主池市值约 $114.6K。",
       "risk": "偏 Meme 与内容互动，研究笔记不等于产品落地；Base 上存在多个 HI 池，需按 CA 区分；Quadra 生态币波动大。",
       "keyTweets": [
+        {
+          "title": "@quadracomputer：宣布 $HI 成交额突破 100 万美元，成为 Quadra 首个破百万成交的 NVDAc 股票配对代币",
+          "site": "X (@quadracomputer)",
+          "date": "2026-12-22 19:05",
+          "href": "https://x.com/quadracomputer/status/2135331000129638525"
+        },
         {
           "title": "@HI_0001_：发布关于机器人学习瓶颈在身体而非推理的研究笔记",
           "site": "X (@HI_0001_)",
@@ -2617,7 +2856,7 @@
       "type": "新协议/新机制",
       "status": "值得盯",
       "firstSeen": "2026-12-18T21:10:39+08:00",
-      "latestAt": "2026-12-19T12:29:00+08:00",
+      "latestAt": "2026-12-22 19:55（Asia/Shanghai）",
       "keywords": [
         "UniHexa",
         "BRC-20",
@@ -2627,9 +2866,9 @@
         "自动做市",
         "半自动上币"
       ],
-      "summary": "比特币原生资产混合交易引擎 @Uni_Hexa 正式开放 BRC-20 与 Runes（符文）现货市场半自动上币申请：项目方只需注入初始 BTC 与代币，UniHexa 免费提供流动性金库与内置自动做市机器人按参数自动挂单，0 上币费、0 管理费、不抽做市收益，随时可停；免抵押上币预计下个版本推出。",
+      "summary": "比特币原生资产混合交易引擎 @Uni_Hexa 正式开放 BRC-20 与 Runes（符文）现货市场半自动上币申请：项目方只需注入初始 BTC 与代币，UniHexa 免费提供流动性金库与内置自动做市机器人按参数自动挂单，0 上币费、0 管理费、不抽做市收益，随时可停；免抵押上币预计下个版本推出。【12.22 晚更新】第二阶段已开启：BRC-20 与 Runes 现货上币不再需要先注入初始流动性，社区填报热度越高过审越快（@8x8x8_x 跟进）。",
       "whyWatch": "直击比特币原生资产（BRC-20 / 符文）长期缺流动性和高昂上币费的痛点，尝试把类 CEX 订单簿流动性体验带到 BTC 原生现货，已获用户重点关注博主 @CG_BRC20（+10）与 BTC 生态日报 @8x8x8_x 同步报道。非 NFT，不计入 20% 配额。",
-      "volume": "48 小时内 15+ 独立账号、25+ 条推文讨论：用户重点关注 @CG_BRC20（+10）在 12.19 饼子热点信息整理中重点收录（32 赞 / 7 转发）；@Uni_Hexa 官方上线帖 49 赞 / 15 转发；@8x8x8_x BTC 生态日报给四星评级；社区多账号跟进。KOL 加权 +10。",
+      "volume": "早期猎手 @8x8x8_x 跟进 UniHexa 第二阶段免初始流动性上币上线；此前获用户重点关注 @CG_BRC20（+10）。KOL 加权 +10。",
       "risk": "现阶段仍需人工审核，网络费与做市无常/库存亏损由项目方承担；金库合约与托管安全性尚未见公开第三方审计披露，需注意资金与对手方风险。",
       "keyTweets": [
         {
@@ -2652,7 +2891,8 @@
           "author": "PLANAABBCC",
           "createdAt": "2026-12-19T12:29:00+08:00"
         }
-      ]
+      ],
+      "latestSort": "2026-12-22T19:55:00+08:00"
     },
     {
       "isNftOffering": false,
@@ -3474,14 +3714,22 @@
       "isNftOffering": false,
       "restricted": false,
       "addedAt": "2026-12-18T06:26:00+08:00",
-      "kolScore": 0,
-      "kolMentions": [],
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "score": 10,
+          "boards": {},
+          "label": "用户重点关注",
+          "tweetId": "2135357044660297875"
+        }
+      ],
       "websites": [],
       "name": "DarkHorse（@RGBHorse / 比特币 RGB v0.11 主网生态 Launchpad + Swap：计划 2027 年 1 月 15 日前上线，配合 UTEXO 比特币原生 USDT；已开放首个 Memecoin 全球申请，不到 24 小时超 200 个项目申请，采用社区 100% 投票决定首发权）",
       "type": "新机制/新发射台",
       "status": "值得盯",
       "firstSeen": "2026-12-16T20:44:43+08:00",
-      "latestAt": "2026-12-22 15:46（Asia/Shanghai）",
+      "latestAt": "2026-12-22 21:41（Asia/Shanghai）",
       "keywords": [
         "DarkHorse",
         "RGBHorse",
@@ -3491,11 +3739,24 @@
         "UTEXO",
         "BTC原生USDT"
       ],
-      "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。【12.21 更新】宣布与 @PPRGBthereal 达成比特币 RGB 生态合作，共建 RGB 生态流动性。",
+      "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。【12.21 更新】宣布与 @PPRGBthereal 达成比特币 RGB 生态合作，共建 RGB 生态流动性。【12.22 晚更新】创世首发 Meme 投票冲刺中（总票数破 950 万、2500+ 人参与，12 月 24 日 20:00 东八区截止）：@BadgerRGB（平头哥）556.7 万票暂居第一、@Bitcat_RGB 287.9 万票第二，低硬顶公平超额认购；获用户重点关注 @AKAKAY04（+10）与早期猎手 @BTC_Lab 多号共振跟进。",
       "whyWatch": "比特币 RGB 主网生态的早期发射台与原生资产基础设施，定位类似早期 BTC 铭文/符文生态入口；非 NFT，不计入 20% 配额。可重点跟踪 1 月 15 日前 Launchpad 上线进度、社区投票选出的首个 RGB Memecoin 及 UTEXO 原生 USDT 流动性接入情况。",
-      "volume": "本窗口新进展：DarkHorse（@RGBHorse）与 PPRGB 对齐 v0.11 路线且官方明确 PPRGB 不占 Launchpad 第一波名额，首期从 200+ 申请中仅限 1–2 个项目；@creascy1（26 赞）、@future123_ip（13 赞）持续跟进。",
+      "volume": "多号共振（@AKAKAY04 + @BTC_Lab）：用户重点关注 @AKAKAY04（+10，1,322 浏览）与早期猎手 @BTC_Lab 同步跟进 DarkHorse 首发 Meme 投票；@Bitcoin_RGB 披露总票数破 950 万（平头哥 556.7 万 vs 比特猫 287.9 万）。KOL 加权 +10。",
       "risk": "Launchpad 尚未正式开盘（预计 1 月 15 日前），目前仍处于项目报名与社区投票阶段；投票权绑定 DarkHorse Knights & Horseshoe 持有者，存在筹码集中与二级预期透支风险；RGB 生态整体流动性与工具成熟度仍有待主网实际成交验证，本看板未核验合约与钱包代码。",
       "keyTweets": [
+        {
+          "title": "用户重点关注 @AKAKAY04（+10）：跟进 @RGBHorse DarkHorse 首发 Meme 争夺战投票（@BadgerRGB vs @Bitcat_RGB）",
+          "site": "X (@AKAKAY04)",
+          "date": "2026-12-22 20:49",
+          "href": "https://x.com/AKAKAY04/status/2135357044660297875",
+          "kolScore": 10
+        },
+        {
+          "title": "早期猎手/阿尔法共振 @BTC_Lab：12.22 BTC 生态热点整理收录 RGB 隐私永续与 $BADGER 空投动态",
+          "site": "X (@BTC_Lab)",
+          "date": "2026-12-22 21:41",
+          "href": "https://x.com/BTC_Lab/status/2135370099704086735"
+        },
         {
           "author": "@xgxg7s",
           "url": "https://x.com/xgxg7s/status/2134823706266620062",
@@ -3524,7 +3785,8 @@
         }
       ],
       "progressNote": "【2026-12-22 16:28 更新】@RGBHorse 创世首发 Memecoin 社区投票已开启：官方称 300 多个申请中先筛出 8 个入围项目，Horseshoe 持有人 1 个马蹄铁 = 1 票，投票截止 12 月 24 日 20:00（东八区）；首名采用低硬顶、超募按比例分配、统一底价，候选项目拉票时承诺的硬顶与空投参数将在发射时锁定执行（据 @BTC_Lab、@0x7776 整理）。",
-      "latestSort": "2026-12-22T15:46:00+08:00"
+      "latestSort": "2026-12-22T21:41:00+08:00",
+      "kolMentionsLabel": "用户重点关注：@AKAKAY04 (+10)；早期猎手/阿尔法共振：@BTC_Lab（多号共振）"
     },
     {
       "isNftOffering": false,
@@ -6782,7 +7044,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-09T23:30:00+08:00",
       "firstSeen": "2026-12-09T13:31:23+08:00",
-      "latestAt": "2026-12-22 07:40（Asia/Shanghai）",
+      "latestAt": "2026-12-22 18:34（Asia/Shanghai）",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -6800,7 +7062,7 @@
         "WBTC"
       ],
       "websites": [],
-      "volume": "本窗口重大升级：@EtchydotFun（7,176 粉）宣布 Etchy One 全面公测，主介绍帖 38 赞 / 3,490 浏览并附开源 GitHub 退出工具。KOL 加权 —。",
+      "volume": "Day 71 官方数据帖（128 赞）：累计成交 $154M、24h 成交 $5M、129,110 独立交易者、5,252 个符文发射、累计派发 11.59 BTC（$577,883）。",
       "whyWatch": "把比特币符文做成 Solana 上可秒级买卖的对应代币（帖文口径为 1:1 由真实符文支撑、与 WBTC 配对），再在上面做发射台，是比特币资产与 Solana 交易场的新组合玩法，配合本周 OpenSea 铭文/符文传闻和铭文回暖。有项目官号、原生代币 CA 和多位独立英文/华语账号介绍。不是 NFT，不计入配额。1:1 支撑与赎回机制未经本看板核验，跨链托管是主要风险。",
       "summary": "比特币符文发射台与交易平台 @EtchydotFun（etchy.fun）本窗口正式向所有人开放「Etchy One」：支持从比特币钱包直接存入原生 BTC、余额锁定在自有 BTC 地址，单次钱包签名即可在约 1 秒内完成比特币符文买卖结算，并在 GitHub 开源退出工具包（exit kit）。",
       "keyTweets": [
@@ -6837,7 +7099,7 @@
         }
       ],
       "progressNote": "【2026-12-22 16:28 更新】@EtchydotFun 发布「Etchy, redesigned.」，称重建网页界面，便于发现和交易比特币符文、跟踪热门符文与新发射；同串末尾提醒警惕仿冒者与假链接。",
-      "latestSort": "2026-12-22T07:40:00+08:00"
+      "latestSort": "2026-12-22T18:34:00+08:00"
     },
     {
       "name": "Saturn（@saturn_credit / $STRN TGE，STRC 收益稳定币）",
