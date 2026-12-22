@@ -1,9 +1,164 @@
 {
-  "lastCheckedAt": "2026-12-22T23:20:00+08:00",
-  "previousCheckedAt": "2026-12-22T16:28:00+08:00",
-  "windowStart": "2026-12-22T16:28:00+08:00",
+  "lastCheckedAt": "2026-12-23T06:22:00+08:00",
+  "previousCheckedAt": "2026-12-22T23:20:00+08:00",
+  "windowStart": "2026-12-22T23:20:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "AIRC-20（@AIRC_20 / airc20.com / Solana AI 额度「对话挖铭文」协议 + 即将上线 wAIRC 流动性桥）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "Solana 上将 AI 对话额度转化为链上铭文的新公平铸造协议（airc20.com）：用户通过远程 MCP 连接器在 AI 对话中消耗 token/使用额度挖矿，项目方代付 Gas、每个 X 账号可免费打 30 张，地板已涨至约 0.09 SOL（约 $6）、市场成交约 290 SOL；官推刚宣布即将上线 wAIRC 流动性桥（锁定 1 张铭文换 1,000 wAIRC，最低门槛 10,000 $airc，可在 Solana DEX 交易）。",
+      "whyWatch": "多号共振（@AKAKAY04 + @0xliuxing + @juesaiquan）：用户重点关注博主 @AKAKAY04 实测用 DeepSeek 并发低成本打满 1% 并跟踪单张涨至 $6，@0xliuxing 关注 290 SOL 成交量与能否复刻 sols 铭文效应，叠加官方即将推出 wAIRC 铭文转 SPL 流动性层。",
+      "volume": "中偏高（3,587 粉官推，wAIRC 公告 51 赞；二级市场地板约 0.09 SOL / 成交约 290 SOL；@AKAKAY04 实测帖 29 赞）",
+      "latestAt": "2026-12-23 04:15（东八区）",
+      "latestSort": "2026-12-23T04:15:00+08:00",
+      "firstSeen": "2026-12-23 00:00（东八区）",
+      "addedAt": "2026-12-23T06:22:00+08:00",
+      "risk": "高安全与流动性风险：社区安全拆解（@Lucas168）指出官网要求把 airc20.com/mcp 加为 AI 自定义远程 MCP 并绑定 X 登录，远程 MCP 若被攻破或作恶存在提示词注入与权限风险（切勿在含敏感工具/资产的 AI 环境接入）；铭文热度来去极快，wAIRC 桥尚未正式上线且设 10,000 $airc 门槛。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://airc20.com/market"
+      ],
+      "keywords": [
+        "AIRC-20",
+        "wAIRC",
+        "Solana",
+        "AI 铭文",
+        "MCP 挖矿",
+        "Fair mint",
+        "多号共振"
+      ],
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "score": 10,
+          "label": "用户重点关注 +10"
+        },
+        {
+          "username": "0xliuxing",
+          "score": 0,
+          "label": "阿尔法共振"
+        },
+        {
+          "username": "juesaiquan",
+          "score": 0,
+          "label": "阿尔法共振"
+        }
+      ],
+      "kolMentionsLabel": "@AKAKAY04（用户重点关注 +10）· @0xliuxing / @juesaiquan（多号共振）",
+      "keyTweets": [
+        {
+          "title": "@AKAKAY04（用户重点关注 +10）：实测用 DeepSeek 并发打满 1%，单张涨至 6u、单号 30 张约 180u",
+          "site": "X",
+          "date": "2026-12-23 03:00",
+          "href": "https://x.com/AKAKAY04/status/2135450338127974525",
+          "kolScore": 10
+        },
+        {
+          "title": "@0xliuxing（阿尔法共振）：AIRC-20 涨至 0.09 SOL/张、成交量 290 SOL，讨论能否复刻 sols",
+          "site": "X",
+          "date": "2026-12-23 03:08",
+          "href": "https://x.com/0xliuxing/status/2135452522945126519"
+        },
+        {
+          "title": "@AIRC_20（官推）：宣布 wAIRC 流动性桥，锁定 1 张铭文可铸造 1,000 wAIRC 上 DEX 交易",
+          "site": "X",
+          "date": "2026-12-23 04:00",
+          "href": "https://x.com/AIRC_20/status/2135465621085409618"
+        },
+        {
+          "title": "@Lucas168（安全拆解）：提示 airc20.com/mcp 远程自定义 MCP 连接器的提示词注入与权限风险",
+          "site": "X",
+          "date": "2026-12-23 03:04",
+          "href": "https://x.com/Lucas168/status/2135451369297596839"
+        }
+      ]
+    },
+    {
+      "name": "ZERPS（@zerpsapp / XRPL 代币化美股与美股配对代币发射台：支持用 XRP 直接买入 47 只代币化股票/ETF 并一键发射美股配对新币）",
+      "type": "新协议/新机制",
+      "summary": "XRPL 社交交易应用 ZERPS（@zerpsapp，3.88 万粉）正式在桌面端与移动端上线代币化美股及股票配对发射台：用户可直接用 XRP 交易 47 只代币化股票与 ETF，并支持将新发射代币与这 47 只股票/ETF 或 FUZZY、DROP 配对建池。",
+      "whyWatch": "将 2026 年热门的「代币化美股 + 股票配对发射台」叙事首次带入 XRPL 生态，上线首小时即获 87 赞 / 27 转发，且产品已在 Web 与 Android 端实盘可用；属已上线二级代币化股票，注意区分待批一级链上 IPO。",
+      "volume": "中（38,832 粉官推，上线官宣 87 赞 / 27 转发；@BradPunkhouse 联动帖 24 赞）",
+      "latestAt": "2026-12-23 04:58（东八区）",
+      "latestSort": "2026-12-23T04:58:00+08:00",
+      "firstSeen": "2026-12-23 04:58（东八区）",
+      "addedAt": "2026-12-23T06:22:00+08:00",
+      "risk": "未公开 47 只代币化股票的托管方、合规牌照与赎回机制细节；XRPL 链上 Meme/配对流动性深度尚待验证。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "ZERPS",
+        "XRPL",
+        "XRP",
+        "代币化美股",
+        "股票配对发射台",
+        "tokenized stocks"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@zerpsapp（官推）：XRPL 上线 47 只代币化美股/ETF，并支持发射与股票/ETF/FUZZY/DROP 配对新币",
+          "site": "X",
+          "date": "2026-12-23 04:58",
+          "href": "https://x.com/zerpsapp/status/2135480057145729288"
+        },
+        {
+          "title": "@BradPunkhouse：同步确认 ZERPS 上线 XRPL 代币化股票与股票配对发币功能",
+          "site": "X",
+          "date": "2026-12-23 05:02",
+          "href": "https://x.com/BradPunkhouse/status/2135481098297896986"
+        }
+      ]
+    },
+    {
+      "name": "FAIR（@fairbackers / Solana 公平发射协议与子币反哺母币机制：子币手续费 85% 创作者 / 10% 即时回购销毁 FAIR / 5% 进永久锁仓 LP，预留 CA 65Gfc7sUzok8d9CLaYBB7s1zEULbWrVQqRUzzxRRfair）",
+      "type": "新协议/新机制",
+      "summary": "Solana 上主打「子币手续费自动反哺母币」的新公平发射协议 FAIR（@fairbackers）：任何通过 FAIR 发射的子币手续费按 85/10/5 不可变分账——85% 归创作者（发币时锁定退出模式、无修改权）、10% 即时市价回购并销毁 FAIR、5% 注入永久锁仓的 FAIR LP 金库；官方已公布预留主币 CA 65Gfc7sUzok8d9CLaYBB7s1zEULbWrVQqRUzzxRRfair（尚未开盘）。",
+      "whyWatch": "精准踩中「新发射台 + 子币反哺回购销毁母币 + 永久锁仓 LP」高赔率结构，且提前锁死预留 CA 便于开盘前防假盘核验。",
+      "volume": "低（98 粉极早期构建者账号，预留 CA 帖 19 赞、85/10/5 机制帖 13 赞）",
+      "latestAt": "2026-12-23 01:01（东八区）",
+      "latestSort": "2026-12-23T01:01:00+08:00",
+      "firstSeen": "2026-12-22 23:30（东八区）",
+      "addedAt": "2026-12-23T06:22:00+08:00",
+      "risk": "极早期未上线项目（仅 98 粉），主币尚未上链发盘，合约尚未开源审计；官推高频在 Pump.fun 相关帖下评论引流，需防营销大于落地或开盘流动性陷阱。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "FAIR",
+        "Solana",
+        "公平发射",
+        "子币反哺母币",
+        "回购销毁",
+        "65Gfc7sUzok8d9CLaYBB7s1zEULbWrVQqRUzzxRRfair"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@fairbackers（官推）：披露子币手续费 85/10/5 不可变分账与即时回购销毁 FAIR 机制",
+          "site": "X",
+          "date": "2026-12-23 01:01",
+          "href": "https://x.com/fairbackers/status/2135420412855283979"
+        },
+        {
+          "title": "@fairbackers（官推）：公布唯一预留主币 CA 65Gfc7sUzok8d9CLaYBB7s1zEULbWrVQqRUzzxRRfair",
+          "site": "X",
+          "date": "2026-12-22 23:30",
+          "href": "https://x.com/fairbackers/status/2135397514123845817"
+        }
+      ]
+    },
     {
       "name": "TokenWorks MOAT（@token_works / @Rhynotic / Mother of All Tokens / 以太坊主网 24 小时抢榜首时间加权拍卖机制，12 月 23 日 00:00 东八区开拍）",
       "type": "Fair mint/铸造/打新",
@@ -195,11 +350,11 @@
     {
       "name": "Olwen（@wakeupolwen / Robinhood Chain 全链上智能合约语言模型：纯整数运算、295 KB 权重以字节码存于 4 个合约中，可逐字节审计，探索 135M 模型全链上存储）",
       "type": "新资产/新叙事",
-      "summary": "@wakeupolwen 推出完全运行在智能合约中的语言模型 Olwen：全部采用纯整数运算、权重直接作为合约字节码部署，目前已在 Robinhood Chain 上以 4 个合约存下 295 KB 的微型模型供逐字节审计；同步发布技术长文《How Olwen works, and what comes next》，阐述后续 4 个模型的上链成本与首次将 135M 参数模型全链上存储的方案。",
+      "summary": "@wakeupolwen 推出完全运行在智能合约中的语言模型 Olwen：全部采用纯整数运算、权重直接作为合约字节码部署，目前已在 Robinhood Chain 上以 4 个合约存下 295 KB 的微型模型供逐字节审计；同步发布技术长文《How Olwen works, and what comes next》，阐述后续 4 个模型的上链成本与首次将 135M 参数模型全链上存储的方案。【12/23 新进展】stories110M（1.1 亿参数、1,302 片合约逐字节校验）已正式全链上部署并发布路线图长文。",
       "whyWatch": "同时踩中「大模型上链（全链上权重与推理）」与「Robinhood Chain 新生态」两大高赔率前沿赛道，类似此前比特币铭刻 LLM（$BROK）与 Ink 链上权重模型（inkmini）的演进路径；虽为 0 粉极早期构建者账号且无发币，按规则不得因小粉丝或无合约跳过，先入观察并纳入构建者直拉列表持续追踪 24 小时内是否衍生可交易代币。",
       "volume": "极早期 0 粉构建者账号首发 2 条帖文 + 1 篇技术长文（X Article），尚无外部 KOL 扩散。",
-      "latestAt": "2026-12-22 20:57（Asia/Shanghai）",
-      "latestSort": "2026-12-22T20:57:00+08:00",
+      "latestAt": "2026-12-23 05:06（东八区）",
+      "latestSort": "2026-12-23T05:06:00+08:00",
       "firstSeen": "2026-12-22T20:08:00+08:00",
       "addedAt": "2026-12-22T23:20:00+08:00",
       "risk": "0 粉全新账号，合约地址与链上推理实测尚未独立复验；目前仅为无币技术原型，若后续出现同名代币需警惕非官方蹭盘。",
@@ -242,8 +397,8 @@
       "type": "新链/主网",
       "status": "值得盯",
       "firstSeen": "2026-12-22 12:44（Asia/Shanghai）",
-      "latestAt": "2026-12-22 14:52（Asia/Shanghai）",
-      "latestSort": "2026-12-22T14:52:00+08:00",
+      "latestAt": "2026-12-23 05:35（东八区）",
+      "latestSort": "2026-12-23T05:35:00+08:00",
       "isNftOffering": false,
       "restricted": false,
       "kolScore": 0,
@@ -264,7 +419,7 @@
         "Agave",
         "$OTC"
       ],
-      "summary": "@otc_labs（约 1.49 万粉，自称由协议收入出资）于 12 月 22 日 12:44（东八区）宣布 Loom 主网上线：把 Solana 在 2026 年 10 月 Alpenglow 升级之前的版本（Agave 2.1.21，PoH + Tower BFT，验证者投票仍写进区块）重新跑起来，称「Before Solana was Solana, it was Loom」，目前已上线浏览器、发射台（launcher）、市场与文档。",
+      "summary": "@otc_labs（约 1.49 万粉，自称由协议收入出资）于 12 月 22 日 12:44（东八区）宣布 Loom 主网上线：把 Solana 在 2026 年 10 月 Alpenglow 升级之前的版本（Agave 2.1.21，PoH + Tower BFT，验证者投票仍写进区块）重新跑起来，称「Before Solana was Solana, it was Loom」，目前已上线浏览器、发射台（launcher）、市场与文档。【12/23 新进展】通过发射台上线基于 notes 与 Zcash Tachyon 递归的零知识隐私发射（ZK launches，39 赞）。",
       "whyWatch": "与已收录的 $SOLC「经典 Solana」叙事同属一条主线，但由有协议收入的团队 @otc_labs 直接拉起主网，属于「新链主网上线」级别的具体新东西；官方上线帖约 1.6 万浏览、99 赞，后续可看发射台上是否出现首批生态代币，以及它与 $SOLC 阵营的竞争。",
       "volume": "@otc_labs 主网上线帖 99 赞 / 1.6 万浏览；@vitalwon_rl 跟进称「OTC didn't launch a token. They brought one validator online.」",
       "risk": "目前只有一个验证者上线的说法来自社区帖，去中心化程度与持续出块情况未独立核验；尚未确认官方代币，社区出现的 $LoomC 等是否官方发行未核实，注意同名蹭盘；与 $SOLC、Solana Lean Classic 等多个「经典 Solana」项目并存，需按 handle 区分。",
@@ -1537,7 +1692,7 @@
       "status": "值得盯",
       "addedAt": "2026-12-21T16:22:00+08:00",
       "firstSeen": "2026-12-21 03:21",
-      "latestAt": "2026-12-22 01:52（Asia/Shanghai）",
+      "latestAt": "2026-12-23 05:13（东八区）",
       "isNftOffering": false,
       "restricted": false,
       "kolScore": 0,
@@ -1555,7 +1710,7 @@
         "Nodal Vault",
         "USDG"
       ],
-      "summary": "部署在 Robinhood Chain、将于 12 月 21 日 17:00 UTC（东八区 12 月 22 日 01:00）通过 Pons 发射台启动的链上金融 SI 基础设施。差异点在于发币前已先跑通可用产品 Trace Agent，并推出 Nodal Vault：用户将 USDG 存入生息池，本金份额留在自己钱包内，仅用产生的收益自动充值 Trace Agent 算力额度，且每一步均先在钱包端模拟执行。",
+      "summary": "部署在 Robinhood Chain、将于 12 月 21 日 17:00 UTC（东八区 12 月 22 日 01:00）通过 Pons 发射台启动的链上金融 SI 基础设施。差异点在于发币前已先跑通可用产品 Trace Agent，并推出 Nodal Vault：用户将 USDG 存入生息池，本金份额留在自己钱包内，仅用产生的收益自动充值 Trace Agent 算力额度，且每一步均先在钱包端模拟执行。【12/23 新进展】Atlas Agent 正式上线（单次 Multicall3 快照聚合余额、Chainlink 与金库份额）。",
       "whyWatch": "Robinhood Chain + Pons 发射台先有真实可用产品再发币的早期代表；「本金自持 + 收益自动付 AI Agent 算力」的机制切中链上代理付费闭环，开盘前已获 18.8 万粉大号 @XNXX_EN 等关注。",
       "volume": "已在 Robinhood Chain 开盘交易（CA: 0x810546c660dc6ebd7e64325f12acabf2e29111f4），DexScreener 已上线，24h 成交约 $10.59 万（1,471 笔），当前市值约 $6.2k / 流动性 $5.7k；3,000 万枚（3%）开发者买入已销毁，同步披露 ML-DSA-65 抗量子保险库开发进展",
       "risk": "官方合约地址仅通过官推与 TG 发布，开盘前警惕仿盘与假 CA；开盘首小时筹码波动大，需核验 Pons 池子流动性与真实产品使用留存。",
@@ -1583,7 +1738,7 @@
           "note": "官宣 $NODAL 于 12 月 21 日 17:00 UTC 在 Robinhood Chain 的 Pons 发射台上线"
         }
       ],
-      "latestSort": "2026-12-22T01:52:00+08:00"
+      "latestSort": "2026-12-23T05:13:00+08:00"
     },
     {
       "isNftOffering": false,
@@ -2169,7 +2324,7 @@
       "type": "新协议/新机制",
       "status": "值得盯",
       "firstSeen": "2026-12-20T09:08:00+08:00",
-      "latestAt": "2026-12-21 15:47",
+      "latestAt": "2026-12-23 02:42（东八区）",
       "keywords": [
         "Quadra",
         "QUADRA",
@@ -2181,7 +2336,7 @@
         "launchpad",
         "agentic finance"
       ],
-      "summary": "Base 链上无许可代理金融超级计算机与股票配对发射台：任意代币可直接与代币化美股（NVDAc/ANTc 等）配对，80% 手续费归创作者；最新 Furnace 回购销毁日志显示累计收入 4.241 ETH 手续费、已回购销毁 5,438 万枚 $QUADRA（占总供应 5.44%），并跑出首个链上自主发版 Agent 应用 @codebasememe。【12.21 更新】官方公布生态 24h 成交榜：$HYDRA（配对 ANTc，$184K）、$HI（配对 NVDAc，$131K）、$DRIP（ETH，$82K）、$CODE（ETH，$76K）、$AGI（VVV，$62K）；@madebyshun 透露 @jessepollak 已加入。",
+      "summary": "Base 链上无许可代理金融超级计算机与股票配对发射台：任意代币可直接与代币化美股（NVDAc/ANTc 等）配对，80% 手续费归创作者；最新 Furnace 回购销毁日志显示累计收入 4.241 ETH 手续费、已回购销毁 5,438 万枚 $QUADRA（占总供应 5.44%），并跑出首个链上自主发版 Agent 应用 @codebasememe。【12.21 更新】官方公布生态 24h 成交榜：$HYDRA（配对 ANTc，$184K）、$HI（配对 NVDAc，$131K）、$DRIP（ETH，$82K）、$CODE（ETH，$76K）、$AGI（VVV，$62K）；@madebyshun 透露 @jessepollak 已加入。【12/23 新进展】累计成交达 $500 万、31,048 笔交易、手续费 $50,252、已销毁 5.70% 总量（49 赞，@madebyshun 转发）。",
       "whyWatch": "将「代币化美股交易对 + AI Agent 技能盘 + 80% 创作者分成」落在 Base 主网并已跑出 500 万美元真实成交与 4.3 万笔交易，头部股票配对币 $HI（配对 NVDAc）单币成交达 84.2 万美元。非 NFT，不计入 20% 配额。",
       "volume": "官号 @quadracomputer（1,429 粉）披露不可关闭的交易回购销毁飞轮已累计销毁 5.44% 总供应量（26 赞 / 8 转发）；官号 @quadracomputer（1,366 粉）与 @madebyshun（2,830 粉）公布 Furnace 销毁达 5.44% 总量；Base 链 DexScreener 实时市值约 $238 万、流动性 $27.5 万、24h 成交 $74.7 万 / 3,447 笔。KOL 加权 —。",
       "risk": "目前官号仍处早期（1,255 粉），X 上出现大量刷屏拉票 CMC 榜单的机器人账号干扰声量；合约权限、股票代币底层映射流动性及平台币 $QUADRA 估值波动需链上核查。",
@@ -2207,7 +2362,8 @@
           "author": "quadracomputer",
           "createdAt": "2026-12-20T11:05:00+08:00"
         }
-      ]
+      ],
+      "latestSort": "2026-12-23T02:42:00+08:00"
     },
     {
       "isNftOffering": false,
@@ -2274,7 +2430,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-20T07:06:00+08:00",
-      "latestAt": "2026-12-21 19:52（Asia/Shanghai）",
+      "latestAt": "2026-12-23 02:03（东八区）",
       "keywords": [
         "noshilabs",
         "ordinalOS",
@@ -2286,7 +2442,7 @@
         "Heretic",
         "BAWK"
       ],
-      "summary": "Litecoin L1 全链上大模型基础设施：已完整铭刻 596M 参数 Qwen 大模型，本轮宣布预计今日完成 2B 参数模型上链（1.19 GB 权重、拆分为 3,000 个链上分片），任何人无需许可即可本地重构、验证并运行，同时推出可检索的链上模型图书馆。【12/21 23:25 刷新】@noshilabs 发布长文《From 1,000 chickens to 2 billion parameters on Litecoin》，公开 Qwen3.5-2B-heretic 20 亿参数模型上链 Litecoin 的交易与浏览器推理入口（index.noshi.cc/reader/heretic）及 bawk-cli。",
+      "summary": "Litecoin L1 全链上大模型基础设施：已完整铭刻 596M 参数 Qwen 大模型，本轮宣布预计今日完成 2B 参数模型上链（1.19 GB 权重、拆分为 3,000 个链上分片），任何人无需许可即可本地重构、验证并运行，同时推出可检索的链上模型图书馆。【12/21 23:25 刷新】@noshilabs 发布长文《From 1,000 chickens to 2 billion parameters on Litecoin》，公开 Qwen3.5-2B-heretic 20 亿参数模型上链 Litecoin 的交易与浏览器推理入口（index.noshi.cc/reader/heretic）及 bawk-cli。【12/23 新进展】预告 4B 参数模型（10,000 分片），每 10 条 LTC 铭文解锁 Solana Metaplex Core 神秘蛋（仅限 $BAWK，37 赞）并上线 Hugging Face。",
       "whyWatch": "「全链上大模型铭刻」继 Bitcoin（Brok/ORDOK）与 Solana（WEIGHTS）后首次在 Litecoin L1 跑通 596M 并冲击 2B 参数模型，获 Litecoin 核心开发圈背书，代表前沿无币硬核实验向多链扩散。非 NFT，不计入 20% 配额。",
       "volume": "12/21 最新长文《From 1,000 chickens to 2 billion parameters on Litecoin》30 赞 / 7 转发，已上线 Qwen3.5-2B-heretic 浏览器阅读器与 bawk-cli",
       "risk": "官推尚未正式认领社区传播的 Solana Pump.fun CA（8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump），存在非官方同名蹭盘风险；Litecoin 链上大体积铭文推理调用门槛与后续资产化路径尚不明确。",
@@ -2324,7 +2480,7 @@
           "createdAt": "2026-12-20T14:41:00+08:00"
         }
       ],
-      "latestSort": "2026-12-21T19:52:00+08:00"
+      "latestSort": "2026-12-23T02:03:00+08:00"
     },
     {
       "isNftOffering": false,
@@ -4168,7 +4324,7 @@
       "restricted": false,
       "addedAt": "2026-12-17T16:22:36+08:00",
       "firstSeen": "2026-12-17T10:02:36+08:00",
-      "latestAt": "2026-12-21 15:09",
+      "latestAt": "2026-12-23 05:06（东八区）",
       "kolScore": 20,
       "kolMentions": [
         "@CG_BRC20（用户重点关注 +10）",
@@ -4192,7 +4348,7 @@
       "websites": [
         "https://ordinals.com/content/31d98d"
       ],
-      "summary": "用户重点关注 @CG_BRC20 北京时间 12 月 17 日 10:02 的「12.17 饼子热点信息整理」第 4 条提到「纳卡创始人用 Brok 做了个链上问答 ORDOK」。@ShieldedNakaCN（作者账号）15:24 发帖称 ORDOK 已在比特币上线，铭文编号 128,252,585：模型在浏览器里运行，权重从比特币加载，不需要 API 密钥或作者服务器；能读取最新区块、展示最近铭刻的图片、查询交易、回答 Bitcoin/Ordinals 问题。底层是 Brok 的 15.7M 参数 Transformer 加秩为 12 的 LoRA。作者还提到 KENOBI（铭文间 WebRTC 通信）以及接入更大模型节点的计划，称节点大脑尚未接入。【12.21 更新】ORDOK Kageshima（1,314 枚）已向已验证且未挂单 Naka 持有者完成空投，上线 Ord Dropz 二级市场（地板约 0.0033 BTC，402 持有人）；打开动态头像连点三下即可唤醒内置无审查 AI 聊天/写代码/现场写小游戏，获用户重点关注博主 @CG_BRC20 重点报道。",
+      "summary": "用户重点关注 @CG_BRC20 北京时间 12 月 17 日 10:02 的「12.17 饼子热点信息整理」第 4 条提到「纳卡创始人用 Brok 做了个链上问答 ORDOK」。@ShieldedNakaCN（作者账号）15:24 发帖称 ORDOK 已在比特币上线，铭文编号 128,252,585：模型在浏览器里运行，权重从比特币加载，不需要 API 密钥或作者服务器；能读取最新区块、展示最近铭刻的图片、查询交易、回答 Bitcoin/Ordinals 问题。底层是 Brok 的 15.7M 参数 Transformer 加秩为 12 的 LoRA。作者还提到 KENOBI（铭文间 WebRTC 通信）以及接入更大模型节点的计划，称节点大脑尚未接入。【12.21 更新】ORDOK Kageshima（1,314 枚）已向已验证且未挂单 Naka 持有者完成空投，上线 Ord Dropz 二级市场（地板约 0.0033 BTC，402 持有人）；打开动态头像连点三下即可唤醒内置无审查 AI 聊天/写代码/现场写小游戏，获用户重点关注博主 @CG_BRC20 重点报道。【12/23 新进展】ORDOK Kageshima Phoenix 终端新增持仓者点对点通话功能（54 赞 / 22 转发）。",
       "whyWatch": "延续 Brok「把小模型刻进比特币」的链上 AI 叙事，这次是可交互、可升级的链上 AI 终端，属于有明确名称和铭文编号的新东西。由用户重点关注博主点名。",
       "volume": "本轮约 11 条相关帖：@CG_BRC20 热点整理、@0x7776「12.17 饼子雷达」、作者上线帖、@Frog_Prince_007 16:15 的中文长文介绍，以及若干围绕社区 $ORDOK 符文/代币「哪个是真」的争论帖（@mrsats_、@BitmapDaily 等）。用户重点关注 @CG_BRC20 提及，KOL 加权 +10。 12月18日20:03 @ShieldedNakaCN 更新称 ORDOK 已在比特币上完成链上自我升级（仍为铭文 #128,252,585，无新铸造/无服务器，支持查询任意 1.28 亿以内铭文与读取整块区块）。 [12.19 更新：@CG_BRC20 报道 ORDOK 铭文 #128,252,585 升级支持按编号查铭文/拆交易/追资金与中文切换，@ShieldedNaka 宣布 48h 内向持有者空投 ORDOK 终端铭文]",
       "risk": "社区 $ORDOK 符文/代币与 ORDOK 本身不是一回事，多方在争「唯一真币」，作者未确认代币，谨防仿盘。作者称节点接入仍是计划，可能不再推进。链上 AI 模型很小，功能有限。没有市值数据。",
@@ -4222,7 +4378,8 @@
           "author": "ShieldedNakaCN",
           "createdAt": "2026-12-17T15:24:03+08:00"
         }
-      ]
+      ],
+      "latestSort": "2026-12-23T05:06:00+08:00"
     },
     {
       "name": "Ordtag（@ordtagfun / ordtag.fun / 在任意 X 帖子下回复 @ordtagfun，即可把该帖刻成比特币 Ordinal 铭文，并同步在 Pump Fun 发该帖的币）",
@@ -13677,8 +13834,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-22T16:28:00+08:00",
-    "dataCutoffAt": "2026-12-22T16:28:00+08:00",
+    "updatedAt": "2026-12-23T06:22:00+08:00",
+    "dataCutoffAt": "2026-12-23T06:22:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -13691,7 +13848,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 255,
+    "activeNonNft": 263,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -13702,17 +13859,17 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261222_1622",
-      "M": 8,
+      "round": "round_20261223_0622",
+      "M": 3,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0192,
-    "activeTotal": 260,
-    "activeNonRestricted": 255,
+    "activeRatio": 0.0187,
+    "activeTotal": 268,
+    "activeNonRestricted": 263,
     "activeRestricted": 5,
-    "activeRestrictedRatio": 0.0192,
-    "maxAllowedRestricted": 63
+    "activeRestrictedRatio": 0.0187,
+    "maxAllowedRestricted": 65
   }
 }
