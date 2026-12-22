@@ -1,9 +1,379 @@
 {
-  "lastCheckedAt": "2026-12-22T06:20:00+08:00",
-  "previousCheckedAt": "2026-12-21T23:25:00+08:00",
-  "windowStart": "2026-12-21T23:25:00+08:00",
+  "lastCheckedAt": "2026-12-22T16:28:00+08:00",
+  "previousCheckedAt": "2026-12-22T06:20:00+08:00",
+  "windowStart": "2026-12-22T06:20:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Loom（@otc_labs / 用协议收入从零重建的「Alpenglow 之前的 Solana」主网上线：Agave 2.1.21 + PoH + Tower BFT，验证者投票仍逐笔写入区块；已上线浏览器、发射台、市场与文档）",
+      "type": "新链/主网",
+      "status": "值得盯",
+      "firstSeen": "2026-12-22 12:44（Asia/Shanghai）",
+      "latestAt": "2026-12-22 14:52（Asia/Shanghai）",
+      "latestSort": "2026-12-22T14:52:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://x.com/otc_labs"
+      ],
+      "keywords": [
+        "Loom",
+        "@otc_labs",
+        "@otc_reserve",
+        "新链",
+        "主网上线",
+        "Solana Classic",
+        "PoH",
+        "Tower BFT",
+        "Agave",
+        "$OTC"
+      ],
+      "summary": "@otc_labs（约 1.49 万粉，自称由协议收入出资）于 12 月 22 日 12:44（东八区）宣布 Loom 主网上线：把 Solana 在 2026 年 10 月 Alpenglow 升级之前的版本（Agave 2.1.21，PoH + Tower BFT，验证者投票仍写进区块）重新跑起来，称「Before Solana was Solana, it was Loom」，目前已上线浏览器、发射台（launcher）、市场与文档。",
+      "whyWatch": "与已收录的 $SOLC「经典 Solana」叙事同属一条主线，但由有协议收入的团队 @otc_labs 直接拉起主网，属于「新链主网上线」级别的具体新东西；官方上线帖约 1.6 万浏览、99 赞，后续可看发射台上是否出现首批生态代币，以及它与 $SOLC 阵营的竞争。",
+      "volume": "@otc_labs 主网上线帖 99 赞 / 1.6 万浏览；@vitalwon_rl 跟进称「OTC didn't launch a token. They brought one validator online.」",
+      "risk": "目前只有一个验证者上线的说法来自社区帖，去中心化程度与持续出块情况未独立核验；尚未确认官方代币，社区出现的 $LoomC 等是否官方发行未核实，注意同名蹭盘；与 $SOLC、Solana Lean Classic 等多个「经典 Solana」项目并存，需按 handle 区分。",
+      "keyTweets": [
+        {
+          "title": "@otc_labs：宣布 Loom 主网上线，重建 Alpenglow 之前的 Solana（Agave 2.1.21，投票仍写入区块），已上线浏览器、发射台、市场与文档",
+          "site": "X (@otc_labs)",
+          "date": "2026-12-22 12:44",
+          "href": "https://x.com/otc_labs/status/2135234902685565192"
+        },
+        {
+          "title": "@vitalwon_rl：称 OTC 没有发币，而是拉起一个验证者，Loom 主网为 Alpenglow 之前的 Solana",
+          "site": "X (@vitalwon_rl)",
+          "date": "2026-12-22 13:13",
+          "href": "https://x.com/vitalwon_rl/status/2135242383771984111"
+        }
+      ],
+      "addedAt": "2026-12-22T16:28:00+08:00"
+    },
+    {
+      "name": "Solana Lean Classic（@solanaleanapp / $SOLLC / Solana 5DGb741ZswU4yYHYw6DU68Mu82qksgxgu4UbdcbSoLLC / 原版 PoH + Lean 4 形式化验证与抗量子方向的独立实验网络，主网已出块）",
+      "type": "新链/主网",
+      "status": "观察",
+      "firstSeen": "2026-12-22 07:14（Asia/Shanghai）",
+      "latestAt": "2026-12-22 15:49（Asia/Shanghai）",
+      "latestSort": "2026-12-22T15:49:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://x.com/solanaleanapp"
+      ],
+      "keywords": [
+        "Solana Lean Classic",
+        "@solanaleanapp",
+        "$SOLLC",
+        "Lean 4",
+        "PoH",
+        "抗量子",
+        "主网",
+        "新链"
+      ],
+      "summary": "@solanaleanapp（123 粉）推出 Solana Lean Classic：把 Solana 原版 PoH 时钟与 Toly 的 Lean 4 形式化验证思路结合，并探索抗量子方向的独立实验网络。12 月 22 日称主网已出块并处理交易，可用官方 Solana Explorer 连接其公共 RPC 核对；账本记录 slot 1 为 12 月 22 日 04:51（东八区）。已公开只读 Mainnet Observer 仓库，开放验证者候选登记，并公布 Solana 主网上的 $SOLLC mint。",
+      "whyWatch": "「经典 Solana」叙事在 $SOLC 之后继续分化出多条新链，本条是其中主打形式化验证 + 抗量子的一条，且主网出块可公开验证；适合与 Loom、$SOLC 对照观察哪条能沉淀真实生态。",
+      "volume": "介绍帖 41 赞 / 4,402 浏览；主网上线说明帖 12 赞 / 350 浏览；官推 123 粉",
+      "risk": "账号很新、粉丝少；项目方回复称创建者钱包已销毁原有 9,000 万 SOLLC，但没有公开的归属或资金分配说明；DexScreener 显示 $SOLLC 市值约 2.3–2.8 万美元，低于 5 万美元，代币本身偏微盘；与 $SOLC（9Dhqt…SoLC）名称相近，务必按 mint 区分。",
+      "keyTweets": [
+        {
+          "title": "@solanaleanapp：介绍 Solana Lean Classic，原版 PoH 架构结合形式化验证与抗量子方向",
+          "site": "X (@solanaleanapp)",
+          "date": "2026-12-22 07:14",
+          "href": "https://x.com/solanaleanapp/status/2135151920624914529"
+        },
+        {
+          "title": "@solanaleanapp：称 Solana Lean Classic 主网已上线出块，可用 Solana Explorer 连接公共 RPC 验证",
+          "site": "X (@solanaleanapp)",
+          "date": "2026-12-22 11:32",
+          "href": "https://x.com/solanaleanapp/status/2135216974112096632"
+        },
+        {
+          "title": "@solanaleanapp：公布 $SOLLC 在 Solana 主网的 mint 地址，提醒同名同 ticker 需按 mint 区分",
+          "site": "X (@solanaleanapp)",
+          "date": "2026-12-22 13:30",
+          "href": "https://x.com/solanaleanapp/status/2135246454897705104"
+        }
+      ],
+      "addedAt": "2026-12-22T16:28:00+08:00"
+    },
+    {
+      "name": "Dovetail（@SuccinctJT / @zk_albi / @QuangVDao / 用格上 SNARK 聚合 ML-DSA 抗量子签名：32,000 个签名 77 MB 压成 114 KB 证明）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-22 02:07（Asia/Shanghai）",
+      "latestAt": "2026-12-22 12:53（Asia/Shanghai）",
+      "latestSort": "2026-12-22T12:53:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://x.com/SuccinctJT"
+      ],
+      "keywords": [
+        "Dovetail",
+        "@SuccinctJT",
+        "Succinct",
+        "ML-DSA",
+        "抗量子",
+        "SNARK",
+        "签名聚合",
+        "Akita"
+      ],
+      "summary": "a16z crypto 研究合伙人、Succinct 相关研究者 @SuccinctJT 与 @zk_albi、@QuangVDao 于 12 月 22 日 02:07（东八区）发布 Dovetail：一种用于聚合 NIST 主力抗量子签名 ML-DSA 的格上 SNARK。作者称在 M5 Max 笔记本上约 1.2 秒把 32,000 个 ML-DSA-44 签名（77 MB）压成一个 114 KB 证明，签名数翻倍证明只增加约 1 KB；基于 Akita 承诺方案，安全性同样依赖 Module-SIS。论文与代码已公开。",
+      "whyWatch": "抗量子签名体积大是各链迁移的主要障碍，签名聚合属于抗量子主线的底层新原语；若后续被主网或 L2 集成，可能带动抗量子基础设施相关生态。目前仍是研究成果，不是代币发行。",
+      "volume": "@SuccinctJT 发布帖 158 赞 / 1.2 万浏览，X 长文同步发布；@zk_albi 介绍帖 40 赞；@DennisYao0306 中文解读",
+      "risk": "论文与代码阶段，尚无主网集成；没有对应代币，若出现同名代币需核实是否官方；属于基础设施研究，短期未必直接产生可交易标的。",
+      "keyTweets": [
+        {
+          "title": "@SuccinctJT：发布 Dovetail，用格上 SNARK 聚合 ML-DSA 签名，32,000 个签名压成 114 KB 证明",
+          "site": "X (@SuccinctJT)",
+          "date": "2026-12-22 02:08",
+          "href": "https://x.com/SuccinctJT/status/2135074897324097655"
+        },
+        {
+          "title": "@zk_albi：介绍 Dovetail 聚合 ML-DSA 签名的性能与其解锁的模式",
+          "site": "X (@zk_albi)",
+          "date": "2026-12-22 03:03",
+          "href": "https://x.com/zk_albi/status/2135088717811343722"
+        },
+        {
+          "title": "@DennisYao0306：中文解读 Dovetail 如何缓解抗量子签名过大的问题，并注明尚无主网集成",
+          "site": "X (@DennisYao0306)",
+          "date": "2026-12-22 12:53",
+          "href": "https://x.com/DennisYao0306/status/2135237253740052909"
+        }
+      ],
+      "addedAt": "2026-12-22T16:28:00+08:00"
+    },
+    {
+      "name": "Nullpools（@nullpoolsdotcom / 抗量子影子资金池：用浏览器生成的 ML-DSA 账户交易与做 LP，签名订单写入 Starknet 公共账本，任何人可中继，覆盖 40+ EVM 链）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-22 14:39（Asia/Shanghai）",
+      "latestAt": "2026-12-22 14:39（Asia/Shanghai）",
+      "latestSort": "2026-12-22T14:39:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://x.com/nullpoolsdotcom"
+      ],
+      "keywords": [
+        "Nullpools",
+        "@nullpoolsdotcom",
+        "抗量子",
+        "ML-DSA",
+        "影子池",
+        "Starknet",
+        "EVM",
+        "隐私"
+      ],
+      "summary": "Nullpools 自称面向抗量子时代重做 AMM：用户在浏览器里创建 ML-DSA（FIPS 204）后量子账户，用它签名兑换、增减流动性、创建市场和领取手续费，钱包只负责转入转出资金，因此链上交易账户与钱包地址不直接关联。签名订单发布到 Starknet 上的公共账本，任何人都可以中继；金库无 owner、无升级权限。项目方称影子池已在以太坊、Robinhood Chain、BNB Chain、Base、Ink 等上线，列出 40 多条 EVM 链。",
+      "whyWatch": "把「抗量子账户 + 隐私交易 + 多链影子池」组合成新的 DEX 机制，属于抗量子主线里少见的可直接使用的应用层实验。",
+      "volume": "官推仅 9 粉，本轮 X 长文 2 赞 / 32 浏览；12 月 21 日称扩展到 Base、Ink 等链",
+      "risk": "账号极新、声量很小，合约安全与资金规模未独立核验；无代币信息；隐私效果取决于资金进出方式。",
+      "keyTweets": [
+        {
+          "title": "@nullpoolsdotcom：X 长文介绍 Nullpools 抗量子账户影子兑换池",
+          "site": "X (@nullpoolsdotcom)",
+          "date": "2026-12-22 14:39",
+          "href": "https://x.com/nullpoolsdotcom/status/2135263977974255813"
+        },
+        {
+          "title": "@nullpoolsdotcom：称影子池已扩展到 Base、Ink 等链，交易来自后量子影子账户而非钱包",
+          "site": "X (@nullpoolsdotcom)",
+          "date": "2026-12-21 18:57",
+          "href": "https://x.com/nullpoolsdotcom/status/2134966452587577410"
+        }
+      ],
+      "addedAt": "2026-12-22T16:28:00+08:00"
+    },
+    {
+      "name": "TRENCHES 符文名称市场（@TrenchesRune / $TRENCHES / 比特币符文名称交易市场开市：上架 580 个名称，BTC 购买，可用 UniSat 或 Xverse 挂单，平台费 0%）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "firstSeen": "2026-12-22 04:59（Asia/Shanghai）",
+      "latestAt": "2026-12-22 12:59（Asia/Shanghai）",
+      "latestSort": "2026-12-22T12:59:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://x.com/TrenchesRune"
+      ],
+      "keywords": [
+        "TRENCHES",
+        "@TrenchesRune",
+        "$TRENCHES",
+        "符文名称",
+        "比特币符文",
+        "市场",
+        "UniSat",
+        "Xverse"
+      ],
+      "summary": "@TrenchesRune（35 粉）此前持续收集比特币符文名称，12 月 22 日 04:59（东八区）开放 TRENCHES 市场：可浏览 580 个符文名称，用 BTC 购买或通过 UniSat / Xverse 挂单，售出前符文留在卖家钱包，平台费 0%（仍需网络费）。项目方还在比特币区块 980,972 铭刻了四字母符文 YOLO，称其为继 ZONE 之后第二个收入库的四字母符文。",
+      "whyWatch": "早期猎手 @0x7776 在 12.22 饼子雷达中把它列为「Alpha / 早期机会」第一项；把稀缺符文名称做成可交易市场，是比特币符文生态里的细分新玩法。",
+      "volume": "开市帖 7 赞 / 459 浏览；@0x7776 雷达帖 6 赞 / 349 浏览；官推 35 粉",
+      "risk": "名称市场的真实成交量未核实；账号粉丝很少，$TRENCHES 代币合约与流动性未核实；早期猎手自己也提示「流动性需真实成交验证」。",
+      "keyTweets": [
+        {
+          "title": "@TrenchesRune：开放 TRENCHES 市场，580 个符文名称可用 BTC 购买或用 UniSat / Xverse 挂单，平台费 0%",
+          "site": "X (@TrenchesRune)",
+          "date": "2026-12-22 04:59",
+          "href": "https://x.com/TrenchesRune/status/2135117953867657427"
+        },
+        {
+          "title": "@0x7776（早期猎手）：12.22 饼子雷达把 TRENCHES 符文名称开市列为 Alpha / 早期机会第一项",
+          "site": "X (@0x7776)",
+          "date": "2026-12-22 12:59",
+          "href": "https://x.com/0x7776/status/2135238728608268544"
+        }
+      ],
+      "addedAt": "2026-12-22T16:28:00+08:00"
+    },
+    {
+      "name": "OneMind（@onemindsol / Solana 上由开源权重模型驱动的 Agentic 发射台）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-20（round_20261220_1620 首次记入候选台账）",
+      "latestAt": "2026-12-22 11:44（Asia/Shanghai）",
+      "latestSort": "2026-12-22T11:44:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://x.com/onemindsol"
+      ],
+      "keywords": [
+        "OneMind",
+        "@onemindsol",
+        "Solana",
+        "开源权重",
+        "Agentic launchpad",
+        "发射台"
+      ],
+      "summary": "@onemindsol（39 粉）自称打造「第一个在链上运行开源权重模型的 Agentic 发射台」，认为其他 Agentic 发射台依赖 Claude、GPT 等中心化且有限制的模型。12 月 20 日首次记入候选台账，12 月 22 日再次发布 Introducing OneMind，跨轮出现 2 次，按候选台账规则晋升为观察。",
+      "whyWatch": "属于「AI 模型上链 + 新发射台」交叉方向，且是小粉丝构建者账号的原生发布；需看产品是否真正上线、是否有合约。",
+      "volume": "12 月 22 日介绍帖 2 赞 / 116 浏览；官推 39 粉",
+      "risk": "声量极小，尚未见合约、官网或上线证明；宣传口径需自行验证。候选台账晋升，不代表已确认机会。",
+      "keyTweets": [
+        {
+          "title": "@onemindsol：介绍 OneMind，自称首个由链上开源权重模型驱动的 Agentic 发射台",
+          "site": "X (@onemindsol)",
+          "date": "2026-12-22 11:44",
+          "href": "https://x.com/onemindsol/status/2135219877480648998"
+        },
+        {
+          "title": "@onemindsol：首次记入候选台账的推文",
+          "site": "X (@onemindsol)",
+          "date": "2026-12-20",
+          "href": "https://x.com/onemindsol/status/2134504219273052664"
+        }
+      ],
+      "addedAt": "2026-12-22T16:28:00+08:00"
+    },
+    {
+      "name": "Human Intelligence（@HI_0001_ / $HI / Base 0xb200000000000000000000D3838F16d623c38E06 / Quadra 生态「机器身体、人类大脑」研究型 Agent 币，创作者费用回购 Base 上 5 个 OG Meme）",
+      "type": "新资产/新叙事",
+      "status": "观察",
+      "firstSeen": "2026-12-21（round_20261221_1622 首次记入候选台账）",
+      "latestAt": "2026-12-22 15:31（Asia/Shanghai）",
+      "latestSort": "2026-12-22T15:31:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://x.com/HI_0001_"
+      ],
+      "keywords": [
+        "Human Intelligence",
+        "$HI",
+        "@HI_0001_",
+        "Quadra",
+        "Base",
+        "NVDAc",
+        "机器人",
+        "回购"
+      ],
+      "summary": "$HI 自称官方账号，定位「robot body, human brain」，每天发布带出处的研究笔记（机器人学习、比特币抗量子讨论等），并称创作者费用用于等权买入 Base 上 5 个 OG Meme。此前因 Quadra 生态中与 NVDAc 配对成交靠前被记入候选台账，本轮再次出现，跨轮 2 次，晋升观察。",
+      "whyWatch": "Quadra 股票配对生态里的 AI/机器人角色币，带「创作者费用反哺老 Meme」的子币反哺联动；DexScreener 显示主池市值约 11.5 万美元、24 小时成交约 11.5 万美元，有真实成交。",
+      "volume": "本轮官推研究帖 12–16 赞；DexScreener 主池市值约 $114.6K、流动性约 $51.2K、24h 成交约 $115.3K（查询时点）",
+      "risk": "偏 Meme 与内容互动，研究笔记不等于产品落地；Base 上存在多个 HI 池，需按 CA 区分；Quadra 生态币波动大。",
+      "keyTweets": [
+        {
+          "title": "@HI_0001_：发布关于机器人学习瓶颈在身体而非推理的研究笔记",
+          "site": "X (@HI_0001_)",
+          "date": "2026-12-22 15:31",
+          "href": "https://x.com/HI_0001_/status/2135276920111825046"
+        },
+        {
+          "title": "@HI_0001_：称每天 3 个研究主题，附来源与错误记录",
+          "site": "X (@HI_0001_)",
+          "date": "2026-12-22 06:34",
+          "href": "https://x.com/HI_0001_/status/2135141911187145105"
+        }
+      ],
+      "addedAt": "2026-12-22T16:28:00+08:00"
+    },
+    {
+      "name": "Overdrive（@UseOverdrive / Robinhood Chain 股票与加密资产杠杆（geared）代币协议：价格部分按参考价比率的幂次变化，含每日 toll 与 Governor 储备）",
+      "type": "新协议/新机制",
+      "status": "观察",
+      "firstSeen": "2026-12-21（round_20261221_2325 首次记入候选台账）",
+      "latestAt": "2026-12-22 14:45（Asia/Shanghai）",
+      "latestSort": "2026-12-22T14:45:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://x.com/UseOverdrive"
+      ],
+      "keywords": [
+        "Overdrive",
+        "@UseOverdrive",
+        "Robinhood Chain",
+        "杠杆代币",
+        "geared tokens",
+        "代币化美股"
+      ],
+      "summary": "Overdrive 自称在 Robinhood Chain 上做股票与加密资产的 geared tokens：ERC-20 的价格部分跟随两个市场参考价比率的幂次变化，并收取按日计的 toll。项目方已公开 SDK、API（市场开闭状态、toll 历史、Governor 退出储备与敞口）。本轮发布 10 条机制说明串并称仍在开发中；跨轮第 2 次出现，按候选台账规则晋升观察。",
+      "whyWatch": "代币化美股主线上的杠杆/比率型新资产机制，且已有可读的 API 与 SDK，说明有实际开发进度。",
+      "volume": "官推 252 粉；本轮机制串首帖 23 赞 / 191 浏览",
+      "risk": "本轮仍表述为「in development / proposed」，未见正式上线或合约地址；杠杆与比率产品结构复杂，需等上线后核验。",
+      "keyTweets": [
+        {
+          "title": "@UseOverdrive：10 条串说明 geared pair 的比率、幂次曲线与 toll",
+          "site": "X (@UseOverdrive)",
+          "date": "2026-12-22 08:45",
+          "href": "https://x.com/UseOverdrive/status/2135174731276186040"
+        },
+        {
+          "title": "@UseOverdrive：称 Overdrive 仍在开发中，并说明配对持仓的工作流程",
+          "site": "X (@UseOverdrive)",
+          "date": "2026-12-22 14:45",
+          "href": "https://x.com/UseOverdrive/status/2135265328120684939"
+        }
+      ],
+      "addedAt": "2026-12-22T16:28:00+08:00"
+    },
     {
       "name": "Metric（@metricxyz / metric.xyz / Base 链主动锚定真实价格现货 DEX 上线：支持代币化美股、外汇 FX 与加密资产池、交易/LP/积分与自建池）",
       "type": "新协议/新机制",
@@ -759,7 +1129,7 @@
       "status": "观察",
       "addedAt": "2026-12-21T16:22:00+08:00",
       "firstSeen": "2026-12-21 15:15",
-      "latestAt": "2026-12-22 00:10（Asia/Shanghai）",
+      "latestAt": "2026-12-22 12:21（Asia/Shanghai）",
       "isNftOffering": false,
       "restricted": false,
       "kolScore": 0,
@@ -790,9 +1160,16 @@
           "author": "@latticevaults",
           "url": "https://x.com/latticevaults/status/2134910490258063463",
           "note": "首发介绍 Lattice：Robinhood Chain 公钥暴露扫描、双签金库与 AI Agent 每日限额密钥"
+        },
+        {
+          "title": "@latticevaults：称 Lattice 上线 Solana，扫描钱包并封入双签保险库，附 CA",
+          "site": "X (@latticevaults)",
+          "date": "2026-12-22 12:21",
+          "href": "https://x.com/latticevaults/status/2135229203335327900"
         }
       ],
-      "latestSort": "2026-12-22T00:10:00+08:00"
+      "latestSort": "2026-12-22T12:21:00+08:00",
+      "progressNote": "【2026-12-22 16:28 更新】@latticevaults 发帖称 Lattice 上线 Solana：Solana 地址本身就是公钥，可扫描任意钱包并封入需双签的保险库，帖中附 CA 4cy6UwiW1AuxdrNfyDfXyZqBN8oBFvZKzTBuK8vQpump；DexScreener 显示该 pump.fun 代币市值约 $1.8K，属微盘，是否为官方代币未另行核实。"
     },
     {
       "name": "ALPHA（@alphapadxyz / alphapad.xyz / $ALPHA / Solana FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa / 16 链任意资产配对发射台：已支持 721 种配对、MCP 供 AI Agent 发币，50% 协议费回购销毁 $ALPHA）",
@@ -1487,7 +1864,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-19T23:18:00+08:00",
-      "latestAt": "2026-12-21 23:05（Asia/Shanghai）",
+      "latestAt": "2026-12-22 13:46（Asia/Shanghai）",
       "keywords": [
         "LamportRobotics",
         "LAMPORT",
@@ -1529,9 +1906,16 @@
           "id": "2134529965979062461",
           "author": "dbarobin",
           "createdAt": "2026-12-20T14:02:00+08:00"
+        },
+        {
+          "title": "@LamportRobotics：X 长文公开人形机器人建造的全部数据",
+          "site": "X (@LamportRobotics)",
+          "date": "2026-12-22 13:46",
+          "href": "https://x.com/LamportRobotics/status/2135250709293801689"
         }
       ],
-      "latestSort": "2026-12-21T23:05:00+08:00"
+      "latestSort": "2026-12-22T13:46:00+08:00",
+      "progressNote": "【2026-12-22 16:28 更新】@LamportRobotics 发布 X 长文「We Are Building a Humanoid. Here Are All the Numbers.」，公开人形机器人建造的各项数据（39 赞 / 2,887 浏览）。"
     },
     {
       "isNftOffering": false,
@@ -3097,7 +3481,7 @@
       "type": "新机制/新发射台",
       "status": "值得盯",
       "firstSeen": "2026-12-16T20:44:43+08:00",
-      "latestAt": "2026-12-21 09:30",
+      "latestAt": "2026-12-22 15:46（Asia/Shanghai）",
       "keywords": [
         "DarkHorse",
         "RGBHorse",
@@ -3131,8 +3515,16 @@
           "id": "2133686081782452431",
           "author": "elviz131",
           "createdAt": "2026-12-18T06:09:38+08:00"
+        },
+        {
+          "title": "@BTC_Lab（早期猎手）：整理 DarkHorse 创世首发投票规则、8 个入围项目与截止时间",
+          "site": "X (@BTC_Lab)",
+          "date": "2026-12-22 15:46",
+          "href": "https://x.com/BTC_Lab/status/2135280901516918984"
         }
-      ]
+      ],
+      "progressNote": "【2026-12-22 16:28 更新】@RGBHorse 创世首发 Memecoin 社区投票已开启：官方称 300 多个申请中先筛出 8 个入围项目，Horseshoe 持有人 1 个马蹄铁 = 1 票，投票截止 12 月 24 日 20:00（东八区）；首名采用低硬顶、超募按比例分配、统一底价，候选项目拉票时承诺的硬顶与空投参数将在发射时锁定执行（据 @BTC_Lab、@0x7776 整理）。",
+      "latestSort": "2026-12-22T15:46:00+08:00"
     },
     {
       "isNftOffering": false,
@@ -6390,7 +6782,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-09T23:30:00+08:00",
       "firstSeen": "2026-12-09T13:31:23+08:00",
-      "latestAt": "2026-12-20T07:50:00+08:00",
+      "latestAt": "2026-12-22 07:40（Asia/Shanghai）",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -6436,8 +6828,16 @@
           "id": "2130547815445045520",
           "author": "Shivfreespirit",
           "createdAt": "2026-12-09T14:19:17+08:00"
+        },
+        {
+          "title": "@EtchydotFun：发布重新设计的 Etchy 网页界面",
+          "site": "X (@EtchydotFun)",
+          "date": "2026-12-22 07:40",
+          "href": "https://x.com/EtchydotFun/status/2135158426372276299"
         }
-      ]
+      ],
+      "progressNote": "【2026-12-22 16:28 更新】@EtchydotFun 发布「Etchy, redesigned.」，称重建网页界面，便于发现和交易比特币符文、跟踪热门符文与新发射；同串末尾提醒警惕仿冒者与假链接。",
+      "latestSort": "2026-12-22T07:40:00+08:00"
     },
     {
       "name": "Saturn（@saturn_credit / $STRN TGE，STRC 收益稳定币）",
@@ -13015,8 +13415,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-22T06:20:00+08:00",
-    "dataCutoffAt": "2026-12-22T06:20:00+08:00",
+    "updatedAt": "2026-12-22T16:28:00+08:00",
+    "dataCutoffAt": "2026-12-22T16:28:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -13029,7 +13429,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 247,
+    "activeNonNft": 255,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -13040,17 +13440,17 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261222_0620",
-      "M": 5,
+      "round": "round_20261222_1622",
+      "M": 8,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0198,
-    "activeTotal": 252,
-    "activeNonRestricted": 247,
+    "activeRatio": 0.0192,
+    "activeTotal": 260,
+    "activeNonRestricted": 255,
     "activeRestricted": 5,
-    "activeRestrictedRatio": 0.0198,
-    "maxAllowedRestricted": 61
+    "activeRestrictedRatio": 0.0192,
+    "maxAllowedRestricted": 63
   }
 }
