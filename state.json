@@ -1,9 +1,254 @@
 {
-  "lastCheckedAt": "2026-12-23T16:22:00+08:00",
-  "previousCheckedAt": "2026-12-23T06:22:00+08:00",
-  "windowStart": "2026-12-23T06:22:00+08:00",
+  "lastCheckedAt": "2026-12-23T23:24:00+08:00",
+  "previousCheckedAt": "2026-12-23T16:22:00+08:00",
+  "windowStart": "2026-12-23T16:22:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "X Layer 主网原生抗量子签名验证 & PQ-20（@XLayerOfficial / @star_okx / @PQ20_Xlayer / pq20.org / ML-DSA-65 & SLH-DSA 主网上线 + 首个主网可验证抗量子铭文协议）",
+      "type": "新链/主网",
+      "summary": "@XLayerOfficial 与 @star_okx 宣布 X Layer 主网正式激活原生后量子签名验证，支持 NIST 标准化 ML-DSA-65 与 SLH-DSA 两种算法，用户可通过 OKX Wallet 创建后量子钱包，Exchange OS 与链上 dApp 同步接入。主网激活后，第三方社区协议 @PQ20_Xlayer（pq20.org）第一时间推出 PQ-20 抗量子签名铭文（链上逐张校验 ML-DSA-65，总量 21,000 张、Free Mint、限 10 张/钱包，已迅速打满并开启二级市场）。",
+      "whyWatch": "抗量子主网部署与一级抢筹主线的标志性落地：X Layer 成为首批将原生后量子签名验证从测试网推向主网的公链，获 OKX 创始人 @star_okx（XHunt 华语区 #12，+9）与 OKX Web3 团队同步宣发，且主网上线数小时内即催生首个链上 ML-DSA-65 验签铭文实验 PQ-20，后续生态一级部署与钱包升级值得持续盯防。",
+      "volume": "高（@star_okx 96 赞，@XLayerOfficial 主网公告 55 赞 / 11 转发 / 1.35 万曝光，@EudemoniaCC 37 赞；@PQ20_Xlayer 21,000 张免费铸造已迅速打满）",
+      "latestAt": "2026-12-23 23:19（东八区）",
+      "latestSort": "2026-12-23T23:19:48+08:00",
+      "firstSeen": "2026-12-23 18:27（东八区）",
+      "addedAt": "2026-12-23T23:24:00+08:00",
+      "risk": "须严格区分官方基建与社区项目：X Layer 主网后量子验签为官方发布，但 @PQ20_Xlayer（13 粉）为第三方社区实验协议、非 OKX 官方背书，合约未经独立审计，二级追高与流动性风险极高。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://web3.okx.com/xlayer",
+        "https://pq20.org"
+      ],
+      "keywords": [
+        "X Layer",
+        "抗量子",
+        "后量子",
+        "ML-DSA-65",
+        "SLH-DSA",
+        "PQ-20",
+        "主网上线",
+        "OKX Wallet"
+      ],
+      "kolScore": 9,
+      "kolMentions": [
+        {
+          "username": "star_okx",
+          "score": 9,
+          "label": "华语区#12"
+        }
+      ],
+      "kolMentionsLabel": "@star_okx（华语区#12，+9）",
+      "keyTweets": [
+        {
+          "title": "@star_okx（华语区#12）：X Layer 成为首批主网原生支持后量子签名验证的公链，OKX Wallet 与 Exchange OS 同步支持",
+          "site": "X",
+          "date": "2026-12-23 22:32",
+          "href": "https://x.com/star_okx/status/2135745480038785067",
+          "kolScore": 9
+        },
+        {
+          "title": "@XLayerOfficial（官推）：X Layer 主网正式上线 ML-DSA-65 与 SLH-DSA 原生后量子签名验证",
+          "site": "X",
+          "date": "2026-12-23 18:27",
+          "href": "https://x.com/XLayerOfficial/status/2135683767448858902"
+        },
+        {
+          "title": "@PQ20_Xlayer（社区协议）：基于 X Layer 主网 ML-DSA-65 预编译的抗量子铭文 PQ-20 开铸并完成 21,000 张 Free Mint",
+          "site": "X",
+          "date": "2026-12-23 22:55",
+          "href": "https://x.com/PQ20_Xlayer/status/2135751032277983524"
+        }
+      ]
+    },
+    {
+      "name": "UniSat 主网 RGB 正式上线（@unisat_wallet / @Uni_Hexa / 比特币主网 RGB 资产收发、UniSat Inscribe 发币、自动云备份与 UniHexa 交易接入）",
+      "type": "新协议/新机制",
+      "summary": "UniSat 钱包插件与手机端正式从测试网迈入比特币主网 RGB：支持主网直接收发 RGB 资产、通过 UniSat Inscribe 一键发行 RGB 代币，默认提供自动云备份并在重装后可用原助记词一键恢复；RGB NFT 及配套工具已列入路线图，同时 @Uni_Hexa 开始接入 RGB 资产交易。",
+      "whyWatch": "较 12 月 10 日测试网阶段实现核心里程碑跃迁（主网正式上线），显著降低 RGB 客户端验证与数据备份门槛；获用户重点关注博主 @CG_BRC20（+10）第一时间解读，配合 DarkHorse 投票与 UniHexa 接入，可能催化比特币 RGB 主网新资产发射与交易窗口。",
+      "volume": "高（@unisat_wallet X 长文官宣 97 赞 / 29 转发，@CG_BRC20 23 赞 / 2 转发，@juechen6688 等比特币生态账号同步跟进）",
+      "latestAt": "2026-12-23 21:27（东八区）",
+      "latestSort": "2026-12-23T21:27:41+08:00",
+      "firstSeen": "2026-12-23 21:00（东八区）",
+      "addedAt": "2026-12-23T23:24:00+08:00",
+      "risk": "RGB v0.11 客户端验证仍处早期主网磨合期，云备份依赖托管服务可用性；主网首批 RGB 代币流动性薄、易出现高波动与同名仿盘，参与前需核对资产 ID 与官方入口。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://unisat.io"
+      ],
+      "keywords": [
+        "UniSat",
+        "RGB",
+        "比特币主网",
+        "UniSat Inscribe",
+        "UniHexa",
+        "新资产发行"
+      ],
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "CG_BRC20",
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "kolMentionsLabel": "@CG_BRC20（用户重点关注，+10）",
+      "keyTweets": [
+        {
+          "title": "@CG_BRC20（用户重点关注）：UniSat 正式支持主网 RGB，支持收发、Inscribe 发币与云备份恢复，@UniHexa 开始接入",
+          "site": "X",
+          "date": "2026-12-23 21:27",
+          "href": "https://x.com/CG_BRC20/status/2135729056192823688",
+          "kolScore": 10
+        },
+        {
+          "title": "@unisat_wallet（官推 X 长文）：UniSat Wallet Now Supports RGB on Bitcoin Mainnet!",
+          "site": "X",
+          "date": "2026-12-23 21:00",
+          "href": "https://x.com/unisat_wallet/status/2135722182613614902"
+        },
+        {
+          "title": "@juechen6688：解读 UniSat 主网 RGB 自动数据交换、云备份与 UniHexa 交易整合进展",
+          "site": "X",
+          "date": "2026-12-23 21:13",
+          "href": "https://x.com/juechen6688/status/2135725525499089248"
+        }
+      ]
+    },
+    {
+      "name": "ZSOL（@zsolnetwork / zsol.network / $ZSOL / Solana 7AfYZmna8J2CoMWd56ZDiNWZU9V8Q12zePBTbq4YZSoL / Solana 分叉抗量子隐私支付链 + AI 安全测试挖矿与交易费自动销毁）",
+      "type": "新链/主网",
+      "summary": "由仅 64 粉的早期构建者 @zsolnetwork 推出的 Solana 验证器分叉链（zsol.network），主打后量子隐私支付（单笔隐私证明校验耗时约 6ms，基于 Claude 编写并由 Anthropic 开源的后量子密码学代码）。其挖矿机制改为「AI 安全测试挖矿」：AI 代理尝试构造新方式攻击/测试真实隐私区块，通过深度阈值的有效测试写入铭文并瓜分每日 187 万枚 $ZSOL 矿池（Epoch 1 上限 5,000 次，首小时已挖出 80 次、拦截 33 种 AI 攻击）；Solana 代币 7AfYZmna8J2CoMWd56ZDiNWZU9V8Q12zePBTbq4YZSoL 交易费每隔数分钟自动销毁，官推称前 35 分钟已销毁 182.9 万枚。",
+      "whyWatch": "典型的极早期硬核构建者多热点交汇样本：同时结合 Solana 分叉链、后量子隐私支付、AI 对抗测试挖矿（替代纯算力哈希）与自动销毁通缩闭环，且节点/证明/跨链桥/浏览器钱包/AI 挖矿核心代码已公开，官网可访问。",
+      "volume": "中（64 粉极早期官推，首小时多条技术进展帖获 7–14 赞，尚处极早期传播阶段）",
+      "latestAt": "2026-12-23 23:09（东八区）",
+      "latestSort": "2026-12-23T23:09:09+08:00",
+      "firstSeen": "2026-12-23 22:32（东八区）",
+      "addedAt": "2026-12-23T23:24:00+08:00",
+      "risk": "极高早期技术与合约风险：官推仅 64 粉、刚建号不久，密码学实现与跨链桥未经第三方安全审计；Solana 侧 $ZSOL 池子深度与筹码分布暂未通过独立行情接口核验（DexScreener 遇限流），严防早期土狗或代码漏洞风险。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://zsol.network"
+      ],
+      "keywords": [
+        "ZSOL",
+        "Shielded Solana",
+        "抗量子",
+        "隐私支付",
+        "AI 挖矿",
+        "Solana 分叉",
+        "自动销毁"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@zsolnetwork（官推）：首小时全部由 AI 挖出 80 条工作量铭文，Epoch 1 每日释放 187 万枚 $ZSOL",
+          "site": "X",
+          "date": "2026-12-23 23:09",
+          "href": "https://x.com/zsolnetwork/status/2135754589500551538"
+        },
+        {
+          "title": "@zsolnetwork（官推）：前 35 分钟自动销毁 1,829,782 枚 $ZSOL，交易费定时自动销毁",
+          "site": "X",
+          "date": "2026-12-23 22:34",
+          "href": "https://x.com/zsolnetwork/status/2135745837456068630"
+        },
+        {
+          "title": "@zsolnetwork（官推）：核心代码（分叉节点、隐私证明、跨链桥、钱包与 AI 挖矿）全部公开",
+          "site": "X",
+          "date": "2026-12-23 22:40",
+          "href": "https://x.com/zsolnetwork/status/2135747428703785211"
+        }
+      ]
+    },
+    {
+      "name": "sais-20（@sais20_pro / sais20.pro / Solana MCP 对话挖铭文协议：跨轮候选晋升，已铸造 80% 达 16,936/21,000、884 持币地址）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "跨轮候选台账累计出现 ≥2 次自动晋升：Solana 上基于自定义 MCP 连接器的 AI 对话铭文协议（sais20.pro）。总量 21,000,000 枚（21,000 张、每张 1,000 sais），用户将 MCP 接入 Claude / ChatGPT / Grok 并登录 X 后，通过自然语言提示词即可挖矿铸造，仅付约 0.00001 SOL 链上费用（每 X 账号每日限 30 张）。当前已推进至 Epoch 6（50 步/约 28 分钟一张），铸造进度达 80%（16,936 / 21,000），持币地址 884 个，最终 Epoch 7 将覆盖 #18,001–#21,000。",
+      "whyWatch": "AIRC-20 与 ZADI-20 同波「AI MCP 对话挖铭文」赛道中铸造进度已推进至 80% 的 Solana 活跃标的，跨轮热度持续且持币地址从早期增长至 884 个，具备打满后的二级流动性观察窗口。",
+      "volume": "中（官推 1,440 粉，大量用户实测回帖晒出 MCP 铸造记录，当前铸造进度 80%）",
+      "latestAt": "2026-12-23 23:04（东八区）",
+      "latestSort": "2026-12-23T23:04:03+08:00",
+      "firstSeen": "2026-12-23 20:05（东八区）",
+      "addedAt": "2026-12-23T23:24:00+08:00",
+      "risk": "接入第三方自定义 MCP 与 X 账号授权存在权限与隐私风险，建议仅在隔离环境使用；同赛道仿盘密集（如 BSC 上 BIBI-20 已出现社区诈骗争议），sais-20 尚未验证打满后的二级交易市场与真实流动性。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://sais20.pro"
+      ],
+      "keywords": [
+        "sais-20",
+        "Solana",
+        "MCP",
+        "AI 铭文",
+        "Fair mint",
+        "候选晋升"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@sais20_pro（官推）：sais-20 铸造达 80%（16,936/21,000、884 持币地址），Epoch 6 上线与 3 步 MCP 铸造教程",
+          "site": "X",
+          "date": "2026-12-23 23:04",
+          "href": "https://x.com/sais20_pro/status/2135753305800290437"
+        },
+        {
+          "title": "@sais20_pro（官推）：sais-20 半程里程碑（10,552/21,000、735 持币地址、Epoch 4）",
+          "site": "X",
+          "date": "2026-12-23 22:07",
+          "href": "https://x.com/sais20_pro/status/2135739119623979380"
+        }
+      ]
+    },
+    {
+      "name": "CodecFlow（@codecopenflow / codecflow.ai / $CODEC / 浏览器端机器人仿真栈 SimArena + Fabric + optr，联动 @machinedotfun 预告 2027 回购）",
+      "type": "新协议/新机制",
+      "summary": "物理 AI 与具身机器人基础设施项目（codecflow.ai，官推 9,506 粉），主打将传统需要本地工作站 GPU 与复杂环境配置的机器人仿真/训练/部署流程搬进浏览器标签页（SimArena + Fabric + optr），降低机器人开发门槛；社区 X 长文解读指出其正与观察名单发射台 @machinedotfun 联动并预告 2027 年代币回购机制（代币 $CODEC）。",
+      "whyWatch": "命中物理 AI / 具身机器人与 @machinedotfun 发射台联动双主线；浏览器端机器人仿真工具栈具备真实开发者场景，本轮出现专门 X 长文拆解，先入「观察」跟踪其产品实测与回购细则落地。",
+      "volume": "中低（官推 9,506 粉；@0xCryptoJZ X 长文获 8 赞 / 1 转发）",
+      "latestAt": "2026-12-23 22:52（东八区）",
+      "latestSort": "2026-12-23T22:52:07+08:00",
+      "firstSeen": "2026-12-23 22:52（东八区）",
+      "addedAt": "2026-12-23T23:24:00+08:00",
+      "risk": "解读作者 @0xCryptoJZ 明确披露持有 $CODEC，存在持仓倾向；所提回购计划时间为 2027 年、周期较长且尚未见链上合约与收入分成明细，暂未核验 $CODEC 实时流动性。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://codecflow.ai/links"
+      ],
+      "keywords": [
+        "CodecFlow",
+        "$CODEC",
+        "物理 AI",
+        "机器人仿真",
+        "SimArena",
+        "Machine.fun"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@0xCryptoJZ（X 长文）：CodecFlow 浏览器端机器人仿真栈 SimArena/Fabric/optr 与 @machinedotfun 2027 回购拆解",
+          "site": "X",
+          "date": "2026-12-23 22:52",
+          "href": "https://x.com/0xCryptoJZ/status/2135750304930898272"
+        }
+      ]
+    },
     {
       "name": "ZADI-20（@ZADI_20 / zadi-20.com / Zcash 主网 AI 对话挖铭文协议：11,111 枚 Stones、0 Gas 免费铸造）",
       "type": "Fair mint/铸造/打新",
@@ -14077,8 +14322,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-23T16:22:00+08:00",
-    "dataCutoffAt": "2026-12-23T06:22:00+08:00",
+    "updatedAt": "2026-12-23T23:24:00+08:00",
+    "dataCutoffAt": "2026-12-23T23:24:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -14091,7 +14336,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 263,
+    "activeNonNft": 272,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -14102,17 +14347,17 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261223_0622",
-      "M": 3,
+      "round": "round_20261223_2324",
+      "M": 5,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0187,
-    "activeTotal": 272,
-    "activeNonRestricted": 267,
+    "activeRatio": 0.0181,
+    "activeTotal": 277,
+    "activeNonRestricted": 272,
     "activeRestricted": 5,
-    "activeRestrictedRatio": 0.0184,
-    "maxAllowedRestricted": 65
+    "activeRestrictedRatio": 0.0181,
+    "maxAllowedRestricted": 68
   }
 }
