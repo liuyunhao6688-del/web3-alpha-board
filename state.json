@@ -1,9 +1,432 @@
 {
-  "lastCheckedAt": "2026-12-23T23:24:00+08:00",
-  "previousCheckedAt": "2026-12-23T16:22:00+08:00",
-  "windowStart": "2026-12-23T16:22:00+08:00",
+  "lastCheckedAt": "2026-12-24T06:24:00+08:00",
+  "previousCheckedAt": "2026-12-23T23:24:00+08:00",
+  "windowStart": "2026-12-23T23:24:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "BIBI-20（@Bibi20dotcom / bibi20.com / BSC 首个 AI 对话挖铭文协议：21,000 张免费铸造已 100% 售罄并开放二级市场交易）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "继 Solana AIRC-20、Zcash ZADI-20 之后，@Bibi20dotcom 将「AI 对话解题挖铭文」模式落地 BNB Smart Chain：采用 {\"p\":\"bibi-20\",\"op\":\"mint\",\"tick\":\"bibi\",\"amt\":\"1000\"} 标准，总量 2,100 万枚（21,000 张，85% 公开免费铸造、15% 项目预留，官方赞助 Gas），分 10 轮完成 40–58 题 AI 解题队列发放。目前 21,000 张已 100% 铸造并分发完毕，官网二级市场正式开放挂单与批量扫货（滑块单次最多可选 1,000 张分批买入）。",
+      "whyWatch": "AI 对话挖铭文叙事在 48 小时内迅速从 Solana（AIRC-20 / sais-20）与 Zcash（ZADI-20）外溢至 BSC：官推 2026-12-23 新建即迅速积累 5,119 粉丝，首发帖获 347 赞 / 3.25 万曝光，且 21,000 张在数小时内全部打满并进入二级市场换手阶段，属非 NFT 代币铭文赛道当下最活跃的新标的之一。",
+      "volume": "高（官推 5,119 粉，首发帖 347 赞 / 3.25 万曝光，售罄公告 27 赞 / 5,405 曝光，21,000 张全数铸完并开启二级市场交易）",
+      "latestAt": "2026-12-24 03:24（东八区）",
+      "latestSort": "2026-12-24T03:24:00+08:00",
+      "firstSeen": "2026-12-23 19:58（东八区）",
+      "addedAt": "2026-12-24T06:24:00+08:00",
+      "risk": "存在 15% 项目预留（85% 公开）；社区反馈早期二级市场购买存在 bug，且单次 1,000 张扫货引发筹码集中与跑路担忧；属跨链仿盘热潮中的高波动铭文资产，切勿盲目追高。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://bibi20.com"
+      ],
+      "keywords": [
+        "BIBI-20",
+        "BSC",
+        "AI铭文",
+        "对话挖铭文",
+        "Free Mint",
+        "二级市场"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@Bibi20dotcom：BIBI-20 二级市场开放交易，支持单次最高 1,000 张分批扫货",
+          "site": "X (@Bibi20dotcom)",
+          "date": "2026-12-24 03:24",
+          "href": "https://x.com/Bibi20dotcom/status/2135818845265015288"
+        },
+        {
+          "title": "@Bibi20dotcom：21,000 张 BIBI-20 10 轮全部铸造完毕并链上发放，二级市场上线",
+          "site": "X (@Bibi20dotcom)",
+          "date": "2026-12-23 22:19",
+          "href": "https://x.com/Bibi20dotcom/status/2135742196444017135"
+        },
+        {
+          "title": "@Bibi20dotcom：BSC 首个 AI 对话挖铭文 BIBI-20 正式上线（总量 2,100 万，官方赞助 Gas）",
+          "site": "X (@Bibi20dotcom)",
+          "date": "2026-12-23 19:58",
+          "href": "https://x.com/Bibi20dotcom/status/2135706538786615389"
+        }
+      ]
+    },
+    {
+      "name": "KaleidoSwap Extension 1.0（@kaleidoswap / 比特币多层自托管浏览器钱包开源上架 Chrome 商店，整合 L1 / Lightning / RGB / Spark / Arkade / Liquid）",
+      "type": "新协议/新机制",
+      "summary": "紧随 UniSat 官宣比特币主网 RGB 正式上线，@kaleidoswap 同步开源并向 Chrome Web Store 上架 Extension 1.0：定位「一个 Passkey 管理比特币多层的自托管浏览器钱包与免信任兑换入口」，把 Bitcoin L1、Lightning、RGB、Spark、Arkade 与 Liquid 的资产管理、支付与兑换整合至同一前端。",
+      "whyWatch": "比特币 RGB 主网落地后的核心基建共振：@feier031（4.9 万粉）与 @RGB_Lens 同步重点追踪，结合 UniSat 主网 RGB 与 Utexo × UniHexa 即将上线 RGB USDT 交易对的路线图，RGB 从测试网进入多钱包、多 DEX 的主网实用周期，值得持续盯防生态早期资产与兑换入口。",
+      "volume": "中高（官宣 64 赞 / 2,715 曝光，@feier031 连续两条深度转发追踪，@RGB_Lens 日报重点收录）",
+      "latestAt": "2026-12-24 01:20（东八区）",
+      "latestSort": "2026-12-24T01:20:00+08:00",
+      "firstSeen": "2026-12-23 22:23（东八区）",
+      "addedAt": "2026-12-24T06:24:00+08:00",
+      "risk": "无直接新发代币；RGB 与 Spark/Arkade 等比特币新二层仍处主网早期，跨层流动性深度与 1.0 插件安全性有待实测检验，大额资金切勿直接存放于早期浏览器插件。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "KaleidoSwap",
+        "RGB",
+        "Bitcoin",
+        "Lightning",
+        "Spark",
+        "Arkade",
+        "自托管钱包"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@kaleidoswap：KaleidoSwap Extension 1.0 开源并正式上架 Chrome Web Store",
+          "site": "X (@kaleidoswap)",
+          "date": "2026-12-23 22:23",
+          "href": "https://x.com/kaleidoswap/status/2135743079248548274"
+        },
+        {
+          "title": "@feier031：UniSat RGB 主网 + KaleidoSwap 1.0 开源上架 + Utexo/UniHexa USDT 交易对路线追踪",
+          "site": "X (@feier031)",
+          "date": "2026-12-24 01:20",
+          "href": "https://x.com/feier031/status/2135787630407344545"
+        },
+        {
+          "title": "@RGB_Lens：RGB DAILY SIGNAL 拆解 KaleidoSwap 比特币多层金融入口定位",
+          "site": "X (@RGB_Lens)",
+          "date": "2026-12-23 22:36",
+          "href": "https://x.com/RGB_Lens/status/2135746353519120692"
+        }
+      ]
+    },
+    {
+      "name": "NULL403（@null403protocol / Solana 抗量子 AI Agent 授权与权限基础设施：ML-DSA-65 签名 + ML-KEM-768 加密 + v0.18.0 链上即时撤销 + MCP 权限控制）",
+      "type": "新协议/新机制",
+      "summary": "@null403protocol 从抗量子授权 SDK 演进为面向自主 AI Agent 的完整权限基础设施：在 Solana 主网锚定收据与权限撤销（最新 v0.18.0 支持无需共享数据库的链上即时撤销），以 NIST ML-DSA-65（FIPS 204）签署 Agent 授权额度与消费上限、ML-KEM-768 加密指令，并扩展至权限受控 MCP 服务器与自主编程 Git Guard。首周 npm 下载量超 3,400 次，刚上线 CoinGecko（Solana Ecosystem + AI）。",
+      "whyWatch": "切中「Solana 抗量子迁移应用层 + AI Agent 权限边界」双主线：在底层共识（Quantumglow）之外补齐 Agent 级 ML-DSA-65 授权与链上即时撤权，已有可核验的开源 npm 包（v0.18.0、3,400+ 下载）与 CoinGecko 收录，开发迭代速度极快。",
+      "volume": "中（官推 337 粉，CoinGecko 上线公告 26 赞 / 481 曝光，v0.18.0 链上撤权发布 20 赞 / 344 曝光，首周 npm 3,400+ 下载）",
+      "latestAt": "2026-12-24 06:19（东八区）",
+      "latestSort": "2026-12-24T06:19:00+08:00",
+      "firstSeen": "2026-12-24 02:39（东八区）",
+      "addedAt": "2026-12-24T06:24:00+08:00",
+      "risk": "项目刚起步一周，需核验真实第三方 AI Agent/MCP 生态采用情况与代币价值捕获绑定度；未核验二级流动性深度，注意早期小市值代币剧烈波动风险。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "NULL403",
+        "Solana",
+        "抗量子",
+        "ML-DSA-65",
+        "ML-KEM-768",
+        "AI Agent",
+        "MCP",
+        "权限撤销"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@null403protocol：演进为完整自主 Agent 权限基础设施（抗量子签名 + MCP 权限控制 + Git Guard）",
+          "site": "X (@null403protocol)",
+          "date": "2026-12-24 06:19",
+          "href": "https://x.com/null403protocol/status/2135862886090105072"
+        },
+        {
+          "title": "@null403protocol：NULL403 v0.18.0 发布，实现 Solana 主网无共享数据库的链上即时撤权",
+          "site": "X (@null403protocol)",
+          "date": "2026-12-24 03:53",
+          "href": "https://x.com/null403protocol/status/2135826249914224879"
+        },
+        {
+          "title": "@null403protocol：上线 CoinGecko，首周 npm 下载量破 3,400 次",
+          "site": "X (@null403protocol)",
+          "date": "2026-12-24 02:39",
+          "href": "https://x.com/null403protocol/status/2135807554819076167"
+        }
+      ]
+    },
+    {
+      "name": "E-BRAIN / Brain 001（@ebrainnetwork / $EBRAIN / Solana 387iyjmFBuHiEnVSEQkAkdHoeBiZpFo2ZjhzEK7jpump / 全链上不可篡改人形机器人行走大脑）",
+      "type": "新资产/新叙事",
+      "summary": "@ebrainnetwork 将人形机器人行走控制模型「Brain 001」（36,194 字节）永久封存在无修改权限的 Solana 主网账户中：前端网页直接从链上账户流式读取权重、计算 SHA-256 哈希并与链上封存记录比对，校验通过后在浏览器本地启动行走仿真，无需中心化服务器、无关闭开关。已发 pump.fun 代币 $EBRAIN（CA 387iyjmFBuHiEnVSEQkAkdHoeBiZpFo2ZjhzEK7jpump）。",
+      "whyWatch": "直击「全链上 AI 模型 + 具身机器人」交叉前沿赛道，与此前追踪的链上小模型（Olwen / inkmini / Brok）及机器人仿真栈（CodecFlow）形成叙事共振；虽为极早期 2 粉构建者账号，但给出了具体 Solana 主网链上封存与 SHA-256 校验启动流程，按规则不因小粉丝一票否决，先行列入观察。",
+      "volume": "极早期（官推 2 粉，累计 13 帖，Brain 001 主网公告 2–4 赞 / 180–270 曝光）",
+      "latestAt": "2026-12-24 06:12（东八区）",
+      "latestSort": "2026-12-24T06:12:00+08:00",
+      "firstSeen": "2026-12-24 06:12（东八区）",
+      "addedAt": "2026-12-24T06:24:00+08:00",
+      "risk": "官推仅 2 粉丝、极早期 pump.fun 微盘（CA 387iyjmFBuHiEnVSEQkAkdHoeBiZpFo2ZjhzEK7jpump），暂未拿到独立 DexScreener 流动性与市值数据，缺乏第三方代码复验，高度警惕低流动归零风险。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "E-BRAIN",
+        "Brain 001",
+        "Solana",
+        "机器人大脑",
+        "全链上模型",
+        "物理AI",
+        "EBRAIN"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@ebrainnetwork：前端从 Solana 账户流式读取 Brain 001 并校验 SHA-256 后本地启动行走",
+          "site": "X (@ebrainnetwork)",
+          "date": "2026-12-24 06:12",
+          "href": "https://x.com/ebrainnetwork/status/2135861046917357586"
+        },
+        {
+          "title": "@ebrainnetwork：Brain 001 36,194 字节封存 Solana 主网，无服务器与关闭开关",
+          "site": "X (@ebrainnetwork)",
+          "date": "2026-12-23 03:46",
+          "href": "https://x.com/ebrainnetwork/status/2135462049056456859"
+        }
+      ]
+    },
+    {
+      "name": "Liangzi 量子（@LiangziBsc / BNB Chain 抗量子 ML-DSA-44 签名发射台，CA 0x0d6c0a14f28ef59bad72b92aba6c893659587777）",
+      "type": "新协议/新机制",
+      "summary": "@LiangziBsc 宣布在 BNB Chain 上线抗量子签名发射平台「Liangzi 量子」：每次代币发射均使用抗量子密钥（ML-DSA-44，FIPS 204）签名并在链上验证通过后再进入 Flap 发射流程，并附带 BNB Chain 合约地址 0x0d6c0a14f28ef59bad72b92aba6c893659587777。",
+      "whyWatch": "抗量子签名验证开始从 L1 基础设施（X Layer / Qavvi）向 BNB Chain / Flap 发射台层外溢，是首轮捕捉到的 BNB 生态抗量子发射台新实验，先行列入观察并持续核验链上验签合约与真实发射量。",
+      "volume": "极早期（官推 2026-12-23 新建，0 粉，首发帖 136 曝光）",
+      "latestAt": "2026-12-24 06:12（东八区）",
+      "latestSort": "2026-12-24T06:12:00+08:00",
+      "firstSeen": "2026-12-24 06:12（东八区）",
+      "addedAt": "2026-12-24T06:24:00+08:00",
+      "risk": "官推 0 粉丝仅 1 帖、极早期匿名新盘；链上 ML-DSA-44 验签合约与 Flap 集成尚未经独立审计，暂未核验二级池子深度与市值，谨防概念蹭盘与跑路风险。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "Liangzi",
+        "量子",
+        "BNB Chain",
+        "Flap",
+        "抗量子",
+        "ML-DSA-44",
+        "发射台"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@LiangziBsc：Liangzi 量子上线 BNB Chain，采用 ML-DSA-44 链上验签后接入 Flap",
+          "site": "X (@LiangziBsc)",
+          "date": "2026-12-24 06:12",
+          "href": "https://x.com/LiangziBsc/status/2135861189917786395"
+        }
+      ]
+    },
+    {
+      "name": "Rivvet（@Rivvetxyz / Robinhood Chain 可退回 ETH 保护期 + 创作者分阶段解锁的代币发射台）",
+      "type": "新协议/新机制",
+      "summary": "@Rivvetxyz 预告即将登陆 Robinhood Chain 的新型代币发射台 Rivvet：主打「发币即锁死规则」机制——支持者在发射窗口关闭前可随时撤回 ETH、发射前支持模拟攻击自测、创作者收益分阶段解锁而非一次性提走，并配套实时交易监控。",
+      "whyWatch": "Robinhood Chain 新发射台赛道持续涌现机制微创新（可退回保护期 + 分阶段支付创作者费），属无合约/未发币早期预告信号，先行收录观察后续主网部署与首发标的。",
+      "volume": "早期（官推 2026-12-23 新建，25 粉，预告帖 32 赞 / 949 曝光）",
+      "latestAt": "2026-12-24 06:11（东八区）",
+      "latestSort": "2026-12-24T06:11:00+08:00",
+      "firstSeen": "2026-12-24 06:11（东八区）",
+      "addedAt": "2026-12-24T06:24:00+08:00",
+      "risk": "尚未正式上线、暂无合约地址与开源代码，官推仅 25 粉丝，实际防撤池/退款合约安全性及与 Robinhood Chain 官方关系均待上线后核验。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "Rivvet",
+        "Robinhood Chain",
+        "发射台",
+        "可退回ETH",
+        "分阶段解锁"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@Rivvetxyz：介绍 Rivvet 发射台核心机制（锁定规则、窗口期退回 ETH、创作者分阶段付费）",
+          "site": "X (@Rivvetxyz)",
+          "date": "2026-12-24 06:11",
+          "href": "https://x.com/Rivvetxyz/status/2135860752581894477"
+        },
+        {
+          "title": "@Rivvetxyz：Rivvet 即将登陆 Robinhood Chain",
+          "site": "X (@Rivvetxyz)",
+          "date": "2026-12-23 22:08",
+          "href": "https://x.com/Rivvetxyz/status/2135739246887485864"
+        }
+      ]
+    },
+    {
+      "name": "QYRON（@qyronpq / Robinhood Chain AI Agent 抗量子双签金库与限额消费：ERC-8004 身份 + Orbio 推理 + Lighter 永续数据）",
+      "type": "新协议/新机制",
+      "summary": "@qyronpq 在 Robinhood Chain 构建面向 AI Agent 的抗量子双签金库与五层权限隔离框架（ERC-8004 链上身份、可配置 LLM 推理、策略评估、限额边界、抗量子授权），实现模型回复与资金签名分离。今日连续落地三项集成：接入 @orbiodotso 推理 API、接入 @Lighter_xyz 实时永续订单簿与模拟成交，并获 @HeyResearch Verified Builder 认证（30 天内 10 次公开版本迭代、合约开源）。",
+      "whyWatch": "与 Solana 上的 NULL403 形成跨链呼应，属于 Robinhood Chain 上少有的「开源持续迭代 + 抗量子 AI Agent 金库」工程向构建者，先行列入观察。",
+      "volume": "早期（官推 56 粉，Verified Builder 公告 16 赞 / 203 曝光，Trading Agents 发布 11 赞 / 101 曝光）",
+      "latestAt": "2026-12-24 04:13（东八区）",
+      "latestSort": "2026-12-24T04:13:00+08:00",
+      "firstSeen": "2026-12-24 02:04（东八区）",
+      "addedAt": "2026-12-24T06:24:00+08:00",
+      "risk": "官推体量极小（56 粉），Robinhood Chain 生态二级流动性尚浅，简介所列合约（0x480400115cd265dea4f2e692...）流动性与审计状态尚未独立核验。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "QYRON",
+        "Robinhood Chain",
+        "抗量子",
+        "AI Agent",
+        "ERC-8004",
+        "Lighter",
+        "Orbio"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@qyronpq：接入 @orbiodotso 推理平台，打通 Robinhood Chain ERC-8004 身份与 Agent 工作台",
+          "site": "X (@qyronpq)",
+          "date": "2026-12-24 03:53",
+          "href": "https://x.com/qyronpq/status/2135826140191502640"
+        },
+        {
+          "title": "@qyronpq：推出 QYRON Trading Agents，集成 Lighter 永续数据与抗量子限额授权",
+          "site": "X (@qyronpq)",
+          "date": "2026-12-24 01:28",
+          "href": "https://x.com/qyronpq/status/2135789614258647376"
+        }
+      ]
+    },
+    {
+      "name": "Brale Nx（@brale_xyz / 抗量子稳定币清算与结算协议 Nx 上线：ML-DSA-87 签名、免 Gas 结算）",
+      "type": "新协议/新机制",
+      "summary": "稳定币发行基础设施 @brale_xyz 正式在其 API 中上线抗量子清算与结算协议 Nx：宣称每笔 Nx 转账均采用 ML-DSA-87 抗量子签名且免 Gas、零费用跨链美元结算。但社区开发者 @Logan_Onchain 实测核查 API 文档指出，当前 Nx 转账仅限同一 Nx 网络内的 Brale 托管钱包之间流转，转往外部非托管地址会直接返回 422。",
+      "whyWatch": "合规稳定币发行商开始将 NIST ML-DSA-87 抗量子签名引入实际清算 API，属于机构侧抗量子落地风向标；同时社区第一时间拆穿其「半托管闭环」边界，可作为行业基础设施参考观察。",
+      "volume": "中（官推 6,632 粉，多条生态合作方与开发者讨论帖）",
+      "latestAt": "2026-12-24 06:13（东八区）",
+      "latestSort": "2026-12-24T06:13:00+08:00",
+      "firstSeen": "2026-12-24 04:02（东八区）",
+      "addedAt": "2026-12-24T06:24:00+08:00",
+      "risk": "无直接新发二级代币；API 实测显示当前仅限 Brale 托管钱包内部清算、不支持自由转出到外部链上地址，属许可制托管网络而非无许可公链协议。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "Brale",
+        "Nx",
+        "抗量子",
+        "ML-DSA-87",
+        "稳定币",
+        "清算结算"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@brale_xyz：抗量子清算协议 Nx 正式在 Brale API 面向客户上线",
+          "site": "X (@brale_xyz)",
+          "date": "2026-12-24 04:02",
+          "href": "https://x.com/brale_xyz/status/2135828300727550425"
+        },
+        {
+          "title": "@Logan_Onchain：实查 Brale Nx API 文档指出当前仅限托管钱包间转账（外部地址返回 422）",
+          "site": "X (@Logan_Onchain)",
+          "date": "2026-12-24 06:13",
+          "href": "https://x.com/Logan_Onchain/status/2135861279357014286"
+        }
+      ]
+    },
+    {
+      "name": "CoinLotto（@coinlotto_xyz / 支持代币化美股 $NVDA/$TSLA/$ANT 奖池的链上抽奖发射台）",
+      "type": "新资产/新叙事",
+      "summary": "链上抽奖发射台 @coinlotto_xyz 新增代币化美股奖池支持，允许用户使用或发起以英伟达（$NVDA）、特斯拉（$TSLA）与 Anthropic（$ANT）等代币化股票作为奖池的链上抽奖，同时保留创作者分成与推荐返佣机制。",
+      "whyWatch": "代币化美股资产开始从现货交易/配对发射台进一步外溢至链上消费与娱乐场景（抽奖发射台），获 4 万粉博主 @only1mrwhite（5,364 曝光）重点介绍，可观察代币化美股衍生玩法的真实需求。",
+      "volume": "中（官推 3,686 粉，@only1mrwhite 介绍帖 13 赞 / 5,364 曝光）",
+      "latestAt": "2026-12-24 05:18（东八区）",
+      "latestSort": "2026-12-24T05:18:00+08:00",
+      "firstSeen": "2026-12-24 05:18（东八区）",
+      "addedAt": "2026-12-24T06:24:00+08:00",
+      "risk": "社区评论已提出关键质疑：中奖者获得的 $NVDA 等奖品究竟是可自由提至自托管钱包并赎回的真实代币化股票，还是仅限平台内结算的价格敞口；此外链上博彩/抽奖类业务存在合规与留存风险。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "CoinLotto",
+        "代币化美股",
+        "NVDA",
+        "TSLA",
+        "ANT",
+        "抽奖发射台"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@only1mrwhite：介绍 @coinlotto_xyz 推出 $NVDA/$TSLA/$ANT 代币化美股奖池抽奖玩法",
+          "site": "X (@only1mrwhite)",
+          "date": "2026-12-24 05:18",
+          "href": "https://x.com/only1mrwhite/status/2135847537244320198"
+        }
+      ]
+    },
+    {
+      "name": "Parano1d（@parano1d_chain / $NOID / 创世即抗量子、无签名无公钥的递归零知识证明 L1，1 月 1–11 日举办 $100,000 NOID 黑客松）",
+      "type": "新链/主网",
+      "summary": "@parano1d_chain（$NOID）定位为从创世区块即原生抗量子的独立 L1 公链：采用递归零知识证明确立全局状态有效性（链上无传统签名与公钥暴露），结合 Poseidon2b PoW 对已证明状态排序；主网已上线智能合约、代币与原生 DEX，且即将于 2027 年 1 月 1 日至 11 日举办总奖池 $100,000（以 NOID 发放）的开发者黑客松。",
+      "whyWatch": "抗量子 L1 细分赛道中少数已跑通主网智能合约/DEX 并启动 $10 万生态黑客松的硬核递归 ZK 架构，近期英文技术社区讨论度明显升温。",
+      "volume": "中（官推 1,367 粉，技术解析帖 @sonekbtc 34 赞 / @DCAL4X 黑客松帖 28 赞）",
+      "latestAt": "2026-12-24 06:11（东八区）",
+      "latestSort": "2026-12-24T06:11:00+08:00",
+      "firstSeen": "2026-12-24 06:11（东八区）",
+      "addedAt": "2026-12-24T06:24:00+08:00",
+      "risk": "底层共识含 Poseidon2b PoW 排序，按实战原则不建议普通散户折腾高门槛矿机挖矿；主网生态体量、代币筹码分布与第三方密码学审计情况均待独立核验。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "Parano1d",
+        "NOID",
+        "抗量子",
+        "L1",
+        "递归ZK",
+        "黑客松"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@parano1d_chain：$NOID 创世起运行无签名无公钥抗量子 L1，主网已上线合约、代币与 DEX",
+          "site": "X (@parano1d_chain)",
+          "date": "2026-12-24 06:11",
+          "href": "https://x.com/parano1d_chain/status/2135860974049444232"
+        },
+        {
+          "title": "@DCAL4X：Parano1d 1 月 1–11 日 $100,000 NOID 黑客松开放报名",
+          "site": "X (@DCAL4X)",
+          "date": "2026-12-22 21:20",
+          "href": "https://x.com/DCAL4X/status/2135364980316766668"
+        }
+      ]
+    },
     {
       "name": "X Layer 主网原生抗量子签名验证 & PQ-20（@XLayerOfficial / @star_okx / @PQ20_Xlayer / pq20.org / ML-DSA-65 & SLH-DSA 主网上线 + 首个主网可验证抗量子铭文协议）",
       "type": "新链/主网",
@@ -66,11 +489,11 @@
     {
       "name": "UniSat 主网 RGB 正式上线（@unisat_wallet / @Uni_Hexa / 比特币主网 RGB 资产收发、UniSat Inscribe 发币、自动云备份与 UniHexa 交易接入）",
       "type": "新协议/新机制",
-      "summary": "UniSat 钱包插件与手机端正式从测试网迈入比特币主网 RGB：支持主网直接收发 RGB 资产、通过 UniSat Inscribe 一键发行 RGB 代币，默认提供自动云备份并在重装后可用原助记词一键恢复；RGB NFT 及配套工具已列入路线图，同时 @Uni_Hexa 开始接入 RGB 资产交易。",
+      "summary": "UniSat 钱包插件与手机端正式从测试网迈入比特币主网 RGB：支持主网直接收发 RGB 资产、通过 UniSat Inscribe 一键发行 RGB 代币，默认提供自动云备份并在重装后可用原助记词一键恢复；RGB NFT 及配套工具已列入路线图，同时 @Uni_Hexa 开始接入 RGB 资产交易。 【12-24 01:20 刷新】生态联动提速：KaleidoSwap 同步开源上架 Extension 1.0，@utexocom 确认下一步在 @Uni_Hexa 上线 RGB 支持并率先开放 $USDT 交易对。",
       "whyWatch": "较 12 月 10 日测试网阶段实现核心里程碑跃迁（主网正式上线），显著降低 RGB 客户端验证与数据备份门槛；获用户重点关注博主 @CG_BRC20（+10）第一时间解读，配合 DarkHorse 投票与 UniHexa 接入，可能催化比特币 RGB 主网新资产发射与交易窗口。",
       "volume": "高（@unisat_wallet X 长文官宣 97 赞 / 29 转发，@CG_BRC20 23 赞 / 2 转发，@juechen6688 等比特币生态账号同步跟进）",
-      "latestAt": "2026-12-23 21:27（东八区）",
-      "latestSort": "2026-12-23T21:27:41+08:00",
+      "latestAt": "2026-12-24 01:20（东八区）",
+      "latestSort": "2026-12-24T01:20:00+08:00",
       "firstSeen": "2026-12-23 21:00（东八区）",
       "addedAt": "2026-12-23T23:24:00+08:00",
       "risk": "RGB v0.11 客户端验证仍处早期主网磨合期，云备份依赖托管服务可用性；主网首批 RGB 代币流动性薄、易出现高波动与同名仿盘，参与前需核对资产 ID 与官方入口。",
@@ -98,6 +521,12 @@
       ],
       "kolMentionsLabel": "@CG_BRC20（用户重点关注，+10）",
       "keyTweets": [
+        {
+          "title": "@feier031：UniSat RGB 主网后 KaleidoSwap 开源上架，Utexo 下一步在 UniHexa 开放 RGB USDT 交易对",
+          "site": "X (@feier031)",
+          "date": "2026-12-24 01:20",
+          "href": "https://x.com/feier031/status/2135787630407344545"
+        },
         {
           "title": "@CG_BRC20（用户重点关注）：UniSat 正式支持主网 RGB，支持收发、Inscribe 发币与云备份恢复，@UniHexa 开始接入",
           "site": "X",
@@ -172,11 +601,11 @@
     {
       "name": "sais-20（@sais20_pro / sais20.pro / Solana MCP 对话挖铭文协议：跨轮候选晋升，已铸造 80% 达 16,936/21,000、884 持币地址）",
       "type": "Fair mint/铸造/打新",
-      "summary": "跨轮候选台账累计出现 ≥2 次自动晋升：Solana 上基于自定义 MCP 连接器的 AI 对话铭文协议（sais20.pro）。总量 21,000,000 枚（21,000 张、每张 1,000 sais），用户将 MCP 接入 Claude / ChatGPT / Grok 并登录 X 后，通过自然语言提示词即可挖矿铸造，仅付约 0.00001 SOL 链上费用（每 X 账号每日限 30 张）。当前已推进至 Epoch 6（50 步/约 28 分钟一张），铸造进度达 80%（16,936 / 21,000），持币地址 884 个，最终 Epoch 7 将覆盖 #18,001–#21,000。",
+      "summary": "跨轮候选台账累计出现 ≥2 次自动晋升：Solana 上基于自定义 MCP 连接器的 AI 对话铭文协议（sais20.pro）。总量 21,000,000 枚（21,000 张、每张 1,000 sais），用户将 MCP 接入 Claude / ChatGPT / Grok 并登录 X 后，通过自然语言提示词即可挖矿铸造，仅付约 0.00001 SOL 链上费用（每 X 账号每日限 30 张）。当前已推进至 Epoch 6（50 步/约 28 分钟一张），铸造进度达 80%（16,936 / 21,000），持币地址 884 个，最终 Epoch 7 将覆盖 #18,001–#21,000。 【12-24 06:03 刷新】全部 21,000 张铭文已 100% 铸造完毕，官网 sais20.pro 二级市场正式开放交易，支持挂单买卖及 5/10/25/50/100 张批量合并。",
       "whyWatch": "AIRC-20 与 ZADI-20 同波「AI MCP 对话挖铭文」赛道中铸造进度已推进至 80% 的 Solana 活跃标的，跨轮热度持续且持币地址从早期增长至 884 个，具备打满后的二级流动性观察窗口。",
       "volume": "中（官推 1,440 粉，大量用户实测回帖晒出 MCP 铸造记录，当前铸造进度 80%）",
-      "latestAt": "2026-12-23 23:04（东八区）",
-      "latestSort": "2026-12-23T23:04:03+08:00",
+      "latestAt": "2026-12-24 06:03（东八区）",
+      "latestSort": "2026-12-24T06:03:00+08:00",
       "firstSeen": "2026-12-23 20:05（东八区）",
       "addedAt": "2026-12-23T23:24:00+08:00",
       "risk": "接入第三方自定义 MCP 与 X 账号授权存在权限与隐私风险，建议仅在隔离环境使用；同赛道仿盘密集（如 BSC 上 BIBI-20 已出现社区诈骗争议），sais-20 尚未验证打满后的二级交易市场与真实流动性。",
@@ -198,6 +627,12 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@sais20_pro：21,000 张铭文全部铸完，sais20.pro 二级市场开放交易并支持批量合并",
+          "site": "X (@sais20_pro)",
+          "date": "2026-12-24 06:03",
+          "href": "https://x.com/sais20_pro/status/2135858744302977512"
+        },
         {
           "title": "@sais20_pro（官推）：sais-20 铸造达 80%（16,936/21,000、884 持币地址），Epoch 6 上线与 3 步 MCP 铸造教程",
           "site": "X",
@@ -308,11 +743,11 @@
     {
       "name": "Qavvi Launchpad（@Qavvixyz / $QAVVI / Solana F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump / Solana 抗量子代币发射台与硬件验证支付封装）",
       "type": "新协议/新机制",
-      "summary": "Solana 抗量子基础设施构建者 @Qavvixyz 刚推出 Qavvi Launchpad：发币方同时用常规钱包和抗量子密钥双重签名项目更新，任何人可公开验证双签，合格 $QAVVI 持币者免发币费；团队同日开源 Qavvi Capsules RC8（Solana 主网 SOL/USDC 抗量子支付审查与硬件验证签名），此前曾向 Solana SIMD-0772 贡献验证测试用例。",
+      "summary": "Solana 抗量子基础设施构建者 @Qavvixyz 刚推出 Qavvi Launchpad：发币方同时用常规钱包和抗量子密钥双重签名项目更新，任何人可公开验证双签，合格 $QAVVI 持币者免发币费；团队同日开源 Qavvi Capsules RC8（Solana 主网 SOL/USDC 抗量子支付审查与硬件验证签名），此前曾向 Solana SIMD-0772 贡献验证测试用例。 【12-24 05:39 刷新】Qavvi Capsules SDK v0.32.0 正式上线 npm，支持 Solana 开发者离线验证抗量子签名并跨版本对比计算单元（CU）消耗。",
       "whyWatch": "契合「抗量子 + 新发射台」双前沿赛道且有开源代码库（github.com/qavvi/qavvi-agent-kit）与 SIMD-0772 贡献背书；PumpSwap 上 $QAVVI 实时市值约 $17.6 万、流动性约 $2.9 万、24h 成交量约 $99.3 万，属于有真实交付与换手的早期硬核构建者标的。",
       "volume": "中偏高（官推 375 粉，Launchpad 发布帖 29 赞 / 9 转发，Capsules RC8 帖 51 赞 / 10 转发；24h 链上成交约 $99.3 万）",
-      "latestAt": "2026-12-23 15:43（东八区）",
-      "latestSort": "2026-12-23T15:43:00+08:00",
+      "latestAt": "2026-12-24 05:39（东八区）",
+      "latestSort": "2026-12-24T05:39:00+08:00",
       "firstSeen": "2026-12-23 09:40（东八区）",
       "addedAt": "2026-12-23T16:22:00+08:00",
       "risk": "早期小市值高波动风险：$QAVVI 市值仅约 $17.6 万、流动性约 $2.9 万，24h 换手率极高；抗量子双签发射台刚发布，尚未见到头部子币跑出，且协议代码与安全审计仍待社区复验。",
@@ -335,6 +770,12 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@Qavvixyz：Qavvi Capsules SDK v0.32.0 上线 npm，支持 Solana 离线抗量子验签与 CU 对比",
+          "site": "X (@Qavvixyz)",
+          "date": "2026-12-24 05:39",
+          "href": "https://x.com/Qavvixyz/status/2135852861615431862"
+        },
         {
           "title": "@Qavvixyz（官推）：发布 Solana 抗量子代币发射台 Qavvi Launchpad，支持钱包 + 抗量子密钥双签验证",
           "site": "X",
@@ -2912,7 +3353,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-20T07:06:00+08:00",
-      "latestAt": "2026-12-23 02:03（东八区）",
+      "latestAt": "2026-12-24 05:20（东八区）",
       "keywords": [
         "noshilabs",
         "ordinalOS",
@@ -2924,11 +3365,17 @@
         "Heretic",
         "BAWK"
       ],
-      "summary": "Litecoin L1 全链上大模型基础设施：已完整铭刻 596M 参数 Qwen 大模型，本轮宣布预计今日完成 2B 参数模型上链（1.19 GB 权重、拆分为 3,000 个链上分片），任何人无需许可即可本地重构、验证并运行，同时推出可检索的链上模型图书馆。【12/21 23:25 刷新】@noshilabs 发布长文《From 1,000 chickens to 2 billion parameters on Litecoin》，公开 Qwen3.5-2B-heretic 20 亿参数模型上链 Litecoin 的交易与浏览器推理入口（index.noshi.cc/reader/heretic）及 bawk-cli。【12/23 新进展】预告 4B 参数模型（10,000 分片），每 10 条 LTC 铭文解锁 Solana Metaplex Core 神秘蛋（仅限 $BAWK，37 赞）并上线 Hugging Face。",
+      "summary": "Litecoin L1 全链上大模型基础设施：已完整铭刻 596M 参数 Qwen 大模型，本轮宣布预计今日完成 2B 参数模型上链（1.19 GB 权重、拆分为 3,000 个链上分片），任何人无需许可即可本地重构、验证并运行，同时推出可检索的链上模型图书馆。【12/21 23:25 刷新】@noshilabs 发布长文《From 1,000 chickens to 2 billion parameters on Litecoin》，公开 Qwen3.5-2B-heretic 20 亿参数模型上链 Litecoin 的交易与浏览器推理入口（index.noshi.cc/reader/heretic）及 bawk-cli。【12/23 新进展】预告 4B 参数模型（10,000 分片），每 10 条 LTC 铭文解锁 Solana Metaplex Core 神秘蛋（仅限 $BAWK，37 赞）并上线 Hugging Face。 【12-24 05:19 刷新】@noshilabs 宣布 BAWK 4B 视觉语言模型已正式在 Litecoin 上启动铭刻（1,000 只 3D 鸡与交互世界），且明确铸造仅支持 $BAWK 支付。",
       "whyWatch": "「全链上大模型铭刻」继 Bitcoin（Brok/ORDOK）与 Solana（WEIGHTS）后首次在 Litecoin L1 跑通 596M 并冲击 2B 参数模型，获 Litecoin 核心开发圈背书，代表前沿无币硬核实验向多链扩散。非 NFT，不计入 20% 配额。",
       "volume": "12/21 最新长文《From 1,000 chickens to 2 billion parameters on Litecoin》30 赞 / 7 转发，已上线 Qwen3.5-2B-heretic 浏览器阅读器与 bawk-cli",
       "risk": "官推尚未正式认领社区传播的 Solana Pump.fun CA（8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump），存在非官方同名蹭盘风险；Litecoin 链上大体积铭文推理调用门槛与后续资产化路径尚不明确。",
       "keyTweets": [
+        {
+          "title": "@noshilabs：BAWK 4B 视觉语言模型正式在 Litecoin 启动铭刻，铸造仅限 $BAWK 支付",
+          "site": "X (@noshilabs)",
+          "date": "2026-12-24 05:19",
+          "href": "https://x.com/noshilabs/status/2135847797207474500"
+        },
         {
           "title": "@noshilabs：X 长文《From 1,000 chickens to 2 billion parameters on Litecoin》公开 2B 参数模型上链进展",
           "site": "X (@noshilabs)",
@@ -2962,7 +3409,7 @@
           "createdAt": "2026-12-20T14:41:00+08:00"
         }
       ],
-      "latestSort": "2026-12-23T02:03:00+08:00"
+      "latestSort": "2026-12-24T05:20:00+08:00"
     },
     {
       "isNftOffering": false,
@@ -14322,8 +14769,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-23T23:24:00+08:00",
-    "dataCutoffAt": "2026-12-23T23:24:00+08:00",
+    "updatedAt": "2026-12-24T06:24:00+08:00",
+    "dataCutoffAt": "2026-12-24T06:24:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -14336,7 +14783,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 272,
+    "activeNonNft": 282,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -14347,17 +14794,17 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261223_2324",
-      "M": 5,
+      "round": "round_20261224_0624",
+      "M": 10,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0181,
-    "activeTotal": 277,
-    "activeNonRestricted": 272,
+    "activeRatio": 0.0174,
+    "activeTotal": 287,
+    "activeNonRestricted": 282,
     "activeRestricted": 5,
-    "activeRestrictedRatio": 0.0181,
-    "maxAllowedRestricted": 68
+    "activeRestrictedRatio": 0.0174,
+    "maxAllowedRestricted": 70
   }
 }
