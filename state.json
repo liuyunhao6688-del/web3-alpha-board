@@ -1,20 +1,232 @@
 {
-  "lastCheckedAt": "2026-12-23T06:22:00+08:00",
-  "previousCheckedAt": "2026-12-22T23:20:00+08:00",
-  "windowStart": "2026-12-22T23:20:00+08:00",
+  "lastCheckedAt": "2026-12-23T16:22:00+08:00",
+  "previousCheckedAt": "2026-12-23T06:22:00+08:00",
+  "windowStart": "2026-12-23T06:22:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
     {
+      "name": "ZADI-20（@ZADI_20 / zadi-20.com / Zcash 主网 AI 对话挖铭文协议：11,111 枚 Stones、0 Gas 免费铸造）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "将 AIRC-20 开启的「AI 对话挖铭文」叙事延伸至 Zcash 主网的新公平铸造协议（zadi-20.com）：总量 11,111 枚 Stones（11,055 枚向公众开放，每枚含 1,000 $ZADI，总供应 11,111,111 枚），0 Gas 免费铸造且仅限通过 Claude / ChatGPT / Grok 等 AI 连接器对话铸造、无网页按钮。",
+      "whyWatch": "AIRC-20 爆火数小时后率先把「AI MCP 对话挖铭文」跨链扩展到 Zcash 隐私主网，首发帖 2 小时内达 276 赞 / 464 转发，阿尔法共振观察账号 @juesaiquan 同步跟进互动，具备典型新叙事二龙/跨链扩散特征。",
+      "volume": "中高（首发帖 276 赞 / 464 转发，评论区大量用户实测铸造；@juesaiquan 跟进互动）",
+      "latestAt": "2026-12-23 16:15（东八区）",
+      "latestSort": "2026-12-23T16:15:00+08:00",
+      "firstSeen": "2026-12-23 14:23（东八区）",
+      "addedAt": "2026-12-23T16:22:00+08:00",
+      "risk": "高安全与流动性风险：与 AIRC-20 同样需要接入第三方远程 MCP 连接器，切勿在含敏感工具或钱包权限的 AI 环境接入；Zcash 铭文索引与二级流动性尚未验证，官推仅 205 粉且刚上线，需防互动刷量或中心化签名风险。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://zadi-20.com"
+      ],
+      "keywords": [
+        "ZADI-20",
+        "Zcash",
+        "AI 铭文",
+        "MCP 挖矿",
+        "Fair mint",
+        "0 Gas",
+        "阿尔法共振"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        {
+          "username": "juesaiquan",
+          "score": 0,
+          "label": "阿尔法共振"
+        }
+      ],
+      "kolMentionsLabel": "@juesaiquan（阿尔法共振）",
+      "keyTweets": [
+        {
+          "title": "@ZADI_20（官推）：发布 ZADI-20，Zcash 主网 AI 挖矿铭文，11,111 枚 Stones、0 Gas 免费铸造",
+          "site": "X",
+          "date": "2026-12-23 14:23",
+          "href": "https://x.com/ZADI_20/status/2135622378533142672"
+        },
+        {
+          "title": "@ZADI_20（官推教程）：公布 zadi-20.com 接入 Claude/ChatGPT/Grok 的 AI-only 铸造步骤",
+          "site": "X",
+          "date": "2026-12-23 15:45",
+          "href": "https://x.com/ZADI_20/status/2135642841342988315"
+        },
+        {
+          "title": "@juesaiquan（阿尔法共振）：第一时间跟进互动 @ZADI_20",
+          "site": "X",
+          "date": "2026-12-23 16:10",
+          "href": "https://x.com/juesaiquan/status/2135649132429930739"
+        }
+      ]
+    },
+    {
+      "name": "Qavvi Launchpad（@Qavvixyz / $QAVVI / Solana F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump / Solana 抗量子代币发射台与硬件验证支付封装）",
+      "type": "新协议/新机制",
+      "summary": "Solana 抗量子基础设施构建者 @Qavvixyz 刚推出 Qavvi Launchpad：发币方同时用常规钱包和抗量子密钥双重签名项目更新，任何人可公开验证双签，合格 $QAVVI 持币者免发币费；团队同日开源 Qavvi Capsules RC8（Solana 主网 SOL/USDC 抗量子支付审查与硬件验证签名），此前曾向 Solana SIMD-0772 贡献验证测试用例。",
+      "whyWatch": "契合「抗量子 + 新发射台」双前沿赛道且有开源代码库（github.com/qavvi/qavvi-agent-kit）与 SIMD-0772 贡献背书；PumpSwap 上 $QAVVI 实时市值约 $17.6 万、流动性约 $2.9 万、24h 成交量约 $99.3 万，属于有真实交付与换手的早期硬核构建者标的。",
+      "volume": "中偏高（官推 375 粉，Launchpad 发布帖 29 赞 / 9 转发，Capsules RC8 帖 51 赞 / 10 转发；24h 链上成交约 $99.3 万）",
+      "latestAt": "2026-12-23 15:43（东八区）",
+      "latestSort": "2026-12-23T15:43:00+08:00",
+      "firstSeen": "2026-12-23 09:40（东八区）",
+      "addedAt": "2026-12-23T16:22:00+08:00",
+      "risk": "早期小市值高波动风险：$QAVVI 市值仅约 $17.6 万、流动性约 $2.9 万，24h 换手率极高；抗量子双签发射台刚发布，尚未见到头部子币跑出，且协议代码与安全审计仍待社区复验。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://github.com/qavvi/qavvi-agent-kit"
+      ],
+      "keywords": [
+        "Qavvi",
+        "$QAVVI",
+        "Solana",
+        "抗量子",
+        "新发射台",
+        "SIMD-0772",
+        "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@Qavvixyz（官推）：发布 Solana 抗量子代币发射台 Qavvi Launchpad，支持钱包 + 抗量子密钥双签验证",
+          "site": "X",
+          "date": "2026-12-23 15:43",
+          "href": "https://x.com/Qavvixyz/status/2135642361036488722"
+        },
+        {
+          "title": "@Qavvixyz（官推）：发布 Qavvi Capsules RC8 开源套件，支持 Solana 主网抗量子支付审查",
+          "site": "X",
+          "date": "2026-12-23 09:40",
+          "href": "https://x.com/Qavvixyz/status/2135551054876201254"
+        },
+        {
+          "title": "@Qavvixyz（官推）：呼应 Anthropic 引用 Solana 抗量子研究，披露此前已向 SIMD-0772 贡献测试用例",
+          "site": "X",
+          "date": "2026-12-23 14:43",
+          "href": "https://x.com/Qavvixyz/status/2135627383181025738"
+        }
+      ]
+    },
+    {
+      "name": "OpenRattle（@openrattlebase / $RATTLE / Base 0xe103f172387c19f515e605d4fb64da1dbe0dcccc / Base 上与代币化 Anthropic 股票 $ANTc 配对的内存安全形式化验证编程游乐场）",
+      "type": "新协议/新机制",
+      "summary": "Base 生态围绕形式化验证内存安全语言 Rattle 打造的开放开发游乐场：Claude 写代码、验证器尝试攻破并证明字节级内存安全后，用户可通过 @clanker_world 在 Base 免费发币；其原生代币 $RATTLE 与代币化 Anthropic 股票 $ANTc 配对，用交易手续费支付 Claude API 账单与用户发币 Gas，并已上线内存安全验证的贪吃蛇裁判 Demo 及生态路线图长文。",
+      "whyWatch": "把「形式化验证新编程语言 + 代币化美股（$ANTc）配对自给自足支付 AI 算力与 Gas」结合，获 @clanker_world 官方直接回复探讨验证记录上链方案；Uniswap（Base）$RATTLE/$ANTc 池实时市值约 $17.8 万、流动性约 $4.9 万、24h 成交约 $42.7 万。",
+      "volume": "中（官推 452 粉，生态 X 长文 43 赞 / 14 转发，@clanker_world 互动；24h 链上成交约 $42.7 万）",
+      "latestAt": "2026-12-23 14:31（东八区）",
+      "latestSort": "2026-12-23T14:31:00+08:00",
+      "firstSeen": "2026-12-23 04:36（东八区）",
+      "addedAt": "2026-12-23T16:22:00+08:00",
+      "risk": "独立社区实验风险：官推明确声明为独立社区项目，与 Anthropic 官方无隶属关系；$RATTLE 市值约 $17.8 万、流动性约 $4.9 万，且与 $ANTc 配对受代币化股票流动性及二级波动双重影响。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://dexscreener.com/base/0x6cbb18c621cf4c0c1023eb4124fc2180adcf0824eeaf3ad827942e320c22a5bd"
+      ],
+      "keywords": [
+        "OpenRattle",
+        "$RATTLE",
+        "$ANTc",
+        "Base",
+        "Clanker",
+        "形式化验证",
+        "代币化美股配对",
+        "0xe103f172387c19f515e605d4fb64da1dbe0dcccc"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@openrattlebase（官推 X 长文）：发布 OpenRattle 生态蓝图，探讨开发者学习、可验证代码共享与发币资助闭环",
+          "site": "X",
+          "date": "2026-12-23 13:56",
+          "href": "https://x.com/openrattlebase/status/2135615404261191833"
+        },
+        {
+          "title": "@openrattlebase（官推）：说明 $RATTLE 与代币化 Anthropic 股票 $ANTc 配对，手续费支付 Claude 账单与 Clanker 免费发币 Gas",
+          "site": "X",
+          "date": "2026-12-23 04:36",
+          "href": "https://x.com/openrattlebase/status/2135474620325097932"
+        },
+        {
+          "title": "@clanker_world（官推互动）：回复探讨将 OpenRattle 验证器摘要随发币记录写入代币页面",
+          "site": "X",
+          "date": "2026-12-23 14:31",
+          "href": "https://x.com/clanker_world/status/2135624414259515493"
+        }
+      ]
+    },
+    {
+      "name": "Honey Badger（@BadgerRGB / $BADGER / 比特币 RGB 生态首个股票配对 Meme 币 + DarkHorse 创世投票断层第一，5,000 万免费空投池开放领取）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "比特币 RGB 生态打出的「首个股票配对 Meme 币」，正参选 DarkHorse（@RGBHorse）创世投票（12 月 24 日 20:00 东八区截止，头名获 $3,000 与主网首发位）并已以 1,370 万+ 票、74.37% 得票率断层第一；同步开放 5,000 万枚 RGB 免费领取池（历史快照免连钱包查资格，即领 30% 烧 70% 或 30 天线性领全额，约 12 月 27 日 07:41 截止，已有近万人领取超一半额度，马蹄铁持有者另设 3,000 万池）。",
+      "whyWatch": "早期猎手 @0x7776 在 12.23 饼子雷达中标为「🔥Alpha」；作为 DarkHorse RGB 主网发射台最可能拿下的 1 号创世首发标的，叠加免连钱包的历史地址免费空投，具备比特币 RGB 新发射台龙一博弈看点。",
+      "volume": "中（官推 950 粉，投票 3,869 名支持者 / 1,370 万+ 票，空投 9,759+ 人已领；@0x7776 饼子雷达重点标注）",
+      "latestAt": "2026-12-23 16:05（东八区）",
+      "latestSort": "2026-12-23T16:05:00+08:00",
+      "firstSeen": "2026-12-23 14:49（东八区）",
+      "addedAt": "2026-12-23T16:22:00+08:00",
+      "risk": "早期 RGB 生态与空投规则风险：DarkHorse 主网尚未正式开盘，发行价量未披露；历史快照资格不可通过现买补齐，部分社区反馈 Solana 地址查资格接口偶发不可用，股票配对机制细节尚待主网落地核实。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "Honey Badger",
+        "$BADGER",
+        "Bitcoin RGB",
+        "DarkHorse",
+        "@RGBHorse",
+        "股票配对",
+        "免费领取",
+        "早期猎手"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        {
+          "username": "0x7776",
+          "score": 0,
+          "label": "早期猎手"
+        }
+      ],
+      "kolMentionsLabel": "@0x7776（早期猎手）",
+      "keyTweets": [
+        {
+          "title": "@0x7776（早期猎手）：12.23 饼子雷达标注「🔥Alpha｜BADGER 免费领取」及 DarkHorse 创世投票时间表",
+          "site": "X",
+          "date": "2026-12-23 14:49",
+          "href": "https://x.com/0x7776/status/2135628858829525445"
+        },
+        {
+          "title": "@BadgerRGB（官推）：披露 DarkHorse 创世投票达 1,370 万+ 票、3,869 支持者、74.37% 占比领跑",
+          "site": "X",
+          "date": "2026-12-23 16:05",
+          "href": "https://x.com/BadgerRGB/status/2135648095333756964"
+        },
+        {
+          "title": "@ZYG668（社区实测）：统计 9,759 人已领 $BADGER 空投、5,000 万池子已领超 52%",
+          "site": "X",
+          "date": "2026-12-23 16:02",
+          "href": "https://x.com/ZYG668/status/2135647176625676352"
+        }
+      ]
+    },
+    {
       "name": "AIRC-20（@AIRC_20 / airc20.com / Solana AI 额度「对话挖铭文」协议 + 即将上线 wAIRC 流动性桥）",
       "type": "Fair mint/铸造/打新",
-      "summary": "Solana 上将 AI 对话额度转化为链上铭文的新公平铸造协议（airc20.com）：用户通过远程 MCP 连接器在 AI 对话中消耗 token/使用额度挖矿，项目方代付 Gas、每个 X 账号可免费打 30 张，地板已涨至约 0.09 SOL（约 $6）、市场成交约 290 SOL；官推刚宣布即将上线 wAIRC 流动性桥（锁定 1 张铭文换 1,000 wAIRC，最低门槛 10,000 $airc，可在 Solana DEX 交易）。",
+      "summary": "Solana 上将 AI 对话额度转化为链上铭文的新公平铸造协议（airc20.com）：21,000 张铭文在 4.5 小时内打完，二级市场累计成交飙升至约 1,700 SOL、地板一度逼近 1 SOL（@0xliuxing 跟踪）；官推宣布 12 月 23 日 20:00（12:00 UTC）开放 airc-20 ⇄ wAIRC 1:1 双向 SPL 桥并在 Meteora 上线 wAIRC/SOL 池。",
       "whyWatch": "多号共振（@AKAKAY04 + @0xliuxing + @juesaiquan）：用户重点关注博主 @AKAKAY04 实测用 DeepSeek 并发低成本打满 1% 并跟踪单张涨至 $6，@0xliuxing 关注 290 SOL 成交量与能否复刻 sols 铭文效应，叠加官方即将推出 wAIRC 铭文转 SPL 流动性层。",
-      "volume": "中偏高（3,587 粉官推，wAIRC 公告 51 赞；二级市场地板约 0.09 SOL / 成交约 290 SOL；@AKAKAY04 实测帖 29 赞）",
-      "latestAt": "2026-12-23 04:15（东八区）",
-      "latestSort": "2026-12-23T04:15:00+08:00",
+      "volume": "高（官推涨至 4,308 粉，wAIRC 开桥公告 77 赞 / 15 转发；二级成交达约 1,700 SOL，地板一度冲向 1 SOL）",
+      "latestAt": "2026-12-23 12:57（东八区）",
+      "latestSort": "2026-12-23T12:57:00+08:00",
       "firstSeen": "2026-12-23 00:00（东八区）",
       "addedAt": "2026-12-23T06:22:00+08:00",
-      "risk": "高安全与流动性风险：社区安全拆解（@Lucas168）指出官网要求把 airc20.com/mcp 加为 AI 自定义远程 MCP 并绑定 X 登录，远程 MCP 若被攻破或作恶存在提示词注入与权限风险（切勿在含敏感工具/资产的 AI 环境接入）；铭文热度来去极快，wAIRC 桥尚未正式上线且设 10,000 $airc 门槛。",
+      "risk": "高安全与中心化风险：@rexliu 拆解前端与 Solana 合约（2Sm78h…eUcf）指出「AI 挖矿」实为 40–52 步 MCP 轮询、由单一服务端私钥签名上链，且程序由单个匿名 EOA 可升级（未放弃权限）；叠加 @Lucas168 提示的远程 MCP 提示词注入与权限风险（切勿在含敏感工具/资产的 AI 环境接入），以及 1.5% 市场费已为开发钱包抽水约 19 SOL。",
       "status": "值得盯",
       "isNftOffering": false,
       "restricted": false,
@@ -74,6 +286,18 @@
           "site": "X",
           "date": "2026-12-23 03:04",
           "href": "https://x.com/Lucas168/status/2135451369297596839"
+        },
+        {
+          "title": "@AIRC_20（官推）：宣布 12 月 23 日 20:00（东八区）开放 airc-20 ⇄ wAIRC 1:1 双向桥与 Meteora 池",
+          "site": "X",
+          "date": "2026-12-23 06:38",
+          "href": "https://x.com/AIRC_20/status/2135505292742033897"
+        },
+        {
+          "title": "@rexliu（合约拆解）：揭露单一服务端私钥代签与匿名 EOA 可升级 Solana 合约（2Sm78h…eUcf）",
+          "site": "X",
+          "date": "2026-12-23 09:58",
+          "href": "https://x.com/rexliu/status/2135555500393877865"
         }
       ]
     },
@@ -1652,7 +1876,7 @@
       "status": "值得盯",
       "addedAt": "2026-12-21T16:22:00+08:00",
       "firstSeen": "2026-12-21 12:33",
-      "latestAt": "2026-12-21 15:48",
+      "latestAt": "2026-12-23 14:17（东八区）",
       "isNftOffering": false,
       "restricted": false,
       "kolScore": 0,
@@ -1669,11 +1893,17 @@
         "Base",
         "0xB20000000000000000000065ed91aad9B9c8a833"
       ],
-      "summary": "Base 链上 Quadra（@quadracomputer）生态内的代理集群智能项目，$HYDRA 合约为 0xB20000000000000000000065ed91aad9B9c8a833，采用与代币化股票 ANTc 配对的池子结构。已被 Quadra 官推亲自转发点名，并以 24 小时 184,096 美元成交额位列 Quadra 生态币种成交榜第一。",
+      "summary": "Base 链上 Quadra（@quadracomputer）生态内的代理集群智能项目，$HYDRA 合约为 0xB20000000000000000000065ed91aad9B9c8a833，采用与代币化股票 ANTc 配对的池子结构。已被 Quadra 官推亲自转发点名，并以 24 小时 184,096 美元成交额位列 Quadra 生态币种成交榜第一。 ｜ 12 月 23 日新进展：推出子产品 Hydra EQUITY，覆盖 Base 上全部 569 只代币化美股（$ANTc/$NVDAc/$METAc 等）的交互式彭博风格链上终端（跟踪 LP、链上资金流与成交量），获 @quadracomputer 点赞关注。",
       "whyWatch": "Quadra 股票配对发射台起势后的首个跑量龙头子币（官方亲自转发背书），且用 ANTc 股票配对验证了「代币化美股 + AI 代理生态币」的交易闭环。",
       "volume": "Quadra 官推引用帖 62 赞 / 12 转发，24h 成交额 $184,096 居 Quadra 生态第一（次席为配对 NVDAc 的 $HI，成交 $131,773）",
       "risk": "官推仅 273 粉、建号于 12 月 19 日，属极早期子生态龙头；需持续核验 Hydra 实际代理产品落地与 ANTc 池子深度，防范生态轮动回撤。",
       "keyTweets": [
+        {
+          "title": "@hydra_ai_base（官推）：发布 Hydra EQUITY 交互式终端，覆盖 Base 全部 569 只代币化美股并计划开放 API",
+          "site": "X",
+          "date": "2026-12-23 13:48",
+          "href": "https://x.com/hydra_ai_base/status/2135613595740246084"
+        },
         {
           "author": "@quadracomputer",
           "url": "https://x.com/quadracomputer/status/2134876963714249109",
@@ -1684,7 +1914,8 @@
           "url": "https://x.com/quadracomputer/status/2134918651434414547",
           "note": "Quadra 官方公布 24h 成交榜：$HYDRA（配对 ANTc）以 $184,096 居首"
         }
-      ]
+      ],
+      "latestSort": "2026-12-23T14:17:00+08:00"
     },
     {
       "name": "Nodal（@Nodaltracesi / Nodaltrace.si / $NODAL / Robinhood Chain + Pons 发射台今夜上线：先跑通 Trace Agent 与本金自持生息付算力 Vault，再发币）",
@@ -2258,7 +2489,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-19T23:18:00+08:00",
-      "latestAt": "2026-12-22 13:46（Asia/Shanghai）",
+      "latestAt": "2026-12-23 15:34（东八区）",
       "keywords": [
         "LamportRobotics",
         "LAMPORT",
@@ -2270,11 +2501,17 @@
         "机器人",
         "冷钱包"
       ],
-      "summary": "物理 AI 与硬件机器人项目 @LamportRobotics（注意与 12 月 14 日已注销的同名 Solana 仿盘 @_Lamport 严格区分）定位「内置安全元件的链上自主硬件机器人伴侣」，已开源 lamportos MCP 并在真实 Unitree G1（29 电机、21 分钟自建骨架映射）及 63 款 MuJoCo 机器人上跑通 LLM 工具调用；本窗口发布 X 长文预告首款实体机器人「Pincer1」次日正式发货，并与自主采购造身实验 @instarbuilds 公开联动。【12.21 更新】首批 Pincer1 实体机器人已正式发货，今日向首批买家邮件发送物流单号并附赠盒内小礼物与使用指南二维码。",
+      "summary": "物理 AI 与硬件机器人项目 @LamportRobotics（注意与 12 月 14 日已注销的同名 Solana 仿盘 @_Lamport 严格区分）定位「内置安全元件的链上自主硬件机器人伴侣」，已开源 lamportos MCP 并在真实 Unitree G1（29 电机、21 分钟自建骨架映射）及 63 款 MuJoCo 机器人上跑通 LLM 工具调用；本窗口发布 X 长文预告首款实体机器人「Pincer1」次日正式发货，并与自主采购造身实验 @instarbuilds 公开联动。【12.21 更新】首批 Pincer1 实体机器人已正式发货，今日向首批买家邮件发送物流单号并附赠盒内小礼物与使用指南二维码。 ｜ 12 月 23 日新进展：公开首款实体机器人 Pincer1 实机行走测试数据（6 分钟硬件实测、14,900 组舵机位置 + IMU 与电池数据，非仿真），获 @machinedotfun 转发背书。",
       "whyWatch": "物理 AI / 具身机器人赛道少见同时具备开源控制栈（lamportos MCP）、真实 Unitree 硬件演示与实体发货节点（Pincer1）的早期硬核标的，正与 @instarbuilds 形成机器人硬件叙事共振。非 NFT，不计入 20% 配额。",
       "volume": "12/21 官推「Chapter 2 begins.」41 赞 / 11 转发；旗下 @instarbuilds 已下单 13/30 部件（20/22 电机，实付 $6,812）并开通 TikTok",
       "risk": "社区存在对同名仿盘与关联开发者钱包（Pump.fun 衍生盘）的争议，实体 Pincer1 发货进度、安全元件固件审计及代币与硬件主体的官方绑定关系仍需持续核验。",
       "keyTweets": [
+        {
+          "title": "@LamportRobotics（官推）：公开 Pincer1 实机 6 分钟行走测试与 14,900 组舵机硬件数据（@machinedotfun 转发）",
+          "site": "X",
+          "date": "2026-12-23 13:08",
+          "href": "https://x.com/LamportRobotics/status/2135603354705531257"
+        },
         {
           "title": "@LamportRobotics：官推预告「Chapter 2 begins.」（41 赞 / 11 转发）",
           "site": "X (@LamportRobotics)",
@@ -2308,7 +2545,7 @@
           "href": "https://x.com/LamportRobotics/status/2135250709293801689"
         }
       ],
-      "latestSort": "2026-12-22T13:46:00+08:00",
+      "latestSort": "2026-12-23T15:34:00+08:00",
       "progressNote": "【2026-12-22 16:28 更新】@LamportRobotics 发布 X 长文「We Are Building a Humanoid. Here Are All the Numbers.」，公开人形机器人建造的各项数据（39 赞 / 2,887 浏览）。"
     },
     {
@@ -3012,7 +3249,7 @@
       "type": "新协议/新机制",
       "status": "值得盯",
       "firstSeen": "2026-12-18T21:10:39+08:00",
-      "latestAt": "2026-12-22 19:55（Asia/Shanghai）",
+      "latestAt": "2026-12-23 14:49（东八区）",
       "keywords": [
         "UniHexa",
         "BRC-20",
@@ -3022,11 +3259,17 @@
         "自动做市",
         "半自动上币"
       ],
-      "summary": "比特币原生资产混合交易引擎 @Uni_Hexa 正式开放 BRC-20 与 Runes（符文）现货市场半自动上币申请：项目方只需注入初始 BTC 与代币，UniHexa 免费提供流动性金库与内置自动做市机器人按参数自动挂单，0 上币费、0 管理费、不抽做市收益，随时可停；免抵押上币预计下个版本推出。【12.22 晚更新】第二阶段已开启：BRC-20 与 Runes 现货上币不再需要先注入初始流动性，社区填报热度越高过审越快（@8x8x8_x 跟进）。",
+      "summary": "比特币原生资产混合交易引擎 @Uni_Hexa 正式开放 BRC-20 与 Runes（符文）现货市场半自动上币申请：项目方只需注入初始 BTC 与代币，UniHexa 免费提供流动性金库与内置自动做市机器人按参数自动挂单，0 上币费、0 管理费、不抽做市收益，随时可停；免抵押上币预计下个版本推出。【12.22 晚更新】第二阶段已开启：BRC-20 与 Runes 现货上币不再需要先注入初始流动性，社区填报热度越高过审越快（@8x8x8_x 跟进）。 ｜ 12 月 23 日新进展：二期上线「免金库开市」，申请开现货市场无需先建流动性金库或押做市资金、零上币费，支持 BRC-20 与 Runes 并开放新协议申请（@8x8x8_x 与 @0x7776 同步收录）。",
       "whyWatch": "直击比特币原生资产（BRC-20 / 符文）长期缺流动性和高昂上币费的痛点，尝试把类 CEX 订单簿流动性体验带到 BTC 原生现货，已获用户重点关注博主 @CG_BRC20（+10）与 BTC 生态日报 @8x8x8_x 同步报道。非 NFT，不计入 20% 配额。",
       "volume": "早期猎手 @8x8x8_x 跟进 UniHexa 第二阶段免初始流动性上币上线；此前获用户重点关注 @CG_BRC20（+10）。KOL 加权 +10。",
       "risk": "现阶段仍需人工审核，网络费与做市无常/库存亏损由项目方承担；金库合约与托管安全性尚未见公开第三方审计披露，需注意资金与对手方风险。",
       "keyTweets": [
+        {
+          "title": "@8x8x8_x（阿尔法共振/早期猎手）：BTC 生态日报 No.084 重点收录 UniHexa 二期上线免金库开市",
+          "site": "X",
+          "date": "2026-12-23 06:31",
+          "href": "https://x.com/8x8x8_x/status/2135503465027957119"
+        },
         {
           "id": "2134106440059199897",
           "author": "CG_BRC20",
@@ -3048,7 +3291,7 @@
           "createdAt": "2026-12-19T12:29:00+08:00"
         }
       ],
-      "latestSort": "2026-12-22T19:55:00+08:00"
+      "latestSort": "2026-12-23T14:49:00+08:00"
     },
     {
       "isNftOffering": false,
@@ -13834,7 +14077,7 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-23T06:22:00+08:00",
+    "updatedAt": "2026-12-23T16:22:00+08:00",
     "dataCutoffAt": "2026-12-23T06:22:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
@@ -13866,10 +14109,10 @@
       "newRestrictedArchived": 0
     },
     "activeRatio": 0.0187,
-    "activeTotal": 268,
-    "activeNonRestricted": 263,
+    "activeTotal": 272,
+    "activeNonRestricted": 267,
     "activeRestricted": 5,
-    "activeRestrictedRatio": 0.0187,
+    "activeRestrictedRatio": 0.0184,
     "maxAllowedRestricted": 65
   }
 }

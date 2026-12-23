@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T16:28:00+08:00",
-  "dataCutoffAt": "2026-12-22T16:28:00+08:00",
+  "updatedAt": "2026-12-23T16:22:00+08:00",
+  "dataCutoffAt": "2026-12-23T16:22:00+08:00",
   "nftQuota": {
     "updatedAt": "2026-12-21T23:25:00+08:00",
     "dataCutoffAt": "2026-12-21T23:25:00+08:00",
@@ -97,7 +97,7 @@
     ]
   },
   "builderAndLaunchpadWatchlist": {
-    "updatedAt": "2026-12-23T06:22:00+08:00",
+    "updatedAt": "2026-12-23T16:22:00+08:00",
     "label": "一线构建者与新发射台直拉",
     "combinedOrQuery": true,
     "dynamicExpand": true,
@@ -142,7 +142,11 @@
       "wakeupolwen",
       "AIRC_20",
       "zerpsapp",
-      "fairbackers"
+      "fairbackers",
+      "Qavvixyz",
+      "openrattlebase",
+      "ZADI_20",
+      "BadgerRGB"
     ],
     "rule": "每次运行用合并 OR 查询直拉上述构建者与新发射台自上次检查以来的新帖；发现新的高潜发射台或硬核构建者账号时动态追加进此列表。"
   },
@@ -162,9 +166,12 @@
     "rule": "弥补 XHunt Top 100 偏大号/滞后盲区，每次运行合并 OR 扫描这批早期猎手与细分生态日报号，与 priorityKols、alphaResonanceWatchlist 共同参与多号共振（≥2 个账号提及优先进值得盯）。"
   },
   "builderPhraseQueries": {
-    "updatedAt": "2026-12-20T15:25:00+08:00",
+    "updatedAt": "2026-12-23T12:46:00+08:00",
     "queries": [
-      "(\"is live on\" OR \"now live on\" OR \"introducing\") (launchpad OR rune OR runes OR inscription OR inscribed OR robot OR model) -is:retweet",
+      "(\"is live on\" OR \"now live on\" OR \"introducing\") (launchpad OR rune OR runes OR inscription OR inscriptions OR inscribed OR robot OR model) -is:retweet",
+      "(\"the first\" OR \"first ever\") (inscription OR inscriptions OR inscribed OR \"fair mint\" OR \"free mint\" OR mined) (solana OR bitcoin OR base OR eth OR ai OR onchain) -is:retweet",
+      "(\"free mint\" OR \"fair mint\") (inscription OR inscriptions OR \"airc-20\" OR protocol OR ai OR mcp) -is:retweet",
+      "(mcp OR \"model context protocol\") (mint OR minting OR mine OR mining OR inscription OR inscriptions OR token) (solana OR bitcoin OR base OR eth OR crypto OR web3) -is:retweet",
       "(\"language model\" OR LLM) (bitcoin OR inscribed OR onchain OR solana) -is:retweet",
       "(\"stock-paired\" OR \"paired with\" OR \"tokenized stocks\") (launchpad OR launch) -is:retweet",
       "(robot OR robotics OR \"physical AI\" OR 机器人) (solana OR onchain OR token OR launchpad) -is:retweet"
