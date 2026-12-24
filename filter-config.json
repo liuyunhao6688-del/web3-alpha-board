@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T16:28:00+08:00",
-  "dataCutoffAt": "2026-12-24T16:28:00+08:00",
+  "updatedAt": "2026-12-24T23:20:00+08:00",
+  "dataCutoffAt": "2026-12-24T23:20:00+08:00",
   "nftQuota": {
     "updatedAt": "2026-12-24T16:28:00+08:00",
     "dataCutoffAt": "2026-12-24T16:28:00+08:00",
@@ -97,7 +97,7 @@
     ]
   },
   "builderAndLaunchpadWatchlist": {
-    "updatedAt": "2026-12-24T16:28:00+08:00",
+    "updatedAt": "2026-12-24T23:20:00+08:00",
     "label": "一线构建者与新发射台直拉",
     "combinedOrQuery": true,
     "dynamicExpand": true,
@@ -166,12 +166,15 @@
       "RunebeedotFun",
       "lamb_fun",
       "Zecketsol",
-      "ROGUE20_BSC"
+      "ROGUE20_BSC",
+      "BunkerPQC",
+      "agentfly_id",
+      "vectdotfun"
     ],
     "rule": "每次运行用合并 OR 查询直拉上述构建者与新发射台自上次检查以来的新帖；发现新的高潜发射台或硬核构建者账号时动态追加进此列表。"
   },
   "earlyHunterWatchlist": {
-    "updatedAt": "2026-12-20T15:25:00+08:00",
+    "updatedAt": "2026-12-24T23:20:00+08:00",
     "label": "早期猎手与生态日报直拉",
     "combinedOrQuery": true,
     "accounts": [
@@ -181,7 +184,8 @@
       "ExtraordinalBTC",
       "WendlerTill",
       "defi_dru",
-      "chiefdom28"
+      "chiefdom28",
+      "Forge_pulse"
     ],
     "rule": "弥补 XHunt Top 100 偏大号/滞后盲区，每次运行合并 OR 扫描这批早期猎手与细分生态日报号，与 priorityKols、alphaResonanceWatchlist 共同参与多号共振（≥2 个账号提及优先进值得盯）。"
   },

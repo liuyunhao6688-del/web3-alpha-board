@@ -1,17 +1,239 @@
 {
-  "lastCheckedAt": "2026-12-24T16:28:00+08:00",
-  "previousCheckedAt": "2026-12-24T06:24:00+08:00",
-  "windowStart": "2026-12-24T06:24:00+08:00",
+  "lastCheckedAt": "2026-12-24T23:20:00+08:00",
+  "previousCheckedAt": "2026-12-24T16:28:00+08:00",
+  "windowStart": "2026-12-24T16:28:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
     {
+      "name": "Bunker（@BunkerPQC / bunker.fun / @SolRocketPad / Solana 后量子签名代币发射台：Falcon-512 & ML-DSA 部署器 + 真实量子计算机熵种子）",
+      "type": "新协议/新机制",
+      "summary": "Solana 上主打后量子安全的新一代代币与 NFT 发射台（同时规划覆盖 EVM 与比特币 Runes）：创作者 deployer 账户不再依赖普通 Ed25519 私钥，而改用 Falcon-512、ML-DSA、SLH-DSA、leanSPHINCS 等后量子签名方案锁定收益与权益；密钥种子可选混入 IBM Kingston 或 Rigetti 真实量子计算机产生的熵并附可验证收据。团队正在开发自研后量子 bonding curve 与 AMM，已在 Solana 主网上线验证器程序并通过 Meteora、Raydium LaunchLab 完成多笔测试发射；当前由 @SolRocketPad 孵化，预售与白名单规则即将公布。",
+      "whyWatch": "用户重点关注博主 @AKAKAY04 直接发帖推介（+10 分），精准命中当前最热的「抗量子主网 / 后量子发射台」前沿主线。与仅做概念包装不同，项目已给出可验证的 Solana 主网验证器与测试发射记录，且将后量子签名落地到创作者权限锁定这一具体痛点。无 NFT 发行配额占用。",
+      "volume": "中高（官推 @BunkerPQC 785 粉；@AKAKAY04 推介帖 5 赞 / 1,760 曝光；@SolRocketPad 3,495 粉预热，中英文圈讨论升温）",
+      "latestAt": "2026-12-24 23:14（东八区）",
+      "latestSort": "2026-12-24T23:14:00+08:00",
+      "firstSeen": "2026-12-24 18:20（东八区）",
+      "addedAt": "2026-12-24T23:20:00+08:00",
+      "risk": "预售与白名单尚未正式开放，自研后量子 bonding curve 与 AMM 仍在开发中；社媒同期出现较多 KOL 集中预热帖，需独立核验主网合约、量子熵收据与审计情况，勿盲目参与未验证预售。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://bunker.fun",
+        "https://solrocket.io"
+      ],
+      "keywords": [
+        "Bunker",
+        "BunkerPQC",
+        "SolRocketPad",
+        "后量子",
+        "Falcon-512",
+        "ML-DSA",
+        "Solana",
+        "发射台"
+      ],
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "score": 10,
+          "label": "用户重点关注"
+        }
+      ],
+      "kolMentionsLabel": "用户重点关注（@AKAKAY04 +10）",
+      "keyTweets": [
+        {
+          "title": "【用户重点关注】@AKAKAY04：Bunker 正在构建 Solana 首个后量子发射平台，Falcon-512/ML-DSA 部署器 + IBM/Rigetti 量子熵，预售将开",
+          "site": "X (@AKAKAY04)",
+          "date": "2026-12-24 18:20",
+          "href": "https://x.com/AKAKAY04/status/2136044229160046695",
+          "kolScore": 10
+        },
+        {
+          "title": "@yujuhao：@SolRocketPad 即将推出后量子发射台 @BunkerPQC 预售与白名单",
+          "site": "X (@yujuhao)",
+          "date": "2026-12-24 23:14",
+          "href": "https://x.com/yujuhao/status/2136118404637687896"
+        },
+        {
+          "title": "@kayrawatt：@BunkerPQC 用 Falcon/ML-DSA 从第一笔交易起锁定创作者权限与手续费",
+          "site": "X (@kayrawatt)",
+          "date": "2026-12-24 23:05",
+          "href": "https://x.com/kayrawatt/status/2136116084118028562"
+        }
+      ]
+    },
+    {
+      "name": "AGENTFLY-20（@agentfly_id / agentfly.xyz / BNB Chain 链上果蝇大脑铭文协议：21,000 硬顶、支持免费 / 付费 / AI Agent MCP 三通道开铸）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "由 Binance Agent ID Hackathon 获奖团队打造的 BNB Chain 链上铭文协议，现已正式开铸（合约 0xa403e35AbEadf2342D3d73dcD56075F183409fad，BscScan 源码已验证）。协议将 AgentFlyBloodline 合约中的 16-state 果蝇大脑数据以 JSON 写入 calldata 并提交 keccak256 哈希，总量硬顶 21,000（每代大脑 1 张）。开放三条铸造通道：免费通道（验证推文仅付 Gas，每 X 账号每日 1 次、上限 3,000）、付费通道（0.0022 BNB/张支持批量）、以及 AI Agent MCP 通道（通过 MCP 完成 40–52 步真实 NAND 网表计算获取免费凭证）。",
+      "whyWatch": "硬核构建者原生发射：延续当下最热的「AI Agent + MCP 铭文」主线并把链上计算（NAND 网表）与真实合约状态读取结合起来，源码公开验证、零门槛免费与 MCP 通道已开放且已有真实用户正在链上铸造。属于非 NFT 铭文协议，不计入 20% NFT 配额。",
+      "volume": "早期（官推 297 粉，刚发布开铸公告即出现社区用户验证铸造帖）",
+      "latestAt": "2026-12-24 23:11（东八区）",
+      "latestSort": "2026-12-24T23:11:00+08:00",
+      "firstSeen": "2026-12-24 23:09（东八区）",
+      "addedAt": "2026-12-24T23:20:00+08:00",
+      "risk": "极早期小粉构建者实验（官推不足 300 粉），尚无二级市场定价与流动性；免费通道需授权/发推验证，付费通道参与前须自行核验合约与交互权限。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://agentfly.xyz"
+      ],
+      "keywords": [
+        "AGENTFLY-20",
+        "agentfly_id",
+        "BNB Chain",
+        "BSC",
+        "MCP",
+        "AI Agent",
+        "铭文",
+        "Free Mint"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@agentfly_id（官推）：AGENTFLY-20 在 BNB Chain 正式开铸，21,000 硬顶 + 免费/付费/MCP 三通道与已验证合约",
+          "site": "X (@agentfly_id)",
+          "date": "2026-12-24 23:09",
+          "href": "https://x.com/agentfly_id/status/2136117078155559050"
+        },
+        {
+          "title": "@kalimerosoji（社区实测）：正在 BNB Chain 铸造 AGENTFLY-20 果蝇大脑铭文并完成账号验证",
+          "site": "X (@kalimerosoji)",
+          "date": "2026-12-24 23:11",
+          "href": "https://x.com/kalimerosoji/status/2136117509602578602"
+        }
+      ]
+    },
+    {
+      "name": "VECT（@vectdotfun / vect.fun / X Layer 抗量子发射台：每次发币需一次性 ML-DSA-65 签名许可，跨轮 ≥2 次命中晋升）",
+      "type": "新协议/新机制",
+      "summary": "部署在 X Layer 上的后量子代币发射台（注意与看板此前收录的 Vectr 为不同项目，官推 @vectdotfun 475 粉，官网 vect.fun）。核心机制为每次代币发行均需一次性 ML-DSA-65 后量子签名许可，紧贴 X Layer 主网在区块 79,229,500 原生上线 ML-DSA-65 / SLH-DSA 签名验证的生态节点。已在跨轮候选台账连续 2 轮被捕捉（本轮获新发射台日报 @Forge_pulse 收录及社区讨论），按规则自动晋升至看板观察。",
+      "whyWatch": "踩中 X Layer 主网原生抗量子签名验证落地后的首批应用层发射台叙事，且符合跨轮候选 ≥2 次出现自动晋升规则，适合跟踪其后续真实发行项目与链上成交。",
+      "volume": "早期（官推 475 粉，已入 @Forge_pulse 12.24 新发射台日报，社区开始提及）",
+      "latestAt": "2026-12-24 22:40（东八区）",
+      "latestSort": "2026-12-24T22:40:00+08:00",
+      "firstSeen": "2026-12-24 16:22（东八区）",
+      "addedAt": "2026-12-24T23:20:00+08:00",
+      "risk": "需与同名/近名项目 Vectr 严格区分；上一轮社区围绕其喊单的 $量子猫（0x1ec6…98bb）在 DexScreener 查无流动性池，当前平台合约安全性、真实交易量与官方资产均待核验。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://vect.fun"
+      ],
+      "keywords": [
+        "VECT",
+        "vectdotfun",
+        "X Layer",
+        "ML-DSA-65",
+        "抗量子",
+        "发射台"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@Forge_pulse（12.24 新产品日报）：VECT 作为 X Layer 抗量子发射台上线，每次发币需一次性 ML-DSA-65 签名许可",
+          "site": "X (@Forge_pulse)",
+          "date": "2026-12-24 20:30",
+          "href": "https://x.com/Forge_pulse/status/2136077149492728051"
+        },
+        {
+          "title": "@traderApWU（社区提及）：讨论 @vectdotfun 与 X Layer 抗量子生态",
+          "site": "X (@traderApWU)",
+          "date": "2026-12-24 22:40",
+          "href": "https://x.com/traderApWU/status/2136109743349563452"
+        }
+      ]
+    },
+    {
+      "name": "VEXENT（@vexent_ai / vexent.fun / BNB Chain 绑定 Binance Agent ID 的创世公平铸造：0.003 BNB/份，满 10,000 份自动开池）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "定位为「AI Agent 时代的 Agentic Coin」的 BNB Chain 早期公平铸造项目，官方宣布距离 Genesis Mint 开启不足 24 小时。规则为 1 个 Binance Agent ID 最多对应 10 份有效铸造份额，创世轮 0.003 BNB/份（每份 50,000 $VEXENT），10,000 份铸满后自动开启流动性池。",
+      "whyWatch": "属于未发币/即将开铸的一级早期发射，叠加 BNB Chain 上 Binance Agent ID 的准入门槛设计，符合非 NFT 公平铸造追踪范围，先纳入观察待开铸前核验合约。",
+      "volume": "极早期（官推 117 粉、2026-12-18 新建，尚处开铸前预热阶段）",
+      "latestAt": "2026-12-24 23:00（东八区）",
+      "latestSort": "2026-12-24T23:00:00+08:00",
+      "firstSeen": "2026-12-24 23:00（东八区）",
+      "addedAt": "2026-12-24T23:20:00+08:00",
+      "risk": "账号极新、粉丝数少，合约地址、开源代码与自动加池机制尚未独立核验；付费铸造存在资金归集或跑路风险，切勿在未确认合约安全前直接打款。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://vexent.fun/"
+      ],
+      "keywords": [
+        "VEXENT",
+        "vexent_ai",
+        "BNB Chain",
+        "Agent ID",
+        "Fair Mint",
+        "打新"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@vexent_ai（官推）：$VEXENT 创世铸造倒计时不足 24 小时，1 Agent ID 限 10 份、0.003 BNB/份、满 10,000 份自动开池",
+          "site": "X (@vexent_ai)",
+          "date": "2026-12-24 23:00",
+          "href": "https://x.com/vexent_ai/status/2136114682620756120"
+        }
+      ]
+    },
+    {
+      "name": "PrismLM / Prism L3（@prismassets / prismassets.shop / Robinhood Chain $PRISM 0x2002…7777 / 推出代币化 RWA 专用大模型与 L3 主网）",
+      "type": "新资产/新叙事",
+      "summary": "Robinhood Chain 上的 RWA 交易与代币化市场 Prism（官推 5,852 粉，代币 $PRISM 合约 0x20024e485c0b22b42855589700721b28320a7777，当前 FDV 约 $45.45 万、池子流动性约 $8.34 万）宣布 Prism L3 已上线，并正式发布面向代币化资产与 RWA 经济的垂直大模型 PrismLM，计划用于 RWA 资产发现、金融推理风控、跨资产组合分析及自主执行 Agent。",
+      "whyWatch": "踩中「Robinhood Chain + 代币化 RWA + 专用金融大模型」交集，市值与流动性已过 $5 万微盘过滤线，且有独立官宣的新产品催化。",
+      "volume": "中低（官推 5,852 粉；发布帖 34 赞 / 1,397 曝光；$PRISM 24h 成交约 $6,000）",
+      "latestAt": "2026-12-24 17:21（东八区）",
+      "latestSort": "2026-12-24T17:21:00+08:00",
+      "firstSeen": "2026-12-24 17:21（东八区）",
+      "addedAt": "2026-12-24T23:20:00+08:00",
+      "risk": "$PRISM 近 24h 成交量仅约 $6,000，二级换手偏低；PrismLM 尚处研发与概念发布期，具体模型能力、开源/可验证程度及与代币的价值捕获关系未得到独立验证。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "http://prismassets.shop"
+      ],
+      "keywords": [
+        "PrismLM",
+        "Prism",
+        "PRISM",
+        "Robinhood Chain",
+        "RWA",
+        "大模型",
+        "AI"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@prismassets（官推）：发布面向代币化与 RWA 经济的专用 AI 大模型 PrismLM，Prism L3 已上线",
+          "site": "X (@prismassets)",
+          "date": "2026-12-24 17:21",
+          "href": "https://x.com/prismassets/status/2136029361480646865"
+        }
+      ]
+    },
+    {
       "name": "AgentC-20（@agentc_20 / Base 上由 AI Agent 代为免费铸造的铭文协议：免 Gas、无需签名，总量 2,100 万 $AGTC）",
       "type": "Fair mint/铸造/打新",
-      "summary": "Base 上的 AI Agent 免费铸造铭文协议：用户把铸造交给自己的 AI Agent 执行，官方描述为「free mint by ai agents. no gas, nothing to sign」，总量 21,000,000 $AGTC。官推 2026-12-23 15:21（东八区）新建，已积累 5,023 粉。12-24 09:42（东八区）完成 11,887 张；14:23 完成 15,083 张（71%）、1,219 持有者，铸造期间市场已开放；之后官方多次提示仍有 5,000+ 张处于 pending，并把 Agent 单次可执行步骤提升到 4 步、最终支持一次 mint_step 调用完成全部 32 步。",
+      "summary": "Base 上的 AI Agent 免费铸造铭文协议：用户把铸造交给自己的 AI Agent 执行，官方描述为「free mint by ai agents. no gas, nothing to sign」，总量 21,000,000 $AGTC。官推 2026-12-23 15:21（东八区）新建，已积累 5,023 粉。12-24 09:42（东八区）完成 11,887 张；14:23 完成 15,083 张（71%）、1,219 持有者，铸造期间市场已开放；之后官方多次提示仍有 5,000+ 张处于 pending，并把 Agent 单次可执行步骤提升到 4 步、最终支持一次 mint_step 调用完成全部 32 步。 【12-24 晚间进展】铭刻进度推进至 78%，二级市场升级上线，支持单笔挂单 10,000 AGTC 与最高 100,000 AGTC 打包交易。",
       "whyWatch": "延续 AIRC-20 / ZADI-20 / BIBI-20 / sais-20 的「AI Agent 挖铭文」热潮，并把它搬到 Base，卖点是 Agent 自动完成多步铸造。官推一天内到 5,000+ 粉，铸造进度与持有者数据由官方持续披露，社区有中文用户反馈凌晨开跑仍未抢到，属于该叙事当前活跃的新标的。非 NFT，不计入 20% 配额。",
       "volume": "中高（官推 5,023 粉；71% 进度帖 6 赞 / 1,254 曝光；有中文社区体验帖讨论）",
-      "latestAt": "2026-12-24 16:10（东八区）",
-      "latestSort": "2026-12-24T16:10:00+08:00",
+      "latestAt": "2026-12-24 20:20（东八区）",
+      "latestSort": "2026-12-24T20:20:00+08:00",
       "firstSeen": "2026-12-23 15:21（东八区）",
       "addedAt": "2026-12-24T16:28:00+08:00",
       "risk": "大量铭文长时间处于 pending，铸造流程依赖 Agent 调用，存在失败或延迟；与 BIBI / AgentC 相关的社区帖提到开铸时服务器 503。合约与二级市场流动性未独立核验，仿盘热潮中波动大。",
@@ -31,6 +253,12 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@agentc_20（官推）：铭刻进度达 78%，市场升级支持单笔 10,000–100,000 AGTC 打包买卖",
+          "site": "X (@agentc_20)",
+          "date": "2026-12-24 20:20",
+          "href": "https://x.com/agentc_20/status/2136074629135679953"
+        },
         {
           "title": "@agentc_20（官推）：Agent 可一次 mint_step 调用完成全部 32 步，仍有 5,000+ 张 pending",
           "site": "X (@agentc_20)",
@@ -131,11 +359,11 @@
     {
       "name": "ZecTerminal（@zecterminalfun / Zcash 一站式终端：发币即在 Zcash 铭刻同名 ZRC-20 符文，首个符文 $ZCAT；$ZECT 每小时 50% 创作者费回购销毁）",
       "type": "新协议/新机制",
-      "summary": "官推 2026-12-24 07:58（东八区）新建的 Zcash 终端：交易 ZEC 交易对、跨 30+ 链桥接原生 ZEC、发币并附带 Zcash 符文、隐私支付。15:28 宣布首个符文上线：$ZCAT 作为以 ZEC 计价的币发行，同时在 Zcash 上以同名 ticker 铭刻 ZRC-20 符文，「一次发行，两条链」。15:58 宣布自当日起每小时将 $ZECT 创作者费的 50% 用于回购并销毁 $ZECT，并承诺 $ZECT 从曲线迁移时 100% 锁定 dev 份额；16:25 开放任何人铸造这些 ZRC-20 符文（每次 100 万单位，约 $1 SOL 支付，代为跨链到用户 t1 地址）。",
+      "summary": "官推 2026-12-24 07:58（东八区）新建的 Zcash 终端：交易 ZEC 交易对、跨 30+ 链桥接原生 ZEC、发币并附带 Zcash 符文、隐私支付。15:28 宣布首个符文上线：$ZCAT 作为以 ZEC 计价的币发行，同时在 Zcash 上以同名 ticker 铭刻 ZRC-20 符文，「一次发行，两条链」。15:58 宣布自当日起每小时将 $ZECT 创作者费的 50% 用于回购并销毁 $ZECT，并承诺 $ZECT 从曲线迁移时 100% 锁定 dev 份额；16:25 开放任何人铸造这些 ZRC-20 符文（每次 100 万单位，约 $1 SOL 支付，代为跨链到用户 t1 地址）。 【12-24 晚间进展】$ZECT 首日成交额突破 $670K+、持币人数超 950，并获 DexScreener x10 曝光加速。",
       "whyWatch": "把发射台发行与 Zcash 原生 ZRC-20 符文绑定的新机制，叠加平台币按小时回购销毁与 dev 份额全锁定承诺；Zcash 铭文线此前已有 ZADI-20 起势，属于同一生态的新发行入口。账号与平台都极新，先列观察。",
       "volume": "低（官推 44 粉，首个符文帖 11 赞）",
-      "latestAt": "2026-12-24 16:25（东八区）",
-      "latestSort": "2026-12-24T16:25:00+08:00",
+      "latestAt": "2026-12-24 20:35（东八区）",
+      "latestSort": "2026-12-24T20:35:00+08:00",
       "firstSeen": "2026-12-24 07:58（东八区）",
       "addedAt": "2026-12-24T16:28:00+08:00",
       "risk": "平台币 $ZECT 市值与流动性未核验；回购销毁与锁定承诺尚未链上验证；跨链铭刻流程依赖平台代操作。",
@@ -156,6 +384,12 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@zecterminalfun（官推）：$ZECT 首日成交破 $670K+、950+ 持有者，获 DexScreener x10 加速",
+          "site": "X (@zecterminalfun)",
+          "date": "2026-12-24 20:35",
+          "href": "https://x.com/zecterminalfun/status/2136078361290019067"
+        },
         {
           "title": "@zecterminalfun（官推）：首个符文上线，$ZCAT 以 ZEC 计价发行并在 Zcash 铭刻同名 ZRC-20 符文",
           "site": "X (@zecterminalfun)",
@@ -1267,11 +1501,11 @@
     {
       "name": "Honey Badger（@BadgerRGB / $BADGER / 比特币 RGB 生态首个股票配对 Meme 币 + DarkHorse 创世投票断层第一，5,000 万免费空投池开放领取）",
       "type": "Fair mint/铸造/打新",
-      "summary": "比特币 RGB 生态打出的「首个股票配对 Meme 币」，正参选 DarkHorse（@RGBHorse）创世投票（12 月 24 日 20:00 东八区截止，头名获 $3,000 与主网首发位）并已以 1,370 万+ 票、74.37% 得票率断层第一；同步开放 5,000 万枚 RGB 免费领取池（历史快照免连钱包查资格，即领 30% 烧 70% 或 30 天线性领全额，约 12 月 27 日 07:41 截止，已有近万人领取超一半额度，马蹄铁持有者另设 3,000 万池）。",
+      "summary": "比特币 RGB 生态打出的「首个股票配对 Meme 币」，正参选 DarkHorse（@RGBHorse）创世投票（12 月 24 日 20:00 东八区截止，头名获 $3,000 与主网首发位）并已以 1,370 万+ 票、74.37% 得票率断层第一；同步开放 5,000 万枚 RGB 免费领取池（历史快照免连钱包查资格，即领 30% 烧 70% 或 30 天线性领全额，约 12 月 27 日 07:41 截止，已有近万人领取超一半额度，马蹄铁持有者另设 3,000 万池）。 【12-24 晚间进展】已正式胜出成为 DarkHorse（@RGBHorse）首个比特币 RGB 创世 Meme 发行标的；@BTC_Lab 追踪 5,000 万免费空投已认领超 73%（13,611 人参与）。",
       "whyWatch": "早期猎手 @0x7776 在 12.23 饼子雷达中标为「🔥Alpha」；作为 DarkHorse RGB 主网发射台最可能拿下的 1 号创世首发标的，叠加免连钱包的历史地址免费空投，具备比特币 RGB 新发射台龙一博弈看点。",
       "volume": "中（官推 950 粉，投票 3,869 名支持者 / 1,370 万+ 票，空投 9,759+ 人已领；@0x7776 饼子雷达重点标注）",
-      "latestAt": "2026-12-23 16:05（东八区）",
-      "latestSort": "2026-12-23T16:05:00+08:00",
+      "latestAt": "2026-12-24 23:08（东八区）",
+      "latestSort": "2026-12-24T23:08:00+08:00",
       "firstSeen": "2026-12-23 14:49（东八区）",
       "addedAt": "2026-12-23T16:22:00+08:00",
       "risk": "早期 RGB 生态与空投规则风险：DarkHorse 主网尚未正式开盘，发行价量未披露；历史快照资格不可通过现买补齐，部分社区反馈 Solana 地址查资格接口偶发不可用，股票配对机制细节尚待主网落地核实。",
@@ -1299,6 +1533,12 @@
       ],
       "kolMentionsLabel": "@0x7776（早期猎手）",
       "keyTweets": [
+        {
+          "title": "【早期猎手/阿尔法共振】@BTC_Lab：平头哥 @BadgerRGB 5,000 万免费空投已认领 73%（13,611 人），胜出 DarkHorse 创世投票",
+          "site": "X (@BTC_Lab)",
+          "date": "2026-12-24 19:10",
+          "href": "https://x.com/BTC_Lab/status/2136056851498180958"
+        },
         {
           "title": "@0x7776（早期猎手）：12.23 饼子雷达标注「🔥Alpha｜BADGER 免费领取」及 DarkHorse 创世投票时间表",
           "site": "X",
@@ -5102,7 +5342,7 @@
       "type": "新机制/新发射台",
       "status": "观察",
       "firstSeen": "2026-12-18T09:29:20+08:00",
-      "latestAt": "2026-12-18T14:30:15+08:00",
+      "latestAt": "2026-12-24 18:29（东八区）",
       "keywords": [
         "FishPad",
         "tonfish_tg",
@@ -5111,11 +5351,17 @@
         "Launchpad",
         "发射台"
       ],
-      "summary": "TON 生态项目 TON FISH（@tonfish_tg，约 17.2 万粉）宣布旗下集成在 FEED 小程序内的代币发射台 FishPad 已在主网开启小范围测试。官方同时表示因 FEED 流量远超预期，开发团队未来两天将暂停新功能、专注提速与数据库稳定性修复，待通过速度与交易压测后才会正式公布 FishPad 公开发布日期。",
+      "summary": "TON 生态项目 TON FISH（@tonfish_tg，约 17.2 万粉）宣布旗下集成在 FEED 小程序内的代币发射台 FishPad 已在主网开启小范围测试。官方同时表示因 FEED 流量远超预期，开发团队未来两天将暂停新功能、专注提速与数据库稳定性修复，待通过速度与交易压测后才会正式公布 FishPad 公开发布日期。 【12-24 最新进展】已于北京时间 12 月 24 日 20:00 正式上线开启，支持 Telegram 小程序内直接交易首发 Meme 新盘，获阿尔法共振观察号 @0xliuxing 提及。",
       "whyWatch": "TON 小程序生态内自带流量入口（FEED）的新代币发射台，正式开盘前已进入主网内测阶段。非 NFT，不计入 20% 配额；可跟踪两天稳定性升级后的正式上线公告与首批官方确认发射项目。",
       "volume": "本窗口内官方与多语种社区约 10 个独立账号跟进：@tonfish_tg 官宣帖 107 赞 / 24 转发，@Oyijames_ 6 赞，@pharaon123 3 赞。未见 @AKAKAY04、@CG_BRC20 或 XHunt 榜内账号提及，KOL 加权为 0。",
       "risk": "目前仅限小范围主网测试，官方明确提示测试币（如 Test Token 1/2）切勿购买，且市面上已出现仿冒项目（官方点名 BLACK FISH 并非 FishPad 或 TON FISH 官方代币）；正式上线时间与费率/联合曲线细则尚未公布。",
       "keyTweets": [
+        {
+          "title": "【早期猎手/阿尔法共振】@0xliuxing：Ton Fish 旗下 Meme 发射台 FishPad 于 12 月 24 日 20:00 正式上线，TG 小程序直接交易",
+          "site": "X (@0xliuxing)",
+          "date": "2026-12-24 18:29",
+          "href": "https://x.com/0xliuxing/status/2136046628436070742"
+        },
         {
           "id": "2133736337182499073",
           "author": "tonfish_tg",
@@ -5131,7 +5377,8 @@
           "author": "pharaon123",
           "createdAt": "2026-12-18T10:20:29+08:00"
         }
-      ]
+      ],
+      "latestSort": "2026-12-24T18:29:00+08:00"
     },
     {
       "isNftOffering": false,
@@ -15186,7 +15433,7 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-24T16:28:00+08:00",
+    "updatedAt": "2026-12-24T23:20:00+08:00",
     "dataCutoffAt": "2026-12-24T16:28:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
@@ -15218,10 +15465,11 @@
       "newRestrictedArchived": 0
     },
     "activeRatio": 0.0168,
-    "activeTotal": 297,
-    "activeNonRestricted": 282,
+    "activeTotal": 302,
+    "activeNonRestricted": 297,
     "activeRestricted": 5,
-    "activeRestrictedRatio": 0.0174,
-    "maxAllowedRestricted": 70
+    "activeRestrictedRatio": 0.0166,
+    "maxAllowedRestricted": 70,
+    "activeRestrictedMaxAllowed": 74
   }
 }
