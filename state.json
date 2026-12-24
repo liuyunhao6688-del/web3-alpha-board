@@ -1,9 +1,420 @@
 {
-  "lastCheckedAt": "2026-12-24T06:24:00+08:00",
-  "previousCheckedAt": "2026-12-23T23:24:00+08:00",
-  "windowStart": "2026-12-23T23:24:00+08:00",
+  "lastCheckedAt": "2026-12-24T16:28:00+08:00",
+  "previousCheckedAt": "2026-12-24T06:24:00+08:00",
+  "windowStart": "2026-12-24T06:24:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "AgentC-20（@agentc_20 / Base 上由 AI Agent 代为免费铸造的铭文协议：免 Gas、无需签名，总量 2,100 万 $AGTC）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "Base 上的 AI Agent 免费铸造铭文协议：用户把铸造交给自己的 AI Agent 执行，官方描述为「free mint by ai agents. no gas, nothing to sign」，总量 21,000,000 $AGTC。官推 2026-12-23 15:21（东八区）新建，已积累 5,023 粉。12-24 09:42（东八区）完成 11,887 张；14:23 完成 15,083 张（71%）、1,219 持有者，铸造期间市场已开放；之后官方多次提示仍有 5,000+ 张处于 pending，并把 Agent 单次可执行步骤提升到 4 步、最终支持一次 mint_step 调用完成全部 32 步。",
+      "whyWatch": "延续 AIRC-20 / ZADI-20 / BIBI-20 / sais-20 的「AI Agent 挖铭文」热潮，并把它搬到 Base，卖点是 Agent 自动完成多步铸造。官推一天内到 5,000+ 粉，铸造进度与持有者数据由官方持续披露，社区有中文用户反馈凌晨开跑仍未抢到，属于该叙事当前活跃的新标的。非 NFT，不计入 20% 配额。",
+      "volume": "中高（官推 5,023 粉；71% 进度帖 6 赞 / 1,254 曝光；有中文社区体验帖讨论）",
+      "latestAt": "2026-12-24 16:10（东八区）",
+      "latestSort": "2026-12-24T16:10:00+08:00",
+      "firstSeen": "2026-12-23 15:21（东八区）",
+      "addedAt": "2026-12-24T16:28:00+08:00",
+      "risk": "大量铭文长时间处于 pending，铸造流程依赖 Agent 调用，存在失败或延迟；与 BIBI / AgentC 相关的社区帖提到开铸时服务器 503。合约与二级市场流动性未独立核验，仿盘热潮中波动大。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "AgentC-20",
+        "AGTC",
+        "Base",
+        "AI Agent",
+        "Free Mint",
+        "铭文"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@agentc_20（官推）：Agent 可一次 mint_step 调用完成全部 32 步，仍有 5,000+ 张 pending",
+          "site": "X (@agentc_20)",
+          "date": "2026-12-24 16:10",
+          "href": "https://x.com/agentc_20/status/2136011716597342255"
+        },
+        {
+          "title": "@agentc_20（官推）：71% 已铭刻，15,083 张完成、1,219 持有者，铸造期间市场开放",
+          "site": "X (@agentc_20)",
+          "date": "2026-12-24 14:23",
+          "href": "https://x.com/agentc_20/status/2135984761739116552"
+        },
+        {
+          "title": "@agentc_20（官推）：Agent 仍在处理队列，已完成 11,887 张",
+          "site": "X (@agentc_20)",
+          "date": "2026-12-24 09:42",
+          "href": "https://x.com/agentc_20/status/2135914041407365615"
+        }
+      ]
+    },
+    {
+      "name": "SNTC / Santa Inscriptions（@sntc_20_ / Base 上 AI 聊天生成像素礼物的铭文：21,000 张全部铸完、17,035 持有者，Base 二级市场已开放）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "@sntc_20_ 在 Base 推出「Santa's workshop」主题铭文：在聊天中用 AI 生成像素风数字礼物，每份礼物对应 1,000 $SNTC，免费铸造。官推 2026-12-23 23:31（东八区）新建，733 粉。12-24 15:45（东八区）官方宣布 21,000 / 21,000 张全部铸完，共铭刻 21,000,000 SNTC，17,035 持有者，Base 上的交易市场同步开放。",
+      "whyWatch": "又一个在 24 小时内售罄的 AI 聊天铭文，且官方给出 17,035 持有者，分散度看起来较高；属于非 NFT 铭文发行，不计入 20% 配额。售罄后大量账号在官方帖下刷同质化祝贺回复，需打折看待其自然热度。",
+      "volume": "中（官推 733 粉，售罄帖 16 赞；售罄后评论区多为模板化回复）",
+      "latestAt": "2026-12-24 15:45（东八区）",
+      "latestSort": "2026-12-24T15:45:00+08:00",
+      "firstSeen": "2026-12-23 23:31（东八区）",
+      "addedAt": "2026-12-24T16:28:00+08:00",
+      "risk": "节日主题铭文，热度可能随圣诞节点快速回落；二级市场深度、合约与持仓集中度未独立核验；评论区存在刷量迹象。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "SNTC",
+        "Santa Inscriptions",
+        "Base",
+        "AI",
+        "Free Mint",
+        "铭文"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@sntc_20_（官推）：SNTC 售罄，21,000/21,000 张、17,035 持有者，Base 市场开放",
+          "site": "X (@sntc_20_)",
+          "date": "2026-12-24 15:45",
+          "href": "https://x.com/sntc_20_/status/2136005310821413219"
+        }
+      ]
+    },
+    {
+      "name": "MWUSE-20（@mwuseai / mwuse.xyz / Robinhood Chain 自称首个 AI 铭文：0 Gas、MCP 挖矿、总量 21,000，第 1 轮 1,014/2,100）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "Robinhood Chain 上的 AI 铭文协议 MWUSE-20，主打 0 Gas 与 MCP 挖矿，总量 21,000。12-24 白天大量小号发布带邀请码的同模板「Verifying my AI miner」帖为其引流。官方 14:57（东八区）称第 1 轮需求达 1,014/2,100、139+ 钱包，因免费 D1 读取额度耗尽暂停，计划 00:00 UTC（东八区 08:00）恢复铸造。注意 @mwuseai 账号创建于 2026-05-31，简介仍写「Muse agents 社交网络」「$MWUSE has not launched. no token or CA yet」，与 MWUSE-20 铭文的关系需以官网为准。",
+      "whyWatch": "AI/MCP 挖铭文叙事从 Solana、Zcash、BSC、Base 继续外溢到 Robinhood Chain，且第 1 轮已有千张级别需求。但引流以邀请码模板帖为主，官方账号定位前后不一致，先列观察。非 NFT 铭文，不计入配额。",
+      "volume": "中低（邀请码模板帖约 40 条但单帖互动 0–1；官方进度帖 1 赞 / 44 曝光；官推 69 粉）",
+      "latestAt": "2026-12-24 14:57（东八区）",
+      "latestSort": "2026-12-24T14:57:00+08:00",
+      "firstSeen": "2026-12-24 12:19（东八区）",
+      "addedAt": "2026-12-24T16:28:00+08:00",
+      "risk": "邀请码裂变式推广；官推简介与铭文项目描述不一致，需核实是否同一团队；基础设施用免费额度导致暂停，稳定性存疑。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://mwuse.xyz"
+      ],
+      "keywords": [
+        "MWUSE-20",
+        "Robinhood Chain",
+        "MCP",
+        "AI铭文",
+        "Free Mint"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@mwuseai（官推）：MWUSE-20 第 1 轮 1,014/2,100、139+ 钱包，触及免费读取上限暂停，00:00 UTC 恢复",
+          "site": "X (@mwuseai)",
+          "date": "2026-12-24 14:57",
+          "href": "https://x.com/mwuseai/status/2135993207922303372"
+        },
+        {
+          "title": "@8964GF：MWUSE-20 Robinhood Chain AI 铭文邀请码模板帖（附 mwuse.xyz/mint）",
+          "site": "X (@8964GF)",
+          "date": "2026-12-24 13:26",
+          "href": "https://x.com/8964GF/status/2135970296742187269"
+        }
+      ]
+    },
+    {
+      "name": "ZecTerminal（@zecterminalfun / Zcash 一站式终端：发币即在 Zcash 铭刻同名 ZRC-20 符文，首个符文 $ZCAT；$ZECT 每小时 50% 创作者费回购销毁）",
+      "type": "新协议/新机制",
+      "summary": "官推 2026-12-24 07:58（东八区）新建的 Zcash 终端：交易 ZEC 交易对、跨 30+ 链桥接原生 ZEC、发币并附带 Zcash 符文、隐私支付。15:28 宣布首个符文上线：$ZCAT 作为以 ZEC 计价的币发行，同时在 Zcash 上以同名 ticker 铭刻 ZRC-20 符文，「一次发行，两条链」。15:58 宣布自当日起每小时将 $ZECT 创作者费的 50% 用于回购并销毁 $ZECT，并承诺 $ZECT 从曲线迁移时 100% 锁定 dev 份额；16:25 开放任何人铸造这些 ZRC-20 符文（每次 100 万单位，约 $1 SOL 支付，代为跨链到用户 t1 地址）。",
+      "whyWatch": "把发射台发行与 Zcash 原生 ZRC-20 符文绑定的新机制，叠加平台币按小时回购销毁与 dev 份额全锁定承诺；Zcash 铭文线此前已有 ZADI-20 起势，属于同一生态的新发行入口。账号与平台都极新，先列观察。",
+      "volume": "低（官推 44 粉，首个符文帖 11 赞）",
+      "latestAt": "2026-12-24 16:25（东八区）",
+      "latestSort": "2026-12-24T16:25:00+08:00",
+      "firstSeen": "2026-12-24 07:58（东八区）",
+      "addedAt": "2026-12-24T16:28:00+08:00",
+      "risk": "平台币 $ZECT 市值与流动性未核验；回购销毁与锁定承诺尚未链上验证；跨链铭刻流程依赖平台代操作。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "ZecTerminal",
+        "Zcash",
+        "ZRC-20",
+        "ZCAT",
+        "ZECT",
+        "发射台",
+        "回购销毁"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@zecterminalfun（官推）：首个符文上线，$ZCAT 以 ZEC 计价发行并在 Zcash 铭刻同名 ZRC-20 符文",
+          "site": "X (@zecterminalfun)",
+          "date": "2026-12-24 15:28",
+          "href": "https://x.com/zecterminalfun/status/2136001129573949783"
+        },
+        {
+          "title": "@zecterminalfun（官推）：每小时 50% $ZECT 创作者费回购销毁",
+          "site": "X (@zecterminalfun)",
+          "date": "2026-12-24 15:58",
+          "href": "https://x.com/zecterminalfun/status/2136008582873194590"
+        },
+        {
+          "title": "@zecterminalfun（官推）：更新三项工具，开放铸造 ZRC-20 符文",
+          "site": "X (@zecterminalfun)",
+          "date": "2026-12-24 16:25",
+          "href": "https://x.com/zecterminalfun/status/2136015338940584051"
+        }
+      ]
+    },
+    {
+      "name": "Runebee（@RunebeedotFun / BNB Chain 发币即同步蚀刻为比特币符文的发射台：$RUNEBEE 上线即全部入池，15% 平台手续费回购销毁）",
+      "type": "新协议/新机制",
+      "summary": "Runebee 是「在 BNB Chain 发币、同一个币再蚀刻到比特币成为真正符文」的发射平台：币上线即在 PancakeSwap 与 BTCB 配对交易，供应量固定、两条链 1:1 对应，符文确认后可跨链 1:1 转移。平台币 $RUNEBEE 总量 21,000,000，官方称全部在发射交易中进入池子，无预留、无预售，团队在同一笔交易中买入 592,664 枚（2.8%）。12-24 10:26 上线回购销毁：各币以 BTCB 支付的交易手续费分成中，15% 用于在 PancakeSwap 回购并销毁 $RUNEBEE。13:00 展示 CZ 的狗 Broccoli 在 Runebee 发射并将蚀刻为 BROCCOLI•DOG 符文。",
+      "whyWatch": "「子币手续费反哺回购母币」+「BNB Chain 与比特币符文双链 1:1」的组合，契合用户关注的发射台与反哺机制；平台币宣称全流通入池。声量仍小，先列观察。",
+      "volume": "低（官推 188 粉，相关帖 4–15 赞）",
+      "latestAt": "2026-12-24 14:15（东八区）",
+      "latestSort": "2026-12-24T14:15:00+08:00",
+      "firstSeen": "2026-12-17（账号创建）",
+      "addedAt": "2026-12-24T16:28:00+08:00",
+      "risk": "比特币符文蚀刻是否全部最终确认需链上核验；$RUNEBEE 市值与流动性未核验；跨链桥安全性未知。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "Runebee",
+        "RUNEBEE",
+        "BNB Chain",
+        "Bitcoin Runes",
+        "发射台",
+        "回购销毁"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@RunebeedotFun（官推）：回购销毁上线，15% 平台手续费回购并销毁 $RUNEBEE",
+          "site": "X (@RunebeedotFun)",
+          "date": "2026-12-24 10:26",
+          "href": "https://x.com/RunebeedotFun/status/2135925035864936899"
+        },
+        {
+          "title": "@RunebeedotFun（官推）：$RUNEBEE 2,100 万枚全部入池，无预留无预售",
+          "site": "X (@RunebeedotFun)",
+          "date": "2026-12-24 13:27",
+          "href": "https://x.com/RunebeedotFun/status/2135970631850095046"
+        },
+        {
+          "title": "@RunebeedotFun（官推）：Broccoli 在 Runebee 发射并蚀刻为比特币符文 BROCCOLI•DOG",
+          "site": "X (@RunebeedotFun)",
+          "date": "2026-12-24 13:00",
+          "href": "https://x.com/RunebeedotFun/status/2135963773156360469"
+        }
+      ]
+    },
+    {
+      "name": "lambfun（@lamb_fun / BNB Chain 0x34232cc8fd740d09ea88360c3ada627237fe7777 / 探索用后量子签名授权发币的发射台，已支持量子钱包在 X Layer 部署代币）",
+      "type": "新协议/新机制",
+      "summary": "lambfun 自称在 BNB Chain 与 X Layer 打造抗量子代币发射台，探索创作者用后量子签名授权发行代币。12-24 15:16 官方平台币在 BNB Chain 上线（CA 0x34232cc8fd740d09ea88360c3ada627237fe7777）；15:30 称可用量子钱包在 X Layer 通过 lambfun 部署代币；15:56 发布 X 长文《How to deploy a token on the Lamb chain using a Quantum Wallet》。",
+      "whyWatch": "抗量子发射台是近期 X Layer PQ 主网上线后的密集新赛道（Liangzi、Qavvi 等同方向），lambfun 把后量子签名放进发币签名环节，并已开放 X Layer 部署。平台币市值很小、账号仅 24 粉，仅列观察。",
+      "volume": "低（官推 24 粉，相关帖 1–5 赞；DexScreener 显示 BNB Chain 主池市值约 $1.26 万、24h 成交约 $4.7 万）",
+      "latestAt": "2026-12-24 16:10（东八区）",
+      "latestSort": "2026-12-24T16:10:00+08:00",
+      "firstSeen": "2026-12-24 14:46（东八区）",
+      "addedAt": "2026-12-24T16:28:00+08:00",
+      "risk": "平台币市值低于 $5 万，流动性薄；「抗量子」为官方自称，签名方案与链上验证未核验；DexScreener 另有一个报价异常的池子，勿据此判断。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "lambfun",
+        "抗量子",
+        "Post-Quantum",
+        "BNB Chain",
+        "X Layer",
+        "发射台"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@lamb_fun（官推）：官方 lambfun 代币在 BNB Chain 上线，附 CA",
+          "site": "X (@lamb_fun)",
+          "date": "2026-12-24 15:16",
+          "href": "https://x.com/lamb_fun/status/2135998045648994602"
+        },
+        {
+          "title": "@lamb_fun（官推）：可用量子钱包在 X Layer 通过 lambfun 部署代币",
+          "site": "X (@lamb_fun)",
+          "date": "2026-12-24 15:30",
+          "href": "https://x.com/lamb_fun/status/2136001447661830268"
+        },
+        {
+          "title": "@JM_Dabiaoke：称 lambfun 为首个抗量子发射台，正在 BNB Chain 与 X Layer 打造",
+          "site": "X (@JM_Dabiaoke)",
+          "date": "2026-12-24 15:20",
+          "href": "https://x.com/JM_Dabiaoke/status/2135999155806072836"
+        }
+      ]
+    },
+    {
+      "name": "LearPad（@CapyQuant_ / Solana EHQEk9zBu3jtsTDNkawDKHJkCUZtg86n3yF8icCepump / 受 OpenAI EIM-1 研究启发的「进化 AI 家族」发射台）",
+      "type": "新协议/新机制",
+      "summary": "@CapyQuant_（3,037 粉）12-24 12:32 发布「Introducing LearPad」：受 OpenAI EIM-1 研究启发，把「进化的 AI 家族」带到 Solana；每个通过 LEAR 发行的代币会生成自己的数字家族，从两个具有独特性格、可遗传特征与持久记忆的创世 Agent 开始。随后该账号贴出 CA EHQEk9zBu3jtsTDNkawDKHJkCUZtg86n3yF8icCepump，并称首页已展示 3 个发行。该账号上一轮以 AstraRobot 进入候选台账，本轮再次出现（跨轮累计 2 次）。",
+      "whyWatch": "把发射台与 AI Agent 家族/遗传/记忆机制结合，概念新；但 $LearPad 代币仍在 Pump.fun 曲线内且市值极低，且发布账号并非独立项目官推，先列观察。",
+      "volume": "低（发布帖 14 赞；DexScreener 显示 $LearPad 市值约 $1.9K、24h 成交约 $5.8 万）",
+      "latestAt": "2026-12-24 12:42（东八区）",
+      "latestSort": "2026-12-24T12:42:00+08:00",
+      "firstSeen": "2026-12-24 12:32（东八区）",
+      "addedAt": "2026-12-24T16:28:00+08:00",
+      "risk": "代币市值远低于 $5 万；发布者是交易员个人号，项目官方归属与合约是否官方需核实；机制是否真实运行未见独立验证。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "LearPad",
+        "Solana",
+        "AI Agent",
+        "发射台",
+        "跨轮候选晋升"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@CapyQuant_：Introducing LearPad，每个发行的代币生成自己的 AI 家族",
+          "site": "X (@CapyQuant_)",
+          "date": "2026-12-24 12:32",
+          "href": "https://x.com/CapyQuant_/status/2135956861010563117"
+        },
+        {
+          "title": "@CapyQuant_：LearPad 首页已展示发行，附 CA",
+          "site": "X (@CapyQuant_)",
+          "date": "2026-12-24 12:42",
+          "href": "https://x.com/CapyQuant_/status/2135959347104776446"
+        }
+      ]
+    },
+    {
+      "name": "Zecket（@Zecketsol / Solana 上与 ZEC 配对的发币平台：已开放，毕业前创作者获得每笔交易 0.5% 手续费）",
+      "type": "新协议/新机制",
+      "summary": "Zecket 是 Solana 上与 ZEC 配对发行代币的发射台，官方简介称已开放，毕业前创作者可获得每笔交易 0.5% 手续费。上一轮（12-24 06:24）进入跨轮候选台账，本轮 14:21 再次发帖举办平安夜「回复一个币的创意」活动，跨轮累计出现 2 次，按候选台账规则晋升为观察。",
+      "whyWatch": "ZEC 配对发射台是 Zcash 生态外溢的一类新发行入口（同期还有 Zinc、ZecTerminal），但 Zecket 本身互动很低，仅作早期观察。",
+      "volume": "低（官推 11 粉，活动帖 1 赞）",
+      "latestAt": "2026-12-24 14:21（东八区）",
+      "latestSort": "2026-12-24T14:21:00+08:00",
+      "firstSeen": "2026-12-24 06:24 前（上一轮候选）",
+      "addedAt": "2026-12-24T16:28:00+08:00",
+      "risk": "账号极小、互动低；平台是否有真实发行量与成交未核验。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "Zecket",
+        "Solana",
+        "ZEC",
+        "发射台",
+        "跨轮候选晋升"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@Zecketsol（官推）：平安夜挑战，回复币的创意",
+          "site": "X (@Zecketsol)",
+          "date": "2026-12-24 14:21",
+          "href": "https://x.com/Zecketsol/status/2135984226810069009"
+        }
+      ]
+    },
+    {
+      "name": "ROGUE-20（@ROGUE20_BSC / BSC 上 AI Agent 免费铸造铭文：7,777 个 Rogue Stones，每块含 1,000 $ROGUE）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "BSC 上面向 AI Agent 的免费铸造铭文：共 7,777 个 Rogue Stones，每块内含 1,000 $ROGUE，免费、只付 Gas，每钱包最多 3 个，可把提示词交给 Agent 代领。上一轮（12-23 23:24）进入候选台账；本轮 13:35 官方称已领取 1,133 个、剩余 6,644 个，并多次在他人帖下回复推广。跨轮累计出现 2 次，按规则晋升为观察。",
+      "whyWatch": "属于 BSC 上 AI Agent 免费铭文的一支，但领取进度慢、账号仅 9 粉且以回复推广为主，质量偏低，仅观察。非 NFT 铭文，不计入配额。",
+      "volume": "低（官推 9 粉，帖子 0–1 赞）",
+      "latestAt": "2026-12-24 13:35（东八区）",
+      "latestSort": "2026-12-24T13:35:00+08:00",
+      "firstSeen": "2026-12-23 23:24 前（上一轮候选）",
+      "addedAt": "2026-12-24T16:28:00+08:00",
+      "risk": "推广方式偏刷回复；铸造进度仅约 15%；合约与后续市场未核验。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "ROGUE-20",
+        "BSC",
+        "AI Agent",
+        "Free Mint",
+        "铭文",
+        "跨轮候选晋升"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@ROGUE20_BSC（官推）：已领取 1,133 个 Rogue Stones，剩余 6,644 个免费",
+          "site": "X (@ROGUE20_BSC)",
+          "date": "2026-12-24 13:35",
+          "href": "https://x.com/ROGUE20_BSC/status/2135972604104294772"
+        }
+      ]
+    },
+    {
+      "name": "ChipWorks（@ChipWorksRWA / Base 代币化美股平台：$CHIPS 每日向持有者流式发放一篮子代币化股票，CHIPX 为 8 只股票支持的指数代币；跨轮候选晋升）",
+      "type": "新资产/新叙事",
+      "summary": "Base 上的 RWA 平台（@basednouns 出品）。$CHIPS 由 keeper 机器人每天自动买入代币化股票并发放给持有者；CHIPX 是由 8 只代币化股票支持的指数代币；平台同时有 chipped NFT 每周获得代币化股票与以股票支付的 raffle。12-24 12:33 官方发布重大更新：把 @usekeldrin 数据接入 keeper、网站与 Agent 工具，每笔为持有者买入的股票都附带回执（成交价对比参考价），兑换页展示美股是否开盘、价格更新时间、最深池深度与分红/拆股，并跟踪 CHIPX 成分股分红拆股带来的 multiplier 变化；MCP 服务让 Agent 获得与人相同的信息，返回未签名交易由 Agent 自己的钱包签名。上一轮进入候选台账，本轮再次出现，累计 2 次，晋升观察。",
+      "whyWatch": "代币化美股赛道里「持币即每日获得股票篮子」的分配机制，并加入可核验的买入回执与 Agent 可用的 MCP 接口。平台含 NFT 与抽奖部分，但本条追踪的核心是 $CHIPS / CHIPX 的代币化股票分配机制，不按 NFT 发行计入配额；因 NFT 成分，仅列观察。",
+      "volume": "低到中（官推 1,088 粉，重大更新帖 19 赞）",
+      "latestAt": "2026-12-24 12:33（东八区）",
+      "latestSort": "2026-12-24T12:33:00+08:00",
+      "firstSeen": "2026-12-23 23:24 前（上一轮候选）",
+      "risk": "含 NFT 与 raffle 体系，需区分代币机制与 NFT 销售；每日股票流的规模、$CHIPS 市值与流动性未独立核验。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [],
+      "keywords": [
+        "ChipWorks",
+        "CHIPS",
+        "CHIPX",
+        "Base",
+        "代币化美股",
+        "RWA",
+        "跨轮候选晋升"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "keyTweets": [
+        {
+          "title": "@ChipWorksRWA（官推）：重大更新，接入 keldrin，每笔股票买入附回执",
+          "site": "X (@ChipWorksRWA)",
+          "date": "2026-12-24 12:33",
+          "href": "https://x.com/ChipWorksRWA/status/2135956955608883503"
+        }
+      ],
+      "addedAt": "2026-12-24T16:28:00+08:00"
+    },
     {
       "name": "BIBI-20（@Bibi20dotcom / bibi20.com / BSC 首个 AI 对话挖铭文协议：21,000 张免费铸造已 100% 售罄并开放二级市场交易）",
       "type": "Fair mint/铸造/打新",
@@ -604,8 +1015,8 @@
       "summary": "跨轮候选台账累计出现 ≥2 次自动晋升：Solana 上基于自定义 MCP 连接器的 AI 对话铭文协议（sais20.pro）。总量 21,000,000 枚（21,000 张、每张 1,000 sais），用户将 MCP 接入 Claude / ChatGPT / Grok 并登录 X 后，通过自然语言提示词即可挖矿铸造，仅付约 0.00001 SOL 链上费用（每 X 账号每日限 30 张）。当前已推进至 Epoch 6（50 步/约 28 分钟一张），铸造进度达 80%（16,936 / 21,000），持币地址 884 个，最终 Epoch 7 将覆盖 #18,001–#21,000。 【12-24 06:03 刷新】全部 21,000 张铭文已 100% 铸造完毕，官网 sais20.pro 二级市场正式开放交易，支持挂单买卖及 5/10/25/50/100 张批量合并。",
       "whyWatch": "AIRC-20 与 ZADI-20 同波「AI MCP 对话挖铭文」赛道中铸造进度已推进至 80% 的 Solana 活跃标的，跨轮热度持续且持币地址从早期增长至 884 个，具备打满后的二级流动性观察窗口。",
       "volume": "中（官推 1,440 粉，大量用户实测回帖晒出 MCP 铸造记录，当前铸造进度 80%）",
-      "latestAt": "2026-12-24 06:03（东八区）",
-      "latestSort": "2026-12-24T06:03:00+08:00",
+      "latestAt": "2026-12-24 16:04（东八区）",
+      "latestSort": "2026-12-24T16:04:00+08:00",
       "firstSeen": "2026-12-23 20:05（东八区）",
       "addedAt": "2026-12-23T23:24:00+08:00",
       "risk": "接入第三方自定义 MCP 与 X 账号授权存在权限与隐私风险，建议仅在隔离环境使用；同赛道仿盘密集（如 BSC 上 BIBI-20 已出现社区诈骗争议），sais-20 尚未验证打满后的二级交易市场与真实流动性。",
@@ -627,6 +1038,12 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@sais20_pro（官推）：$SAIS 代币铸造将于 12-24 20:00（东八区）开启，持有者通道每张未冻结铭文 1 份 $1.50，公开通道每份 $15",
+          "site": "X (@sais20_pro)",
+          "date": "2026-12-24 16:04",
+          "href": "https://x.com/sais20_pro/status/2136010079899951212"
+        },
         {
           "title": "@sais20_pro：21,000 张铭文全部铸完，sais20.pro 二级市场开放交易并支持批量合并",
           "site": "X (@sais20_pro)",
@@ -14769,8 +15186,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-24T06:24:00+08:00",
-    "dataCutoffAt": "2026-12-24T06:24:00+08:00",
+    "updatedAt": "2026-12-24T16:28:00+08:00",
+    "dataCutoffAt": "2026-12-24T16:28:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -14783,7 +15200,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 282,
+    "activeNonNft": 292,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -14794,14 +15211,14 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261224_0624",
+      "round": "round_20261224_1622",
       "M": 10,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0
     },
-    "activeRatio": 0.0174,
-    "activeTotal": 287,
+    "activeRatio": 0.0168,
+    "activeTotal": 297,
     "activeNonRestricted": 282,
     "activeRestricted": 5,
     "activeRestrictedRatio": 0.0174,
