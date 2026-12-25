@@ -3,7 +3,7 @@
   "updatedAt": "2026-12-25T23:26:00+08:00",
   "dataCutoffAt": "2026-12-25T23:26:00+08:00",
   "nftQuota": {
-    "updatedAt": "2026-12-24T16:28:00+08:00",
+    "updatedAt": "2026-12-26T06:24:00+08:00",
     "dataCutoffAt": "2026-12-24T16:28:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
@@ -97,7 +97,7 @@
     ]
   },
   "builderAndLaunchpadWatchlist": {
-    "updatedAt": "2026-12-25T23:26:00+08:00",
+    "updatedAt": "2026-12-26T06:24:00+08:00",
     "label": "一线构建者与新发射台直拉",
     "combinedOrQuery": true,
     "dynamicExpand": true,
@@ -199,7 +199,13 @@
       "pouchlaunchfun",
       "stonkpadink",
       "QuadraticPair",
-      "bluepad_fun"
+      "bluepad_fun",
+      "use_tapp",
+      "PlayMintXYZ",
+      "LaunchGenesis",
+      "claspero",
+      "branch_pad",
+      "loamalliance"
     ],
     "rule": "每次运行用合并 OR 查询直拉上述构建者与新发射台自上次检查以来的新帖；发现新的高潜发射台或硬核构建者账号时动态追加进此列表。"
   },
