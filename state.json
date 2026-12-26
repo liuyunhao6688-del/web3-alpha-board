@@ -1,9 +1,367 @@
 {
-  "lastCheckedAt": "2026-12-26T23:22:00+08:00",
-  "previousCheckedAt": "2026-12-26T16:20:00+08:00",
-  "windowStart": "2026-12-26T16:20:00+08:00",
+  "lastCheckedAt": "2026-12-27T06:25:00+08:00",
+  "previousCheckedAt": "2026-12-26T23:22:00+08:00",
+  "windowStart": "2026-12-26T23:22:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Flap DeSci Hub（@flapdotsh / @eth_cedric / flap.sh / BNB Chain 科研硬件直连平台：代币交易手续费金库直付 IonQ/Rigetti/QuEra 量子计算机与 GPU 集群真实实验，IPFS 链上可验回传）",
+      "type": "新协议/新机制",
+      "summary": "YZi Labs 支持的模块化发射基建 @flapdotsh 在 BNB Chain 推出 Flap DeSci Hub，把代币交易手续费金库直接接入真实科研硬件（现已接入 IonQ、Rigetti、QuEra 3 台真实量子计算机与 GPU 集群），让二级交易费自动资助链上真实科学实验，并把原始实验报告通过 IPFS 写回智能合约实现可验证回传；首笔主网实验已在公告时完成交付。核心建设者 @eth_cedric 首发帖获 187 赞 / 37 转发 / 3.1 万浏览，用户重点关注博主 @AKAKAY04 直接跟评询问合约。",
+      "whyWatch": "打破多数 DeSci 停留在概念捐赠的痛点，首次把发射台交易费金库与真实量子计算/GPU 算力硬件及链上可验证结果打通，叠加用户重点关注博主 @AKAKAY04 关注，值得盯紧首批接入 DeSci Hub 的科研代币与生态落地。",
+      "volume": "官推 @flapdotsh 11.5 万粉；@eth_cedric 首发帖 187 赞 / 37 转发 / 31,032 浏览；用户重点关注博主 @AKAKAY04 互动询合约",
+      "latestAt": "2026-12-27 01:45（东八区）",
+      "latestSort": "2026-12-27T01:45:00+08:00",
+      "firstSeen": "2026-12-27T06:25:00+08:00",
+      "addedAt": "2026-12-27T06:25:00+08:00",
+      "risk": "公告贴尚未附带独立平台代币合约，需警惕 BNB Chain 上非官方同名 DeSci 蹭盘；实际硬件算力调用频次与科研方采用度待持续观察。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://flap.sh/"
+      ],
+      "keywords": [
+        "Flap",
+        "Flap DeSci Hub",
+        "eth_cedric",
+        "BNB Chain",
+        "DeSci",
+        "量子计算",
+        "IonQ",
+        "Rigetti",
+        "QuEra"
+      ],
+      "keyTweets": [
+        {
+          "title": "用户重点关注 @AKAKAY04：回复 @eth_cedric Flap DeSci Hub 首发帖询问「合约多少」",
+          "site": "X / @AKAKAY04",
+          "date": "2026-12-27 01:45",
+          "href": "https://x.com/AKAKAY04/status/2136881103889977776",
+          "kolScore": 10
+        },
+        {
+          "title": "@eth_cedric：We just launched Flap DeSci Hub on BNB Chain — 交易费金库直连 IonQ/Rigetti/QuEra 量子计算机（187 赞 / 31,032 浏览）",
+          "site": "X / @eth_cedric",
+          "date": "2026-12-27 01:38",
+          "href": "https://x.com/eth_cedric/status/2136879434414100958"
+        }
+      ],
+      "kolScore": 10,
+      "kolMentions": [
+        {
+          "username": "AKAKAY04",
+          "label": "用户重点关注",
+          "score": 10
+        }
+      ],
+      "kolMentionsLabel": "用户重点关注 @AKAKAY04 (+10)"
+    },
+    {
+      "name": "Clink（@ClinkFamily / clink.family / $CLINK / ETH 链 Uniswap V3/V4 任意配对发射台：支持代币与 ETH、代币化黄金、代币化美股或任意 ERC-20 配对发射）",
+      "type": "新协议/新机制",
+      "summary": "12 月 26 日新建的以太坊主网发射台（clink.family），主打将新代币直接发射至 Uniswap V3 或 V4，并允许创作者自由选择配对资产——包括 ETH、代币化黄金、代币化美股、Wrapped BTC 或任意 ERC-20 代币。社区传出平台币 $CLINK（ETH CA：0x7dC7aA238e7C7dbB160f5665e33c909AccCA1B0D），已获多位 ETH 链上交易大号围观并类比为「ETH 版 $PONS」，呼吁 GMGN 接入。",
+      "whyWatch": "切中「以太坊主网币股/黄金任意配对发射台」空白，直接复用 Uniswap V3/V4 流动性层，上线数小时即在 ETH 英文圈引发自发传播与工具接入呼声，值得盯紧真实发币量与官方合约/锁仓进展。",
+      "volume": "官推 67 粉，首发帖 23 赞 / 3,986 浏览；@CryptoLord100x（1.7 万粉）与 @CryptoExpert101（6.9 万粉）等接力讨论",
+      "latestAt": "2026-12-27 05:07（东八区）",
+      "latestSort": "2026-12-27T05:07:54+08:00",
+      "firstSeen": "2026-12-27T06:25:00+08:00",
+      "addedAt": "2026-12-27T06:25:00+08:00",
+      "risk": "官推仅成立 1 天（67 粉），社区用户 @cats4lyfe64 质疑流动性目前未锁定（unlocked），且 $CLINK 合约需进一步核验官方认领与权限安全，谨防高波动与撤池风险。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://clink.family/"
+      ],
+      "keywords": [
+        "Clink",
+        "ClinkFamily",
+        "$CLINK",
+        "Ethereum",
+        "Uniswap V4",
+        "币股配对",
+        "发射台",
+        "0x7dC7aA238e7C7dbB160f5665e33c909AccCA1B0D"
+      ],
+      "keyTweets": [
+        {
+          "title": "@ClinkFamily：Clink is open — 在以太坊 Uniswap V3/V4 与 ETH、代币化黄金、美股配对发币（23 赞 / 3,986 浏览）",
+          "site": "X / @ClinkFamily",
+          "date": "2026-12-27 04:28",
+          "href": "https://x.com/ClinkFamily/status/2136921996826968199"
+        },
+        {
+          "title": "@CryptoLord100x：$PONS for ETH? Bidding here in $CLINK，附 CA 0x7dC7...1B0D（11 赞 / 1,518 浏览）",
+          "site": "X / @CryptoLord100x",
+          "date": "2026-12-27 05:07",
+          "href": "https://x.com/CryptoLord100x/status/2136932036426473777"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "Adit（@AditMiner / aditminer.com / $ADIT / Solana 浏览器零安装公平挖矿：每分钟 60 枚按算力占比平分、防囤解、总量 2,100 万每 73 天减半）",
+      "type": "Fair mint/铸造/打新",
+      "summary": "12 月 26 日通过 X 长文首发的 Solana 浏览器公平挖矿协议（aditminer.com）。无需 ASIC 或本地安装，打开网页粘贴 Solana 地址、选择 CPU 核心数（可选开启 GPU）即可开挖，仅需少量 SOL 支付网络费。核心机制为按分钟比例分配：每分钟固定产出 60 枚 $ADIT，按该分钟内所有矿工提交的有效工作量占比平分（非赢家通吃），且答案仅限当分钟有效以防算力囤积作弊。硬顶 2,100 万枚：60%（1,260 万）归矿工（每 105,120 个付费分钟约 73 天减半），40% 用于 Meteora 公售与建池。",
+      "whyWatch": "低门槛普通电脑浏览器即可参与的公平挖矿实验（无需高配显卡/ASIC），长文对防囤解攻击测试与 2,100 万减半模型交代清晰，属于典型的早期 Solana 新资产发行机制。",
+      "volume": "官推 14 粉，X 长文首发帖 20 赞 / 192 浏览",
+      "latestAt": "2026-12-27 01:33（东八区）",
+      "latestSort": "2026-12-27T01:33:11+08:00",
+      "firstSeen": "2026-12-27T06:25:00+08:00",
+      "addedAt": "2026-12-27T06:25:00+08:00",
+      "risk": "极早期新号（14 粉），合约源码、Meteora 40% 份额公售透明度与女巫/多开浏览器算力博弈尚未经主网检验，参与挖矿请使用隔离小号钱包。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://aditminer.com/"
+      ],
+      "keywords": [
+        "Adit",
+        "AditMiner",
+        "$ADIT",
+        "Solana",
+        "浏览器挖矿",
+        "Fair Mint",
+        "Meteora"
+      ],
+      "keyTweets": [
+        {
+          "title": "@AditMiner（X 长文）：What is Adit and how does it work? 浏览器每分钟按占比公平挖矿 60 $ADIT（20 赞 / 192 浏览）",
+          "site": "X / @AditMiner",
+          "date": "2026-12-27 01:33",
+          "href": "https://x.com/AditMiner/status/2136878001199456700"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "MKI.AnTT（@MKIAnTT / mki-antt.network / Solana 形式化验证 IDE 与 DeFi 验证执行协议：Rust + LiteSVM + Lean 4 数学证明程序不变量，发布 v1.3.0 Verified Execution）",
+      "type": "新协议/新机制",
+      "summary": "受 Rattle 启发的 Solana 硬核开发与安全验证工具（mki-antt.network，Solana CA：CbbXpUj7RGKHcwvHBjFsHVZKKHGW9n3EdCRScTYZQMki），支持开发者编写 Rust 合约、用 LiteSVM 测试并通过 Lean 4 与 AnTT 对关键程序不变量进行数学形式化证明。本轮发布 v1.3.0「Verified Execution」里程碑，探索在签名前对 DeFi 交易条件进行数学验证、模拟执行并在链上强制执行约束。",
+      "whyWatch": "切中 Solana 形式化验证（Lean 4）+ 交易前数学约束执行这一极硬核技术赛道，已有成型网站、版本迭代（v1.3.0）与链上代币映射，属于典型的小粉丝硬核构建者早期项目。",
+      "volume": "官推 178 粉，v1.3.0 Verified Execution 公告帖 16 赞 / 2 转发 / 241 浏览",
+      "latestAt": "2026-12-27 02:35（东八区）",
+      "latestSort": "2026-12-27T02:35:12+08:00",
+      "firstSeen": "2026-12-27T06:25:00+08:00",
+      "addedAt": "2026-12-27T06:25:00+08:00",
+      "risk": "小粉丝早期开发工具项目，代币 CbbXpU...QMki 与工具本身价值捕获关系、实际流动性与开源代码完整度均待进一步核验。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://mki-antt.network/"
+      ],
+      "keywords": [
+        "MKI.AnTT",
+        "MKIAnTT",
+        "Solana",
+        "Lean 4",
+        "LiteSVM",
+        "形式化验证",
+        "Verified Execution"
+      ],
+      "keyTweets": [
+        {
+          "title": "@MKIAnTT：发布 v1.3.0 VERIFIED EXECUTION，签名前数学验证 DeFi 交易条件并链上强制执行（16 赞 / 241 浏览）",
+          "site": "X / @MKIAnTT",
+          "date": "2026-12-27 02:35",
+          "href": "https://x.com/MKIAnTT/status/2136893606732476624"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "CrimePad（@crimepadwtf / crimepad.wtf / Base 链 Clanker SDK 战壕发射台：主打默认控盘与捆绑式发行机制，暂无官方平台币）",
+      "type": "新协议/新机制",
+      "summary": "Base 链新战壕向发射台（crimepad.wtf），底层集成 @clanker_world SDK，刻意在机制设计上主打「控盘供应与捆绑发射（supply controlled and bundled by design）」的 Meme 博弈玩法。官推明确声明目前无官方平台币，本轮由 Base 社区老牌账号 @toady_hawk（2.2 万粉）点名介绍。",
+      "whyWatch": "基于 Clanker SDK 衍生出的 Base 差异化战壕发射台，且明确无平台币、尚处早期生态起量阶段，值得先入观察清单追踪其发射标的活跃度。",
+      "volume": "官推 1,245 粉；@toady_hawk（22,493 粉）介绍帖 9 赞 / 447 浏览",
+      "latestAt": "2026-12-27 01:06（东八区）",
+      "latestSort": "2026-12-27T01:06:29+08:00",
+      "firstSeen": "2026-12-27T06:25:00+08:00",
+      "addedAt": "2026-12-27T06:25:00+08:00",
+      "risk": "「默认控盘与捆绑」机制天然伴随极端双向波动与砸盘风险，且尚无官方代币，谨防同名假币与纯博弈归零风险。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://crimepad.wtf/"
+      ],
+      "keywords": [
+        "CrimePad",
+        "crimepadwtf",
+        "Base",
+        "Clanker",
+        "发射台"
+      ],
+      "keyTweets": [
+        {
+          "title": "@toady_hawk：介绍 Base 新发射台 @crimepadwtf，集成 Clanker SDK、暂无原生币（9 赞 / 447 浏览）",
+          "site": "X / @toady_hawk",
+          "date": "2026-12-27 01:06",
+          "href": "https://x.com/toady_hawk/status/2136871283916784034"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "Jellyfolio（@Jellyfolioo / jellyfolio.com / Solana 公益组合发射实验：受 @jellyjellyreal Help Somebody 启发，每枚币手续费为儿童建立首个资产组合）",
+      "type": "新资产/新叙事",
+      "summary": "12 月 26 日刚建号并上线站点 jellyfolio.com 的 Solana 公益金融实验（CA：Agd5UmXyyPx5sxwxkKKC6Lwq5eMNZ2M5vYU8nxcXpump），受 @iqramband 与 @jellyjellyreal 的 Help Somebody 叙事启发，主打「Every coin builds a kid's first portfolio」，试图把 Meme 币手续费引导至为儿童建立长期投资组合。",
+      "whyWatch": "紧跟近期 Solana 上 Help Somebody / 创作者费公益定向流转的新叙事分支，上线即有站点与合约，先列观察看是否获 @jellyjellyreal 官方背书。",
+      "volume": "官推 14 粉，首发介绍帖 15 赞 / 470 浏览",
+      "latestAt": "2026-12-27 04:07（东八区）",
+      "latestSort": "2026-12-27T04:07:40+08:00",
+      "firstSeen": "2026-12-27T06:25:00+08:00",
+      "addedAt": "2026-12-27T06:25:00+08:00",
+      "risk": "极早期 14 粉新号，目前属于社区借势 @jellyjellyreal 的非官方衍生项目，资金托管与公益执行透明度未核验，谨防蹭盘风险。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://jellyfolio.com/"
+      ],
+      "keywords": [
+        "Jellyfolio",
+        "Jellyfolioo",
+        "Solana",
+        "Help Somebody",
+        "jellyjellyreal",
+        "公益组合"
+      ],
+      "keyTweets": [
+        {
+          "title": "@Jellyfolioo：Introducing Jellyfolio — Every coin builds a kid's first portfolio（15 赞 / 470 浏览）",
+          "site": "X / @Jellyfolioo",
+          "date": "2026-12-27 04:07",
+          "href": "https://x.com/Jellyfolioo/status/2136916877414707364"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "Fork（@ProofOfFork / proofoffork.com / Solana 独立软件分叉链构想：拟基于 Solana 验证者软件构建独立账本与社区治理网络）",
+      "type": "新链/主网",
+      "summary": "通过 X 长文《Fork》发布的新链构想（proofoffork.com，bio 附 Solana CA：A144AWngSwDJ1ohf67Fu4ihfkxH4tcmnC23p9WWNfork），主张直接从 Solana 验证者软件分叉出独立账本、独立验证者集与社区自主治理的新网络，并引用 Pythnet、X1、Fogo 作为 Solana 软件分叉先例。",
+      "whyWatch": "以 X 长文阐述「Solana 软件独立分叉新链」路线，属于极早期概念披露，先收进观察待核验代码仓库、测试网与核心工程团队背景。",
+      "volume": "官推 5 粉，X 长文帖 4 赞 / 239 浏览",
+      "latestAt": "2026-12-27 01:44（东八区）",
+      "latestSort": "2026-12-27T01:44:04+08:00",
+      "firstSeen": "2026-12-27T06:25:00+08:00",
+      "addedAt": "2026-12-27T06:25:00+08:00",
+      "risk": "仅 5 粉的极早期匿名账号，目前仅有理念长文与一枚 ...fork 后缀 Solana 代币，尚未见公开 GitHub 或测试网验证节点，切勿当作已落地公链。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://proofoffork.com/"
+      ],
+      "keywords": [
+        "Fork",
+        "ProofOfFork",
+        "Solana分叉",
+        "新链",
+        "A144AWngSwDJ1ohf67Fu4ihfkxH4tcmnC23p9WWNfork"
+      ],
+      "keyTweets": [
+        {
+          "title": "@ProofOfFork（X 长文）：Fork — A Fork of Solana. A Future of Its Own.（4 赞 / 239 浏览）",
+          "site": "X / @ProofOfFork",
+          "date": "2026-12-27 01:44",
+          "href": "https://x.com/ProofOfFork/status/2136880741439217743"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "APEX Token Launchpad（@ApexRisingio / apexrising.io / $APEX / 以太坊主网上线的新代币发射台：0.0003 ETH 低费与 ETH/USDC 配对、自定义持币奖励并接入多链 APEX Swap）",
+      "type": "新协议/新机制",
+      "summary": "多链 DEX/永续协议 @ApexRisingio（覆盖 Base、BNB、Arbitrum、ETH、Robinhood 等多链）宣布在以太坊主网正式上线 APEX Token Launchpad：创作者仅需 0.0003 ETH 即可发射与 ETH 或 USDC 配对的新代币，支持自定义持币者奖励并直接接入跨链 APEX Swap 交易。",
+      "whyWatch": "老牌多链协议向以太坊主网发射台延伸，低费率与持币奖励配置可一键落地，先入观察看主网首批发射项目的真实交易量。",
+      "volume": "官推 3,147 粉，主网上线帖 4 赞 / 2 转发 / 94 浏览",
+      "latestAt": "2026-12-27 03:35（东八区）",
+      "latestSort": "2026-12-27T03:35:00+08:00",
+      "firstSeen": "2026-12-27T06:25:00+08:00",
+      "addedAt": "2026-12-27T06:25:00+08:00",
+      "risk": "以太坊主网发射台竞争激烈，上线初期互动偏低，实际创作者留存与流动性深度仍待观察。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://apexrising.io/"
+      ],
+      "keywords": [
+        "APEX",
+        "ApexRisingio",
+        "$APEX",
+        "Ethereum",
+        "Launchpad",
+        "APEX Swap"
+      ],
+      "keyTweets": [
+        {
+          "title": "@ApexRisingio：APEX Token Launchpad is now live on Ethereum Mainnet（4 赞 / 94 浏览）",
+          "site": "X / @ApexRisingio",
+          "date": "2026-12-27 03:35",
+          "href": "https://x.com/ApexRisingio/status/2136908656843350403"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "Etchd（@Etchd_Tech / etchd.tech / $ETCHD / Solana 隐私发射台：不暴露钱包隐私发币、以 ZEC 计价返佣，且每枚币对应一枚 Zcash 符文）",
+      "type": "新协议/新机制",
+      "summary": "12 月 25 日新建的 Solana 隐私发射台实验（etchd.tech，Pump.fun CA：3W2ektwQ2RuKzAtFEuVT3ZRBKUnWTvXcGQrrR4gqDCAx），主打在 Solana 上不暴露自有钱包完成隐私发币、创作者以 ZEC 收取分成，且每枚发行的代币都会在 Zcash 上铭刻对应符文。",
+      "whyWatch": "延续近期 ZecTerminal / zMeme / Nullex 掀起的「Solana + Zcash 隐私发射台」小风口，属于新构建者实盘试水，先列观察跟踪产品是否真正可用。",
+      "volume": "官推 0 粉（刚建号），上线帖 2 浏览；已在 Pump.fun 发射 $ETCHD",
+      "latestAt": "2026-12-27 05:31（东八区）",
+      "latestSort": "2026-12-27T05:31:05+08:00",
+      "firstSeen": "2026-12-27T06:25:00+08:00",
+      "addedAt": "2026-12-27T06:25:00+08:00",
+      "risk": "0 粉极早期匿名新号，尚未核验 etchd.tech 后端是否真实完成 Zcash 铭刻，且与 ZecTerminal 叙事高度接近，谨防纯概念跟风或归零风险。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "websites": [
+        "https://etchd.tech/"
+      ],
+      "keywords": [
+        "Etchd",
+        "Etchd_Tech",
+        "$ETCHD",
+        "Solana",
+        "Zcash",
+        "ZEC",
+        "隐私发射台"
+      ],
+      "keyTweets": [
+        {
+          "title": "@Etchd_Tech：$ETCHD is live on Pump.fun — Solana 隐私发币、ZEC 结算与 Zcash 符文",
+          "site": "X / @Etchd_Tech",
+          "date": "2026-12-27 05:31",
+          "href": "https://x.com/Etchd_Tech/status/2136937871617786096"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
     {
       "name": "Mystery Launch（@mysterylaunchpa / mysterylaunch.fun / $MYSTERY / Solana 盲盒封印式发射台：代币名称、符号与图片在曲线打满毕业前全程隐藏）",
       "type": "新协议/新机制",
@@ -56,11 +414,11 @@
     {
       "name": "Agent Launchpad（@AgentLPAD / agentlpad.xyz / Base 链 AI Agent 自主发币平台：用 Claude/Codex/Cursor 零费零 Gas 发射币股配对代币）",
       "type": "新协议/新机制",
-      "summary": "面向 AI Agent 的 Base 链发币基础设施，开发者或用户直接向 Claude、Codex 或 Cursor 下达指令，即可由 Agent 使用自有钱包在 @clanker_world / @feelcash 上零发射费、无需 ETH 与 Gas 完成发币。本轮实测演示由 Claude 自主发行并与 Anthropic 股票代币配对的 $BEACON，官网 agentlpad.xyz 已上线。",
+      "summary": "面向 AI Agent 的 Base 链发币基础设施，开发者或用户直接向 Claude、Codex 或 Cursor 下达指令，即可由 Agent 使用自有钱包在 @clanker_world / @feelcash 上零发射费、无需 ETH 与 Gas 完成发币。本轮实测演示由 Claude 自主发行并与 Anthropic 股票代币配对的 $BEACON，官网 agentlpad.xyz 已上线。 【12-27 更新】宣布已支持单个 AI Agent 跨 5 个发射台发币，包括 @feeldotcash（免 ETH 免费）、@clanker_world（无发射费支持币股配对）及 @o1_exchange。",
       "whyWatch": "同时踩中「AI Agent 自主链上发币」与「币股配对（Anthropic 股票配对）」两大高赔率前沿赛道，且无需预存 Gas 降低了 Agent 自主部署资产的门槛，值得持续盯防生态集成与真实发币量。",
       "volume": "官推 153 粉，Claude 自主发射 $BEACON 实测帖 8 赞 / 288 浏览；官网 agentlpad.xyz 已上线",
-      "latestAt": "2026-12-26 14:27（东八区）",
-      "latestSort": "2026-12-26T14:27:42+08:00",
+      "latestAt": "2026-12-27 03:16（东八区）",
+      "latestSort": "2026-12-27T03:16:51+08:00",
       "firstSeen": "2026-12-26T16:20:00+08:00",
       "addedAt": "2026-12-26T16:20:00+08:00",
       "risk": "早期新建生态工具（2026-12-15 建号），尚未公开完整平台币或审计报告，演示标的 $BEACON 流动性与持续性待验证，切勿误冲同名仿盘。",
@@ -80,6 +438,12 @@
         "币股配对"
       ],
       "keyTweets": [
+        {
+          "title": "@AgentLPAD：One agent, 5 launchpads（支持 Feelcash / Clanker / o1_exchange）",
+          "site": "X / @AgentLPAD",
+          "date": "2026-12-27 03:16",
+          "href": "https://x.com/AgentLPAD/status/2136904091972542913"
+        },
         {
           "title": "@AgentLPAD：Asked Claude to launch a coin, and it did — $BEACON paired with Anthropic stock on Base via @feelcash（8 赞 / 288 浏览）",
           "site": "X / @AgentLPAD",
@@ -1790,11 +2154,11 @@
     {
       "name": "ZecTerminal（@zecterminalfun / Zcash 一站式终端：发币即在 Zcash 铭刻同名 ZRC-20 符文，首个符文 $ZCAT；$ZECT 每小时 50% 创作者费回购销毁）",
       "type": "新协议/新机制",
-      "summary": "官推 2026-12-24 07:58（东八区）新建的 Zcash 终端：交易 ZEC 交易对、跨 30+ 链桥接原生 ZEC、发币并附带 Zcash 符文、隐私支付。15:28 宣布首个符文上线：$ZCAT 作为以 ZEC 计价的币发行，同时在 Zcash 上以同名 ticker 铭刻 ZRC-20 符文，「一次发行，两条链」。15:58 宣布自当日起每小时将 $ZECT 创作者费的 50% 用于回购并销毁 $ZECT，并承诺 $ZECT 从曲线迁移时 100% 锁定 dev 份额；16:25 开放任何人铸造这些 ZRC-20 符文（每次 100 万单位，约 $1 SOL 支付，代为跨链到用户 t1 地址）。 【12-24 晚间进展】$ZECT 首日成交额突破 $670K+、持币人数超 950，并获 DexScreener x10 曝光加速。【12-25 进展】ZecTerminal 宣布已支持 3 家发射台（含 Pump.fun 与 Raydium）并预告多链扩张（Piece 1 of 8，UTC 10:00 公布）。 【12-26 重大进展】连续上线 Private Stocks（ZEC 隐私幽灵钱包在 Solana 匿名买卖 TSLA/NVDA/AAPL/MSFT/S&P 500 代币化美股）、Up/Down 15 分钟涨跌预测、免密钥开放 ZecTerminal API；生态首个社区币 HushCash（$HUSH）已满曲线迁移至 PumpSwap 并内置进 ZecTerminal 隐私支付模块（团队锁仓 2,740 万枚，官方代付 DexScreener）。【12-26 进展】正式内置 ZecCloak（SOL→Zcash 隐私跨链与匿名度评估工具），并链上锁定 1,505 万枚 $ZECCLOACK（Streamflow）；同步上线公益慈善发币模式。 12 月 26 日刷新：官推称正在建设自己的隐私链，并招募协议/基础设施开发者。属于既有终端的新链计划，加入时间不变。",
+      "summary": "官推 2026-12-24 07:58（东八区）新建的 Zcash 终端：交易 ZEC 交易对、跨 30+ 链桥接原生 ZEC、发币并附带 Zcash 符文、隐私支付。15:28 宣布首个符文上线：$ZCAT 作为以 ZEC 计价的币发行，同时在 Zcash 上以同名 ticker 铭刻 ZRC-20 符文，「一次发行，两条链」。15:58 宣布自当日起每小时将 $ZECT 创作者费的 50% 用于回购并销毁 $ZECT，并承诺 $ZECT 从曲线迁移时 100% 锁定 dev 份额；16:25 开放任何人铸造这些 ZRC-20 符文（每次 100 万单位，约 $1 SOL 支付，代为跨链到用户 t1 地址）。 【12-24 晚间进展】$ZECT 首日成交额突破 $670K+、持币人数超 950，并获 DexScreener x10 曝光加速。【12-25 进展】ZecTerminal 宣布已支持 3 家发射台（含 Pump.fun 与 Raydium）并预告多链扩张（Piece 1 of 8，UTC 10:00 公布）。 【12-26 重大进展】连续上线 Private Stocks（ZEC 隐私幽灵钱包在 Solana 匿名买卖 TSLA/NVDA/AAPL/MSFT/S&P 500 代币化美股）、Up/Down 15 分钟涨跌预测、免密钥开放 ZecTerminal API；生态首个社区币 HushCash（$HUSH）已满曲线迁移至 PumpSwap 并内置进 ZecTerminal 隐私支付模块（团队锁仓 2,740 万枚，官方代付 DexScreener）。【12-26 进展】正式内置 ZecCloak（SOL→Zcash 隐私跨链与匿名度评估工具），并链上锁定 1,505 万枚 $ZECCLOACK（Streamflow）；同步上线公益慈善发币模式。 12 月 26 日刷新：官推称正在建设自己的隐私链，并招募协议/基础设施开发者。属于既有终端的新链计划，加入时间不变。 【12-27 更新】进一步披露 ZecTerminal Chain 架构：原生隐私优先的 Solana L2，结算回 Solana，整合隐私发币、支付与交易并向开发者开放。",
       "whyWatch": "把发射台发行与 Zcash 原生 ZRC-20 符文绑定的新机制，叠加平台币按小时回购销毁与 dev 份额全锁定承诺；Zcash 铭文线此前已有 ZADI-20 起势，属于同一生态的新发行入口。账号与平台都极新，先列观察。",
       "volume": "$ZECT PumpSwap 市值约 $9.28 万 / 流动性 $3.02 万 / 24h 成交 $80.1 万；ZecCloak 集成帖 19 赞 / 928 浏览",
-      "latestAt": "2026-12-26 22:03（东八区）",
-      "latestSort": "2026-12-26T22:03:00+08:00",
+      "latestAt": "2026-12-27 05:09（东八区）",
+      "latestSort": "2026-12-27T05:09:06+08:00",
       "firstSeen": "2026-12-24 07:58（东八区）",
       "addedAt": "2026-12-24T16:28:00+08:00",
       "risk": "平台币 $ZECT 市值与流动性未核验；回购销毁与锁定承诺尚未链上验证；跨链铭刻流程依赖平台代操作。",
@@ -1815,6 +2179,12 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@zecterminalfun：披露 ZecTerminal Chain 为原生隐私 Solana L2，结算回 Solana（17 赞 / 691 浏览）",
+          "site": "X / @zecterminalfun",
+          "date": "2026-12-27 05:09",
+          "href": "https://x.com/zecterminalfun/status/2136932337422340363"
+        },
         {
           "title": "@zecterminalfun：ZecCloak is now built into ZecTerminal — Move SOL into private Zcash with measurable privacy（19 赞 / 928 浏览）",
           "site": "X / @zecterminalfun",
@@ -7001,7 +7371,7 @@
       "type": "新机制/新发射台",
       "status": "值得盯",
       "firstSeen": "2026-12-16T20:44:43+08:00",
-      "latestAt": "2026-12-22 21:41（Asia/Shanghai）",
+      "latestAt": "2026-12-27 00:35（东八区）",
       "keywords": [
         "DarkHorse",
         "RGBHorse",
@@ -7011,11 +7381,17 @@
         "UTEXO",
         "BTC原生USDT"
       ],
-      "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。【12.21 更新】宣布与 @PPRGBthereal 达成比特币 RGB 生态合作，共建 RGB 生态流动性。【12.22 晚更新】创世首发 Meme 投票冲刺中（总票数破 950 万、2500+ 人参与，12 月 24 日 20:00 东八区截止）：@BadgerRGB（平头哥）556.7 万票暂居第一、@Bitcat_RGB 287.9 万票第二，低硬顶公平超额认购；获用户重点关注 @AKAKAY04（+10）与早期猎手 @BTC_Lab 多号共振跟进。",
+      "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。【12.21 更新】宣布与 @PPRGBthereal 达成比特币 RGB 生态合作，共建 RGB 生态流动性。【12.22 晚更新】创世首发 Meme 投票冲刺中（总票数破 950 万、2500+ 人参与，12 月 24 日 20:00 东八区截止）：@BadgerRGB（平头哥）556.7 万票暂居第一、@Bitcat_RGB 287.9 万票第二，低硬顶公平超额认购；获用户重点关注 @AKAKAY04（+10）与早期猎手 @BTC_Lab 多号共振跟进。 【12-27 更新】正式发布完整技术白皮书，获生态项目 @BadgerRGB 转发推荐（37 赞 / 1,582 浏览）。",
       "whyWatch": "比特币 RGB 主网生态的早期发射台与原生资产基础设施，定位类似早期 BTC 铭文/符文生态入口；非 NFT，不计入 20% 配额。可重点跟踪 1 月 15 日前 Launchpad 上线进度、社区投票选出的首个 RGB Memecoin 及 UTEXO 原生 USDT 流动性接入情况。",
       "volume": "多号共振（@AKAKAY04 + @BTC_Lab）：用户重点关注 @AKAKAY04（+10，1,322 浏览）与早期猎手 @BTC_Lab 同步跟进 DarkHorse 首发 Meme 投票；@Bitcoin_RGB 披露总票数破 950 万（平头哥 556.7 万 vs 比特猫 287.9 万）。KOL 加权 +10。",
       "risk": "Launchpad 尚未正式开盘（预计 1 月 15 日前），目前仍处于项目报名与社区投票阶段；投票权绑定 DarkHorse Knights & Horseshoe 持有者，存在筹码集中与二级预期透支风险；RGB 生态整体流动性与工具成熟度仍有待主网实际成交验证，本看板未核验合约与钱包代码。",
       "keyTweets": [
+        {
+          "title": "@BadgerRGB：DarkHorse 发布完整技术白皮书（37 赞 / 1,582 浏览）",
+          "site": "X / @BadgerRGB",
+          "date": "2026-12-27 00:35",
+          "href": "https://x.com/BadgerRGB/status/2136863529374449818"
+        },
         {
           "title": "用户重点关注 @AKAKAY04（+10）：跟进 @RGBHorse DarkHorse 首发 Meme 争夺战投票（@BadgerRGB vs @Bitcat_RGB）",
           "site": "X (@AKAKAY04)",
@@ -7057,7 +7433,7 @@
         }
       ],
       "progressNote": "【2026-12-22 16:28 更新】@RGBHorse 创世首发 Memecoin 社区投票已开启：官方称 300 多个申请中先筛出 8 个入围项目，Horseshoe 持有人 1 个马蹄铁 = 1 票，投票截止 12 月 24 日 20:00（东八区）；首名采用低硬顶、超募按比例分配、统一底价，候选项目拉票时承诺的硬顶与空投参数将在发射时锁定执行（据 @BTC_Lab、@0x7776 整理）。",
-      "latestSort": "2026-12-22T21:41:00+08:00",
+      "latestSort": "2026-12-27T00:35:41+08:00",
       "kolMentionsLabel": "用户重点关注：@AKAKAY04 (+10)；早期猎手/阿尔法共振：@BTC_Lab（多号共振）"
     },
     {
@@ -16497,6 +16873,12 @@
       ],
       "keyTweets": [
         {
+          "title": "@NullexTrade：Private payments & Private statement now live on Nullex（Groth16 ZK + Helius Privacy Ring，29 赞 / 629 浏览）",
+          "site": "X / @NullexTrade",
+          "date": "2026-12-27 00:33",
+          "href": "https://x.com/NullexTrade/status/2136862998199169419"
+        },
+        {
           "title": "@NullexTrade：Introducing Nullex Launchpad，NULL 后缀 mint，曲线可用 ZEC / SOL / 代币化美股计价（5 赞）",
           "site": "X / @NullexTrade",
           "date": "2026-12-26 23:06",
@@ -16505,11 +16887,11 @@
       ],
       "name": "Nullex Launchpad（@NullexTrade / nullex.trade / Solana 发射台：客户端生成 NULL 后缀 mint，单签初始化 Meteora 动态曲线，可用 ZEC、SOL 或代币化美股计价，毕业后流动性进入 DAMM v2 并锁定）",
       "type": "新协议/新机制",
-      "summary": "官推 @NullexTrade 在 12 月 26 日 23:06（东八区）发帖 Introducing Nullex Launchpad：在 Solana 部署代币时，用客户端 Ed25519 vanity 研磨生成自定义 NULL 后缀 mint 地址；一次签名初始化 Meteora Dynamic Bonding Curve，计价资产可选 ZEC、SOL 或代币化美股；毕业后流动性迁移到 DAMM v2 并锁定。帖内给出 https://nullex.trade/launch。账号约 17 粉，介绍帖 5 赞。",
+      "summary": "官推 @NullexTrade 在 12 月 26 日 23:06（东八区）发帖 Introducing Nullex Launchpad：在 Solana 部署代币时，用客户端 Ed25519 vanity 研磨生成自定义 NULL 后缀 mint 地址；一次签名初始化 Meteora Dynamic Bonding Curve，计价资产可选 ZEC、SOL 或代币化美股；毕业后流动性迁移到 DAMM v2 并锁定。帖内给出 https://nullex.trade/launch。账号约 17 粉，介绍帖 5 赞。 【12-27 更新】Nullex 上线 Solana 隐私支付（Groth16 ZK 证明 + Helius Privacy Ring 屏蔽余额直转）与浏览器端本地解密的 Private Statement 账单。",
       "whyWatch": "把 vanity 后缀、隐私资产 ZEC 计价和币股计价放进同一条 Solana 发射曲线，属于可指出官网的新发射台。账号很小，尚无独立成交核验，先列观察。",
       "volume": "官推约 17 粉，首发介绍帖 5 赞；本轮未见重点博主或共振名单点名",
-      "latestAt": "2026-12-26 23:06（东八区）",
-      "latestSort": "2026-12-26T23:06:00+08:00",
+      "latestAt": "2026-12-27 00:33（东八区）",
+      "latestSort": "2026-12-27T00:33:00+08:00",
       "risk": "极早期小号，合约与是否已有真实毕业池未在本轮核验；不要把介绍帖当成已确认流动性。"
     },
     {
@@ -16907,6 +17289,12 @@
       ],
       "keyTweets": [
         {
+          "title": "@NordLaunchapp：NORD 已在 Base 开盘（CA 0xD992...978c），99%→1% 5 分钟防狙击曲线",
+          "site": "X / @NordLaunchapp",
+          "date": "2026-12-27 02:04",
+          "href": "https://x.com/NordLaunchapp/status/2136885764915085343"
+        },
+        {
           "title": "@Forge_pulse：@NordLaunchapp 公平发射平台，首个代币计划 12 月 26 日 18:00 开放【早期猎手/阿尔法共振】",
           "site": "X / @Forge_pulse",
           "date": "2026-12-26 20:31",
@@ -16915,11 +17303,11 @@
       ],
       "name": "NORD（@NordLaunchapp / Base 公平发射平台：强调已验证合约、固定供应、无 owner、流动性永久锁定；日报称首个代币计划 12 月 26 日 18:00 开放）",
       "type": "Fair mint/铸造/打新",
-      "summary": "早期猎手 @Forge_pulse 日报列出 @NordLaunchapp - Fair Launch Platform | Upcoming Token Launch。NORD 被描述为 Base 公平发射平台，强调 verified contracts、fixed supply、no owner 和 permanently locked liquidity，首个代币计划在 12 月 26 日 18:00 开放。时区未在摘要中写明。普通代币公平发射不计入 NFT 配额。",
+      "summary": "早期猎手 @Forge_pulse 日报列出 @NordLaunchapp - Fair Launch Platform | Upcoming Token Launch。NORD 被描述为 Base 公平发射平台，强调 verified contracts、fixed supply、no owner 和 permanently locked liquidity，首个代币计划在 12 月 26 日 18:00 开放。时区未在摘要中写明。普通代币公平发射不计入 NFT 配额。 【12-27 更新】$NORD 已于 Base 主网正式开盘（CA：0xD9920B3A85B274442aCd288221ABF392c8a6978c），采用 5 分钟内税率从 99% 线性降至 1% 的防狙击开盘机制。",
       "whyWatch": "公平发射平台且有首发时间，属于非 NFT 的 fair launch。时间是否已过、是否真的开盘，本轮未链上确认，列观察。",
       "volume": "来源为 @Forge_pulse 日报",
-      "latestAt": "2026-12-26 20:31（东八区）",
-      "latestSort": "2026-12-26T20:31:00+08:00",
+      "latestAt": "2026-12-27 02:04（东八区）",
+      "latestSort": "2026-12-27T02:04:02+08:00",
       "risk": "计划时间的时区不明，开盘结果未核验。"
     },
     {
