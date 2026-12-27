@@ -97,7 +97,7 @@
     ]
   },
   "builderAndLaunchpadWatchlist": {
-    "updatedAt": "2026-12-27T16:15:00+08:00",
+    "updatedAt": "2026-12-27T23:25:00+08:00",
     "label": "一线构建者与新发射台直拉",
     "combinedOrQuery": true,
     "dynamicExpand": true,
@@ -245,7 +245,18 @@
       "voutwallet",
       "Pq402dev",
       "169Pi_ai",
-      "netchydotfun"
+      "netchydotfun",
+      "splitt_pad",
+      "MINTABBY_",
+      "gigglepadfun",
+      "atcdeskfun",
+      "PosyXYZ",
+      "Appbackfun",
+      "runtensorgrid",
+      "giftedstock",
+      "ScrapCage",
+      "sorienxyz",
+      "debotscience"
     ],
     "rule": "每次运行用合并 OR 查询直拉上述构建者与新发射台自上次检查以来的新帖；发现新的高潜发射台或硬核构建者账号时动态追加进此列表。"
   },
