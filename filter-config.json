@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T06:25:00+08:00",
-  "dataCutoffAt": "2026-12-27T06:25:00+08:00",
+  "updatedAt": "2026-12-27T16:15:00+08:00",
+  "dataCutoffAt": "2026-12-27T16:15:00+08:00",
   "nftQuota": {
     "updatedAt": "2026-12-27T06:25:00+08:00",
     "dataCutoffAt": "2026-12-27T06:25:00+08:00",
@@ -97,7 +97,7 @@
     ]
   },
   "builderAndLaunchpadWatchlist": {
-    "updatedAt": "2026-12-27T06:25:00+08:00",
+    "updatedAt": "2026-12-27T16:15:00+08:00",
     "label": "一线构建者与新发射台直拉",
     "combinedOrQuery": true,
     "dynamicExpand": true,
@@ -237,7 +237,15 @@
       "crimepadwtf",
       "Jellyfolioo",
       "ProofOfFork",
-      "Etchd_Tech"
+      "Etchd_Tech",
+      "Qeypad_PQ",
+      "Latisxlayer",
+      "unixlayer",
+      "dynolang",
+      "voutwallet",
+      "Pq402dev",
+      "169Pi_ai",
+      "netchydotfun"
     ],
     "rule": "每次运行用合并 OR 查询直拉上述构建者与新发射台自上次检查以来的新帖；发现新的高潜发射台或硬核构建者账号时动态追加进此列表。"
   },
