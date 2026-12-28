@@ -1,9 +1,168 @@
 {
-  "lastCheckedAt": "2026-12-28T23:20:00+08:00",
-  "previousCheckedAt": "2026-12-28T16:20:00+08:00",
-  "windowStart": "2026-12-28T16:20:00+08:00",
+  "lastCheckedAt": "2026-12-29T06:20:00+08:00",
+  "previousCheckedAt": "2026-12-28T23:20:00+08:00",
+  "windowStart": "2026-12-28T23:20:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Sumi（@launchsumi / launchsumi.com / $SUMI 0x5541b3dc5fadee471c9726b967b2e2e0bf8f9888 / Ink 链原生代币发射台：持续迭代新发射与分红模式，市值约 $19 万、24h 成交 $26.1 万、已销毁 38% 供应）",
+      "type": "新协议/新机制",
+      "summary": "部署在 Kraken 旗下 L2 公链 Ink（@inkonchain）上的原生代币发射台（launchsumi.com），平台代币为 $SUMI（0x5541b3dc5fadee471c9726b967b2e2e0bf8f9888）。团队持续迭代多种发射玩法，已有社区子币（如 $IWG 持币分红 $WIRED）在平台上线交易，并已销毁约 38% 平台币供应。",
+      "whyWatch": "命中「新公链原生龙头发射台」高赔率赛道：链上已有真实资金与高频交易（DexScreener 核实市值约 $19.0 万、流动性 $5.88 万、24 小时成交额 $26.1 万 / 2,939 笔），产品官网 launchsumi.com 运行流畅且被 Ink 生态活跃用户自发对标早期 Robinhood Chain 的 $PONS。",
+      "volume": "DexScreener 核实（12.29 06:20 东八区）：$SUMI 市值/FDV 约 $19.0 万、流动性约 $5.88 万、24h 成交额 $26.1 万（2,939 笔交易）；官推 @launchsumi 648 粉，已获多位 Ink 生态用户与中文观察者提及。",
+      "risk": "小市值早期发射台代币（约 $19 万市值），波动极大；团队匿名，发射台留存高度依赖 Ink 链整体资金活跃度，需自行核验合约权限与销毁记录。",
+      "status": "值得盯",
+      "websites": [
+        "https://launchsumi.com"
+      ],
+      "keywords": [
+        "Sumi",
+        "@launchsumi",
+        "launchsumi.com",
+        "$SUMI",
+        "0x5541b3dc5fadee471c9726b967b2e2e0bf8f9888",
+        "Ink",
+        "发射台"
+      ],
+      "latestAt": "2026-12-29 05:24（东八区）",
+      "latestSort": "2026-12-29T05:24:00+08:00",
+      "firstSeen": "2026-12-29 05:01（东八区）",
+      "addedAt": "2026-12-29T06:20:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@Skrchen666 推荐 Ink 链发射台 @launchsumi（$SUMI）：UI 与新发射模式持续迭代、已销毁 38% 供应，对标早期 pons",
+          "site": "X / @Skrchen666",
+          "date": "2026-12-29 05:01",
+          "href": "https://x.com/Skrchen666/status/2137655098507755981"
+        },
+        {
+          "title": "@Infinitewiredg 在 @launchsumi 发射持币分红子币 $IWG（持 $IWG 分红 $WIRED），验证平台活跃发射",
+          "site": "X / @Infinitewiredg",
+          "date": "2026-12-29 05:24",
+          "href": "https://x.com/Infinitewiredg/status/2137660830435209336"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "X-key（@xkey_labs / xkeylabs.org / X Layer 抗量子钱包兼容代币发射台：无联合曲线、零发射费、流动性永久锁仓，1% 交易费 95% 归创作者与持币者）",
+      "type": "新协议/新机制",
+      "summary": "12.29 06:10（东八区）刚刚官宣上线 X Layer 的抗量子钱包兼容代币发射台（xkeylabs.org）。主打无联合曲线（No bond）、零发射费、流动性永久锁定，每笔交易收取 1% 手续费，其中 95% 分配给创作者、持币者或二者兼得，同时提供发射前代币检查工具。",
+      "whyWatch": "紧扣 X Layer 抗量子主网发射台爆发主线，官网 xkeylabs.org 已上线可访问，且在无联合曲线 + 95% 手续费返还创作者/持币者上有差异化设计；属刚启动的无币早期平台，值得先观察其首批真实发射与合约安全。",
+      "volume": "12.29 06:10（东八区）首发推文 11 赞、7 转发、96 浏览；官推 @xkey_labs 12.28 建号、9 粉，尚未发平台币。",
+      "risk": "极早期新号（12.28 建号、9 粉），暂无公开代码审计与主网真实交易量验证；评论区出现大量自动商务推广号，需谨防假合约与钓鱼授权。",
+      "status": "观察",
+      "websites": [
+        "https://xkeylabs.org"
+      ],
+      "keywords": [
+        "X-key",
+        "@xkey_labs",
+        "xkeylabs.org",
+        "X Layer",
+        "抗量子",
+        "发射台",
+        "零发射费"
+      ],
+      "latestAt": "2026-12-29 06:10（东八区）",
+      "latestSort": "2026-12-29T06:10:00+08:00",
+      "firstSeen": "2026-12-29 06:10（东八区）",
+      "addedAt": "2026-12-29T06:20:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@xkey_labs 官宣 X-key 上线 X Layer：兼容抗量子钱包、无联合曲线、零发射费、流动性永久锁仓，1% 交易费 95% 归创作者/持币者",
+          "site": "X / @xkey_labs",
+          "date": "2026-12-29 06:10",
+          "href": "https://x.com/xkey_labs/status/2137672469943107823"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "Ratify（@ratify_pad / ratifypad.xyz / X Layer 后量子 ML-DSA-65 签名代币发射台：发射前以 NIST 标准签名锁定币名/税率/募资目标，篡改即拒发）",
+      "type": "新协议/新机制",
+      "summary": "12.29 05:54（东八区）官宣的 X Layer（@XLayerOfficial）后量子代币发射台（ratifypad.xyz）。其核心机制是在发射前用 NIST 标准 ML-DSA-65 签名锁定代币名称、税率与募资目标，任何条款被篡改都会导致发射被拒绝（What you sign is what launches）。",
+      "whyWatch": "命中「X Layer 抗量子 ML-DSA-65 一级发射台」前沿赛道，将后量子签名用于发射条款防篡改，且官网 ratifypad.xyz 已上线可访问；尚无平台币，先入观察追踪其首批真实部署。",
+      "volume": "12.29 05:54（东八区）首发推文 6 赞、22 浏览；官推 @ratify_pad 12.28 建号、4 粉，暂无平台币。",
+      "risk": "高风险提示：官推简介单方面标注「BUILT By: @tina_okx」，尚未获 @tina_okx 或 X Layer 官方公开认领，切勿误当作官方背书；极早期匿名新站，无审计报告，交互前务必核验合约。",
+      "status": "观察",
+      "websites": [
+        "https://ratifypad.xyz"
+      ],
+      "keywords": [
+        "Ratify",
+        "@ratify_pad",
+        "ratifypad.xyz",
+        "X Layer",
+        "抗量子",
+        "后量子",
+        "ML-DSA-65",
+        "发射台"
+      ],
+      "latestAt": "2026-12-29 05:54（东八区）",
+      "latestSort": "2026-12-29T05:54:00+08:00",
+      "firstSeen": "2026-12-29 05:54（东八区）",
+      "addedAt": "2026-12-29T06:20:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@ratify_pad 官宣 Ratify 登陆 X Layer：代币名称、税率与募资目标发射前以 ML-DSA-65 签名锁定，篡改即拒绝发射",
+          "site": "X / @ratify_pad",
+          "date": "2026-12-29 05:54",
+          "href": "https://x.com/ratify_pad/status/2137668440999727582"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "Veil（@onchainveil / theveil.fun / Solana 链上隐私 AI 对话协议：无需邮箱与身份验证，用钱包派生密钥链上加密封装聊天记录，X Article 首发）",
+      "type": "新协议/新机制",
+      "summary": "12.29 03:51（东八区）通过 X Article 首发介绍的 Solana 隐私 AI 对话应用（theveil.fun）。针对主流 AI 聊天平台要求自拍或身份证件验证的痛点，Veil 主打免账号、免邮箱、免人脸扫描，仅通过 Solana 钱包签名派生密钥将聊天记录加密封装在 Solana 链上，仅本人钱包可解密。",
+      "whyWatch": "以 X Article 形式首发的「AI + 链上隐私」无币早期产品，官网 theveil.fun 已可访问，叙事切入 AI 身份审查反制痛点；纳入观察并追踪 24 小时内是否出现官方或社区联动代币。",
+      "volume": "12.29 03:51（东八区）X Article 首发帖 5 赞、232 浏览；官推 @onchainveil 12.28 建号、6 粉，暂无代币。",
+      "risk": "极早期无币实验（6 粉、12.28 建号），尚未见开源加密实现或独立安全审计；若后续出现同名代币需严格核验是否为官推认领。",
+      "status": "观察",
+      "websites": [
+        "https://theveil.fun"
+      ],
+      "keywords": [
+        "Veil",
+        "@onchainveil",
+        "theveil.fun",
+        "Solana",
+        "隐私AI",
+        "钱包签名",
+        "X Article"
+      ],
+      "latestAt": "2026-12-29 03:51（东八区）",
+      "latestSort": "2026-12-29T03:51:00+08:00",
+      "firstSeen": "2026-12-29 03:51（东八区）",
+      "addedAt": "2026-12-29T06:20:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@onchainveil 首发 X Article《Veil: private AI that asks for a signature, not your ID》：Solana 钱包密钥封装隐私 AI 对话",
+          "site": "X / @onchainveil",
+          "date": "2026-12-29 03:51",
+          "href": "https://x.com/onchainveil/status/2137637588530069728"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
     {
       "name": "EquityQ（@Equity_Q / equityq.family / X Layer 抗量子 Uniswap V4 Hook 股票与 Meme 发射台：每笔发射与买卖均以 ML-DSA-65 签名授权，12.28 正式上线主网）",
       "type": "新协议/新机制",
@@ -63,7 +222,7 @@
       "type": "新协议/新机制",
       "summary": "专为 Robinhood Chain 代币化美股打造的代理驱动离散流动性做市协议（Agentic DLMM）。采用离散价格 Bin（bin 内恒定和零滑点、Spot/Curve/Bid-Ask 策略与波动率自适应手续费），并通过 MCP 服务器让 AI Agent 在用户设定的资金与区间限制内规划再平衡并返回未签名交易（私钥不离手）；同时提供 Telegram Bot 单指令建池（如 /create TSLA WETH 25 0.24）。",
       "whyWatch": "直击「Robinhood 新链生态早期基建 + 代币化美股流动性深度 + MCP AI Agent 自主做市」三重前沿主线。团队已披露具体工程落地：Solidity 实现 Factory/Router/Quoter/Lens、Rust 重写 Bin 数学引擎、自建 Swap 索引器与 MCP 服务，目前已在 Robinhood Chain 开出 41 个 DLMM 池子。官推仅 123 粉、12.27 建号，属于硬核极早期构建者信号。",
-      "volume": "官推披露已在 Robinhood Chain 开启 41 个 DLMM 池子，12.28 首发介绍视频推文浏览 547 次、点赞 12；尚未发币，链上 TVL 与实际成交待进一步核验。",
+      "volume": "官推披露已在 Robinhood Chain 开启 41 个 DLMM 池子，12.28 首发介绍视频推文浏览 547 次、点赞 12；尚未发币，链上 TVL 与实际成交待进一步核验。；12.29 开源 DLMM 合约仓库 github.com/palantius/dlmm 并披露三层 256-bit 位图树无扫描 bin 架构",
       "risk": "极早期协议（12.27 建号、123 粉），尚无第三方安全审计与公开代币计划；代币化美股周末休市与周一跳空对 LP 区间管理有天然无常损失风险，需观察真实成交深度。",
       "status": "值得盯",
       "websites": [
@@ -81,13 +240,19 @@
         "流动性",
         "TSLA"
       ],
-      "latestAt": "2026-12-28 23:17（东八区）",
-      "latestSort": "2026-12-28T23:17:00+08:00",
+      "latestAt": "2026-12-29 04:55（东八区）",
+      "latestSort": "2026-12-29T04:55:00+08:00",
       "firstSeen": "2026-12-28T23:20:00+08:00",
       "addedAt": "2026-12-28T23:20:00+08:00",
       "isNftOffering": false,
       "restricted": false,
       "keyTweets": [
+        {
+          "title": "@PalantiusApp 披露三层 256-bit 位图树无扫描 1,677 万 bin 机制，并开源 github.com/palantius/dlmm",
+          "site": "X / @PalantiusApp",
+          "date": "2026-12-29 04:10",
+          "href": "https://x.com/PalantiusApp/status/2137642240415850825"
+        },
         {
           "title": "@PalantiusApp 首发介绍：将 Agentic DLMM 引入 Robinhood Chain 代币化美股市场，支持离散 Bin 零滑点、自适应费率与 MCP AI 自动做市",
           "site": "X / @PalantiusApp",
@@ -436,7 +601,7 @@
       "type": "新协议/新机制",
       "summary": "12.26 新建的 X Layer 发射台，主打可与任意股票代币配对、创作者保留手续费、可玩 Hook。中文博主 @baolingD 扒源码称其用原生 Uniswap v4 Hook 在 PoolManager 内以双区间实现联合曲线，打满的同一笔交易里原子迁移成永久全区间池、资产不离开 PoolManager（ERC-6909）。12.28 新上「Quantum check」：浏览器内用抗量子签名签消息由 X Layer 校验，并可查任一 Xeno 代币的创建者是否签署发射条款。",
       "whyWatch": "同时踩中「X Layer 新发射台 + 币股配对 + 抗量子」三条前沿赛道；有独立技术博主读源码解读。",
-      "volume": "官推 @XenoDotCash 约 121 粉（12.26 注册）；更新帖 14 赞；@baolingD（1.5 万粉）源码解读帖 14 赞；12.28 22:32（东八区）上线新版代币经济：创作者费自动链上回购销毁 $XENO + 交易者 30 天内领返现（逾期未领自动销毁 $XENO），官方已注入 7 OKB 启动",
+      "volume": "官推 @XenoDotCash 约 121 粉（12.26 注册）；更新帖 14 赞；@baolingD（1.5 万粉）源码解读帖 14 赞；12.28 22:32（东八区）上线新版代币经济：创作者费自动链上回购销毁 $XENO + 交易者 30 天内领返现（逾期未领自动销毁 $XENO），官方已注入 7 OKB 启动；12.29 上线代币页实时回购、销毁与历史分红展示，每笔附链上交易链接（15 赞、584 浏览）",
       "risk": "极早期，未见官方平台币；@baolingD 称其为「OKX 新发射台」，但官方是否与 OKX 有关联未经核实；Hook 合约未见审计。",
       "status": "值得盯",
       "websites": [
@@ -452,13 +617,19 @@
         "币股配对",
         "发射台"
       ],
-      "latestAt": "2026-12-28 22:32（东八区）",
-      "latestSort": "2026-12-28T22:32:00+08:00",
+      "latestAt": "2026-12-29 03:49（东八区）",
+      "latestSort": "2026-12-29T03:49:00+08:00",
       "firstSeen": "2026-12-28T06:20:00+08:00",
       "addedAt": "2026-12-28T06:20:00+08:00",
       "isNftOffering": false,
       "restricted": false,
       "keyTweets": [
+        {
+          "title": "@XenoDotCash 上线代币页透明看板：实时展示回购、销毁与历史分红并附每笔链上交易链接",
+          "site": "X / @XenoDotCash",
+          "date": "2026-12-29 03:49",
+          "href": "https://x.com/XenoDotCash/status/2137636983010902213"
+        },
         {
           "title": "@XenoDotCash：新版代币经济上线——创作者费自动链上回购销毁 $XENO，部分返现给交易者（30 天未领亦销毁），首批注入 7 OKB",
           "site": "X / @XenoDotCash",
@@ -690,9 +861,9 @@
       "type": "新链/主网",
       "summary": "部署在 @inkonchain（Ink）测试网上的零成本链上游戏/交互应用（scrapcage.com），用户可将测试水跨链至 Ink 测试网免费参与 Boss 战等链上交互。官推明确声明当前无代币、谨防假币骗局。本轮获用户重点关注博主 @AKAKAY04 直接发帖分享跨水与参与入口。",
       "whyWatch": "命中用户重点关注博主 @AKAKAY04（+10 分）；属于 Ink 链早期无币测试网交互项目，零成本可体验且官推已有 2,399 粉丝，值得跟踪后续主网与潜在激励机制。",
-      "volume": "官推 @ScrapCage 2,399 粉；@AKAKAY04 分享帖 5 赞，同期参与社区实测互动",
-      "latestAt": "2026-12-27 18:50（东八区）",
-      "latestSort": "2026-12-27T18:50:00+08:00",
+      "volume": "官推 @ScrapCage 2,399 粉；@AKAKAY04 分享帖 5 赞，同期参与社区实测互动；12.29 04:10（东八区）用户重点关注 @AKAKAY04 再发帖推荐 Ink 测试网免费开卡包与每日任务（16 赞、1,331 浏览）并晒出最稀有卡",
+      "latestAt": "2026-12-29 05:35（东八区）",
+      "latestSort": "2026-12-29T05:35:00+08:00",
       "firstSeen": "2026-12-27T23:25:00+08:00",
       "addedAt": "2026-12-27T23:25:00+08:00",
       "risk": "官推声明目前无代币且尚在 Ink 测试网阶段，暂无公开代币经济或空投承诺，注意防范同名假币。",
@@ -711,6 +882,13 @@
         "@AKAKAY04"
       ],
       "keyTweets": [
+        {
+          "title": "【用户重点关注】@AKAKAY04 推荐 @ScrapCage Ink 测试网免费开卡包与每日任务，并晒出抽到最稀有卡",
+          "site": "X / @AKAKAY04",
+          "date": "2026-12-29 04:10",
+          "href": "https://x.com/AKAKAY04/status/2137642365716406597",
+          "kolScore": 10
+        },
         {
           "title": "用户重点关注 @AKAKAY04：分享 Ink 测试网零撸项目 @ScrapCage 跨水与参与入口",
           "site": "X / @AKAKAY04",
@@ -772,9 +950,9 @@
       "type": "新协议/新机制",
       "summary": "Base 链上代币化美股与链上资产分发层（giftedstock.com），由独立开发者 @alitiknazoglu 为 Base Builder Quest 打造并获奖。产品涵盖代币化美股盲盒、社区礼盒、自定义资产篮子、一站式买单路由（单笔交易自动在 Aerodrome/Slipstream 与 Uniswap V3/V4 择优撮合）、AI Agent 可调用的 MCP/skill-md 与 SDK，并预告基于 @bankrbot SDK 推出 Boxpad 发射台。平台所有营收持续回购销毁 $BOX（已销毁 2.1%）。",
       "whyWatch": "切中「代币化美股分发层 + MCP Agent 接入 + 营收销毁回流」多重高赔率叙事；已有可核验真实采用（开发者披露累计成交超 $82 万、售出 6 万+ 盲盒、3.7k+ 钱包，DexScreener 实测 $BOX 市值约 $6.9 万、流动性 $3.5 万），即将上线 Boxpad 发射台。",
-      "volume": "官推 @giftedstock 1,225 粉；开发者 @alitiknazoglu 9,104 粉长文 40 赞 / 14 转发；$BOX 市值约 $6.9 万 / 流动性 $3.5 万",
-      "latestAt": "2026-12-27 23:06（东八区）",
-      "latestSort": "2026-12-27T23:06:00+08:00",
+      "volume": "官推 @giftedstock 1,225 粉；开发者 @alitiknazoglu 9,104 粉长文 40 赞 / 14 转发；$BOX 市值约 $6.9 万 / 流动性 $3.5 万；12.29 Base 链 Buy Router 上线（单笔交易跨 Aero/Uniswap 填充股票盲盒），并在 Builder Circle 近 30 天用户榜列第 2（13 赞、333 浏览）",
+      "latestAt": "2026-12-29 04:30（东八区）",
+      "latestSort": "2026-12-29T04:30:00+08:00",
       "firstSeen": "2026-12-27T23:25:00+08:00",
       "addedAt": "2026-12-27T23:25:00+08:00",
       "risk": "$BOX 当前二级市值较小（约 $6.9 万）且深度有限；代币化美股分发与 Boxpad 发射台后续增长仍取决于 Base 链上美股资产流动性与合规环境。",
@@ -795,6 +973,12 @@
         "Uniswap V4"
       ],
       "keyTweets": [
+        {
+          "title": "@giftedstock 过去 30 天在 Builder Circle 用户榜列第 2，同日上线 Base 链 Buy Router 一键填充代币化股票盲盒",
+          "site": "X / @giftedstock",
+          "date": "2026-12-29 04:30",
+          "href": "https://x.com/giftedstock/status/2137647273303544030"
+        },
         {
           "title": "开发者 @alitiknazoglu：详述 Gifted Stock 全景路线、$82 万+ 成交数据、MCP/SDK 接入与即将推出的 Boxpad 发射台",
           "site": "X / @alitiknazoglu",
@@ -1004,9 +1188,9 @@
       "type": "新协议/新机制",
       "summary": "定位为跨比特币符文（Bitcoin Runes）、Solana、Ethereum 与 BNB Chain 的多链代币发射/蚀刻平台（netchy.fun）。上轮记入跨轮候选台账后，本轮官推持续活跃并预告「Big week ahead」，按跨轮累计 ≥2 次命中规则自动晋升入看板观察。",
       "whyWatch": "切中「比特币符文 + 多链发射台」高赔率赛道，12 月 23 日建号至今官推已聚集 921 粉丝，连续两轮命中且预告下周有大动作，值得提前盯紧首发上线与蚀刻机制细节。",
-      "volume": "官推 @netchydotfun 921 粉（2026-12-23 建号）；跨轮台账累计命中 2 次；12.28 官推：已有的比特币 Rune 可按 1:1、不增发的供应量部署到 Solana",
-      "latestAt": "2026-12-28 06:34（东八区）",
-      "latestSort": "2026-12-28T06:34:45+08:00",
+      "volume": "官推 @netchydotfun 921 粉（2026-12-23 建号）；跨轮台账累计命中 2 次；12.28 官推：已有的比特币 Rune 可按 1:1、不增发的供应量部署到 Solana；12.29 上线第 5 天：累计发射并蚀刻 38 个比特币符文、成交额破 $200 万、执行 284 次回购销毁、已销毁总供应 3.49%（27 赞、586 浏览）",
+      "latestAt": "2026-12-29 05:11（东八区）",
+      "latestSort": "2026-12-29T05:11:00+08:00",
       "firstSeen": "2026-12-27T23:25:00+08:00",
       "addedAt": "2026-12-27T23:25:00+08:00",
       "risk": "目前官网细节与主网合约尚未完全公开，跨链蚀刻真实技术实现与是否发平台币仍待实盘核验。",
@@ -1027,6 +1211,12 @@
         "跨链"
       ],
       "keyTweets": [
+        {
+          "title": "@netchydotfun 上线 5 天数据：38 个符文发射蚀刻、$200 万成交额、284 次回购销毁并烧掉 3.49% 总供应",
+          "site": "X / @netchydotfun",
+          "date": "2026-12-29 05:11",
+          "href": "https://x.com/netchydotfun/status/2137657694274171142"
+        },
         {
           "title": "官推 @netchydotfun：现有比特币 Runes 可 1:1 不稀释地部署到 Solana",
           "site": "X / @netchydotfun",
@@ -1221,9 +1411,9 @@
       "type": "新协议/新机制",
       "summary": "12 月 27 日刚在 X Layer 上线的抗量子 DeFi 与代币发射台 Latis（@Latisxlayer，官网 latisfi.xyz），主打原生 ML-DSA-65 验证，允许创作者在发币时自主选择以 WOKB、平台币 $LATIS 或稳定币 USDG 作为底层交易配对池；官推简介直接公示合约 0xbA7F392C052e1d2012F82211306856491c82C917。",
       "whyWatch": "紧跟 X Layer TVL 回暖与 VECT 抗量子发射台热潮上线的新竞品，把「原生 ML-DSA-65 抗量子 + 多币种自定义配对（WOKB/LATIS/USDG）」结合，值得先纳入观察名单跟踪真实发币量与池子深度。",
-      "volume": "官推 @Latisxlayer 77 粉（2026-12-27 当日建号）；配对机制帖 9 赞；DexScreener 暂未收录有效交易对",
-      "latestAt": "2026-12-27 14:10（东八区）",
-      "latestSort": "2026-12-27T14:10:00+08:00",
+      "volume": "官推 @Latisxlayer 77 粉（2026-12-27 当日建号）；配对机制帖 9 赞；DexScreener 暂未收录有效交易对；12.29 自动回购上线并完成首笔 1 OKB 回购 1,020 万 $LATIS 发往持币奖励；83 个 v1 钱包（3.814 亿枚）完成 1:1 自动空投升级 v2",
+      "latestAt": "2026-12-29 06:14（东八区）",
+      "latestSort": "2026-12-29T06:14:00+08:00",
       "firstSeen": "2026-12-27T16:15:00+08:00",
       "addedAt": "2026-12-27T16:15:00+08:00",
       "risk": "账号当日新建且尚无公开审计与 DexScreener 流动性数据，存在热潮仿盘、合约权限与流动性不足风险，仅作早期观察。",
@@ -1245,6 +1435,12 @@
         "OKB"
       ],
       "keyTweets": [
+        {
+          "title": "@Latisxlayer 自动回购上线：满 1 OKB 自动回购 $LATIS 进持币奖励，首笔已回购 1,020 万枚并完成 v1→v2 全量 1:1 升级",
+          "site": "X / @Latisxlayer",
+          "date": "2026-12-29 04:48",
+          "href": "https://x.com/Latisxlayer/status/2137651990133883246"
+        },
         {
           "title": "官推 @Latisxlayer：介绍发射时自选 WOKB / LATIS / USDG 交易配对池机制",
           "site": "X / @Latisxlayer",
@@ -1405,9 +1601,9 @@
       "type": "新协议/新机制",
       "summary": "12 月 26 日新建的以太坊主网发射台（clink.family），主打将新代币直接发射至 Uniswap V3 或 V4，并允许创作者自由选择配对资产——包括 ETH、代币化黄金、代币化美股、Wrapped BTC 或任意 ERC-20 代币。社区传出平台币 $CLINK（ETH CA：0x7dC7aA238e7C7dbB160f5665e33c909AccCA1B0D），已获多位 ETH 链上交易大号围观并类比为「ETH 版 $PONS」，呼吁 GMGN 接入。 【12/27 进展】Clink 新增 33 只代币化美股与基金交易对（微软/亚马逊/Meta/甲骨文/Palantir/阿里等），同步上线 MCP 聊天发币（接入 Claude/ChatGPT/Grok）且 GMGN 已确认流动性锁定。",
       "whyWatch": "切中「以太坊主网币股/黄金任意配对发射台」空白，直接复用 Uniswap V3/V4 流动性层，上线数小时即在 ETH 英文圈引发自发传播与工具接入呼声，值得盯紧真实发币量与官方合约/锁仓进展。",
-      "volume": "官推 67 粉，首发帖 23 赞 / 3,986 浏览；@CryptoLord100x（1.7 万粉）与 @CryptoExpert101（6.9 万粉）等接力讨论",
-      "latestAt": "2026-12-27 12:25（东八区）",
-      "latestSort": "2026-12-27T12:25:00+08:00",
+      "volume": "官推 67 粉，首发帖 23 赞 / 3,986 浏览；@CryptoLord100x（1.7 万粉）与 @CryptoExpert101（6.9 万粉）等接力讨论；12.29 Day 2 上线 CoinGecko、DefiLlama、CoveTrade、BasedBot，累计销毁 2,800 万+ $CLINK（29 赞、949 浏览）",
+      "latestAt": "2026-12-29 04:51（东八区）",
+      "latestSort": "2026-12-29T04:51:00+08:00",
       "firstSeen": "2026-12-27T06:25:00+08:00",
       "addedAt": "2026-12-27T06:25:00+08:00",
       "risk": "官推仅成立 1 天（67 粉），社区用户 @cats4lyfe64 质疑流动性目前未锁定（unlocked），且 $CLINK 合约需进一步核验官方认领与权限安全，谨防高波动与撤池风险。",
@@ -1428,6 +1624,12 @@
         "0x7dC7aA238e7C7dbB160f5665e33c909AccCA1B0D"
       ],
       "keyTweets": [
+        {
+          "title": "@ClinkFamily Day 2 进展：同步登陆 CoinGecko、DefiLlama、CoveTrade 与 BasedBot，累计销毁 2,800 万+ $CLINK",
+          "site": "X / @ClinkFamily",
+          "date": "2026-12-29 04:51",
+          "href": "https://x.com/ClinkFamily/status/2137652639835787342"
+        },
         {
           "title": "官推 @ClinkFamily：上线 33 只代币化美股与基金配对池，并支持通过 Claude/ChatGPT/Grok MCP 聊天在以太坊发币",
           "site": "X / @ClinkFamily",
@@ -4160,9 +4362,9 @@
       "type": "新链/主网",
       "summary": "Injective 正式提交治理提案 IIP-729，申请社区批准启动首个公开抗量子测试网 Injective Frontier，允许开发者与验证者测试基于 ML-DSA-65 标准的抗量子交易、链上交易与网络安全。",
       "whyWatch": "抗量子主网竞赛持续向主流 L1 扩散（继 X Layer、Aptos、Canton 主网落地及 BNB Chain 预告 2027 年 1 月 Hooke 硬分叉后，Injective 跟进提出 ML-DSA-65 公开测试网），可跟踪其投票通过与测试网开跑后的生态首批一级资产。",
-      "volume": "中（多家英文加密媒体 @cryptodotnews、@Piypiy_crypto 同步快讯，曝光超 1,000）；12.28 社区称治理提案已投票通过，Injective Frontier 抗量子公开测试网获批推进；12.28：IIP-729 正式通过（99.34% 赞成），Frontier 抗量子公开测试网进入推进阶段",
-      "latestAt": "2026-12-28 16:00（东八区）",
-      "latestSort": "2026-12-28T16:00:43+08:00",
+      "volume": "中（多家英文加密媒体 @cryptodotnews、@Piypiy_crypto 同步快讯，曝光超 1,000）；12.28 社区称治理提案已投票通过，Injective Frontier 抗量子公开测试网获批推进；12.28：IIP-729 正式通过（99.34% 赞成），Frontier 抗量子公开测试网进入推进阶段；12.29 IIP-729 社区治理投票正式通过，推进 Injective 首个 ML-DSA-65 抗量子公开测试网 Frontier（10 赞、541 浏览）",
+      "latestAt": "2026-12-29 05:57（东八区）",
+      "latestSort": "2026-12-29T05:57:00+08:00",
       "firstSeen": "2026-12-25T06:00:03+08:00",
       "addedAt": "2026-12-25T06:22:00+08:00",
       "risk": "目前处于治理提案 IIP-729 审议阶段，尚未部署主网或开放任何抗量子新资产铸造，纯一级基础设施进展观察，切勿轻信蹭热点的同名代币。",
@@ -4182,6 +4384,12 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@SchwoZ12 拆解 Injective IIP-729 投票通过：正式推进 ML-DSA-65 后量子公开测试网 Frontier",
+          "site": "X / @SchwoZ12",
+          "date": "2026-12-29 05:57",
+          "href": "https://x.com/SchwoZ12/status/2137669198650196057"
+        },
         {
           "title": "@daniarchibong_：Injective IIP-729 以 99.34% 赞成票正式通过",
           "site": "X / @daniarchibong_",
@@ -7489,7 +7697,7 @@
       "status": "观察",
       "addedAt": "2026-12-21T16:22:00+08:00",
       "firstSeen": "2026-12-21 06:00",
-      "latestAt": "2026-12-25 02:44（东八区）",
+      "latestAt": "2026-12-29 06:10（东八区）",
       "isNftOffering": false,
       "restricted": false,
       "kolScore": 0,
@@ -7510,9 +7718,15 @@
       ],
       "summary": "定位为机器人数据采集与精炼层的物理 AI 项目，在 Solana / Raydium / Machine.fun / peaq 生态协同推进。社区披露其已完成 250 万枚 $SENSE 回购销毁、约 60% 供应锁仓且团队实名公开，并获早期猎手观察名单账号 @WendlerTill 关注。【12-25 进展】链上追加转入 1,700 万枚 $SENSE 至 Machine.fun Ignition（累计 2,500 万枚，$8.3M 市值以下零解锁）用于机器人部署，获英文社区长文拆解。",
       "whyWatch": "Machine.fun 物理 AI / 具身机器人发射台生态下的活跃新项目，与 Kin3tiq 同属机器人数据采集赛道，且被早期猎手 @WendlerTill 盯上。",
-      "volume": "社区多帖讨论 60% 锁仓与 250 万枚销毁（@crypto_AB1 7 赞 / 3 转发，@WendlerTill 互动）",
+      "volume": "社区多帖讨论 60% 锁仓与 250 万枚销毁（@crypto_AB1 7 赞 / 3 转发，@WendlerTill 互动）；12.29 确认与 @LamportRobotics 同台参与 @machinedotfun 12.30 年终特辑 Ep. 04，社区持续关注 $SENSE 机器人进展（26 赞、1,125 浏览）",
       "risk": "需从官方链接核实 $SENSE 精确 Solana 合约地址、真实锁仓合约与机器人数据落地客户，谨防纯社区喊单溢价。",
       "keyTweets": [
+        {
+          "title": "@machinedotfun 官宣 @Sextus_Sensus 与 @LamportRobotics 共同出席 12.30 Tales from the Garage Ep. 04 年终特辑",
+          "site": "X / @machinedotfun",
+          "date": "2026-12-29 06:10",
+          "href": "https://x.com/machinedotfun/status/2137672505506853369"
+        },
         {
           "title": "@musapnl：Sixth Sense Labs（$SENSE）真实世界机器人数据层与 Solana DePIN 估值对比拆解",
           "site": "X / @musapnl",
@@ -7530,7 +7744,7 @@
           "note": "披露 250 万枚 $SENSE 回购销毁、约 60% 锁仓与团队实名信息"
         }
       ],
-      "latestSort": "2026-12-25T02:44:15+08:00"
+      "latestSort": "2026-12-29T06:10:00+08:00"
     },
     {
       "name": "Octopirates（@OctoPiratesInk / octopirates.fun / Ink 链代币发射台：永久锁池 + 自动持币分红，新增 Basket Mode 税收自动买代币化美股追踪代币发给持币者）",
@@ -8387,7 +8601,7 @@
       "type": "新资产/新叙事",
       "status": "值得盯",
       "firstSeen": "2026-12-19T23:18:00+08:00",
-      "latestAt": "2026-12-27 15:00（东八区）",
+      "latestAt": "2026-12-29 06:15（东八区）",
       "keywords": [
         "LamportRobotics",
         "LAMPORT",
@@ -8401,9 +8615,21 @@
       ],
       "summary": "物理 AI 与硬件机器人项目 @LamportRobotics（注意与 12 月 14 日已注销的同名 Solana 仿盘 @_Lamport 严格区分）定位「内置安全元件的链上自主硬件机器人伴侣」，已开源 lamportos MCP 并在真实 Unitree G1（29 电机、21 分钟自建骨架映射）及 63 款 MuJoCo 机器人上跑通 LLM 工具调用；本窗口发布 X 长文预告首款实体机器人「Pincer1」次日正式发货，并与自主采购造身实验 @instarbuilds 公开联动。【12.21 更新】首批 Pincer1 实体机器人已正式发货，今日向首批买家邮件发送物流单号并附赠盒内小礼物与使用指南二维码。 ｜ 12 月 23 日新进展：公开首款实体机器人 Pincer1 实机行走测试数据（6 分钟硬件实测、14,900 组舵机位置 + IMU 与电池数据，非仿真），获 @machinedotfun 转发背书。 【12/27 进展】正式发布自研机器人编程语言 @dynolang（dyno-lang.org），已实机驱动 Pincer1 机械臂，下一步人形机器人 Imago 将全栈运行于 Dyno 与 LamportOS。",
       "whyWatch": "物理 AI / 具身机器人赛道少见同时具备开源控制栈（lamportos MCP）、真实 Unitree 硬件演示与实体发货节点（Pincer1）的早期硬核标的，正与 @instarbuilds 形成机器人硬件叙事共振。非 NFT，不计入 20% 配额。",
-      "volume": "12/21 官推「Chapter 2 begins.」41 赞 / 11 转发；旗下 @instarbuilds 已下单 13/30 部件（20/22 电机，实付 $6,812）并开通 TikTok",
+      "volume": "12/21 官推「Chapter 2 begins.」41 赞 / 11 转发；旗下 @instarbuilds 已下单 13/30 部件（20/22 电机，实付 $6,812）并开通 TikTok；12.29 合作发射台 @machinedotfun 宣布上线 61 天总收入破 $20 万（$5.9 万已分给平台团队），并预告 12.30 举办 Tales from the Garage Ep. 04 年终特辑特邀 @LamportRobotics 披露 1 月路线图",
       "risk": "社区存在对同名仿盘与关联开发者钱包（Pump.fun 衍生盘）的争议，实体 Pincer1 发货进度、安全元件固件审计及代币与硬件主体的官方绑定关系仍需持续核验。",
       "keyTweets": [
+        {
+          "title": "@LamportRobotics 预告 12.30 出席 @machinedotfun 年终特辑 Tales from the Garage Ep. 04，回顾 2026 并披露 1 月建设计划",
+          "site": "X / @LamportRobotics",
+          "date": "2026-12-29 06:15",
+          "href": "https://x.com/LamportRobotics/status/2137673685972746677"
+        },
+        {
+          "title": "@machinedotfun 上线 61 天总收入突破 $20 万（$5.9 万已支付给机器人团队），上线实时收入看板 machine.fun/revenue",
+          "site": "X / @machinedotfun",
+          "date": "2026-12-29 02:33",
+          "href": "https://x.com/machinedotfun/status/2137617872209977731"
+        },
         {
           "title": "官推 @LamportRobotics：发布机器人专用编程语言 @dynolang（已驱动 Pincer1 机械臂）",
           "site": "X / @LamportRobotics",
@@ -8449,7 +8675,7 @@
           "href": "https://x.com/LamportRobotics/status/2135250709293801689"
         }
       ],
-      "latestSort": "2026-12-27T15:00:00+08:00",
+      "latestSort": "2026-12-29T06:15:00+08:00",
       "progressNote": "【2026-12-22 16:28 更新】@LamportRobotics 发布 X 长文「We Are Building a Humanoid. Here Are All the Numbers.」，公开人形机器人建造的各项数据（39 赞 / 2,887 浏览）。"
     },
     {
@@ -20041,8 +20267,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-28T23:20:00+08:00",
-    "dataCutoffAt": "2026-12-28T23:20:00+08:00",
+    "updatedAt": "2026-12-29T06:20:00+08:00",
+    "dataCutoffAt": "2026-12-29T06:20:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -20055,7 +20281,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 401,
+    "activeNonNft": 405,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -20073,11 +20299,11 @@
       "newRestrictedArchived": 0,
       "note": "Squbit（MCP 解谜 NFT）与 Overload（OpenSea 发电厂 NFT）属受限类，按降权口径留在候选台账未收录"
     },
-    "activeRatio": 0.0123,
-    "activeTotal": 406,
-    "activeNonRestricted": 401,
+    "activeRatio": 0.0122,
+    "activeTotal": 410,
+    "activeNonRestricted": 405,
     "activeRestricted": 5,
-    "activeRestrictedRatio": 0.0123,
+    "activeRestrictedRatio": 0.0122,
     "maxAllowedRestricted": 100,
     "activeRestrictedMaxAllowed": 100,
     "activeNftSharePct": 1.23,
@@ -20088,6 +20314,8 @@
     "lastRoundAddedTotal": 5,
     "lastRoundAddedNonNft": 5,
     "lastRoundAddedNft": 0,
-    "lastCheckedAt": "2026-12-28T23:20:00+08:00"
+    "lastCheckedAt": "2026-12-29T06:20:00+08:00",
+    "activeMaxRestricted": 101,
+    "activeMaxAllowed": 101
   }
 }
