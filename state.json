@@ -1,9 +1,69 @@
 {
-  "lastCheckedAt": "2026-12-28T06:20:00+08:00",
-  "previousCheckedAt": "2026-12-27T23:25:00+08:00",
-  "windowStart": "2026-12-27T23:25:00+08:00",
+  "lastCheckedAt": "2026-12-28T16:20:00+08:00",
+  "previousCheckedAt": "2026-12-28T06:20:00+08:00",
+  "windowStart": "2026-12-28T06:20:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "量子猫 $QCAT（X Layer 0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb / 抗量子发射台 VECT 跑出的首个龙头 Meme，市场当作「X Layer 抗量子 + VECT」影子载体）",
+      "type": "新资产/新叙事",
+      "summary": "X Layer 上由抗量子发射台 VECT（@vectdotfun）发出的 Meme 币，12.23 22:55（东八区）开主池、与 WOKB 配对。借 2024 年 Taproot Wizards「Quantum Cats」老 IP 名字，但市场交易的是「X Layer 主网原生抗量子签名 + VECT 平台」这条叙事。12.28 15:38 @star_okx 发帖称 X Layer 为「the post-quantum chain」，量子猫随即脉冲拉升。BSC 上随后出现了跟风的「量子狗」。",
+      "whyWatch": "这是已收录主线「X Layer 抗量子主网 → VECT 发射台」第一次落到一个有成交的龙头代币上：链有签名，台有算法，猫是台子上第一个跑出来的币，属于这条叙事里离源头最近的可交易标的。多个中文区账号在独立讨论（@MrYuan_0X、@LSAHBNB、@52Hz_eth、@0xLin88、@realkaicrypto）。注意 @star_okx 背书的是链，没有点名这个币。",
+      "volume": "据 @MrYuan_0X 12.28 16:15（东八区）推文：FDV 从约 $214 万涨到最高 $472.6 万，回落到约 $391 万，主池流动性约 $14.2 万；据 @LSAHBNB：主池单日成交超 127 万 U。DexScreener 暂未收录该 X Layer 池子，以上数字未独立核实。",
+      "risk": "属于社区共振 Meme，不是官方发行，也没有官方点名；主池流动性仅约 $14 万，脉冲拉得快砸得也快，有推文提到前排筹码集中度不低。同名仿盘很多：英文区「$qcat」0x6c38a3E53B9c2703e87220247832AcaD403Cf204 不是同一个币，BSC「量子狗」也不是同一个项目，买前核对 CA。数字来自 KOL 推文，未用 DexScreener 核验。",
+      "status": "值得盯",
+      "websites": [
+        "https://vect.fun"
+      ],
+      "keywords": [
+        "量子猫",
+        "QCAT",
+        "Quantum Cat",
+        "X Layer",
+        "VECT",
+        "@vectdotfun",
+        "抗量子",
+        "后量子",
+        "ML-DSA-65",
+        "WOKB",
+        "量子狗"
+      ],
+      "latestAt": "2026-12-28 16:15（东八区）",
+      "latestSort": "2026-12-28T16:15:00+08:00",
+      "firstSeen": "2026-12-28T16:20:00+08:00",
+      "addedAt": "2026-12-28T16:20:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@MrYuan_0X：@star_okx 称 X Layer 为「the post-quantum chain」后，$量子猫 15 分钟线从约 $364 万 FDV 拉到最高 $472.6 万，主池流动性约 $14.2 万（附 CA）",
+          "site": "X / @MrYuan_0X",
+          "date": "2026-12-28 16:15",
+          "href": "https://x.com/MrYuan_0X/status/2137462333723324515"
+        },
+        {
+          "title": "@LSAHBNB：量子猫 12.23 22:55 在 VECT 开出主池（配 WOKB），BSC 跟出无真实量子验签的「量子狗」对抗",
+          "site": "X / @LSAHBNB",
+          "date": "2026-12-28 16:06",
+          "href": "https://x.com/LSAHBNB/status/2137460241419710869"
+        },
+        {
+          "title": "@pudao58948780：时间线梳理——X Layer 主网支持 ML-DSA-65/SLH-DSA 后，VECT 上线，量子猫跑出、量子狗跟风",
+          "site": "X / @pudao58948780",
+          "date": "2026-12-27 23:06",
+          "href": "https://x.com/pudao58948780/status/2137203552259125365"
+        },
+        {
+          "title": "@52Hz_eth（1.7 万粉）：#量子猫 15 倍，附 CA",
+          "site": "X / @52Hz_eth",
+          "date": "2026-12-27 15:28",
+          "href": "https://x.com/52Hz_eth/status/2137088217233215516"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
     {
       "name": "Rushpad（@Rushpadio / rushpad.io / $RUSHPAD F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE / Solana 发射台：所有新币与 $RUSH 配对，创作者费用集中挖 SatRush 比特币，收益回购销毁 RUSHPAD）",
       "type": "新协议/新机制",
@@ -672,9 +732,9 @@
       "type": "新协议/新机制",
       "summary": "定位为跨比特币符文（Bitcoin Runes）、Solana、Ethereum 与 BNB Chain 的多链代币发射/蚀刻平台（netchy.fun）。上轮记入跨轮候选台账后，本轮官推持续活跃并预告「Big week ahead」，按跨轮累计 ≥2 次命中规则自动晋升入看板观察。",
       "whyWatch": "切中「比特币符文 + 多链发射台」高赔率赛道，12 月 23 日建号至今官推已聚集 921 粉丝，连续两轮命中且预告下周有大动作，值得提前盯紧首发上线与蚀刻机制细节。",
-      "volume": "官推 @netchydotfun 921 粉（2026-12-23 建号）；跨轮台账累计命中 2 次",
-      "latestAt": "2026-12-27 18:12（东八区）",
-      "latestSort": "2026-12-27T18:12:00+08:00",
+      "volume": "官推 @netchydotfun 921 粉（2026-12-23 建号）；跨轮台账累计命中 2 次；12.28 官推：已有的比特币 Rune 可按 1:1、不增发的供应量部署到 Solana",
+      "latestAt": "2026-12-28 06:34（东八区）",
+      "latestSort": "2026-12-28T06:34:45+08:00",
       "firstSeen": "2026-12-27T23:25:00+08:00",
       "addedAt": "2026-12-27T23:25:00+08:00",
       "risk": "目前官网细节与主网合约尚未完全公开，跨链蚀刻真实技术实现与是否发平台币仍待实盘核验。",
@@ -695,6 +755,12 @@
         "跨链"
       ],
       "keyTweets": [
+        {
+          "title": "官推 @netchydotfun：现有比特币 Runes 可 1:1 不稀释地部署到 Solana",
+          "site": "X / @netchydotfun",
+          "date": "2026-12-28 06:34",
+          "href": "https://x.com/netchydotfun/status/2137316282403815548"
+        },
         {
           "title": "官推 @netchydotfun：持续构建中并预告下周重要进展（Bitcoin Runes / Solana / ETH / BNB 多链发射平台）",
           "site": "X / @netchydotfun",
@@ -1727,6 +1793,12 @@
       ],
       "keyTweets": [
         {
+          "title": "官推 @QubitStead：Solana Edgenet 上完成纯原生 ML-DSA-44 V2 交易",
+          "site": "X / @QubitStead",
+          "date": "2026-12-28 10:20",
+          "href": "https://x.com/QubitStead/status/2137373055253094651"
+        },
+        {
           "title": "@QubitStead：Policy-Vault v2.3.1 称已永久锁定在 Solana 主网，并确认首笔 live Qubit Loop swap",
           "site": "X / @QubitStead",
           "date": "2026-12-26 16:53",
@@ -1743,9 +1815,9 @@
       "type": "新协议/新机制",
       "summary": "构建者 @QubitStead 上一轮进入候选台账，本轮再次连续发帖。官推称 Policy-Vault v2.3.1 已锁在 Solana 主网，升级权限为 none，并给出程序地址 7VJJANNdzUnh6cyvoNEPhD34NqBEGBT3jJBGNWUxjsVH，以及一笔 Falcon-512 Jupiter 交换证明。上一轮台账记录 $QBTSTD 市值约 7.2K 美元、缺少独立池子流动性；本轮没有重新核验市值。因构建者账号且跨轮再现，按候选晋升规则写入观察，并标明代币流动性风险。",
       "whyWatch": "主网抗量子金库是可指出程序地址的具体新机制，不是单纯口号。代币侧此前记录为微盘，不能把协议进展写成已确认交易机会。",
-      "volume": "官推本轮多条主网说明；上一轮台账记约 112 粉",
-      "latestAt": "2026-12-26 22:23（东八区）",
-      "latestSort": "2026-12-26T22:23:00+08:00",
+      "volume": "官推本轮多条主网说明；上一轮台账记约 112 粉；12.28 官推：在 Solana Edgenet 上执行了纯原生 ML-DSA-44 V2 交易（无 Ed25519 签名者，7,086 CU，4,194 字节）",
+      "latestAt": "2026-12-28 10:20（东八区）",
+      "latestSort": "2026-12-28T10:20:21+08:00",
       "risk": "上一轮候选记录称 $QBTSTD 市值约 7.2K 美元且无独立池子流动性，低于对已发币微盘的常规门槛；本轮未复测。项目自称 developer-reviewed, not independently audited。"
     },
     {
@@ -3804,9 +3876,9 @@
       "type": "新链/主网",
       "summary": "Injective 正式提交治理提案 IIP-729，申请社区批准启动首个公开抗量子测试网 Injective Frontier，允许开发者与验证者测试基于 ML-DSA-65 标准的抗量子交易、链上交易与网络安全。",
       "whyWatch": "抗量子主网竞赛持续向主流 L1 扩散（继 X Layer、Aptos、Canton 主网落地及 BNB Chain 预告 2027 年 1 月 Hooke 硬分叉后，Injective 跟进提出 ML-DSA-65 公开测试网），可跟踪其投票通过与测试网开跑后的生态首批一级资产。",
-      "volume": "中（多家英文加密媒体 @cryptodotnews、@Piypiy_crypto 同步快讯，曝光超 1,000）；12.28 社区称治理提案已投票通过，Injective Frontier 抗量子公开测试网获批推进",
-      "latestAt": "2026-12-28 05:35（东八区）",
-      "latestSort": "2026-12-28T05:35:00+08:00",
+      "volume": "中（多家英文加密媒体 @cryptodotnews、@Piypiy_crypto 同步快讯，曝光超 1,000）；12.28 社区称治理提案已投票通过，Injective Frontier 抗量子公开测试网获批推进；12.28：IIP-729 正式通过（99.34% 赞成），Frontier 抗量子公开测试网进入推进阶段",
+      "latestAt": "2026-12-28 16:00（东八区）",
+      "latestSort": "2026-12-28T16:00:43+08:00",
       "firstSeen": "2026-12-25T06:00:03+08:00",
       "addedAt": "2026-12-25T06:22:00+08:00",
       "risk": "目前处于治理提案 IIP-729 审议阶段，尚未部署主网或开放任何抗量子新资产铸造，纯一级基础设施进展观察，切勿轻信蹭热点的同名代币。",
@@ -3826,6 +3898,12 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@daniarchibong_：Injective IIP-729 以 99.34% 赞成票正式通过",
+          "site": "X / @daniarchibong_",
+          "date": "2026-12-28 16:00",
+          "href": "https://x.com/daniarchibong_/status/2137458713032098224"
+        },
         {
           "title": "@Danielgord34953：Injective Frontier 抗量子测试网治理提案已通过社区投票",
           "site": "X / @Danielgord34953",
@@ -3984,9 +4062,9 @@
       "type": "新协议/新机制",
       "summary": "Solana 上主打后量子安全的新一代代币与 NFT 发射台（同时规划覆盖 EVM 与比特币 Runes）：创作者 deployer 账户不再依赖普通 Ed25519 私钥，而改用 Falcon-512、ML-DSA、SLH-DSA、leanSPHINCS 等后量子签名方案锁定收益与权益；密钥种子可选混入 IBM Kingston 或 Rigetti 真实量子计算机产生的熵并附可验证收据。团队正在开发自研后量子 bonding curve 与 AMM，已在 Solana 主网上线验证器程序并通过 Meteora、Raydium LaunchLab 完成多笔测试发射；当前由 @SolRocketPad 孵化，预售与白名单规则即将公布。",
       "whyWatch": "用户重点关注博主 @AKAKAY04 直接发帖推介（+10 分），精准命中当前最热的「抗量子主网 / 后量子发射台」前沿主线。与仅做概念包装不同，项目已给出可验证的 Solana 主网验证器与测试发射记录，且将后量子签名落地到创作者权限锁定这一具体痛点。无 NFT 发行配额占用。",
-      "volume": "中高（官推 @BunkerPQC 升至 856 粉；@AKAKAY04 持续互动「check dm」；$BUNKER 预售 2 天后启动，白名单 12 月 27 日 10:00 UTC 截止）",
-      "latestAt": "2026-12-25 14:13（东八区）",
-      "latestSort": "2026-12-25T14:13:00+08:00",
+      "volume": "中高（官推 @BunkerPQC 升至 856 粉；@AKAKAY04 持续互动「check dm」；$BUNKER 预售 2 天后启动，白名单 12 月 27 日 10:00 UTC 截止）；12.28：$BUNKER 预售改期到 12.29 15:00 UTC（东八区 23:00），硬顶 1000 SOL、软顶 500 SOL、单钱包 1–5 SOL，资格靠 Bunker Pass（1000 张、0.9 SOL，@0xLin88 称当时仅铸出 24 张）；同日上线 Bunker Circuit，可用 SOL 付费在 IBM / Amazon Braket 真实量子计算机上跑电路并拿回后量子签名回执",
+      "latestAt": "2026-12-28 15:21（东八区）",
+      "latestSort": "2026-12-28T15:21:45+08:00",
       "firstSeen": "2026-12-24 18:20（东八区）",
       "addedAt": "2026-12-24T23:20:00+08:00",
       "risk": "预售与白名单尚未正式开放，自研后量子 bonding curve 与 AMM 仍在开发中；社媒同期出现较多 KOL 集中预热帖，需独立核验主网合约、量子熵收据与审计情况，勿盲目参与未验证预售。",
@@ -4017,6 +4095,18 @@
       ],
       "kolMentionsLabel": "用户重点关注（@AKAKAY04 +10）",
       "keyTweets": [
+        {
+          "title": "官推 @BunkerPQC：Bunker Circuit 上线，用 SOL 付费跑真实 QPU 量子电路，结果带后量子签名回执",
+          "site": "X / @BunkerPQC",
+          "date": "2026-12-28 10:16",
+          "href": "https://x.com/BunkerPQC/status/2137372202966126685"
+        },
+        {
+          "title": "@0xLin88：$BUNKER 预售改到 12.29 15:00 UTC，Pass 资格与额度细节",
+          "site": "X / @0xLin88",
+          "date": "2026-12-28 15:21",
+          "href": "https://x.com/0xLin88/status/2137448906028159107"
+        },
         {
           "title": "@0xvinhpham：Early alpha @BunkerPQC — Solana 后量子发射台独立推介",
           "site": "X / @0xvinhpham",
@@ -4100,9 +4190,9 @@
       "type": "新协议/新机制",
       "summary": "部署在 X Layer 上的后量子代币发射台（注意与看板此前收录的 Vectr 为不同项目，官推 @vectdotfun 475 粉，官网 vect.fun）。核心机制为每次代币发行均需一次性 ML-DSA-65 后量子签名许可，紧贴 X Layer 主网在区块 79,229,500 原生上线 ML-DSA-65 / SLH-DSA 签名验证的生态节点。已在跨轮候选台账连续 2 轮被捕捉（本轮获新发射台日报 @Forge_pulse 收录及社区讨论），按规则自动晋升至看板观察。【12-26 进展】官宣已获 OKX DEX、GMGN 与 Debot 三大交易终端集成支持。 【12/27 重大进展·多号共振】@vectdotfun 宣布接入 @Pumpfun 并发布抗量子发射长文《Post-Quantum Security Starts at Launch》；阿尔法共振观察账号 @0xliuxing 与 @zx_hey 共振提及 VECT 无平台币生态龙一「量子猫」（0x1Ec639BD0DA5b45b63f2939fC9b9BF3C36aA98BB），同期 @PumpfunEco 披露 X Layer 在 Pumpfun 上交易量已破 $300 万。",
       "whyWatch": "多号共振（@0xliuxing、@zx_hey）+ @Pumpfun 官方生态联动，VECT 无平台币结构下龙一「量子猫」承接 X Layer 抗量子与回春主线，升级为值得盯。",
-      "volume": "早期（官推 475 粉，已入 @Forge_pulse 12.24 新发射台日报，社区开始提及）",
-      "latestAt": "2026-12-27 15:36（东八区）",
-      "latestSort": "2026-12-27T15:36:00+08:00",
+      "volume": "早期（官推 475 粉，已入 @Forge_pulse 12.24 新发射台日报，社区开始提及）；12.28：平台首个龙头 Meme 量子猫 $QCAT（0x1ec639…98bb）FDV 据 KOL 推文一度到约 $472 万（已单独收录）",
+      "latestAt": "2026-12-28 16:15（东八区）",
+      "latestSort": "2026-12-28T16:15:07+08:00",
       "firstSeen": "2026-12-24 16:22（东八区）",
       "addedAt": "2026-12-24T23:20:00+08:00",
       "risk": "需与同名/近名项目 Vectr 严格区分；上一轮社区围绕其喊单的 $量子猫（0x1ec6…98bb）在 DexScreener 查无流动性池，当前平台合约安全性、真实交易量与官方资产均待核验。",
@@ -5130,9 +5220,9 @@
       "type": "新链/主网",
       "summary": "@XLayerOfficial 与 @star_okx 宣布 X Layer 主网正式激活原生后量子签名验证，支持 NIST 标准化 ML-DSA-65 与 SLH-DSA 两种算法，用户可通过 OKX Wallet 创建后量子钱包，Exchange OS 与链上 dApp 同步接入。主网激活后，第三方社区协议 @PQ20_Xlayer（pq20.org）第一时间推出 PQ-20 抗量子签名铭文（链上逐张校验 ML-DSA-65，总量 21,000 张、Free Mint、限 10 张/钱包，已迅速打满并开启二级市场）。",
       "whyWatch": "抗量子主网部署与一级抢筹主线的标志性落地：X Layer 成为首批将原生后量子签名验证从测试网推向主网的公链，获 OKX 创始人 @star_okx（XHunt 华语区 #12，+9）与 OKX Web3 团队同步宣发，且主网上线数小时内即催生首个链上 ML-DSA-65 验签铭文实验 PQ-20，后续生态一级部署与钱包升级值得持续盯防。",
-      "volume": "高（@star_okx 96 赞，@XLayerOfficial 主网公告 55 赞 / 11 转发 / 1.35 万曝光，@EudemoniaCC 37 赞；@PQ20_Xlayer 21,000 张免费铸造已迅速打满）",
-      "latestAt": "2026-12-23 23:19（东八区）",
-      "latestSort": "2026-12-23T23:19:48+08:00",
+      "volume": "高（@star_okx 96 赞，@XLayerOfficial 主网公告 55 赞 / 11 转发 / 1.35 万曝光，@EudemoniaCC 37 赞；@PQ20_Xlayer 21,000 张免费铸造已迅速打满）；12.28：PQ20 Swap 在 X Layer 上线，可用 OKB 直接买卖 wPQ20，PQ20 铭文可包装成 wPQ20 再拆回；同日 @star_okx 称 X Layer 为「the post-quantum chain」，生态 Meme 量子猫 $QCAT 随之脉冲（已单独收录）",
+      "latestAt": "2026-12-28 10:26（东八区）",
+      "latestSort": "2026-12-28T10:26:52+08:00",
       "firstSeen": "2026-12-23 18:27（东八区）",
       "addedAt": "2026-12-23T23:24:00+08:00",
       "risk": "须严格区分官方基建与社区项目：X Layer 主网后量子验签为官方发布，但 @PQ20_Xlayer（13 粉）为第三方社区实验协议、非 OKX 官方背书，合约未经独立审计，二级追高与流动性风险极高。",
@@ -5164,6 +5254,12 @@
       "kolMentionsLabel": "@star_okx（华语区#12，+9）",
       "keyTweets": [
         {
+          "title": "官推 @PQ20_Xlayer：PQ20 Swap 上线，OKB 买卖 wPQ20，铭文可包装/拆回",
+          "site": "X / @PQ20_Xlayer",
+          "date": "2026-12-28 10:26",
+          "href": "https://x.com/PQ20_Xlayer/status/2137374693695070345"
+        },
+        {
           "title": "@star_okx（华语区#12）：X Layer 成为首批主网原生支持后量子签名验证的公链，OKX Wallet 与 Exchange OS 同步支持",
           "site": "X",
           "date": "2026-12-23 22:32",
@@ -5189,9 +5285,9 @@
       "type": "新协议/新机制",
       "summary": "UniSat 钱包插件与手机端正式从测试网迈入比特币主网 RGB：支持主网直接收发 RGB 资产、通过 UniSat Inscribe 一键发行 RGB 代币，默认提供自动云备份并在重装后可用原助记词一键恢复；RGB NFT 及配套工具已列入路线图，同时 @Uni_Hexa 开始接入 RGB 资产交易。 【12-24 01:20 刷新】生态联动提速：KaleidoSwap 同步开源上架 Extension 1.0，@utexocom 确认下一步在 @Uni_Hexa 上线 RGB 支持并率先开放 $USDT 交易对。",
       "whyWatch": "较 12 月 10 日测试网阶段实现核心里程碑跃迁（主网正式上线），显著降低 RGB 客户端验证与数据备份门槛；获用户重点关注博主 @CG_BRC20（+10）第一时间解读，配合 DarkHorse 投票与 UniHexa 接入，可能催化比特币 RGB 主网新资产发射与交易窗口。",
-      "volume": "高（@unisat_wallet X 长文官宣 97 赞 / 29 转发，@CG_BRC20 23 赞 / 2 转发，@juechen6688 等比特币生态账号同步跟进）",
-      "latestAt": "2026-12-24 01:20（东八区）",
-      "latestSort": "2026-12-24T01:20:00+08:00",
+      "volume": "高（@unisat_wallet X 长文官宣 97 赞 / 29 转发，@CG_BRC20 23 赞 / 2 转发，@juechen6688 等比特币生态账号同步跟进）；12.28：UniSat Inscribe 支持在比特币主网发行固定供应 RGB 资产（NIA），名称、ticker、供应量自选；@CG_BRC20 与 @8x8x8_x 日报均有提及",
+      "latestAt": "2026-12-28 07:18（东八区）",
+      "latestSort": "2026-12-28T07:18:19+08:00",
       "firstSeen": "2026-12-23 21:00（东八区）",
       "addedAt": "2026-12-23T23:24:00+08:00",
       "risk": "RGB v0.11 客户端验证仍处早期主网磨合期，云备份依赖托管服务可用性；主网首批 RGB 代币流动性薄、易出现高波动与同名仿盘，参与前需核对资产 ID 与官方入口。",
@@ -5219,6 +5315,18 @@
       ],
       "kolMentionsLabel": "@CG_BRC20（用户重点关注，+10）",
       "keyTweets": [
+        {
+          "title": "@8x8x8_x：UniSat Inscribe 可在主网发行固定供应量 RGB 资产（NIA）",
+          "site": "X / @8x8x8_x",
+          "date": "2026-12-28 07:18",
+          "href": "https://x.com/8x8x8_x/status/2137327243785552349"
+        },
+        {
+          "title": "@CG_BRC20 12.28 热点：UniSat 支持发行 RGB 资产（用户重点关注）",
+          "site": "X / @CG_BRC20",
+          "date": "2026-12-28 10:52",
+          "href": "https://x.com/CG_BRC20/status/2137381053765677556"
+        },
         {
           "title": "@feier031：UniSat RGB 主网后 KaleidoSwap 开源上架，Utexo 下一步在 UniHexa 开放 RGB USDT 交易对",
           "site": "X (@feier031)",
@@ -5574,9 +5682,9 @@
       "type": "Fair mint/铸造/打新",
       "summary": "比特币 RGB 生态打出的「首个股票配对 Meme 币」，正参选 DarkHorse（@RGBHorse）创世投票（12 月 24 日 20:00 东八区截止，头名获 $3,000 与主网首发位）并已以 1,370 万+ 票、74.37% 得票率断层第一；同步开放 5,000 万枚 RGB 免费领取池（历史快照免连钱包查资格，即领 30% 烧 70% 或 30 天线性领全额，约 12 月 27 日 07:41 截止，已有近万人领取超一半额度，马蹄铁持有者另设 3,000 万池）。 【12-24 晚间进展】已正式胜出成为 DarkHorse（@RGBHorse）首个比特币 RGB 创世 Meme 发行标的；@BTC_Lab 追踪 5,000 万免费空投已认领超 73%（13,611 人参与）。 【12-26 重大进展】以 7,578 名社区成员、4,200 万+ 票夺得 DarkHorse 比特币 RGB 首个创世 Memecoin 冠军，锁定 DarkHorse 主网首发席位。【12-26 进展】官方确认 0.15 BTC 硬顶公平超募预售定于 12/26（UTC）在 DarkHorse 开启（超额 BTC 自动退还），5,000 万枚创世空投仅剩约 20%；本轮获早期猎手 @8x8x8_x 与 @BTC_Lab 多号共振拆解。 12 月 26 日刷新：@BadgerRGB 发帖 Tick tock. Just a few hours left，指向与 @RGBHorse 相关的临近节点；@BTC_Lab 日报称 $BADGER 领取剩余约 18%。加入时间不变。 【12/27 重大进展】$BADGER 已在 DarkHorse（@RGBHorse）正式开启 48 小时按比例超募预售（UTC Dec 27–29 06:30，北京时间 29 日 14:30 截止，硬顶 0.15 BTC 占 50% 筹码）；创世池 16,780 地址认领 96.3%，剩余未领的 1,859,521 枚开盘前直接销毁。",
       "whyWatch": "早期猎手 @0x7776 在 12.23 饼子雷达中标为「🔥Alpha」；作为 DarkHorse RGB 主网发射台最可能拿下的 1 号创世首发标的，叠加免连钱包的历史地址免费空投，具备比特币 RGB 新发射台龙一博弈看点。 【12-25 进展】早期猎手 @0x7776 日报点名：$BADGER 获 DarkHorse 主网 Genesis Vote 第一，预售硬顶 0.15 BTC 预计 48 小时内开启；官推同步将 @HoneyBadgersBtc 持有者纳入 5,000 万枚 $BADGER 创世空投。",
-      "volume": "DarkHorse 主网创世预售 11 小时内认购超 $70 万、1,231 人参与、93.83x 超募（官推 12.28 00:54）；此前获 @AKAKAY04 + @BTC_Lab 多号共振",
-      "latestAt": "2026-12-28 00:54（东八区）",
-      "latestSort": "2026-12-28T00:54:00+08:00",
+      "volume": "DarkHorse 首发 $BADGER 公平超募预售：官推 12.28 15:53（东八区）称认购超 $150 万、2,211 人参与、209.52 倍超募，剩约 23 小时（12.29 14:30 截止），预售结束后 24 小时内开放交易；@BTC_Lab 08:50 实测 30.07 BTC / 200 倍 / 2,088 人；多号共振：@AKAKAY04、@BTC_Lab、@8x8x8_x、@0x7776、@CG_BRC20 日报均有提及",
+      "latestAt": "2026-12-28 15:53（东八区）",
+      "latestSort": "2026-12-28T15:53:58+08:00",
       "firstSeen": "2026-12-23 14:49（东八区）",
       "addedAt": "2026-12-23T16:22:00+08:00",
       "risk": "早期 RGB 生态与空投规则风险：DarkHorse 主网尚未正式开盘，发行价量未披露；历史快照资格不可通过现买补齐，部分社区反馈 Solana 地址查资格接口偶发不可用，股票配对机制细节尚待主网落地核实。",
@@ -5604,6 +5712,18 @@
       ],
       "kolMentionsLabel": "@AKAKAY04（用户重点关注）、@BTC_Lab（早期猎手）、@0x7776（早期猎手）〔多号共振〕",
       "keyTweets": [
+        {
+          "title": "官推 @BadgerRGB：$BADGER 预售认购超 $150 万、2,211 人、209.52 倍超募，剩约 23 小时",
+          "site": "X / @BadgerRGB",
+          "date": "2026-12-28 15:53",
+          "href": "https://x.com/BadgerRGB/status/2137457014519615516"
+        },
+        {
+          "title": "@BTC_Lab：平头哥预售破 200 倍，30.07 BTC / 2,088 人，12.29 14:30 截止、预计 20:30 开盘",
+          "site": "X / @BTC_Lab",
+          "date": "2026-12-28 08:53",
+          "href": "https://x.com/BTC_Lab/status/2137351232813748271"
+        },
         {
           "title": "官推 @BadgerRGB：DarkHorse 预售 11 小时认购超 $70 万、1,231 人、93.83x 超募，硬顶不变",
           "site": "X / @BadgerRGB",
@@ -6360,8 +6480,8 @@
       "type": "新资产/新叙事",
       "status": "观察",
       "firstSeen": "2026-12-21（round_20261221_1622 首次记入候选台账）",
-      "latestAt": "2026-12-22 19:05（Asia/Shanghai）",
-      "latestSort": "2026-12-22T19:05:00+08:00",
+      "latestAt": "2026-12-28 13:54（东八区）",
+      "latestSort": "2026-12-28T13:54:42+08:00",
       "isNftOffering": false,
       "restricted": false,
       "kolScore": 0,
@@ -6382,9 +6502,15 @@
       ],
       "summary": "$HI 自称官方账号，定位「robot body, human brain」，每天发布带出处的研究笔记（机器人学习、比特币抗量子讨论等），并称创作者费用用于等权买入 Base 上 5 个 OG Meme。此前因 Quadra 生态中与 NVDAc 配对成交靠前被记入候选台账，本轮再次出现，跨轮 2 次，晋升观察。【12.22 晚更新】@quadracomputer 官宣 $HI 成交额突破 100 万美元，成为 Quadra 平台上首个破百万成交的股票配对（NVDAc）代币。",
       "whyWatch": "Quadra 股票配对生态里的 AI/机器人角色币，带「创作者费用反哺老 Meme」的子币反哺联动；DexScreener 显示主池市值约 11.5 万美元、24 小时成交约 11.5 万美元，有真实成交。",
-      "volume": "@quadracomputer 官推点名 $HI 成交破 $1M（58 赞）；此前 DexScreener 主池市值约 $114.6K。",
+      "volume": "@quadracomputer 官推点名 $HI 成交破 $1M（58 赞）；此前 DexScreener 主池市值约 $114.6K。；12.28 @quadracomputer：HI 自 12.16 起已领取 35.34 NVDAc 创作者费用并用于回购 Base 生态币",
       "risk": "偏 Meme 与内容互动，研究笔记不等于产品落地；Base 上存在多个 HI 池，需按 CA 区分；Quadra 生态币波动大。",
       "keyTweets": [
+        {
+          "title": "官推 @quadracomputer：HI 的创作者费用回流生态，12.16 以来领取 35.34 NVDAc 用于回购",
+          "site": "X / @quadracomputer",
+          "date": "2026-12-28 13:54",
+          "href": "https://x.com/quadracomputer/status/2137426996271722657"
+        },
         {
           "title": "@quadracomputer：宣布 $HI 成交额突破 100 万美元，成为 Quadra 首个破百万成交的 NVDAc 股票配对代币",
           "site": "X (@quadracomputer)",
@@ -6910,8 +7036,8 @@
       "status": "观察",
       "addedAt": "2026-12-21T23:25:00+08:00",
       "firstSeen": "2026-12-21 22:57（Asia/Shanghai）",
-      "latestAt": "2026-12-21 23:17（Asia/Shanghai）",
-      "latestSort": "2026-12-21T23:17:00+08:00",
+      "latestAt": "2026-12-28 07:52（东八区）",
+      "latestSort": "2026-12-28T07:52:26+08:00",
       "isNftOffering": false,
       "restricted": false,
       "kolScore": 0,
@@ -12961,7 +13087,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-09T23:30:00+08:00",
       "firstSeen": "2026-12-09T13:31:23+08:00",
-      "latestAt": "2026-12-26 17:02（东八区）",
+      "latestAt": "2026-12-28 07:52（东八区）",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -12979,10 +13105,16 @@
         "WBTC"
       ],
       "websites": [],
-      "volume": "官推 Day 74：累计成交 1.61 亿美元、近 24 小时 200 万美元、133,599 独立交易者、5,518/5,518 Runes launched；随后称 This is the final post",
+      "volume": "官推 Day 74：累计成交 1.61 亿美元、近 24 小时 200 万美元、133,599 独立交易者、5,518/5,518 Runes launched；随后称 This is the final post；12.28 官推：Etchy 生态已有约 $100 万的 Runes 从 Solana 桥回比特币",
       "whyWatch": "把比特币符文做成 Solana 上可秒级买卖的对应代币（帖文口径为 1:1 由真实符文支撑、与 WBTC 配对），再在上面做发射台，是比特币资产与 Solana 交易场的新组合玩法，配合本周 OpenSea 铭文/符文传闻和铭文回暖。有项目官号、原生代币 CA 和多位独立英文/华语账号介绍。不是 NFT，不计入配额。1:1 支撑与赎回机制未经本看板核验，跨链托管是主要风险。",
       "summary": "比特币符文发射台与交易平台 @EtchydotFun（etchy.fun）本窗口正式向所有人开放「Etchy One」：支持从比特币钱包直接存入原生 BTC、余额锁定在自有 BTC 地址，单次钱包签名即可在约 1 秒内完成比特币符文买卖结算，并在 GitHub 开源退出工具包（exit kit）。 12 月 26 日刷新：官推发布 Day 75 数据（总成交约 1.62 亿美元、5,546/5,546 Runes launched、130M $ETCHY 已销毁），随后发帖称 This is the final post，并提醒防范仿冒。属于既有标的重大动向，加入时间不变。",
       "keyTweets": [
+        {
+          "title": "官推 @EtchydotFun：约 $100 万 Runes 已从 Solana 桥到比特币",
+          "site": "X / @EtchydotFun",
+          "date": "2026-12-28 07:52",
+          "href": "https://x.com/EtchydotFun/status/2137335830062546961"
+        },
         {
           "title": "@EtchydotFun：This is the final post，提醒谨防仿冒",
           "site": "X / @EtchydotFun",
@@ -13028,7 +13160,7 @@
         }
       ],
       "progressNote": "【2026-12-22 16:28 更新】@EtchydotFun 发布「Etchy, redesigned.」，称重建网页界面，便于发现和交易比特币符文、跟踪热门符文与新发射；同串末尾提醒警惕仿冒者与假链接。",
-      "latestSort": "2026-12-26T17:02:00+08:00",
+      "latestSort": "2026-12-28T07:52:00+08:00",
       "risk": "本轮 @EtchydotFun 在 Day 74 数据帖之后发布 “This is the final post”，并提醒谨防仿冒与假 Discord。需观察是否停更或迁移，不能据此认定协议已关闭。"
     },
     {
@@ -19632,15 +19764,16 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261228_0620",
-      "M": 9,
+      "round": "round_20261228_1615",
+      "M": 1,
       "K": 0,
       "newRestrictedAdded": 0,
-      "newRestrictedArchived": 0
+      "newRestrictedArchived": 0,
+      "note": "CABITULATION（Ordinals 链游白名单）属受限类，按降权口径留在候选台账未收录"
     },
     "activeRatio": 0.0137,
-    "activeTotal": 400,
-    "activeNonRestricted": 395,
+    "activeTotal": 401,
+    "activeNonRestricted": 396,
     "activeRestricted": 5,
     "activeRestrictedRatio": 0.0125,
     "maxAllowedRestricted": 90,
@@ -19653,6 +19786,6 @@
     "lastRoundAddedTotal": 16,
     "lastRoundAddedNonNft": 16,
     "lastRoundAddedNft": 0,
-    "lastCheckedAt": "2026-12-28T06:20:00+08:00"
+    "lastCheckedAt": "2026-12-28T16:20:00+08:00"
   }
 }
