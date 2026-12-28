@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T16:20:00+08:00",
-  "dataCutoffAt": "2026-12-28T16:20:00+08:00",
+  "updatedAt": "2026-12-28T23:20:00+08:00",
+  "dataCutoffAt": "2026-12-28T23:20:00+08:00",
   "nftQuota": {
     "updatedAt": "2026-12-28T16:20:00+08:00",
     "dataCutoffAt": "2026-12-28T16:20:00+08:00",
@@ -97,7 +97,7 @@
     ]
   },
   "builderAndLaunchpadWatchlist": {
-    "updatedAt": "2026-12-28T16:20:00+08:00",
+    "updatedAt": "2026-12-28T23:20:00+08:00",
     "label": "一线构建者与新发射台直拉",
     "combinedOrQuery": true,
     "dynamicExpand": true,
@@ -267,7 +267,12 @@
       "sizedotfun",
       "tryruneball",
       "OnEchoFun",
-      "cas20fun"
+      "cas20fun",
+      "Equity_Q",
+      "PalantiusApp",
+      "moona_launch",
+      "VigilumNetwork",
+      "GalaxySwapLabs"
     ],
     "rule": "每次运行用合并 OR 查询直拉上述构建者与新发射台自上次检查以来的新帖；发现新的高潜发射台或硬核构建者账号时动态追加进此列表。"
   },
