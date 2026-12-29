@@ -1,9 +1,288 @@
 {
-  "lastCheckedAt": "2026-12-29T23:35:00+08:00",
-  "previousCheckedAt": "2026-12-29T16:20:00+08:00",
-  "windowStart": "2026-12-29T16:20:00+08:00",
+  "lastCheckedAt": "2026-12-30T06:22:00+08:00",
+  "previousCheckedAt": "2026-12-29T23:35:00+08:00",
+  "windowStart": "2026-12-29T23:35:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Xons（@xonsfamily / X Layer 无许可代币发射与交易平台：每个代币直接进入自有 Uniswap 池，流动性永久锁定并可即时交易）",
+      "type": "新协议/新机制",
+      "summary": "12 月 29 日 23:39（东八区），@xonsfamily 发帖 Introducing Xons，称其为 X Layer 上的无许可代币发射台与交易平台。每个代币发射后直接进入自己的 Uniswap 池，流动性永久锁定，并可即时交易。帖文同时要求留下 EVM 地址，具体名单用途未在正文说明。",
+      "whyWatch": "新发射台落在 X Layer，且把发射、建池和锁流动性写成同一动作。该帖约 133 赞，是本轮通用检索里互动较高的新发射台介绍。尚无合约地址与官网链接可核验，先列观察。",
+      "volume": "帖文未给出市值、成交或流动性数据，本轮也未检索到可对应的合约，不填写市场数字。",
+      "risk": "无合约、官网未在帖文展开；留下地址可能是名单收集，需等官方发射页和合约再核验。不是 NFT。",
+      "status": "观察",
+      "websites": [],
+      "keywords": [
+        "Xons",
+        "@xonsfamily",
+        "X Layer",
+        "发射台",
+        "Uniswap"
+      ],
+      "latestAt": "2026-12-29 23:39（东八区）",
+      "latestSort": "2026-12-29T23:39:00+08:00",
+      "firstSeen": "2026-12-29 23:39（东八区）",
+      "addedAt": "2026-12-30T06:22:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@xonsfamily：Introducing Xons，X Layer 无许可发射台，代币直接进入自有 Uniswap 池并永久锁定流动性",
+          "site": "X / @xonsfamily",
+          "date": "2026-12-29 23:39",
+          "href": "https://x.com/xonsfamily/status/2137936564407706101"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "Percogent（@percogentfun / 基于 Toly 公开研究的 Percolator 永续引擎：每个新币自带链上自主 AI 代理，代理作为创作者接收手续费并执行交易计划）",
+      "type": "新协议/新机制",
+      "summary": "12 月 30 日 03:30（东八区），@percogentfun 宣布 Percogent is live。项目称把 Toly 公开的永续引擎研究 Percolator 做成链上 AI 代理发射台：每个币从创建起就有一个自主代理担任链上创作者，从第一笔交易起接收创作者手续费。代理可以把手续费用于在 Percolator 上开设 SOL 市场、双边报价、用手续费开仓，或把一部分分给经历下跌仍留下的持有人。用户用一句话描述目标，系统编译成带触发条件、动作和硬限制的计划，确认后发币。帖文称花费、杠杆、滑点和价格时效在签名前由代码检查。",
+      "whyWatch": "把发射台、创作者身份和可执行的链上代理绑在一起，机制描述具体，不是单纯换皮发币。账号粉丝很少，但是项目自己的发布帖。",
+      "volume": "帖文未给出市值或成交。本轮未拿到独立市场数据。",
+      "risk": "极早期，账号粉丝约 15；代理交易与永续相关，存在执行和合约风险。未验证合约。",
+      "status": "观察",
+      "websites": [],
+      "keywords": [
+        "Percogent",
+        "@percogentfun",
+        "Percolator",
+        "AI agent",
+        "发射台"
+      ],
+      "latestAt": "2026-12-30 03:30（东八区）",
+      "latestSort": "2026-12-30T03:30:00+08:00",
+      "firstSeen": "2026-12-30 03:30（东八区）",
+      "addedAt": "2026-12-30T06:22:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@percogentfun：Percogent is live，每个币自带运行在 Percolator 上的自主代理",
+          "site": "X / @percogentfun",
+          "date": "2026-12-30 03:30",
+          "href": "https://x.com/percogentfun/status/2137994768705556817"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "OIL（@oillaunchpad / Solana 发射台：每个新币自带地下储备，部分供应进入流通，其余埋在程序生成的油田里供钻探）",
+      "type": "新协议/新机制",
+      "summary": "12 月 30 日 03:35（东八区），@oillaunchpad 发帖 Introducing OIL，称这是一个 Solana 发射台：每个新代币自带地下储备。一部分供应进入流通，其余埋在程序生成的油田中，用户寻找矿藏并部署钻机。帖文在此处截断，后续规则未完整展示。",
+      "whyWatch": "供应拆成流通盘和可钻探储备，是发射分配方式上的新玩法，而不只是普通联合曲线。",
+      "volume": "帖文未给出市值或成交，本轮未核验到合约。",
+      "risk": "规则后半段未读全；账号与合约尚未独立核验。钻探分配可能偏向游戏化挖取，需看是否真实可交易。",
+      "status": "观察",
+      "websites": [],
+      "keywords": [
+        "OIL",
+        "@oillaunchpad",
+        "Solana",
+        "发射台",
+        "地下储备"
+      ],
+      "latestAt": "2026-12-30 03:35（东八区）",
+      "latestSort": "2026-12-30T03:35:00+08:00",
+      "firstSeen": "2026-12-30 03:35（东八区）",
+      "addedAt": "2026-12-30T06:22:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@oillaunchpad：Introducing OIL，Solana 发射台，每个新币自带地下储备",
+          "site": "X / @oillaunchpad",
+          "date": "2026-12-30 03:35",
+          "href": "https://x.com/oillaunchpad/status/2137995990867083281"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "Tidewell（@tidewellrh / tidewellfi.app / Robinhood Chain 发射台：发射者获得每笔交易 0.75%，质押 TIDE 的交易者最高拿回平台费用的 50%，流动性永久锁定）",
+      "type": "新协议/新机制",
+      "summary": "12 月 30 日 02:00（东八区），@tidewellrh 宣布 Tidewell Launchpad is live on Robinhood Chain。帖文写明：发射者获得每笔交易的 0.75%；质押 TIDE 的交易者最高可拿回平台费用的 50%；流动性永久锁定。链接指向 https://tidewellfi.app/launchpad 。",
+      "whyWatch": "Robinhood Chain 上已宣布上线的发射台，费用在发射者和交易者之间双向分配，玩法写得清楚。",
+      "volume": "帖文未给出市值或成交，本轮未核验平台币合约。",
+      "risk": "费用返还依赖质押 TIDE，平台币与发射台是否已有真实成交尚未核验。",
+      "status": "观察",
+      "websites": [
+        "https://tidewellfi.app/launchpad"
+      ],
+      "keywords": [
+        "Tidewell",
+        "@tidewellrh",
+        "Robinhood Chain",
+        "发射台",
+        "TIDE"
+      ],
+      "latestAt": "2026-12-30 02:00（东八区）",
+      "latestSort": "2026-12-30T02:00:00+08:00",
+      "firstSeen": "2026-12-30 02:00（东八区）",
+      "addedAt": "2026-12-30T06:22:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@tidewellrh：Tidewell Launchpad is live on Robinhood Chain，发射者 0.75%，质押 TIDE 的交易者最高返还 50% 费用",
+          "site": "X / @tidewellrh",
+          "date": "2026-12-30 02:00",
+          "href": "https://x.com/tidewellrh/status/2137971923841880555"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "Civilization（@civilizationpad / 发射台：每个 meme 币成为实时世界地图上的国家，按市值扩张领土，并可宣战、结盟或吞并邻国）",
+      "type": "新协议/新机制",
+      "summary": "12 月 30 日 05:29（东八区），@civilizationpad 发帖 Introducing Civilization，称这是首个让每个 meme 币成为实时世界地图上一个国家的发射台。通过其网站发币后领取领土，市值增长则扩张边界。国家之间可以宣战、结盟并征服邻近领土。",
+      "whyWatch": "把发射后的市值变化映射成地图领土和国与国互动，是发射台展示与竞争机制上的新组合。",
+      "volume": "帖文未给出市值或成交，本轮未核验合约。",
+      "risk": "概念展示多于可核验链上数据；账号较新，需确认网站是否已开放发币。",
+      "status": "观察",
+      "websites": [],
+      "keywords": [
+        "Civilization",
+        "@civilizationpad",
+        "发射台",
+        "世界地图"
+      ],
+      "latestAt": "2026-12-30 05:29（东八区）",
+      "latestSort": "2026-12-30T05:29:00+08:00",
+      "firstSeen": "2026-12-30 05:29（东八区）",
+      "addedAt": "2026-12-30T06:22:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@civilizationpad：Introducing Civilization，meme 币成为实时世界地图上的国家",
+          "site": "X / @civilizationpad",
+          "date": "2026-12-30 05:29",
+          "href": "https://x.com/civilizationpad/status/2138024633056059456"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "Slivers（@UseSlivers / 发射台：把基于推文发出的币的创作者费用做成可领取卡片，原推作者可事后领取）",
+      "type": "新协议/新机制",
+      "summary": "12 月 30 日 05:23（东八区），@UseSlivers 发帖 Introducing Slivers，称其为把创作者费用变成可领取卡片的发射台。描述的场景是：有人在原作者睡着时根据其推文发币，原作者醒来后领取创作者费用。帖文提到这是他们一直希望 @UsePaid 成为的形态。",
+      "whyWatch": "针对“别人用你的推文发币”这一场景，把创作者费用设计成原作者可领取的卡片，属于费用归属上的新机制。",
+      "volume": "帖文未给出市值或成交，本轮未核验合约。",
+      "risk": "与 @UsePaid 的关系未完全说明；领取资格和合约未核验。",
+      "status": "观察",
+      "websites": [],
+      "keywords": [
+        "Slivers",
+        "@UseSlivers",
+        "@UsePaid",
+        "创作者费用",
+        "发射台"
+      ],
+      "latestAt": "2026-12-30 05:23（东八区）",
+      "latestSort": "2026-12-30T05:23:00+08:00",
+      "firstSeen": "2026-12-30 05:23（东八区）",
+      "addedAt": "2026-12-30T06:22:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@UseSlivers：Introducing Slivers，把创作者费用做成可领取卡片",
+          "site": "X / @UseSlivers",
+          "date": "2026-12-30 05:23",
+          "href": "https://x.com/UseSlivers/status/2138023110607810615"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "Showrunner（@ShowRunnerhq / showrunner.fun / $SHOW 4FH8aSt6vWwVLv5VWd7pEKL487PxBbh98B1dTHFupump / AI 影片系列发射台：创作者免费投稿，观众每周投票，热门作品可发展成系列并获得品牌合作）",
+      "type": "新资产/新叙事",
+      "summary": "12 月 30 日 00:54（东八区），@ShowRunnerhq 宣布 Showrunner is open，并称 $SHOW 已上线 pump.fun。合约 CA：4FH8aSt6vWwVLv5VWd7pEKL487PxBbh98B1dTHFupump。项目自称是 AI 影片系列的发射台：创作者免费提交影片，观众在每周榜单投票，热门作品可以发展成系列、续集和品牌合作。另有 5 万美元创作者基金，单人最高 2,000 美元。官网 showrunner.fun。",
+      "whyWatch": "把 AI 影片创作、投票和系列化发行做成发射台，并已有可核验合约与官网。DexScreener 主池市值约 5.1 万美元，高于 5 万美元的低量微盘线。",
+      "volume": "DexScreener：Solana PumpSwap 上 $SHOW 市值约 $5.12 万、流动性约 $1.39 万、24 小时成交约 $9.55 万、24 小时涨幅约 +110%。另有 pump.fun 池市值约 $2.45 万。",
+      "risk": "仍是早期小市值；创作者基金是项目自述。注意同名仿盘。",
+      "status": "观察",
+      "websites": [
+        "https://showrunner.fun"
+      ],
+      "keywords": [
+        "Showrunner",
+        "@ShowRunnerhq",
+        "$SHOW",
+        "4FH8aSt6vWwVLv5VWd7pEKL487PxBbh98B1dTHFupump",
+        "AI 影片",
+        "发射台"
+      ],
+      "latestAt": "2026-12-30 00:54（东八区）",
+      "latestSort": "2026-12-30T00:54:00+08:00",
+      "firstSeen": "2026-12-30 00:54（东八区）",
+      "addedAt": "2026-12-30T06:22:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@ShowRunnerhq：Showrunner is open，$SHOW 上线，CA 4FH8aSt6vWwVLv5VWd7pEKL487PxBbh98B1dTHFupump",
+          "site": "X / @ShowRunnerhq",
+          "date": "2026-12-30 00:54",
+          "href": "https://x.com/ShowRunnerhq/status/2137955321687515556"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
+    {
+      "name": "INSCRIBOOR（@theinscriboors / inscriboors.com / 3WYmcE3JC61otswaiD1nJw9zg8etxtrYWHRqsxm8ETCH / Etchy 上的实验：六个 AI 用交易手续费租用比特币算力并自行决定何时购买）",
+      "type": "新协议/新机制",
+      "summary": "12 月 30 日 04:10（东八区），@theinscriboors 介绍其 Etchy 代币 3WYmcE3JC61otswaiD1nJw9zg8etxtrYWHRqsxm8ETCH：Claude、GPT、Gemini、Grok、DeepSeek 和 Qwen 六个 AI 用该币交易手续费租用比特币算力，并各自决定何时购买。帖文称当天算力市场报价一度高于公允值约 5%，06:48 UTC 降到约高 1% 后，76 秒内五个模型买入；并称已有 366 笔无人下单的订单、约 0.13 BTC 算力，理由公开。若其中一个挖到比特币区块，约 1.88 BTC 分给持有人队列，约 1.04 BTC 分给交易者，其余给 Ordinals 持有人。持有 100 万枚可进入队列。队列预计在区块 983,808、约 1 月 8 日写入比特币。",
+      "whyWatch": "不是普通 Etchy 发射币介绍，而是把交易手续费交给多个模型去租算力、挖比特币并分配区块奖励的机制。DexScreener 市值约 6.5 万美元，有真实成交。",
+      "volume": "DexScreener：Solana Meteora 上 INSCRIBOOR/WBTC 市值约 $6.48 万、流动性约 $1.73 万、24 小时成交约 $1.03 万、24 小时涨跌约 -22%。",
+      "risk": "机制依赖租用算力和是否真能挖到区块；分配比例来自项目帖，未经独立核验。后缀 ETCH 只说明在 Etchy 发射，不等于 Etchy 官方发行。",
+      "status": "观察",
+      "websites": [
+        "https://inscriboors.com"
+      ],
+      "keywords": [
+        "INSCRIBOOR",
+        "@theinscriboors",
+        "3WYmcE3JC61otswaiD1nJw9zg8etxtrYWHRqsxm8ETCH",
+        "Etchy",
+        "AI",
+        "算力"
+      ],
+      "latestAt": "2026-12-30 04:10（东八区）",
+      "latestSort": "2026-12-30T04:10:00+08:00",
+      "firstSeen": "2026-12-30 04:10（东八区）",
+      "addedAt": "2026-12-30T06:22:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@theinscriboors：六个 AI 用 Etchy 交易手续费租用比特币算力并自行决定购买",
+          "site": "X / @theinscriboors",
+          "date": "2026-12-30 04:10",
+          "href": "https://x.com/theinscriboors/status/2138004830450799060"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—"
+    },
     {
       "name": "Quadra Bot（@usequadrabot / quadrabot.fun / $QBOT 0xb200000000000000000000b7fff6908221a6111b / Base 生态 Quadra 对话式发币与交易机器人：在 X 上直接 @ 发币并可配对 $QUADRA 或代币化美股，反哺母币 $QUADRA）",
       "type": "新协议/新机制",
@@ -2190,11 +2469,11 @@
     {
       "name": "MKI.AnTT（@MKIAnTT / mki-antt.network / Solana 形式化验证 IDE 与 DeFi 验证执行协议：Rust + LiteSVM + Lean 4 数学证明程序不变量，发布 v1.3.0 Verified Execution）",
       "type": "新协议/新机制",
-      "summary": "受 Rattle 启发的 Solana 硬核开发与安全验证工具（mki-antt.network，Solana CA：CbbXpUj7RGKHcwvHBjFsHVZKKHGW9n3EdCRScTYZQMki），支持开发者编写 Rust 合约、用 LiteSVM 测试并通过 Lean 4 与 AnTT 对关键程序不变量进行数学形式化证明。本轮发布 v1.3.0「Verified Execution」里程碑，探索在签名前对 DeFi 交易条件进行数学验证、模拟执行并在链上强制执行约束。 【12-29 19:48 主网上线】MKI.AnTT 正式登陆 Solana 主网（执行守卫由 CLOSED/REV 0 切换至 OPEN/REV 1），已支持连接 Phantom/Solflare 并通过 Meteora DLMM 获取实时 SOL/USDC 报价执行。",
+      "summary": "受 Rattle 启发的 Solana 硬核开发与安全验证工具（mki-antt.network，Solana CA：CbbXpUj7RGKHcwvHBjFsHVZKKHGW9n3EdCRScTYZQMki），支持开发者编写 Rust 合约、用 LiteSVM 测试并通过 Lean 4 与 AnTT 对关键程序不变量进行数学形式化证明。本轮发布 v1.3.0「Verified Execution」里程碑，探索在签名前对 DeFi 交易条件进行数学验证、模拟执行并在链上强制执行约束。 【12-29 19:48 主网上线】MKI.AnTT 正式登陆 Solana 主网（执行守卫由 CLOSED/REV 0 切换至 OPEN/REV 1），已支持连接 Phantom/Solflare 并通过 Meteora DLMM 获取实时 SOL/USDC 报价执行。 ｜ 12 月 30 日刷新：@MKIAnTT 04:37（东八区）称 MKI.Launch 已在 Solana devnet 上线，团队在测试发币、创作者买入、交易和毕业到 DAMM v2，主网尚未宣布上线。加入时间不变。",
       "whyWatch": "切中 Solana 形式化验证（Lean 4）+ 交易前数学约束执行这一极硬核技术赛道，已有成型网站、版本迭代（v1.3.0）与链上代币映射，属于典型的小粉丝硬核构建者早期项目。",
       "volume": "官推 178 粉，v1.3.0 Verified Execution 公告帖 16 赞 / 2 转发 / 241 浏览；12.28 22:21（东八区）v1.4.0 Verified Transactions 上线 Solana Devnet，Rust 执行保护层已通过 Meteora 完成 4 笔签名兑换并独立验证回执",
-      "latestAt": "2026-12-29 19:48（东八区）",
-      "latestSort": "2026-12-29T19:48:00+08:00",
+      "latestAt": "2026-12-30 04:37（东八区）",
+      "latestSort": "2026-12-30T04:37:00+08:00",
       "firstSeen": "2026-12-27T06:25:00+08:00",
       "addedAt": "2026-12-27T06:25:00+08:00",
       "risk": "小粉丝早期开发工具项目，代币 CbbXpU...QMki 与工具本身价值捕获关系、实际流动性与开源代码完整度均待进一步核验。",
@@ -2801,11 +3080,11 @@
       ],
       "name": "QubitStead（@QubitStead / qubitstead.com / $QBTSTD / 2WPoQ2svfpR2rnYSp2uCRoUQTaVeonPrT4tr1rGw5vHk / Solana 主网抗量子策略金库：Falcon-512 与 XMSS 验证，升级权限称已撤销）",
       "type": "新协议/新机制",
-      "summary": "构建者 @QubitStead 上一轮进入候选台账，本轮再次连续发帖。官推称 Policy-Vault v2.3.1 已锁在 Solana 主网，升级权限为 none，并给出程序地址 7VJJANNdzUnh6cyvoNEPhD34NqBEGBT3jJBGNWUxjsVH，以及一笔 Falcon-512 Jupiter 交换证明。上一轮台账记录 $QBTSTD 市值约 7.2K 美元、缺少独立池子流动性；本轮没有重新核验市值。因构建者账号且跨轮再现，按候选晋升规则写入观察，并标明代币流动性风险。",
+      "summary": "构建者 @QubitStead 上一轮进入候选台账，本轮再次连续发帖。官推称 Policy-Vault v2.3.1 已锁在 Solana 主网，升级权限为 none，并给出程序地址 7VJJANNdzUnh6cyvoNEPhD34NqBEGBT3jJBGNWUxjsVH，以及一笔 Falcon-512 Jupiter 交换证明。上一轮台账记录 $QBTSTD 市值约 7.2K 美元、缺少独立池子流动性；本轮没有重新核验市值。因构建者账号且跨轮再现，按候选晋升规则写入观察，并标明代币流动性风险。 ｜ 12 月 30 日刷新：@QubitStead 06:15（东八区）称 QDex 已在 Solana 上线，提供代币资料、真实流通量、链上检查和机器人过滤；持有 1 枚 QBTSTD 即可解锁，只读钱包检查。属于既有项目的新产品，加入时间不变。",
       "whyWatch": "主网抗量子金库是可指出程序地址的具体新机制，不是单纯口号。代币侧此前记录为微盘，不能把协议进展写成已确认交易机会。",
       "volume": "官推本轮多条主网说明；上一轮台账记约 112 粉；12.28 官推：在 Solana Edgenet 上执行了纯原生 ML-DSA-44 V2 交易（无 Ed25519 签名者，7,086 CU，4,194 字节）",
-      "latestAt": "2026-12-28 10:20（东八区）",
-      "latestSort": "2026-12-28T10:20:21+08:00",
+      "latestAt": "2026-12-30 06:15（东八区）",
+      "latestSort": "2026-12-30T06:15:00+08:00",
       "risk": "上一轮候选记录称 $QBTSTD 市值约 7.2K 美元且无独立池子流动性，低于对已发币微盘的常规门槛；本轮未复测。项目自称 developer-reviewed, not independently audited。"
     },
     {
@@ -4874,11 +5153,11 @@
     {
       "name": "Injective Frontier（IIP-729 提案：Injective 首个原生抗量子公开测试网，引入 ML-DSA-65）",
       "type": "新链/主网",
-      "summary": "Injective 正式提交治理提案 IIP-729，申请社区批准启动首个公开抗量子测试网 Injective Frontier，允许开发者与验证者测试基于 ML-DSA-65 标准的抗量子交易、链上交易与网络安全。",
+      "summary": "Injective 正式提交治理提案 IIP-729，申请社区批准启动首个公开抗量子测试网 Injective Frontier，允许开发者与验证者测试基于 ML-DSA-65 标准的抗量子交易、链上交易与网络安全。 ｜ 12 月 30 日刷新：@lukeprotocol 称 Frontier 现已上线，开发者可在公开环境测试 Injective 金融基础设施上的后量子密码，测试网使用 ML-DSA-65。属于既有抗量子测试网从提案到公开可用的进展，加入时间不变。",
       "whyWatch": "抗量子主网竞赛持续向主流 L1 扩散（继 X Layer、Aptos、Canton 主网落地及 BNB Chain 预告 2027 年 1 月 Hooke 硬分叉后，Injective 跟进提出 ML-DSA-65 公开测试网），可跟踪其投票通过与测试网开跑后的生态首批一级资产。",
       "volume": "中（多家英文加密媒体 @cryptodotnews、@Piypiy_crypto 同步快讯，曝光超 1,000）；12.28 社区称治理提案已投票通过，Injective Frontier 抗量子公开测试网获批推进；12.28：IIP-729 正式通过（99.34% 赞成），Frontier 抗量子公开测试网进入推进阶段；12.29 IIP-729 社区治理投票正式通过，推进 Injective 首个 ML-DSA-65 抗量子公开测试网 Frontier（10 赞、541 浏览）",
-      "latestAt": "2026-12-29 05:57（东八区）",
-      "latestSort": "2026-12-29T05:57:00+08:00",
+      "latestAt": "2026-12-30 05:35（东八区）",
+      "latestSort": "2026-12-30T05:35:00+08:00",
       "firstSeen": "2026-12-25T06:00:03+08:00",
       "addedAt": "2026-12-25T06:22:00+08:00",
       "risk": "目前处于治理提案 IIP-729 审议阶段，尚未部署主网或开放任何抗量子新资产铸造，纯一级基础设施进展观察，切勿轻信蹭热点的同名代币。",
@@ -4898,6 +5177,12 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@lukeprotocol：Frontier 现已上线，可公开测试 Injective 上的 ML-DSA-65 后量子密码",
+          "site": "X / @lukeprotocol",
+          "date": "2026-12-30 05:35",
+          "href": "https://x.com/lukeprotocol/status/2138026093747618155"
+        },
         {
           "title": "@SchwoZ12 拆解 Injective IIP-729 投票通过：正式推进 ML-DSA-65 后量子公开测试网 Frontier",
           "site": "X / @SchwoZ12",
@@ -14130,7 +14415,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-09T23:30:00+08:00",
       "firstSeen": "2026-12-09T13:31:23+08:00",
-      "latestAt": "2026-12-28 07:52（东八区）",
+      "latestAt": "2026-12-30 04:57（东八区）",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -14150,8 +14435,20 @@
       "websites": [],
       "volume": "官推 Day 74：累计成交 1.61 亿美元、近 24 小时 200 万美元、133,599 独立交易者、5,518/5,518 Runes launched；随后称 This is the final post；12.28 官推：Etchy 生态已有约 $100 万的 Runes 从 Solana 桥回比特币",
       "whyWatch": "把比特币符文做成 Solana 上可秒级买卖的对应代币（帖文口径为 1:1 由真实符文支撑、与 WBTC 配对），再在上面做发射台，是比特币资产与 Solana 交易场的新组合玩法，配合本周 OpenSea 铭文/符文传闻和铭文回暖。有项目官号、原生代币 CA 和多位独立英文/华语账号介绍。不是 NFT，不计入配额。1:1 支撑与赎回机制未经本看板核验，跨链托管是主要风险。",
-      "summary": "比特币符文发射台与交易平台 @EtchydotFun（etchy.fun）本窗口正式向所有人开放「Etchy One」：支持从比特币钱包直接存入原生 BTC、余额锁定在自有 BTC 地址，单次钱包签名即可在约 1 秒内完成比特币符文买卖结算，并在 GitHub 开源退出工具包（exit kit）。 12 月 26 日刷新：官推发布 Day 75 数据（总成交约 1.62 亿美元、5,546/5,546 Runes launched、130M $ETCHY 已销毁），随后发帖称 This is the final post，并提醒防范仿冒。属于既有标的重大动向，加入时间不变。",
+      "summary": "比特币符文发射台与交易平台 @EtchydotFun（etchy.fun）本窗口正式向所有人开放「Etchy One」：支持从比特币钱包直接存入原生 BTC、余额锁定在自有 BTC 地址，单次钱包签名即可在约 1 秒内完成比特币符文买卖结算，并在 GitHub 开源退出工具包（exit kit）。 12 月 26 日刷新：官推发布 Day 75 数据（总成交约 1.62 亿美元、5,546/5,546 Runes launched、130M $ETCHY 已销毁），随后发帖称 This is the final post，并提醒防范仿冒。属于既有标的重大动向，加入时间不变。 ｜ 12 月 30 日刷新：@EtchydotFun 12 月 30 日 03:56（东八区）称，现在可以把 Rune 的手续费发给任意 X 或 GitHub 账号，覆盖 Meteora、Raydium、pumpfun 池，对方登录后领取，不需要钱包。早期猎手 @chiefdom28 04:57 引用该帖并写 Huge，所附合约是 $ETCHY 本身（GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH），不是新币。加入时间不变。",
       "keyTweets": [
+        {
+          "title": "@EtchydotFun：Rune 手续费可发给任意 X 或 GitHub 账号，登录领取，无需钱包",
+          "site": "X / @EtchydotFun",
+          "date": "2026-12-30 03:56",
+          "href": "https://x.com/EtchydotFun/status/2138001185735127242"
+        },
+        {
+          "title": "@chiefdom28（早期猎手）：引用 Etchy 手续费新功能并写 Huge",
+          "site": "X / @chiefdom28",
+          "date": "2026-12-30 04:57",
+          "href": "https://x.com/chiefdom28/status/2138016605640815061"
+        },
         {
           "title": "官推 @EtchydotFun：约 $100 万 Runes 已从 Solana 桥到比特币",
           "site": "X / @EtchydotFun",
@@ -14203,7 +14500,7 @@
         }
       ],
       "progressNote": "【2026-12-22 16:28 更新】@EtchydotFun 发布「Etchy, redesigned.」，称重建网页界面，便于发现和交易比特币符文、跟踪热门符文与新发射；同串末尾提醒警惕仿冒者与假链接。",
-      "latestSort": "2026-12-28T07:52:00+08:00",
+      "latestSort": "2026-12-30T04:57:00+08:00",
       "risk": "本轮 @EtchydotFun 在 Day 74 数据帖之后发布 “This is the final post”，并提醒谨防仿冒与假 Discord。需观察是否停更或迁移，不能据此认定协议已关闭。"
     },
     {
@@ -20782,8 +21079,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-29T16:20:00+08:00",
-    "dataCutoffAt": "2026-12-29T16:20:00+08:00",
+    "updatedAt": "2026-12-30T06:22:00+08:00",
+    "dataCutoffAt": "2026-12-30T06:22:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -20796,7 +21093,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 408,
+    "activeNonNft": 423,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -20807,34 +21104,34 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261229_1615",
-      "M": 3,
+      "round": "round_20261230_0615",
+      "M": 8,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0,
-      "note": "RedSealBTC 自称 DarkHorse 首个 NFT 免费铸造，属受限类且大量复制申领帖，仅记入候选台账"
+      "note": "本轮新增均为非受限类发射台或新机制。RedSealBTC 仍属 NFT 受限类，留在候选台账。"
     },
-    "activeRatio": 0.0121,
-    "activeTotal": 420,
-    "activeNonRestricted": 415,
+    "activeRatio": 0.0117,
+    "activeTotal": 428,
+    "activeNonRestricted": 423,
     "activeRestricted": 5,
-    "activeRestrictedRatio": 0.0121,
-    "maxAllowedRestricted": 100,
-    "activeRestrictedMaxAllowed": 100,
+    "activeRestrictedRatio": 0.0117,
+    "maxAllowedRestricted": 105,
+    "activeRestrictedMaxAllowed": 105,
     "activeNftSharePct": 1.23,
     "activeNftCap": 100,
     "activeNftRatio": 0.0123,
     "activeMaxNft": 100,
     "archivedNftCount": 27,
-    "lastRoundAddedTotal": 3,
+    "lastRoundAddedTotal": 8,
     "lastRoundAddedNonNft": 3,
     "lastRoundAddedNft": 0,
-    "lastCheckedAt": "2026-12-29T16:20:00+08:00",
+    "lastCheckedAt": "2026-12-30T06:22:00+08:00",
     "activeMaxRestricted": 102,
     "activeMaxAllowed": 102,
     "activeRestrictedShare": 0.0119,
     "maxRestrictedAllowed": 103,
-    "lastRoundAddedNonRestricted": 7,
+    "lastRoundAddedNonRestricted": 8,
     "lastRoundAddedRestricted": 0
   }
 }
