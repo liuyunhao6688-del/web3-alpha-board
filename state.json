@@ -1,7 +1,7 @@
 {
-  "lastCheckedAt": "2026-12-30T16:28:00+08:00",
-  "previousCheckedAt": "2026-12-30T06:22:00+08:00",
-  "windowStart": "2026-12-30T06:22:00+08:00",
+  "lastCheckedAt": "2026-12-30T23:32:00+08:00",
+  "previousCheckedAt": "2026-12-30T16:28:00+08:00",
+  "windowStart": "2026-12-30T16:28:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
     {
@@ -20363,6 +20363,406 @@
       "isNftOffering": false,
       "whyWatch": "此前给出过铸造日期，但后续没有补充确认，继续观察。",
       "volume": "仍是较早的单帖，本轮没有新的原帖。"
+    },
+    {
+      "addedAt": "2026-12-30T23:32:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [],
+      "status": "观察",
+      "name": "TOKSTAR（@tokstarfun / 发射台：每个新币自带可定制形象与声音的 AI 网红，交易手续费支付视频生成，视频达到播放目标后触发回购）",
+      "type": "新机制/新发射台",
+      "summary": "12 月 30 日 23:23（东八区），@tokstarfun 发布 Introducing TOKSTAR：自称把币做成 TikTok 明星的发射台。发币后该币获得自己的 AI influencer，可选择脸、声音和性格；该币自身交易为视频付费，交易越多视频越多；视频达到播放目标会触发该币回购。账号约 1 名粉丝，帖文未给出合约、官网或已上线链。",
+      "whyWatch": "新发射台把 AI 网红内容、交易手续费和按播放目标触发的回购绑在一起，属于可指出玩法的早期发射机制。账号极新，尚无合约与独立成交验证，先列观察。不是 NFT。",
+      "volume": "帖文未给出市值、成交或流动性，不填写市场数字。",
+      "risk": "官号粉丝极少，未见合约、官网或第三方成交；机制描述来自项目自己的介绍帖，尚未核验是否已可发射。",
+      "keywords": [
+        "TOKSTAR",
+        "@tokstarfun",
+        "发射台",
+        "AI influencer",
+        "回购"
+      ],
+      "latestAt": "2026-12-30 23:23（东八区）",
+      "latestSort": "2026-12-30T23:23:00+08:00",
+      "firstSeen": "2026-12-30 23:23（东八区）",
+      "keyTweets": [
+        {
+          "title": "@tokstarfun：Introducing TOKSTAR，发币自带 AI 网红，交易支付视频，播放目标触发回购",
+          "site": "X / @tokstarfun",
+          "date": "2026-12-30 23:23",
+          "href": "https://x.com/tokstarfun/status/2138294911296250354"
+        }
+      ]
+    },
+    {
+      "addedAt": "2026-12-30T23:32:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [],
+      "status": "观察",
+      "name": "量子羊（@QuantumSheepBNB / BNB Chain 0x271fd89185a0ab11acec09a9875627ee9b4a4444 / ML-DSA-65 + SLH-DSA-SHA2-128s 双签验证通过才执行发行）",
+      "type": "新资产/新叙事",
+      "summary": "12 月 30 日 23:13（东八区），@QuantumSheepBNB 称十天前已在做抗量子双签，并公布量子羊新代币合约 0x271fd89185a0ab11acec09a9875627ee9b4a4444。机制描述为 ML-DSA-65 与 SLH-DSA-SHA2-128s 两种后量子签名使用同一份发行参数，双签验证通过才执行发行。",
+      "whyWatch": "把两种后量子签名同时作为发行门槛，并给出具体 BNB Chain 合约，属于抗量子发行机制的早期具体标的。合约尾号 4444 常见于发射台批量地址，官方身份与流动性尚未独立核验，列观察。不是 NFT。",
+      "volume": "帖文未给出可核验市值或成交，不填写市场数字。",
+      "risk": "未验证合约与官方部署关系；不要把同名抗量子讨论或其他 4444 尾号合约并入本条。",
+      "keywords": [
+        "量子羊",
+        "Quantum Sheep",
+        "@QuantumSheepBNB",
+        "0x271fd89185a0ab11acec09a9875627ee9b4a4444",
+        "ML-DSA-65",
+        "SLH-DSA"
+      ],
+      "latestAt": "2026-12-30 23:13（东八区）",
+      "latestSort": "2026-12-30T23:13:00+08:00",
+      "firstSeen": "2026-12-30 23:13（东八区）",
+      "keyTweets": [
+        {
+          "title": "@QuantumSheepBNB：公布量子羊新代币合约，ML-DSA-65 + SLH-DSA 双签验证通过才执行发行",
+          "site": "X / @QuantumSheepBNB",
+          "date": "2026-12-30 23:13",
+          "href": "https://x.com/QuantumSheepBNB/status/2138292303383175197"
+        }
+      ]
+    },
+    {
+      "addedAt": "2026-12-30T23:32:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [],
+      "status": "观察",
+      "name": "qBNB（@FourFORMCN / BNB 与 qBNB 1:1 双向兑换的可升级抗量子包装资产）",
+      "type": "新资产/新叙事",
+      "summary": "12 月 30 日 23:04（东八区），@FourFORMCN 介绍 qBNB：采用可升级抗量子验证架构，未来可迁移到更先进的后量子签名算法，无需用户转移资产或更换钱包地址。核心功能写明 BNB 与 qBNB 1:1 双向兑换：存入 1 BNB 铸造 1 qBNB，销毁 1 qBNB 赎回等值 BNB。同窗口有讨论称 qBNB 是抗量子包装底池，并不等于资产本身完全抗量子。",
+      "whyWatch": "具体的新包装资产与 1:1 兑换规则，落在抗量子赛道。需区分包装层的抗量子验证与底层 BNB 本身，且未见本帖给出合约，列观察。不是 NFT。",
+      "volume": "帖文未给出市值或成交，不填写市场数字。",
+      "risk": "社区讨论提醒包装方式抗量子不等于资产完全抗量子；合约未在该介绍帖中给出，需核验官方来源。",
+      "keywords": [
+        "qBNB",
+        "@FourFORMCN",
+        "抗量子",
+        "BNB"
+      ],
+      "latestAt": "2026-12-30 23:04（东八区）",
+      "latestSort": "2026-12-30T23:04:00+08:00",
+      "firstSeen": "2026-12-30 23:04（东八区）",
+      "keyTweets": [
+        {
+          "title": "@FourFORMCN：qBNB 可升级抗量子验证架构，BNB 与 qBNB 1:1 双向兑换",
+          "site": "X / @FourFORMCN",
+          "date": "2026-12-30 23:04",
+          "href": "https://x.com/FourFORMCN/status/2138290241014468920"
+        }
+      ]
+    },
+    {
+      "addedAt": "2026-12-30T23:32:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [],
+      "status": "观察",
+      "name": "Stock Backed（@usestockbacked / 代币化美股配对发射：先经 Keldrin 核验股票，再在 @o1_exchange 发射配对币）",
+      "type": "新协议/新机制",
+      "summary": "该账号此前已进入跨轮候选台账（首见 round_20261230_0615，当时记为 Base 上与代币化美股配对的发射台）。12 月 30 日 23:17（东八区）再次发帖：现在可以在 @o1_exchange 发币，先选一只真实股票，经 Keldrin 核验后再让代币与该股票配对发射。跨轮累计达到 2 次，按候选晋升规则写入观察。",
+      "whyWatch": "跨轮候选累计 ≥2 次后晋升。玩法是代币化美股配对发射，并接入 Keldrin 核验与 o1_exchange。账号粉丝很少，合约未核验，列观察。不是 NFT。",
+      "volume": "未见可核验市值或成交，不填写市场数字。",
+      "risk": "账号几乎无粉丝，合约未核验；与 Keldrin、o1_exchange 的合作关系以该账号自述为准。",
+      "keywords": [
+        "Stock Backed",
+        "@usestockbacked",
+        "Keldrin",
+        "@o1_exchange",
+        "代币化美股"
+      ],
+      "latestAt": "2026-12-30 23:17（东八区）",
+      "latestSort": "2026-12-30T23:17:00+08:00",
+      "firstSeen": "2026-12-30 23:17（东八区）",
+      "keyTweets": [
+        {
+          "title": "@usestockbacked：可在 o1_exchange 发币，先经 Keldrin 核验股票再配对发射",
+          "site": "X / @usestockbacked",
+          "date": "2026-12-30 23:17",
+          "href": "https://x.com/usestockbacked/status/2138293400336278008"
+        }
+      ]
+    },
+    {
+      "addedAt": "2026-12-30T23:32:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [],
+      "status": "观察",
+      "name": "PQS1 / PQS2（Solana Foundation Mosaic 在 edgenet 测试的实验性抗量子稳定币）",
+      "type": "新资产/新叙事",
+      "summary": "12 月 30 日 23:01（东八区），@Bud41_ 称 Solana Foundation 的 Mosaic 团队刚测试了两个实验性抗量子稳定币 PQS1 和 PQS2，其中 PQS2 在 edgenet 上直接使用抗量子的 mint 与 freeze 权限创建。这是实验网资产，不是已上线二级交易标的。",
+      "whyWatch": "抗量子稳定币实验落到具体名称 PQS1/PQS2 与 edgenet，属于一级实验而非二级地板。来源是第三方转述，未见 Mosaic 官方帖原文核验，列观察。不是 NFT。",
+      "volume": "实验网测试，不填写市值或成交。",
+      "risk": "第三方转述，需以 Solana/Mosaic 官方材料核对；edgenet 实验不等于主网发行。",
+      "keywords": [
+        "PQS1",
+        "PQS2",
+        "Mosaic",
+        "Solana",
+        "抗量子稳定币",
+        "edgenet"
+      ],
+      "latestAt": "2026-12-30 23:01（东八区）",
+      "latestSort": "2026-12-30T23:01:00+08:00",
+      "firstSeen": "2026-12-30 23:01（东八区）",
+      "keyTweets": [
+        {
+          "title": "@Bud41_：Solana Foundation Mosaic 测试实验性抗量子稳定币 PQS1 与 PQS2",
+          "site": "X / @Bud41_",
+          "date": "2026-12-30 23:01",
+          "href": "https://x.com/Bud41_/status/2138289483778785563"
+        }
+      ]
+    },
+    {
+      "addedAt": "2026-12-30T23:32:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [],
+      "status": "观察",
+      "name": "vvveity（@vvveity / Base 0x85635006d808030e97f3174c8ea1b4aa1f1feba3 / Stock pad：以代币化股票计价发币，自称已在八条链上线）",
+      "type": "新协议/新机制",
+      "summary": "12 月 30 日 22:57（东八区），@vvveity 介绍自己是生于 Base 的 onchain lab。Stock pad 用于发行以 NVIDIA、Coinbase 等代币化股票计价的代币，并称已在八条链上线；另有面向 $VVV 与 $DIEM 配对的 Canal 发射台，以及八个公开争论并给每条帖子签名的 AI。实验室代币写为 base:0x85635006d808030e97f3174c8ea1b4aa1f1feba3，并说明 pair 是计价资产而不是背书。",
+      "whyWatch": "具体的币股计价发射台与实验室代币地址，属于链上 IPO/代币化美股周边的新发射机制。项目自述，独立成交未核验，列观察。不是 NFT。",
+      "volume": "帖文未给出该实验室代币的市值或成交，不填写市场数字。",
+      "risk": "自述已在八条链上线，尚未逐链核验；注意 pair 只是计价，不是资产背书。",
+      "keywords": [
+        "vvveity",
+        "@vvveity",
+        "Stock pad",
+        "代币化股票",
+        "0x85635006d808030e97f3174c8ea1b4aa1f1feba3"
+      ],
+      "latestAt": "2026-12-30 22:57（东八区）",
+      "latestSort": "2026-12-30T22:57:00+08:00",
+      "firstSeen": "2026-12-30 22:57（东八区）",
+      "keyTweets": [
+        {
+          "title": "@vvveity：Stock pad 以代币化股票计价发币，自称八条链上线",
+          "site": "X / @vvveity",
+          "date": "2026-12-30 22:57",
+          "href": "https://x.com/vvveity/status/2138288411903484014"
+        }
+      ]
+    },
+    {
+      "addedAt": "2026-12-30T23:32:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [
+        {
+          "handle": "@Forge_pulse",
+          "label": "早期猎手/阿尔法共振",
+          "score": 0
+        }
+      ],
+      "kolMentionsLabel": "早期猎手/阿尔法共振 @Forge_pulse",
+      "websites": [],
+      "status": "观察",
+      "name": "Caisson One（@caissonone / X Layer 基于 Uniswap v4 的代币发射台，已上线代币化美股交易对）",
+      "type": "新机制/新发射台",
+      "summary": "12 月 30 日 20:31（东八区），早期猎手 @Forge_pulse 的当日早期项目列表把 @caissonone 标为 X Layer 上的早期代币发射基础设施：基于 Uniswap v4，支持单笔创建代币、锁定流动性与创作者交易费分成。22:43（东八区）@caissonone 自己宣布 Stock Trading Pairs 上线：创作者可发行与 NVIDIA、Tesla、Apple、Microsoft、Meta 等代币化股票配对的代币，交易税也可以直接用所选代币化股票分配。",
+      "whyWatch": "早期猎手 @Forge_pulse 点名的 X Layer 新发射台，且官方同日落地币股配对与以股票分配交易税，属于可核验的新发射机制。仅 1 个观察名单账号提及，不构成多号共振。列观察。不是 NFT。",
+      "volume": "帖文未给出平台币市值或成交，不填写市场数字。",
+      "risk": "早期阶段，流动性锁定与股票配对细节需以官方页面核对。",
+      "keywords": [
+        "Caisson One",
+        "@caissonone",
+        "X Layer",
+        "Uniswap v4",
+        "代币化股票",
+        "@Forge_pulse"
+      ],
+      "latestAt": "2026-12-30 22:43（东八区）",
+      "latestSort": "2026-12-30T22:43:00+08:00",
+      "firstSeen": "2026-12-30 20:31（东八区）",
+      "keyTweets": [
+        {
+          "title": "【早期猎手/阿尔法共振】@Forge_pulse：Caisson One 是 X Layer 上基于 Uniswap v4 的早期代币发射台",
+          "site": "X / @Forge_pulse",
+          "date": "2026-12-30 20:31",
+          "href": "https://x.com/Forge_pulse/status/2138251535322591276"
+        },
+        {
+          "title": "@caissonone：Stock Trading Pairs 上线，可与代币化美股配对并以其分配交易税",
+          "site": "X / @caissonone",
+          "date": "2026-12-30 22:43",
+          "href": "https://x.com/caissonone/status/2138284767720477139"
+        }
+      ]
+    },
+    {
+      "addedAt": "2026-12-30T23:32:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [],
+      "status": "观察",
+      "name": "Floory（@Floory_eth / Ethereum 发射机制：代币获得只升不随卖出下移的地板，地板由配对资产构成）",
+      "type": "新协议/新机制",
+      "summary": "12 月 30 日 22:25（东八区），@Floory_eth 介绍 Floory：在 Ethereum 上发射的代币会获得一个地板。买入推高价格时地板跟随上移，卖出导致价格下跌时地板留在原处。地板由配对资产构成，因此配对资产本身涨跌会改变地板的美元价值；可选 ETH、FLOORY 或几乎任意 Ethereum 代币作为配对。帖文说明示例不是预测，价格可以跌到地板。",
+      "whyWatch": "可指出的新价格地板机制：地板跟随上涨但不随该币卖出下移，并由配对资产计价。账号约百名粉丝，未见合约，列观察。不是 NFT。",
+      "volume": "帖文未给出市值或成交，不填写市场数字。",
+      "risk": "机制来自项目介绍，合约与实际池子未核验；地板不保证美元价值不跌。",
+      "keywords": [
+        "Floory",
+        "@Floory_eth",
+        "Ethereum",
+        "地板",
+        "配对"
+      ],
+      "latestAt": "2026-12-30 22:25（东八区）",
+      "latestSort": "2026-12-30T22:25:00+08:00",
+      "firstSeen": "2026-12-30 22:25（东八区）",
+      "keyTweets": [
+        {
+          "title": "@Floory_eth：What is Floory？发射代币获得由配对资产构成的地板",
+          "site": "X / @Floory_eth",
+          "date": "2026-12-30 22:25",
+          "href": "https://x.com/Floory_eth/status/2138280398773796875"
+        }
+      ]
+    },
+    {
+      "addedAt": "2026-12-30T23:32:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [],
+      "status": "观察",
+      "name": "ZeroLayer（@ZLayerProtocol / X Layer 面向机器智能的隐私推理层：模型侧看不到账户、API key 与网络地址）",
+      "type": "新协议/新机制",
+      "summary": "12 月 30 日 22:24（东八区），@ZLayerProtocol 发布 Introducing ZeroLayer，称其为 machine intelligence 的隐私层，部署语境为 X Layer 上的 private inference。它位于应用与模型之间：提供方收到提示词和回答设置，账户、API key 与网络地址留在后面。账号约 2 名粉丝，帖文未给出合约或代币。",
+      "whyWatch": "具体的新隐私推理协议，针对推理调用把身份、网络来源和支付绑在一起的问题。无合约的早期协议仍可观察。不是 NFT。",
+      "volume": "无合约早期协议，不填写市值。",
+      "risk": "账号极新，未见代码仓库、官网或主网上线证明；不要与其他 ZeroLayer/ZLayer 同名项目混并。",
+      "keywords": [
+        "ZeroLayer",
+        "@ZLayerProtocol",
+        "X Layer",
+        "隐私推理"
+      ],
+      "latestAt": "2026-12-30 22:24（东八区）",
+      "latestSort": "2026-12-30T22:24:00+08:00",
+      "firstSeen": "2026-12-30 22:24（东八区）",
+      "keyTweets": [
+        {
+          "title": "@ZLayerProtocol：Introducing ZeroLayer，X Layer 上的隐私推理层",
+          "site": "X / @ZLayerProtocol",
+          "date": "2026-12-30 22:24",
+          "href": "https://x.com/ZLayerProtocol/status/2138280140874604805"
+        }
+      ]
+    },
+    {
+      "addedAt": "2026-12-30T23:32:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [],
+      "status": "观察",
+      "name": "OffModel（@PonsOffModel / Robinhood Chain 0x4ea2c904e21b06149a81613ecb750074a327befb / 围绕 Pons 的 Claude 代理：交易创作者费支付推理，销毁解锁额度）",
+      "type": "新资产/新叙事",
+      "summary": "12 月 30 日 21:45（东八区），@PonsOffModel 介绍 OffModel：围绕 Robinhood Chain 上 Pons 生态的 Claude 代理，探索代理能否用链上活动覆盖自身推理成本。测试版把对话、Pons 实时信息、代理代币评分和发币放在同一界面，并提供 MCP。经济模型围绕 $OFFMODEL：上线后交易的 0.70% 创作者费用用于支付推理，永久销毁可解锁更多回答、高级模型权限和 collectible xMODEL cards。Vault 内有 1,000 个身份、五档稀有度。合约写为 0x4ea2c904e21b06149a81613ecb750074a327befb。核心是代理推理经济，卡片是附属，不按 NFT 发行计入配额。",
+      "whyWatch": "把创作者费支付推理、销毁解锁能力做成可指出的代理经济，并给出合约。附属卡片不改变核心玩法。合约与是否官方发行未独立核验，列观察。",
+      "volume": "帖文未给出市值或成交，不填写市场数字。",
+      "risk": "需核验是否为 Pons 官方而非同名衍生；卡片部分不要单独当成 NFT 机会。",
+      "keywords": [
+        "OffModel",
+        "$OFFMODEL",
+        "@PonsOffModel",
+        "Pons",
+        "Robinhood Chain",
+        "0x4ea2c904e21b06149a81613ecb750074a327befb"
+      ],
+      "latestAt": "2026-12-30 21:45（东八区）",
+      "latestSort": "2026-12-30T21:45:00+08:00",
+      "firstSeen": "2026-12-30 21:45（东八区）",
+      "keyTweets": [
+        {
+          "title": "@PonsOffModel：Introducing OffModel，创作者费支付推理，销毁解锁额度",
+          "site": "X / @PonsOffModel",
+          "date": "2026-12-30 21:45",
+          "href": "https://x.com/PonsOffModel/status/2138270132136734761"
+        }
+      ]
+    },
+    {
+      "addedAt": "2026-12-30T23:32:00+08:00",
+      "isNftOffering": false,
+      "restricted": false,
+      "kolScore": 0,
+      "kolMentions": [
+        {
+          "handle": "@Forge_pulse",
+          "label": "早期猎手/阿尔法共振",
+          "score": 0
+        }
+      ],
+      "kolMentionsLabel": "早期猎手/阿尔法共振 @Forge_pulse",
+      "websites": [],
+      "status": "观察",
+      "name": "Fable（@launchonfable_ / AI Agent 发射台：每个代币对应一个 Claude 代理，交易费进入算力计量，费用耗尽则代理休眠）",
+      "type": "新机制/新发射台",
+      "summary": "12 月 30 日 20:31（东八区），早期猎手 @Forge_pulse 的当日列表提到 @launchonfable_：每个代币对应一个 Claude agent，交易手续费注入 compute meter 以保持代理活跃，并称平台非常早期。官号 12 月 29 日 21:44–21:46（东八区）的系列帖说明：每个币必须自己赚到 Claude；交易费进入算力计量，归零后代理休眠直到有人交易；当时计量已为 12 个币支付 2,047.04 美元的阅读、搜索与笔记，其中 4 个醒着；并称已有两个毕业，市值分别约 18.42 万与 12.98 万美元（项目自述）。官号发布时间早于本轮窗口，本轮因早期猎手再次点名而补录。",
+      "whyWatch": "新发射台把代币与持续运行的 Claude 代理绑定，费用耗尽即休眠，属于可交易代币与代理算力闭环。早期猎手点名，但不是多号共振。列观察。不是 NFT。",
+      "volume": "项目自述两个已毕业代币市值约 18.42 万与 12.98 万美元，以及计量累计支付 2,047.04 美元；本轮未独立复核，仅作项目自述记录。",
+      "risk": "平台很早期；毕业市值来自项目自己的帖子。",
+      "keywords": [
+        "Fable",
+        "@launchonfable_",
+        "Claude",
+        "AI Agent 发射台",
+        "@Forge_pulse"
+      ],
+      "latestAt": "2026-12-30 20:31（东八区）",
+      "latestSort": "2026-12-30T20:31:00+08:00",
+      "firstSeen": "2026-12-29 21:44（东八区）",
+      "keyTweets": [
+        {
+          "title": "【早期猎手/阿尔法共振】@Forge_pulse：Fable 每个代币对应一个 Claude agent，交易费供算力计量",
+          "site": "X / @Forge_pulse",
+          "date": "2026-12-30 20:31",
+          "href": "https://x.com/Forge_pulse/status/2138251535322591276"
+        },
+        {
+          "title": "@launchonfable_：每个币必须自己赚到 Claude，交易费进入算力计量，归零则代理休眠",
+          "site": "X / @launchonfable_",
+          "date": "2026-12-29 21:44",
+          "href": "https://x.com/launchonfable_/status/2137907705155076403"
+        }
+      ]
     }
   ],
   "archivedSignals": [
@@ -21433,8 +21833,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-30T16:28:00+08:00",
-    "dataCutoffAt": "2026-12-30T06:22:00+08:00",
+    "updatedAt": "2026-12-30T23:32:00+08:00",
+    "dataCutoffAt": "2026-12-30T23:32:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -21447,7 +21847,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 423,
+    "activeNonNft": 441,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -21458,34 +21858,34 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261230_0615",
-      "M": 8,
+      "round": "round_20261230_2322",
+      "M": 11,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0,
-      "note": "本轮新增均为非受限类发射台或新机制。RedSealBTC 仍属 NFT 受限类，留在候选台账。"
+      "note": "本轮新增均为非受限类发射台、抗量子资产或新机制。RedSealBTC 复制申领仍属 NFT 受限类，留在候选台账。"
     },
-    "activeRatio": 0.0117,
-    "activeTotal": 435,
-    "activeNonRestricted": 423,
+    "activeRatio": 0.0112,
+    "activeTotal": 446,
+    "activeNonRestricted": 441,
     "activeRestricted": 5,
-    "activeRestrictedRatio": 0.0115,
-    "maxAllowedRestricted": 105,
-    "activeRestrictedMaxAllowed": 105,
+    "activeRestrictedRatio": 0.0112,
+    "maxAllowedRestricted": 110,
+    "activeRestrictedMaxAllowed": 110,
     "activeNftSharePct": 1.23,
     "activeNftCap": 100,
     "activeNftRatio": 0.0123,
     "activeMaxNft": 100,
     "archivedNftCount": 27,
-    "lastRoundAddedTotal": 8,
-    "lastRoundAddedNonNft": 3,
+    "lastRoundAddedTotal": 11,
+    "lastRoundAddedNonNft": 11,
     "lastRoundAddedNft": 0,
-    "lastCheckedAt": "2026-12-30T06:22:00+08:00",
+    "lastCheckedAt": "2026-12-30T23:32:00+08:00",
     "activeMaxRestricted": 102,
     "activeMaxAllowed": 102,
     "activeRestrictedShare": 0.0119,
     "maxRestrictedAllowed": 103,
-    "lastRoundAddedNonRestricted": 8,
+    "lastRoundAddedNonRestricted": 11,
     "lastRoundAddedRestricted": 0,
     "activeRestrictedCount": 5
   }
