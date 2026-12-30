@@ -1,9 +1,233 @@
 {
-  "lastCheckedAt": "2026-12-30T23:32:00+08:00",
-  "previousCheckedAt": "2026-12-30T16:28:00+08:00",
-  "windowStart": "2026-12-30T16:28:00+08:00",
+  "lastCheckedAt": "2026-12-31T06:22:00+08:00",
+  "previousCheckedAt": "2026-12-30T23:32:00+08:00",
+  "windowStart": "2026-12-30T23:32:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "Longpad（@Uselongpadxyz / uselongpad.xyz / Solana 股票配对发射台：新币可与 NVDAx、TSLAx、SPCXx 等约 25 只代币化美股配对）",
+      "type": "新机制/新发射台",
+      "summary": "跨轮候选台账里，Longpad 于 12 月 26 日首次出现，当时记为 0 粉极早期、待核验。本轮 @Uselongpadxyz 再发 X Article《Introducing Longpad: Launch Coins Paired With Stocks》：Solana 发射台，任何人可把新币与代币化美股、SOL、USDC 等配对，文中列出 NVDAx、TSLAx、SPCXx、AAPLx、COINx、MSTRx，并称共 25 只代币化美股，也可自定义配对。同一候选跨轮累计达到 2 次，按台账规则晋升观察。",
+      "whyWatch": "股票配对发射属于用户关注的链上美股/新发射台方向，且有项目自己的介绍长文，能指出配对资产和玩法。不是 NFT。先前备注提示存在 @Uselongpadxyz / @Longpadxyz 双号，合约与成交仍待核验。",
+      "volume": "本轮未取得可核验的官方平台币成交或流动性，不填写市场数字。检索到的 golongpad 同名池子市值很低，不能直接当成官方平台币。",
+      "risk": "双号并存，需防同名混淆。介绍来自项目文章，尚未独立核验合约、是否已开放发射以及真实成交。",
+      "status": "观察",
+      "websites": [
+        "https://uselongpad.xyz"
+      ],
+      "keywords": [
+        "Longpad",
+        "@Uselongpadxyz",
+        "uselongpad.xyz",
+        "股票配对",
+        "代币化美股",
+        "Solana"
+      ],
+      "latestAt": "2026-12-31 05:38（东八区）",
+      "latestSort": "2026-12-30T21:38:42+08:00",
+      "firstSeen": "2026-12-26（候选台账首次记录）",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@Uselongpadxyz：X Article《Introducing Longpad: Launch Coins Paired With Stocks》",
+          "site": "X / @Uselongpadxyz",
+          "date": "2026-12-31 05:38",
+          "href": "https://x.com/Uselongpadxyz/status/2138389340736852200"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T06:22:00+08:00"
+    },
+    {
+      "name": "Curve（@Curve_Market / curvemarket.fun / Solana 可自定义毕业市值的联合曲线发射台）",
+      "type": "新机制/新发射台",
+      "summary": "12 月 31 日 04:58（东八区），@Curve_Market 发布 X Article《Introducing Curve: Make Graduation Something Projects Have to Earn Again》。Curve 自称 Solana 上可自定义联合曲线的发射台：开发者在发射前选择毕业目标，可选 3.5 万、5 万、7.5 万、10 万美元，或在 3.5 万到 1000 万美元之间自定义；交易者能看到距离毕业还有多远。文章用 $FLOAT 提高起始地板作对照，讨论把毕业市值重新抬高。",
+      "whyWatch": "新发射台把毕业门槛做成发射前可选参数，属于可指出的发射机制，而不是普通二级喊单。不是 NFT。与已收录的 Curvewell（X Layer）不是同一项目。",
+      "volume": "文章讨论的是机制和示例参数，未给出 Curve 自身平台币的可核验市值或成交，不填写市场数字。",
+      "risk": "机制描述来自项目自己的长文。需区分同名 Curve / Curvewell，并核验是否已主网可用及是否有官方合约。",
+      "status": "观察",
+      "websites": [
+        "https://curvemarket.fun"
+      ],
+      "keywords": [
+        "Curve",
+        "@Curve_Market",
+        "curvemarket.fun",
+        "毕业市值",
+        "联合曲线",
+        "Solana"
+      ],
+      "latestAt": "2026-12-31 04:58（东八区）",
+      "latestSort": "2026-12-30T20:58:00+08:00",
+      "firstSeen": "2026-12-31 04:58（东八区）",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@Curve_Market：X Article 介绍可自定义毕业目标的 Curve 发射台",
+          "site": "X / @Curve_Market",
+          "date": "2026-12-31 04:58",
+          "href": "https://x.com/Curve_Market/status/2138379107947659422"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T06:22:00+08:00"
+    },
+    {
+      "name": "IDART FUN（@IDARTFun_Launch / Solana 多报价资产发射台：支持代币化美股、股票篮子、粉丝代币与稳定币配对）",
+      "type": "新机制/新发射台",
+      "summary": "@IDARTFun_Launch 以 Shipmas 主网发布口径介绍 IDART FUN：Solana 主网上的无许可多资产发射台，基于 Meteora DBC 与 DAMM v2。帖文称已有 12 次主网发射、合计市值超过 16 万美元，其中 11 个仍在 DBC 联合曲线，1 个 $MEMET 已毕业并迁移到 DAMM v2。报价资产包括代币化美股、PreStocks、粉丝代币、篮子/指数、稳定币和 SOL，并举例股票篮子报价与 $FINW / AAPLx。",
+      "whyWatch": "新发射台把代币化美股和股票篮子做成报价资产，落在币股发射方向。帖文给出主网发射数量和迁移例子。不是 NFT。数字来自项目自己的参赛帖，未独立复核。",
+      "volume": "项目帖自称 12 次主网发射合计市值超过 16 万美元。这是项目口径，未另做链上复核。",
+      "risk": "属于黑客松/Shipmas 投稿口径，需核验官网、官方合约和这些发射是否持续有成交。不要把合计市值理解成平台币市值。",
+      "status": "观察",
+      "websites": [],
+      "keywords": [
+        "IDART FUN",
+        "@IDARTFun_Launch",
+        "Meteora",
+        "代币化美股",
+        "股票篮子",
+        "Solana"
+      ],
+      "latestAt": "2026-12-31 05:00（东八区）",
+      "latestSort": "2026-12-30T21:00:00+08:00",
+      "firstSeen": "2026-12-31 05:00（东八区）",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@IDARTFun_Launch：IDART FUN 主网多资产发射台，支持代币化美股与股票篮子报价",
+          "site": "X / @IDARTFun_Launch",
+          "date": "2026-12-31 05:00",
+          "href": "https://x.com/IDARTFun_Launch/status/2138384097877647800"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T06:22:00+08:00"
+    },
+    {
+      "name": "QOM Quantum Launchpad（@QomX_io / QOM Chain 抗量子联合曲线发射台：单钱包限购与可选量子保护开盘窗口）",
+      "type": "新机制/新发射台",
+      "summary": "12 月 31 日 05:48（东八区），@QomX_io 宣布 Quantum Launchpad 已在 QOM Chain 上线：针对联合曲线开盘第一个区块被狙击的问题，提供单钱包限购、可选的量子保护开盘窗口，曲线可用 $QOMX 或 Q 计价，毕业到 QomSwap 时 LP 销毁或锁定。同轮 @Qomswapdex 称 QomHub 门户上线，并把 QOM Chain 描述为带原生 ML-DSA-87 签名的 EVM Layer 1。",
+      "whyWatch": "抗量子链上的一级发射机制，包含限购和开盘窗口，属于可指出的新发射玩法。不是 NFT，也不报二级地板。",
+      "volume": "发射台帖未给出 Quantum Launchpad 自身成交。公开检索到的 BSC 上 $QOMX 与 QOM Chain 不是同一计价环境，不把该池数字写成发射台成绩。",
+      "risk": "QOM Chain 本身此前已有公开介绍，本条收录的是新上线的 Quantum Launchpad。需区分 BSC 上的 $QOMX 与 QOM 链上资产，并核验发射台是否已有真实发射。",
+      "status": "观察",
+      "websites": [
+        "https://www.qomx.io/qom.html"
+      ],
+      "keywords": [
+        "QOM",
+        "Quantum Launchpad",
+        "@QomX_io",
+        "ML-DSA-87",
+        "QomSwap",
+        "抗量子"
+      ],
+      "latestAt": "2026-12-31 05:48（东八区）",
+      "latestSort": "2026-12-30T21:48:00+08:00",
+      "firstSeen": "2026-12-31 05:48（东八区）",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@QomX_io：Quantum Launchpad 在 QOM Chain 上线，单钱包限购与可选量子保护开盘窗口",
+          "site": "X / @QomX_io",
+          "date": "2026-12-31 05:48",
+          "href": "https://x.com/QomX_io/status/2138391860477382706"
+        },
+        {
+          "title": "@Qomswapdex：QomHub 在 QOM Chain 上线",
+          "site": "X / @Qomswapdex",
+          "date": "2026-12-31 05:43",
+          "href": "https://x.com/Qomswapdex/status/2138390511966912778"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T06:22:00+08:00"
+    },
+    {
+      "name": "OTX Desk（@useotxdesk / X Layer 私密 OTC：报价单在浏览器加密，结算前对手方与价格不公开）",
+      "type": "新协议/新机制",
+      "summary": "12 月 31 日 04:18（东八区），@useotxdesk 宣布 OTX Desk 上线，自称 X Layer 上第一个私密 OTC 柜台。报价是浏览器内加密的 ticket，只有本人和对手方能在结算前读取。帖文称订单是 Seaport 1.6 的 EIP-712 签名，客户端用 AES-256-GCM 封装，密文放在 URL fragment，服务器看不到；结算是一笔原子交易，无托管、无柜台费、无自定义合约。上线时称支持约 40 个代币，包括 USDT0、xBTC、OKB 以及代币化 Nvidia、Tesla。帖文给出 Official CA: 4zEXzwhj9ucuxjx1DLXMwR36EtXjiUEKuBh9Ncv3pump。",
+      "whyWatch": "新协议把 OTC 报价做成结算前不可见的加密票据，并点名代币化股票场景。不是 NFT。",
+      "volume": "DexScreener 显示该 pump 地址对应 Solana 上的 OTX / OTX Desk，市值约 3 千美元量级，24 小时成交约 4.9 万美元。产品描述在 X Layer，代币地址却是 Solana pump 后缀，需分开看。",
+      "risk": "官方 CA 落在 Solana pump，且市值低于 5 万美元；成交并不低，但仍属很小的二级盘。协议描述来自项目长帖，尚未独立审计。先列观察并标明风险，不写成已确认机会。",
+      "status": "观察",
+      "websites": [],
+      "keywords": [
+        "OTX Desk",
+        "@useotxdesk",
+        "X Layer",
+        "私密 OTC",
+        "4zEXzwhj9ucuxjx1DLXMwR36EtXjiUEKuBh9Ncv3pump",
+        "代币化股票"
+      ],
+      "latestAt": "2026-12-31 04:18（东八区）",
+      "latestSort": "2026-12-30T20:18:00+08:00",
+      "firstSeen": "2026-12-31 04:18（东八区）",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@useotxdesk：OTX Desk is live，X Layer 私密 OTC 柜台",
+          "site": "X / @useotxdesk",
+          "date": "2026-12-31 04:18",
+          "href": "https://x.com/useotxdesk/status/2138369061209694212"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T06:22:00+08:00"
+    },
+    {
+      "name": "Speedrun to 10M（@SpeedrunTo10 / to10m.fun / KPNjT7pHBPiFiWSvtacyyYKfrqxkxausDzMKDsopump / 子币与母币配对并把创作者费用用于回购销毁）",
+      "type": "新机制/新发射台",
+      "summary": "12 月 31 日 03:47（东八区），@SpeedrunTo10 发布 Introducing，站点 to10m.fun。规则是：母币 10M 的每笔交易产生创作者费用，引擎在同一笔交易里买回并销毁；任何人可在其站点发币，这些子币都与母币配对，买子币要先买母币；子币的创作者费用以母币支付，并同样销毁。CA: KPNjT7pHBPiFiWSvtacyyYKfrqxkxausDzMKDsopump。",
+      "whyWatch": "子币发射反哺并销毁母币，属于子币/新实验反哺母币联动。不是 NFT。",
+      "volume": "DexScreener 上同地址有多个池，其中一个显示市值约 2.4 万美元、24 小时成交约 6.9 万美元，另一个池市值更低。数字随池子不同，仅作风险参考。",
+      "risk": "市值低于 5 万美元，宣传语偏冲市值。机制来自项目自己的介绍，需核验回购销毁是否真实执行。先列观察。",
+      "status": "观察",
+      "websites": [
+        "https://to10m.fun"
+      ],
+      "keywords": [
+        "Speedrun to 10M",
+        "@SpeedrunTo10",
+        "to10m.fun",
+        "10M",
+        "KPNjT7pHBPiFiWSvtacyyYKfrqxkxausDzMKDsopump",
+        "回购销毁"
+      ],
+      "latestAt": "2026-12-31 03:47（东八区）",
+      "latestSort": "2026-12-30T19:47:00+08:00",
+      "firstSeen": "2026-12-31 03:47（东八区）",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@SpeedrunTo10：Introducing，子币与 10M 配对，创作者费用回购销毁母币",
+          "site": "X / @SpeedrunTo10",
+          "date": "2026-12-31 03:47",
+          "href": "https://x.com/SpeedrunTo10/status/2138361240703410650"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T06:22:00+08:00"
+    },
     {
       "name": "Supernova（@joinNovaChain / supernovaprotocol.org / $NOVA / 抗量子签名原生内置发射与交易市场的独立 L1 公链主网分阶段上线）",
       "type": "新链/主网",
@@ -7823,8 +8047,8 @@
       "type": "新链/主网",
       "status": "值得盯",
       "firstSeen": "2026-12-22 12:44（Asia/Shanghai）",
-      "latestAt": "2026-12-23 05:35（东八区）",
-      "latestSort": "2026-12-23T05:35:00+08:00",
+      "latestAt": "2026-12-31 05:58（东八区）",
+      "latestSort": "2026-12-30T21:58:55+08:00",
       "isNftOffering": false,
       "restricted": false,
       "kolScore": 0,
@@ -7845,11 +8069,17 @@
         "Agave",
         "$OTC"
       ],
-      "summary": "@otc_labs（约 1.49 万粉，自称由协议收入出资）于 12 月 22 日 12:44（东八区）宣布 Loom 主网上线：把 Solana 在 2026 年 10 月 Alpenglow 升级之前的版本（Agave 2.1.21，PoH + Tower BFT，验证者投票仍写进区块）重新跑起来，称「Before Solana was Solana, it was Loom」，目前已上线浏览器、发射台（launcher）、市场与文档。【12/23 新进展】通过发射台上线基于 notes 与 Zcash Tachyon 递归的零知识隐私发射（ZK launches，39 赞）。",
+      "summary": "@otc_labs（约 1.49 万粉，自称由协议收入出资）于 12 月 22 日 12:44（东八区）宣布 Loom 主网上线：把 Solana 在 2026 年 10 月 Alpenglow 升级之前的版本（Agave 2.1.21，PoH + Tower BFT，验证者投票仍写进区块）重新跑起来，称「Before Solana was Solana, it was Loom」，目前已上线浏览器、发射台（launcher）、市场与文档。【12/23 新进展】通过发射台上线基于 notes 与 Zcash Tachyon 递归的零知识隐私发射（ZK launches，39 赞）。【12/31 新进展】@otc_labs 称 Trump Accounts（TA）已在 OTC launcher 上线：发射或持有 TA 币后，交易手续费按比例留给持有人，计划每周以真实标普 500 份额（SPYM）打到本人名下的券商账户，由 Alpaca 提供支持。帖文写明与美国政府及其 Trump Accounts 项目无关联。此前已推出 Elon Accounts。这是已有 Loom/OTC 发射台的新产品机制，不另开全新信号。",
       "whyWatch": "与已收录的 $SOLC「经典 Solana」叙事同属一条主线，但由有协议收入的团队 @otc_labs 直接拉起主网，属于「新链主网上线」级别的具体新东西；官方上线帖约 1.6 万浏览、99 赞，后续可看发射台上是否出现首批生态代币，以及它与 $SOLC 阵营的竞争。",
       "volume": "@otc_labs 主网上线帖 99 赞 / 1.6 万浏览；@vitalwon_rl 跟进称「OTC didn't launch a token. They brought one validator online.」",
       "risk": "目前只有一个验证者上线的说法来自社区帖，去中心化程度与持续出块情况未独立核验；尚未确认官方代币，社区出现的 $LoomC 等是否官方发行未核实，注意同名蹭盘；与 $SOLC、Solana Lean Classic 等多个「经典 Solana」项目并存，需按 handle 区分。",
       "keyTweets": [
+        {
+          "title": "@otc_labs：Trump Accounts 在 OTC launcher 上线，交易费计划换成真实标普 500 份额",
+          "site": "X / @otc_labs",
+          "date": "2026-12-31 05:58",
+          "href": "https://x.com/otc_labs/status/2138394428243149160"
+        },
         {
           "title": "@otc_labs：宣布 Loom 主网上线，重建 Alpenglow 之前的 Solana（Agave 2.1.21，投票仍写入区块），已上线浏览器、发射台、市场与文档",
           "site": "X (@otc_labs)",
@@ -14769,7 +14999,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-09T23:30:00+08:00",
       "firstSeen": "2026-12-09T13:31:23+08:00",
-      "latestAt": "2026-12-30 04:57（东八区）",
+      "latestAt": "2026-12-31 02:48（东八区）",
       "kolScore": 0,
       "kolMentions": [],
       "keywords": [
@@ -14789,8 +15019,14 @@
       "websites": [],
       "volume": "官推 Day 74：累计成交 1.61 亿美元、近 24 小时 200 万美元、133,599 独立交易者、5,518/5,518 Runes launched；随后称 This is the final post；12.28 官推：Etchy 生态已有约 $100 万的 Runes 从 Solana 桥回比特币",
       "whyWatch": "把比特币符文做成 Solana 上可秒级买卖的对应代币（帖文口径为 1:1 由真实符文支撑、与 WBTC 配对），再在上面做发射台，是比特币资产与 Solana 交易场的新组合玩法，配合本周 OpenSea 铭文/符文传闻和铭文回暖。有项目官号、原生代币 CA 和多位独立英文/华语账号介绍。不是 NFT，不计入配额。1:1 支撑与赎回机制未经本看板核验，跨链托管是主要风险。",
-      "summary": "比特币符文发射台与交易平台 @EtchydotFun（etchy.fun）本窗口正式向所有人开放「Etchy One」：支持从比特币钱包直接存入原生 BTC、余额锁定在自有 BTC 地址，单次钱包签名即可在约 1 秒内完成比特币符文买卖结算，并在 GitHub 开源退出工具包（exit kit）。 12 月 26 日刷新：官推发布 Day 75 数据（总成交约 1.62 亿美元、5,546/5,546 Runes launched、130M $ETCHY 已销毁），随后发帖称 This is the final post，并提醒防范仿冒。属于既有标的重大动向，加入时间不变。 ｜ 12 月 30 日刷新：@EtchydotFun 12 月 30 日 03:56（东八区）称，现在可以把 Rune 的手续费发给任意 X 或 GitHub 账号，覆盖 Meteora、Raydium、pumpfun 池，对方登录后领取，不需要钱包。早期猎手 @chiefdom28 04:57 引用该帖并写 Huge，所附合约是 $ETCHY 本身（GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH），不是新币。加入时间不变。",
+      "summary": "比特币符文发射台与交易平台 @EtchydotFun（etchy.fun）本窗口正式向所有人开放「Etchy One」：支持从比特币钱包直接存入原生 BTC、余额锁定在自有 BTC 地址，单次钱包签名即可在约 1 秒内完成比特币符文买卖结算，并在 GitHub 开源退出工具包（exit kit）。 12 月 26 日刷新：官推发布 Day 75 数据（总成交约 1.62 亿美元、5,546/5,546 Runes launched、130M $ETCHY 已销毁），随后发帖称 This is the final post，并提醒防范仿冒。属于既有标的重大动向，加入时间不变。 ｜ 12 月 30 日刷新：@EtchydotFun 12 月 30 日 03:56（东八区）称，现在可以把 Rune 的手续费发给任意 X 或 GitHub 账号，覆盖 Meteora、Raydium、pumpfun 池，对方登录后领取，不需要钱包。早期猎手 @chiefdom28 04:57 引用该帖并写 Huge，所附合约是 $ETCHY 本身（GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH），不是新币。加入时间不变。【12/31】@EtchydotFun 发帖称这是最后一帖，并提醒警惕仿冒者、欺诈链接和假 Discord 邀请；同时称 Etchy 累计交易额 1.7 亿美元。这是既有项目动态，不作为全新信号。",
       "keyTweets": [
+        {
+          "title": "@EtchydotFun：称这是最后一帖，提醒防范仿冒",
+          "site": "X / @EtchydotFun",
+          "date": "2026-12-31 02:48",
+          "href": "https://x.com/EtchydotFun/status/2138346524887359571"
+        },
         {
           "title": "@EtchydotFun：Rune 手续费可发给任意 X 或 GitHub 账号，登录领取，无需钱包",
           "site": "X / @EtchydotFun",
@@ -14854,7 +15090,7 @@
         }
       ],
       "progressNote": "【2026-12-22 16:28 更新】@EtchydotFun 发布「Etchy, redesigned.」，称重建网页界面，便于发现和交易比特币符文、跟踪热门符文与新发射；同串末尾提醒警惕仿冒者与假链接。",
-      "latestSort": "2026-12-30T04:57:00+08:00",
+      "latestSort": "2026-12-30T18:48:34+08:00",
       "risk": "本轮 @EtchydotFun 在 Day 74 数据帖之后发布 “This is the final post”，并提醒谨防仿冒与假 Discord。需观察是否停更或迁移，不能据此认定协议已关闭。"
     },
     {
@@ -21833,8 +22069,8 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2026-12-30T23:32:00+08:00",
-    "dataCutoffAt": "2026-12-30T23:32:00+08:00",
+    "updatedAt": "2026-12-31T06:22:00+08:00",
+    "dataCutoffAt": "2026-12-31T06:22:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -21847,7 +22083,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 441,
+    "activeNonNft": 447,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -21858,34 +22094,34 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20261230_2322",
-      "M": 11,
+      "round": "round_20261231_0616",
+      "M": 6,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0,
-      "note": "本轮新增均为非受限类发射台、抗量子资产或新机制。RedSealBTC 复制申领仍属 NFT 受限类，留在候选台账。"
+      "note": "本轮新增均为非受限类发射台或新机制。RedSealBTC 复制申领仍属 NFT 受限类，留在候选台账。AKAKAY04 回复里的合约出现在免费铸造白名单抽奖语境，未入库。"
     },
-    "activeRatio": 0.0112,
-    "activeTotal": 446,
-    "activeNonRestricted": 441,
+    "activeRatio": 0.0111,
+    "activeTotal": 452,
+    "activeNonRestricted": 447,
     "activeRestricted": 5,
-    "activeRestrictedRatio": 0.0112,
-    "maxAllowedRestricted": 110,
-    "activeRestrictedMaxAllowed": 110,
+    "activeRestrictedRatio": 0.0111,
+    "maxAllowedRestricted": 111,
+    "activeRestrictedMaxAllowed": 111,
     "activeNftSharePct": 1.23,
     "activeNftCap": 100,
     "activeNftRatio": 0.0123,
     "activeMaxNft": 100,
     "archivedNftCount": 27,
-    "lastRoundAddedTotal": 11,
-    "lastRoundAddedNonNft": 11,
+    "lastRoundAddedTotal": 6,
+    "lastRoundAddedNonNft": 6,
     "lastRoundAddedNft": 0,
     "lastCheckedAt": "2026-12-30T23:32:00+08:00",
     "activeMaxRestricted": 102,
     "activeMaxAllowed": 102,
     "activeRestrictedShare": 0.0119,
     "maxRestrictedAllowed": 103,
-    "lastRoundAddedNonRestricted": 11,
+    "lastRoundAddedNonRestricted": 6,
     "lastRoundAddedRestricted": 0,
     "activeRestrictedCount": 5
   }
