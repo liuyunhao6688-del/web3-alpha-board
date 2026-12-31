@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T16:22:00+08:00",
-  "dataCutoffAt": "2026-12-31T16:22:00+08:00",
+  "updatedAt": "2026-12-31T23:35:00+08:00",
+  "dataCutoffAt": "2026-12-31T23:35:00+08:00",
   "nftQuota": {
     "updatedAt": "2026-12-31T06:22:00+08:00",
     "dataCutoffAt": "2026-12-31T06:22:00+08:00",
@@ -98,7 +98,7 @@
     ]
   },
   "builderAndLaunchpadWatchlist": {
-    "updatedAt": "2026-12-31T16:22:00+08:00",
+    "updatedAt": "2026-12-31T23:35:00+08:00",
     "label": "一线构建者与新发射台直拉",
     "combinedOrQuery": true,
     "dynamicExpand": true,
@@ -324,7 +324,17 @@
       "DreggNet",
       "Stoxesfun",
       "mogo_fun",
-      "XPaired_"
+      "XPaired_",
+      "corpdevv",
+      "sr_faucet",
+      "okto_lol",
+      "zeroportlaunch",
+      "Fadepadfun",
+      "okaydotfun",
+      "LaunchOnZONK",
+      "RainBridge_X",
+      "UseAgeeeent",
+      "prismprotocolhq"
     ],
     "rule": "每次运行用合并 OR 查询直拉上述构建者与新发射台自上次检查以来的新帖；发现新的高潜发射台或硬核构建者账号时动态追加进此列表。"
   },

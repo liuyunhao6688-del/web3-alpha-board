@@ -1,9 +1,355 @@
 {
-  "lastCheckedAt": "2026-12-31T16:22:00+08:00",
-  "previousCheckedAt": "2026-12-31T06:22:00+08:00",
-  "windowStart": "2026-12-31T06:22:00+08:00",
+  "lastCheckedAt": "2026-12-31T23:35:00+08:00",
+  "previousCheckedAt": "2026-12-31T16:22:00+08:00",
+  "windowStart": "2026-12-31T16:22:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "SIR / Self-Improving Replicator（@corpdevv / $SIR 9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump / 展示币 $FAUCET @sr_faucet / Solana 自我改进型 AI 病毒传播发射台：创作者手续费驱动 AI Agent 评分并自主向活跃钱包扩散代币）",
+      "type": "新协议/新机制",
+      "summary": "Solana 开发者 @corpdevv 打造的自我改进型 AI 病毒传播发射台（Self-Improving Replicator / SIR pad），官方代币 $SIR（CA：9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump），首个展示币 $FAUCET（@sr_faucet，CA：6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump）。核心机制是将创作者手续费喂给自主 AI Agent，由 AI 评分筛选高频清理/活跃钱包，自主向新钱包小额投放并不断优化传播策略，同时结合持币者收益分成。目前已有独立构建者 @mwuseai 在 SIR pad 上线 MWUSE-Terminal（$MWT，CA：Ho6Q8Q4emqnyRyC5c6ETV2d1Wdiv6trsERqnCrpazpks），验证了平台外溢采用。",
+      "whyWatch": "属于「AI Agent 自主链上病毒传播 + 手续费闭环」全新 Solana 玩法元叙事，已有可交互的展示币 $FAUCET 与外部构建者（@mwuseai）真实接入，并在跨年夜获得多源海外及华语投研账号同步拆解。",
+      "volume": "@PhilOnChain（3.9 万粉）主帖获 30 赞，@stitchdegen（3.4 万粉）连发 $FAUCET（64 赞）与 $SIR（52 赞）深度拆解，@sofadaoxyz 与构建者 @mwuseai 同步跟进；未做独立二次池子审计，不编造市值涨幅。KOL 加权 0（小粉丝硬核构建者不降级）。",
+      "risk": "AI 自主空投/传播机制高度依赖创作者手续费流入与二级换手，若热潮消退可能迅速冷却；且智能合约与 Agent 资金流转未见独立第三方审计，二级波动极大。",
+      "status": "值得盯",
+      "websites": [],
+      "keywords": [
+        "SIR",
+        "@corpdevv",
+        "$SIR",
+        "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+        "$FAUCET",
+        "@sr_faucet",
+        "AI Agent",
+        "Solana",
+        "发射台"
+      ],
+      "latestAt": "2026-12-31 23:15（东八区）",
+      "latestSort": "2026-12-31T23:15:00+08:00",
+      "firstSeen": "2026-12-31",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@PhilOnChain：跨年链上新 Meta？拆解 AI Agent 自主钱包到钱包传播机制 $SIR",
+          "site": "X / @PhilOnChain",
+          "date": "2026-12-31 17:48",
+          "href": "https://x.com/PhilOnChain/status/2138573055945560431"
+        },
+        {
+          "title": "@stitchdegen：深度拆解 $SIR（9D1vMK…pump）AI Agent + 链上营销与收益分成机制",
+          "site": "X / @stitchdegen",
+          "date": "2026-12-31 18:17",
+          "href": "https://x.com/stitchdegen/status/2138580481444925576"
+        },
+        {
+          "title": "@mwuseai：MWUSE-Terminal（$MWT）正式上线 SIR pad，手续费驱动 Agent 向钱包扩散",
+          "site": "X / @mwuseai",
+          "date": "2026-12-31 23:00",
+          "href": "https://x.com/mwuseai/status/2138651557130285217"
+        },
+        {
+          "title": "@sofadaoxyz：深挖 @corpdevv 背景与 $SIR AI 钱包评分空投逻辑",
+          "site": "X / @sofadaoxyz",
+          "date": "2026-12-31 22:00",
+          "href": "https://x.com/sofadaoxyz/status/2138636438765781093"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T23:35:00+08:00"
+    },
+    {
+      "name": "OKTO（@okto_lol / okto.lol / Ink 链多池股票配对发射台：基于 Uniswap v4 Hooks，支持新币同时与最多 8 只代币化美股或加密资产配对）",
+      "type": "新协议/新机制",
+      "summary": "早期猎手 @Forge_pulse 12 月 31 日报捕获的 Ink 链新发射台 @okto_lol（官网 okto.lol，官推 2026-12-26 注册，目前约 211 粉）。核心机制基于 Uniswap v4 Hooks 打造多池（Multipool）发射台，允许单个新发代币同时与最多 8 只代币化美股或数字资产组成配对池（一篮子股票配对），将「代币化美股配对发射台」叙事从单资产配对延伸至多资产篮子配对。",
+      "whyWatch": "命中「新发射台 + 代币化美股配对」前沿高赔率赛道，获早期猎手 @Forge_pulse 收录并出现多条独立社区讨论，仍处极早期发现阶段。",
+      "volume": "官推约 211 粉，产品官宣互动帖获 21 赞与 9 赞，获早期猎手 @Forge_pulse 日报收录及社区账号 @__fwcrest、@daakroc 提及；暂无独立核验的平台币合约与成交量数据。KOL 加权 0。",
+      "risk": "项目刚推出 5 天，合约开源与审计状况、Ink 链代币化美股流动性深度以及多池路由滑点均待实测核验，警惕早期流动性薄弱风险。",
+      "status": "值得盯",
+      "websites": [
+        "https://okto.lol"
+      ],
+      "keywords": [
+        "OKTO",
+        "@okto_lol",
+        "okto.lol",
+        "Ink",
+        "Uniswap v4",
+        "股票配对",
+        "发射台"
+      ],
+      "latestAt": "2026-12-31 21:20（东八区）",
+      "latestSort": "2026-12-31T21:20:00+08:00",
+      "firstSeen": "2026-12-31",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "早期猎手 @Forge_pulse：12/31 日报重点收录 @okto_lol（Ink 链 Uniswap v4 多池股票配对发射台）",
+          "site": "X / @Forge_pulse",
+          "date": "2026-12-31 20:30",
+          "href": "https://x.com/Forge_pulse/status/2138613803222806902"
+        },
+        {
+          "title": "@okto_lol：一篮子代币化美股配对功能已上线 okto.lol",
+          "site": "X / @okto_lol",
+          "date": "2026-12-31 17:30",
+          "href": "https://x.com/okto_lol/status/2138568348900135378"
+        },
+        {
+          "title": "@okto_lol：宣布 Ink 生态 OKTOplosion 启动",
+          "site": "X / @okto_lol",
+          "date": "2026-12-31 21:20",
+          "href": "https://x.com/okto_lol/status/2138626341708988831"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T23:35:00+08:00"
+    },
+    {
+      "name": "Noveria（@usenoveria / $NOVE 0x59ba1b218ef11f94ff8114919a0b4dd180e2f0ae / Robinhood Chain 主网无许可发射台：主网已开放，0.0005 ETH + Gas 即可一键发币）",
+      "type": "新协议/新机制",
+      "summary": "此前纳入构建者直拉名单的 @usenoveria 于 12 月 31 日正式宣布主网开放，并在 Robinhood Chain 上线官方代币 $NOVE（CA：0x59ba1b218ef11f94ff8114919a0b4dd180e2f0ae）。团队称 $NOVE 与普通用户共用同一套无许可发币表单，任意名称与代码仅需 0.0005 ETH 加 Gas 即可在 Robinhood Chain 部署上线。",
+      "whyWatch": "属于 Robinhood Chain 新链生态的一级主网新发射台落地事件，有明确官方合约地址与低门槛发币机制。",
+      "volume": "主网上线官宣帖获 7 赞；未独立核验 $NOVE 链上池子深度与成交额，不编造市值数据。KOL 加权 0。",
+      "risk": "Robinhood Chain 发射台竞争日趋拥挤（Clink 等多链发射台同步进场），新发射台能否沉淀真实发币与交易量尚待观察，合约未见独立审计报告。",
+      "status": "观察",
+      "websites": [],
+      "keywords": [
+        "Noveria",
+        "@usenoveria",
+        "$NOVE",
+        "0x59ba1b218ef11f94ff8114919a0b4dd180e2f0ae",
+        "Robinhood Chain",
+        "主网",
+        "发射台"
+      ],
+      "latestAt": "2026-12-31 19:41（东八区）",
+      "latestSort": "2026-12-31T19:41:00+08:00",
+      "firstSeen": "2026-12-31",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@usenoveria：Noveria 主网正式开放，$NOVE 上线 Robinhood Chain（0.0005 ETH 无许可发币）",
+          "site": "X / @usenoveria",
+          "date": "2026-12-31 19:41",
+          "href": "https://x.com/usenoveria/status/2138601398887735403"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T23:35:00+08:00"
+    },
+    {
+      "name": "Zeroport（@zeroportlaunch / zeroport.trade / 0x1094e27ee5e3916ed5df889440bbca3a2e195e31 / X Layer 零费率无许可发射台：Uniswap v4 永久流动性、创作者自定 1%–5% 交易费、代码已开源并完成新合约重启）",
+      "type": "新协议/新机制",
+      "summary": "早期猎手 @Forge_pulse 12 月 31 日报收录的 X Layer 无许可发射台 @zeroportlaunch（官网 zeroport.trade，官推约 1,367 粉）。主打零创建费、Uniswap v4 永久流动性，创作者可在 1%–5% 范围内自定每笔交易手续费分成，近期已开源代码。12 月 31 日晚团队公告修复旧智能合约问题并重启部署新合约（CA：0x1094e27ee5e3916ed5df889440bbca3a2e195e31），向旧合约受影响持币者开放迁移。",
+      "whyWatch": "获早期猎手 @Forge_pulse 日报收录，X Layer 发射台赛道热度高且具备开源代码与 Uniswap v4 永久流动性设计。",
+      "volume": "官推 1,367 粉，获 @Forge_pulse 日报收录，新合约重启公告 3–4 赞；未独立核验链上成交与迁移完成度。KOL 加权 0。",
+      "risk": "项目刚刚经历旧合约问题与紧急重启迁移，X Layer 发射台同质化严重（面临 Xeno、VECT、UNIX 等强竞争），需重点核查新合约安全与旧持币者赔付/迁移执行情况。",
+      "status": "观察",
+      "websites": [
+        "https://zeroport.trade"
+      ],
+      "keywords": [
+        "Zeroport",
+        "@zeroportlaunch",
+        "zeroport.trade",
+        "0x1094e27ee5e3916ed5df889440bbca3a2e195e31",
+        "X Layer",
+        "Uniswap v4",
+        "发射台"
+      ],
+      "latestAt": "2026-12-31 23:13（东八区）",
+      "latestSort": "2026-12-31T23:13:00+08:00",
+      "firstSeen": "2026-12-31",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "早期猎手 @Forge_pulse：12/31 日报收录 @zeroportlaunch（X Layer 零创建费 + Uniswap v4 永久流动性）",
+          "site": "X / @Forge_pulse",
+          "date": "2026-12-31 20:30",
+          "href": "https://x.com/Forge_pulse/status/2138613803222806902"
+        },
+        {
+          "title": "@zeroportlaunch：公布新合约地址 0x1094e2…5e31 与重启迁移说明",
+          "site": "X / @zeroportlaunch",
+          "date": "2026-12-31 23:13",
+          "href": "https://x.com/zeroportlaunch/status/2138654864615801020"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T23:35:00+08:00"
+    },
+    {
+      "name": "FadePad（@Fadepadfun / fadepad.fun / $FADE / X Layer 发射台 + 交易终端：每笔交易飞轮回购销毁 $FADE 并向持币者分红 OKB）",
+      "type": "新协议/新机制",
+      "summary": "阿尔法共振观察号 @zx_hey 提及的 X Layer 新发射台与交易终端 @Fadepadfun（官网 fadepad.fun，官推 2026-12-30 注册，约 361 粉）。主打每笔交易手续费驱动双飞轮：自动回购销毁平台币 $FADE，并向持币者分发 OKB 收益。12 月 31 日团队公告将开发钱包累计收集的约 700 万枚 $FADE 回馈社区。",
+      "whyWatch": "被阿尔法共振观察号 @zx_hey 在梳理 X Layer 发射台潮时点名，属刚上线 1 天的新发射台早期样本。",
+      "volume": "官推约 361 粉，跨年回馈社区帖 27 赞、上线感谢帖 24 赞，获共振号 @zx_hey 提及（但 @zx_hey 亦直言近期 X Layer 发射台扎堆蹭热度，可能难有跑出者）。KOL 加权 0。",
+      "risk": "账号注册仅 1 天，X Layer 发射台扎堆内卷风险极高（共振号 @zx_hey 已提示谨慎），合约与回馈分发机制未见独立审计，切勿盲目追高。",
+      "status": "观察",
+      "websites": [
+        "https://fadepad.fun"
+      ],
+      "keywords": [
+        "FadePad",
+        "@Fadepadfun",
+        "fadepad.fun",
+        "$FADE",
+        "X Layer",
+        "发射台",
+        "OKB分红"
+      ],
+      "latestAt": "2026-12-31 18:03（东八区）",
+      "latestSort": "2026-12-31T18:03:00+08:00",
+      "firstSeen": "2026-12-31",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "阿尔法共振 @zx_hey：梳理 X Layer 新发射台潮，点名 @unixlayer、@Fadepadfun、@okaydotfun",
+          "site": "X / @zx_hey",
+          "date": "2026-12-31 16:53",
+          "href": "https://x.com/zx_hey/status/2138559238930837919"
+        },
+        {
+          "title": "@Fadepadfun：宣布将开发钱包 700 万枚 $FADE 回馈社区",
+          "site": "X / @Fadepadfun",
+          "date": "2026-12-31 16:35",
+          "href": "https://x.com/Fadepadfun/status/2138554695215902809"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T23:35:00+08:00"
+    },
+    {
+      "name": "Okay.fun（@okaydotfun / okay.fun / X Layer 100% 硬地板托底 Meme 分发协议：上线全新硬地板托底进度条机制）",
+      "type": "新协议/新机制",
+      "summary": "阿尔法共振观察号 @zx_hey 提及的 X Layer 代币分发协议 @okaydotfun（官网 okay.fun，官推约 6,816 粉）。主打「100% 公平、具备硬地板价托底机制」的量子时代 Meme 分发协议；12 月 31 日宣布首页与详情页重装上线全新 100% 地板托底进度条，以可视化标示底池真实托底比例。",
+      "whyWatch": "被阿尔法共振观察号 @zx_hey 点名，且在 X Layer 发射台混战中尝试以「硬地板托底」做差异化机制。",
+      "volume": "官推约 6,816 粉，硬地板协议更新帖获 8 赞与 6 赞，获共振号 @zx_hey 提及（同时提示 X Layer 发射台扎堆风险）。KOL 加权 0。",
+      "risk": "「硬地板托底」机制的实际合约兑付条件、手续费抽水与池子锁定代码需逐行核验，X Layer 发射台竞争激烈且易出现短期热度回落。",
+      "status": "观察",
+      "websites": [
+        "https://okay.fun"
+      ],
+      "keywords": [
+        "Okay.fun",
+        "@okaydotfun",
+        "okay.fun",
+        "X Layer",
+        "硬地板",
+        "发射台"
+      ],
+      "latestAt": "2026-12-31 18:37（东八区）",
+      "latestSort": "2026-12-31T18:37:00+08:00",
+      "firstSeen": "2026-12-31",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "阿尔法共振 @zx_hey：X Layer 发射台潮点名 @unixlayer、@Fadepadfun、@okaydotfun",
+          "site": "X / @zx_hey",
+          "date": "2026-12-31 16:53",
+          "href": "https://x.com/zx_hey/status/2138559238930837919"
+        },
+        {
+          "title": "@okaydotfun：首页与详情页上线全新 100% 地板托底进度条",
+          "site": "X / @okaydotfun",
+          "date": "2026-12-31 17:41",
+          "href": "https://x.com/okaydotfun/status/2138571185608901041"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T23:35:00+08:00"
+    },
+    {
+      "name": "ZONK（@LaunchOnZONK / zonkfun.xyz / Solana 虚拟 ZEC 储备发射台：所有新币均以 $ZEC 计价、交易并毕业，免账号无追踪）",
+      "type": "新协议/新机制",
+      "summary": "早期猎手 @Forge_pulse 12 月 31 日报捕获的 Solana 细分发射台 @LaunchOnZONK（官网 zonkfun.xyz，由 @LaunchOnSF 驱动，官推约 132 粉）。采用虚拟 ZEC 储备定价曲线，所有发行的代币均以 $ZEC 计价、交易并毕业，主打免账号、无追踪，契合近期 $ZEC 隐私/抗量子热度外溢至 Solana 发射台的新组合。",
+      "whyWatch": "获早期猎手 @Forge_pulse 收录，将 $ZEC 计价储备引入 Solana 发射台属于较新颖的资产配对切入点。",
+      "volume": "官推约 132 粉，获 @Forge_pulse 12/31 日报收录；目前处极早期阶段，暂无独立核验的成交量或平台币数据。KOL 加权 0。",
+      "risk": "极早期小众发射台，跨链/包装 ZEC 在 Solana 上的实际流动性深度与合约安全性尚待检验。",
+      "status": "观察",
+      "websites": [
+        "https://zonkfun.xyz"
+      ],
+      "keywords": [
+        "ZONK",
+        "@LaunchOnZONK",
+        "zonkfun.xyz",
+        "$ZEC",
+        "Solana",
+        "发射台"
+      ],
+      "latestAt": "2026-12-31 20:30（东八区）",
+      "latestSort": "2026-12-31T20:30:00+08:00",
+      "firstSeen": "2026-12-31",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "早期猎手 @Forge_pulse：12/31 日报收录 @LaunchOnZONK（Solana 虚拟 ZEC 储备发射台）",
+          "site": "X / @Forge_pulse",
+          "date": "2026-12-31 20:30",
+          "href": "https://x.com/Forge_pulse/status/2138613803222806902"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T23:35:00+08:00"
+    },
+    {
+      "name": "RainBridge（@RainBridge_X / 比特币 RGB 生态首个双向跨链桥：已在 Signet 完成单笔交易 Runes→RGB NIA 跨链结算演示，计划打通 Runes/铭文/EVM/SVM ↔ RGB）",
+      "type": "新协议/新机制",
+      "summary": "跨轮候选台账自动晋升标的（累计命中 2 轮）。@RainBridge_X 定位为比特币 RGB 生态首个双向跨链桥，目标实现 Runes/铭文 ↔ RGB 及 EVM/SVM ↔ RGB 的代币与 NFT 双向流通。据 12 月 31 日 @RGB_Pioneers 生态日报披露，RainBridge 已在 Bitcoin Signet 测试网成功结算单笔交易 Runes-to-RGB NIA 跨链桥演示。",
+      "whyWatch": "属于比特币 RGB 生态基础设施关键拼图（打通 Runes 与 RGB 资产流动），且伴随 DarkHorse PUMP 上线主网、$BADGER 破圈，RGB 生态基建关注度上升；跨轮累计 2 次命中按台账规则自动晋升观察。",
+      "volume": "官推约 296 粉，获 @RGB_Pioneers 12/31 生态日报（11 赞）收录；目前处于 Signet 演示阶段，无已发行代币合约。KOL 加权 0。",
+      "risk": "目前仅在 Signet 完成单笔跨链演示，主网上线时间、信任假设/多签模型、资产托管安全及是否发币均未公布。",
+      "status": "观察",
+      "websites": [],
+      "keywords": [
+        "RainBridge",
+        "@RainBridge_X",
+        "Bitcoin RGB",
+        "Runes",
+        "RGB NIA",
+        "跨链桥",
+        "Signet"
+      ],
+      "latestAt": "2026-12-31 20:14（东八区）",
+      "latestSort": "2026-12-31T20:14:00+08:00",
+      "firstSeen": "2026-12-30",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@RGB_Pioneers：12/31 RGB 生态日报——@RainBridge_X 在 Signet 完成单笔交易 Runes→RGB NIA 跨链演示",
+          "site": "X / @RGB_Pioneers",
+          "date": "2026-12-31 20:14",
+          "href": "https://x.com/RGB_Pioneers/status/2138609931985318025"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T23:35:00+08:00"
+    },
     {
       "name": "DreggNet / SPLIFF（@DreggNet / github.com/emberian/spliff / $DREGG XkeTXo1125vz5H9svJpGiw4JvLbN8VmMu9cmMvspump / Solana 开源后量子零知识证明系统：~157μs 验证、~21 KiB 证明、<70k CU）",
       "type": "新协议/新机制",
@@ -2085,7 +2431,7 @@
     {
       "name": "XENO（@XenoDotCash / xeno.cash / X Layer 新发射台：可与任意美股代币配对、Uniswap v4 Hook 联合曲线打满原子迁移永久全区间池，新增抗量子签名校验）",
       "type": "新协议/新机制",
-      "summary": "12.26 新建的 X Layer 发射台，主打可与任意股票代币配对、创作者保留手续费、可玩 Hook。中文博主 @baolingD 扒源码称其用原生 Uniswap v4 Hook 在 PoolManager 内以双区间实现联合曲线，打满的同一笔交易里原子迁移成永久全区间池、资产不离开 PoolManager（ERC-6909）。12.28 新上「Quantum check」：浏览器内用抗量子签名签消息由 X Layer 校验，并可查任一 Xeno 代币的创建者是否签署发射条款。【12/31 下午新进展】平台币 $XENO 涨势强劲，社区追踪市值触及 $2.7M–$3.3M ATH，获共振号 @zx_hey 提及，与 VECT 展开 X Layer 发射台手续费模型贴身竞争。",
+      "summary": "12.26 新建的 X Layer 发射台，主打可与任意股票代币配对、创作者保留手续费、可玩 Hook。中文博主 @baolingD 扒源码称其用原生 Uniswap v4 Hook 在 PoolManager 内以双区间实现联合曲线，打满的同一笔交易里原子迁移成永久全区间池、资产不离开 PoolManager（ERC-6909）。12.28 新上「Quantum check」：浏览器内用抗量子签名签消息由 X Layer 校验，并可查任一 Xeno 代币的创建者是否签署发射条款。【12/31 下午新进展】平台币 $XENO 涨势强劲，社区追踪市值触及 $2.7M–$3.3M ATH，获共振号 @zx_hey 提及，与 VECT 展开 X Layer 发射台手续费模型贴身竞争。【12/31 晚新进展】正式推出「Half of Everything」机制（105 赞）：平台任意代币交易手续费的 50% 自动在公开市场回购 $XENO；同步上线防狙击（anti-sniper）最长达 2 分钟渐进释放供应功能（62 赞）。",
       "whyWatch": "同时踩中「X Layer 新发射台 + 币股配对 + 抗量子」三条前沿赛道；有独立技术博主读源码解读。",
       "volume": "官推 @XenoDotCash 约 121 粉（12.26 注册）；更新帖 14 赞；@baolingD（1.5 万粉）源码解读帖 14 赞；12.28 22:32（东八区）上线新版代币经济：创作者费自动链上回购销毁 $XENO + 交易者 30 天内领返现（逾期未领自动销毁 $XENO），官方已注入 7 OKB 启动；12.29 上线代币页实时回购、销毁与历史分红展示，每笔附链上交易链接（15 赞、584 浏览）",
       "risk": "极早期，未见官方平台币；@baolingD 称其为「OKX 新发射台」，但官方是否与 OKX 有关联未经核实；Hook 合约未见审计。",
@@ -2103,13 +2449,25 @@
         "币股配对",
         "发射台"
       ],
-      "latestAt": "2026-12-31 13:39（东八区）",
-      "latestSort": "2026-12-31T13:39:00+08:00",
+      "latestAt": "2026-12-31 20:39（东八区）",
+      "latestSort": "2026-12-31T20:39:00+08:00",
       "firstSeen": "2026-12-28T06:20:00+08:00",
       "addedAt": "2026-12-28T06:20:00+08:00",
       "isNftOffering": false,
       "restricted": false,
       "keyTweets": [
+        {
+          "title": "@XenoDotCash：上线防狙击渐进释放供应功能（最长 2 分钟）",
+          "site": "X / @XenoDotCash",
+          "date": "2026-12-31 18:28",
+          "href": "https://x.com/XenoDotCash/status/2138583190419693922"
+        },
+        {
+          "title": "@XenoDotCash：推出 Half of Everything，50% 发射台手续费公开市场回购 $XENO",
+          "site": "X / @XenoDotCash",
+          "date": "2026-12-31 20:39",
+          "href": "https://x.com/XenoDotCash/status/2138616077256929403"
+        },
         {
           "title": "阿尔法共振 @zx_hey：$XENO 平台币上涨迅速",
           "site": "X / @zx_hey",
@@ -2977,11 +3335,11 @@
     {
       "name": "UNIX（@unixlayer / unixlayer.fun / $UNIX / 0xda37a1d3ec456c26519aeaa95c631ac80c394519 / X Layer 上基于 Uniswap v4 Hook 的抗狙击托底发射台：1–5% 税中 80% 返 OKB 给创作者、5% 与前 15 秒狙击附加费自动挂买单托底）",
       "type": "新协议/新机制",
-      "summary": "12 月 27 日在 X Layer 上线的 Uniswap v4 Hook 发射台 UNIX（@unixlayer，官网 unixlayer.fun），创作者可设 1–5% 买卖税（其中 80% 以 OKB 返给创作者、15% 归平台、5% 直接在现价下方挂真实买单墙 Quantum Wall 托底），开盘前 15 秒对狙击交易加收 15%→5% 额外费用并全部转化为盘口真实买单；首个代币为 $UNIX（0xda37a1d3ec456c26519aeaa95c631ac80c394519）。",
+      "summary": "12 月 27 日在 X Layer 上线的 Uniswap v4 Hook 发射台 UNIX（@unixlayer，官网 unixlayer.fun），创作者可设 1–5% 买卖税（其中 80% 以 OKB 返给创作者、15% 归平台、5% 直接在现价下方挂真实买单墙 Quantum Wall 托底），开盘前 15 秒对狙击交易加收 15%→5% 额外费用并全部转化为盘口真实买单；首个代币为 $UNIX（0xda37a1d3ec456c26519aeaa95c631ac80c394519）。【12/31 晚新进展】Quantum Perps 正式上线 X Layer，支持以 ML-DSA-65 抗量子签名参与 2,000 万 $UNIX 模拟交易大赛（已升级抗量子钱包可一键直入）；同日再度销毁 2,500 万枚 $UNIX，累计销毁达 1.055 亿枚（超总供应量 10%）；获共振号 @zx_hey 点名。",
       "whyWatch": "在 X Layer 发射台回春窗口尝试用 Uniswap v4 Hook 把税费与反狙击罚金转化为盘口买墙托底，机制设计较普通克隆发射台有清晰差异化。",
       "volume": "官推 @unixlayer 121 粉（2026-12-27 当日建号）；社区拆解帖 @0xbasedegen 7 赞；DexScreener 暂未收录有效池子",
-      "latestAt": "2026-12-27 13:39（东八区）",
-      "latestSort": "2026-12-27T13:39:00+08:00",
+      "latestAt": "2026-12-31 22:55（东八区）",
+      "latestSort": "2026-12-31T22:55:00+08:00",
       "firstSeen": "2026-12-27T16:15:00+08:00",
       "addedAt": "2026-12-27T16:15:00+08:00",
       "risk": "账号当日新建，Hook 合约开源与审计情况未明，买墙托底在极端砸盘下的真实承接效果待验证，先归入观察。",
@@ -3002,6 +3360,18 @@
         "Quantum Wall"
       ],
       "keyTweets": [
+        {
+          "title": "@unixlayer：再销毁 2,500 万 $UNIX，累计销毁 1.055 亿枚（超 10% 供应）",
+          "site": "X / @unixlayer",
+          "date": "2026-12-31 22:36",
+          "href": "https://x.com/unixlayer/status/2138645619803889750"
+        },
+        {
+          "title": "@unixlayer：Quantum Perps 上线 X Layer，ML-DSA-65 抗量子签名开启 2,000 万 $UNIX 模拟赛",
+          "site": "X / @unixlayer",
+          "date": "2026-12-31 17:00",
+          "href": "https://x.com/unixlayer/status/2138561019861483804"
+        },
         {
           "title": "官推 @unixlayer：宣布 UNIX 上线 X Layer，基于 Uniswap v4 Hook 自动以手续费构建盘口买墙并公布 $UNIX 合约",
           "site": "X / @unixlayer",
@@ -3121,11 +3491,11 @@
     {
       "name": "Clink（@ClinkFamily / clink.family / $CLINK / ETH 链 Uniswap V3/V4 任意配对发射台：支持代币与 ETH、代币化黄金、代币化美股或任意 ERC-20 配对发射）",
       "type": "新协议/新机制",
-      "summary": "12 月 26 日新建的以太坊主网发射台（clink.family），主打将新代币直接发射至 Uniswap V3 或 V4，并允许创作者自由选择配对资产——包括 ETH、代币化黄金、代币化美股、Wrapped BTC 或任意 ERC-20 代币。社区传出平台币 $CLINK（ETH CA：0x7dC7aA238e7C7dbB160f5665e33c909AccCA1B0D），已获多位 ETH 链上交易大号围观并类比为「ETH 版 $PONS」，呼吁 GMGN 接入。 【12/27 进展】Clink 新增 33 只代币化美股与基金交易对（微软/亚马逊/Meta/甲骨文/Palantir/阿里等），同步上线 MCP 聊天发币（接入 Claude/ChatGPT/Grok）且 GMGN 已确认流动性锁定。",
+      "summary": "12 月 26 日新建的以太坊主网发射台（clink.family），主打将新代币直接发射至 Uniswap V3 或 V4，并允许创作者自由选择配对资产——包括 ETH、代币化黄金、代币化美股、Wrapped BTC 或任意 ERC-20 代币。社区传出平台币 $CLINK（ETH CA：0x7dC7aA238e7C7dbB160f5665e33c909AccCA1B0D），已获多位 ETH 链上交易大号围观并类比为「ETH 版 $PONS」，呼吁 GMGN 接入。 【12/27 进展】Clink 新增 33 只代币化美股与基金交易对（微软/亚马逊/Meta/甲骨文/Palantir/阿里等），同步上线 MCP 聊天发币（接入 Claude/ChatGPT/Grok）且 GMGN 已确认流动性锁定。【12/31 晚新进展】Clink 正式扩展上线 Robinhood Chain（26 赞），支持 V3、V4、联合曲线与预售模式自由发币。",
       "whyWatch": "切中「以太坊主网币股/黄金任意配对发射台」空白，直接复用 Uniswap V3/V4 流动性层，上线数小时即在 ETH 英文圈引发自发传播与工具接入呼声，值得盯紧真实发币量与官方合约/锁仓进展。",
       "volume": "官推 67 粉，首发帖 23 赞 / 3,986 浏览；@CryptoLord100x（1.7 万粉）与 @CryptoExpert101（6.9 万粉）等接力讨论；12.29 Day 2 上线 CoinGecko、DefiLlama、CoveTrade、BasedBot，累计销毁 2,800 万+ $CLINK（29 赞、949 浏览）",
-      "latestAt": "2026-12-29 04:51（东八区）",
-      "latestSort": "2026-12-29T04:51:00+08:00",
+      "latestAt": "2026-12-31 19:28（东八区）",
+      "latestSort": "2026-12-31T19:28:00+08:00",
       "firstSeen": "2026-12-27T06:25:00+08:00",
       "addedAt": "2026-12-27T06:25:00+08:00",
       "risk": "官推仅成立 1 天（67 粉），社区用户 @cats4lyfe64 质疑流动性目前未锁定（unlocked），且 $CLINK 合约需进一步核验官方认领与权限安全，谨防高波动与撤池风险。",
@@ -3146,6 +3516,12 @@
         "0x7dC7aA238e7C7dbB160f5665e33c909AccCA1B0D"
       ],
       "keyTweets": [
+        {
+          "title": "@ClinkFamily：Clink 正式上线 Robinhood Chain（支持 V3/V4/联合曲线/预售）",
+          "site": "X / @ClinkFamily",
+          "date": "2026-12-31 19:28",
+          "href": "https://x.com/ClinkFamily/status/2138598131151376606"
+        },
         {
           "title": "@ClinkFamily Day 2 进展：同步登陆 CoinGecko、DefiLlama、CoveTrade 与 BasedBot，累计销毁 2,800 万+ $CLINK",
           "site": "X / @ClinkFamily",
@@ -6244,11 +6620,11 @@
     {
       "name": "VECT（@vectdotfun / vect.fun / X Layer 抗量子发射台：每次发币需一次性 ML-DSA-65 签名许可，跨轮 ≥2 次命中晋升）",
       "type": "新协议/新机制",
-      "summary": "部署在 X Layer 上的后量子代币发射台（注意与看板此前收录的 Vectr 为不同项目，官推 @vectdotfun 475 粉，官网 vect.fun）。核心机制为每次代币发行均需一次性 ML-DSA-65 后量子签名许可，紧贴 X Layer 主网在区块 79,229,500 原生上线 ML-DSA-65 / SLH-DSA 签名验证的生态节点。已在跨轮候选台账连续 2 轮被捕捉（本轮获新发射台日报 @Forge_pulse 收录及社区讨论），按规则自动晋升至看板观察。【12-26 进展】官宣已获 OKX DEX、GMGN 与 Debot 三大交易终端集成支持。 【12/27 重大进展·多号共振】@vectdotfun 宣布接入 @Pumpfun 并发布抗量子发射长文《Post-Quantum Security Starts at Launch》；阿尔法共振观察账号 @0xliuxing 与 @zx_hey 共振提及 VECT 无平台币生态龙一「量子猫」（0x1Ec639BD0DA5b45b63f2939fC9b9BF3C36aA98BB），同期 @PumpfunEco 披露 X Layer 在 Pumpfun 上交易量已破 $300 万。 【12-29 23:24 进展】vect.fun 发射代币现已支持在 @Pumpfun 直接交易，并推出 X Layer 每日 25 万美元 Callout Rewards；单日成交达 1,830 万美元、发射 13,870 个代币、毕业 21 个。 【12-30 进展】官宣与 @Pumpfun 合作（可在 Pump.fun 购买 VECT pre-bond 代币）、与 @fomo 合作（X Layer 登陆 fomo 且 VECT 发射代币展示标识），同时 xStocks 数量由 8 只扩展至 16 只。【12/31 下午新进展】@vectdotfun 正式启动 Liquidity Support Program，将平台收入的 60% 注入社区龙头 $量子猫（50% 买币 + 50% 加池，已贴链上证明，124 赞 / 2.4 万浏览），获共振号 @zx_hey 关注；另据 @lin_btc，Pumpfun App 已先后接入 @vectdotfun 与 @Ignixbot 的 X Layer 内盘。",
+      "summary": "部署在 X Layer 上的后量子代币发射台（注意与看板此前收录的 Vectr 为不同项目，官推 @vectdotfun 475 粉，官网 vect.fun）。核心机制为每次代币发行均需一次性 ML-DSA-65 后量子签名许可，紧贴 X Layer 主网在区块 79,229,500 原生上线 ML-DSA-65 / SLH-DSA 签名验证的生态节点。已在跨轮候选台账连续 2 轮被捕捉（本轮获新发射台日报 @Forge_pulse 收录及社区讨论），按规则自动晋升至看板观察。【12-26 进展】官宣已获 OKX DEX、GMGN 与 Debot 三大交易终端集成支持。 【12/27 重大进展·多号共振】@vectdotfun 宣布接入 @Pumpfun 并发布抗量子发射长文《Post-Quantum Security Starts at Launch》；阿尔法共振观察账号 @0xliuxing 与 @zx_hey 共振提及 VECT 无平台币生态龙一「量子猫」（0x1Ec639BD0DA5b45b63f2939fC9b9BF3C36aA98BB），同期 @PumpfunEco 披露 X Layer 在 Pumpfun 上交易量已破 $300 万。 【12-29 23:24 进展】vect.fun 发射代币现已支持在 @Pumpfun 直接交易，并推出 X Layer 每日 25 万美元 Callout Rewards；单日成交达 1,830 万美元、发射 13,870 个代币、毕业 21 个。 【12-30 进展】官宣与 @Pumpfun 合作（可在 Pump.fun 购买 VECT pre-bond 代币）、与 @fomo 合作（X Layer 登陆 fomo 且 VECT 发射代币展示标识），同时 xStocks 数量由 8 只扩展至 16 只。【12/31 下午新进展】@vectdotfun 正式启动 Liquidity Support Program，将平台收入的 60% 注入社区龙头 $量子猫（50% 买币 + 50% 加池，已贴链上证明，124 赞 / 2.4 万浏览），获共振号 @zx_hey 关注；另据 @lin_btc，Pumpfun App 已先后接入 @vectdotfun 与 @Ignixbot 的 X Layer 内盘。【12/31 晚新进展】上线 Custom Tax Splits（自定义税费分配，46 赞），支持 X Layer 新发带税代币在毕业后组合持币奖励等分配方案。",
       "whyWatch": "多号共振（@0xliuxing、@zx_hey）+ @Pumpfun 官方生态联动，VECT 无平台币结构下龙一「量子猫」承接 X Layer 抗量子与回春主线，升级为值得盯。",
       "volume": "早期（官推 475 粉，已入 @Forge_pulse 12.24 新发射台日报，社区开始提及）；12.28：平台首个龙头 Meme 量子猫 $QCAT（0x1ec639…98bb）FDV 据 KOL 推文一度到约 $472 万（已单独收录）",
-      "latestAt": "2026-12-31 14:08（东八区）",
-      "latestSort": "2026-12-31T14:08:20+08:00",
+      "latestAt": "2026-12-31 20:50（东八区）",
+      "latestSort": "2026-12-31T20:50:00+08:00",
       "firstSeen": "2026-12-24 16:22（东八区）",
       "addedAt": "2026-12-24T23:20:00+08:00",
       "risk": "需与同名/近名项目 Vectr 严格区分；上一轮社区围绕其喊单的 $量子猫（0x1ec6…98bb）在 DexScreener 查无流动性池，当前平台合约安全性、真实交易量与官方资产均待核验。",
@@ -6270,6 +6646,12 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@vectdotfun：X Layer 上线 Custom Tax Splits 自定义税费分配功能",
+          "site": "X / @vectdotfun",
+          "date": "2026-12-31 20:50",
+          "href": "https://x.com/vectdotfun/status/2138618771157991863"
+        },
         {
           "title": "@lin_btc：Pumpfun 接连接入 X Layer 上 @vectdotfun 与 @Ignixbot 内盘",
           "site": "X / @lin_btc",
@@ -7790,11 +8172,11 @@
     {
       "name": "Honey Badger（@BadgerRGB / $BADGER / 比特币 RGB 生态首个股票配对 Meme 币 + DarkHorse 创世投票断层第一，5,000 万免费空投池开放领取）",
       "type": "Fair mint/铸造/打新",
-      "summary": "比特币 RGB 生态打出的「首个股票配对 Meme 币」，正参选 DarkHorse（@RGBHorse）创世投票（12 月 24 日 20:00 东八区截止，头名获 $3,000 与主网首发位）并已以 1,370 万+ 票、74.37% 得票率断层第一；同步开放 5,000 万枚 RGB 免费领取池（历史快照免连钱包查资格，即领 30% 烧 70% 或 30 天线性领全额，约 12 月 27 日 07:41 截止，已有近万人领取超一半额度，马蹄铁持有者另设 3,000 万池）。 【12-24 晚间进展】已正式胜出成为 DarkHorse（@RGBHorse）首个比特币 RGB 创世 Meme 发行标的；@BTC_Lab 追踪 5,000 万免费空投已认领超 73%（13,611 人参与）。 【12-26 重大进展】以 7,578 名社区成员、4,200 万+ 票夺得 DarkHorse 比特币 RGB 首个创世 Memecoin 冠军，锁定 DarkHorse 主网首发席位。【12-26 进展】官方确认 0.15 BTC 硬顶公平超募预售定于 12/26（UTC）在 DarkHorse 开启（超额 BTC 自动退还），5,000 万枚创世空投仅剩约 20%；本轮获早期猎手 @8x8x8_x 与 @BTC_Lab 多号共振拆解。 12 月 26 日刷新：@BadgerRGB 发帖 Tick tock. Just a few hours left，指向与 @RGBHorse 相关的临近节点；@BTC_Lab 日报称 $BADGER 领取剩余约 18%。加入时间不变。 【12/27 重大进展】$BADGER 已在 DarkHorse（@RGBHorse）正式开启 48 小时按比例超募预售（UTC Dec 27–29 06:30，北京时间 29 日 14:30 截止，硬顶 0.15 BTC 占 50% 筹码）；创世池 16,780 地址认领 96.3%，剩余未领的 1,859,521 枚开盘前直接销毁。 【12-29 23:35 主网开盘大进展】20:30（东八区）$BADGER 在黑马主网（dhorse.fun）正式开盘交易，最高冲破 314 万美元市值（较预售价约 214 倍），首 40 分钟成交 54.5 万美元、持币地址 4,865 个、初始 LP 永久销毁锁死；3 个社区空投池已于 22:39 开放领取。获 @AKAKAY04（用户重点关注）、@0xliuxing（阿尔法共振）、@BTC_Lab（早期猎手）三号共振提及。 【12-30 进展】@BadgerRGB 披露比特币 RGB 主网运行 18 小时达 16,520+ 持币地址（单钱包上限 <2%），并开放 DarkHorse 两池空投领取（30 天全领或立领 30% 并永久销毁 70%）。",
+      "summary": "比特币 RGB 生态打出的「首个股票配对 Meme 币」，正参选 DarkHorse（@RGBHorse）创世投票（12 月 24 日 20:00 东八区截止，头名获 $3,000 与主网首发位）并已以 1,370 万+ 票、74.37% 得票率断层第一；同步开放 5,000 万枚 RGB 免费领取池（历史快照免连钱包查资格，即领 30% 烧 70% 或 30 天线性领全额，约 12 月 27 日 07:41 截止，已有近万人领取超一半额度，马蹄铁持有者另设 3,000 万池）。 【12-24 晚间进展】已正式胜出成为 DarkHorse（@RGBHorse）首个比特币 RGB 创世 Meme 发行标的；@BTC_Lab 追踪 5,000 万免费空投已认领超 73%（13,611 人参与）。 【12-26 重大进展】以 7,578 名社区成员、4,200 万+ 票夺得 DarkHorse 比特币 RGB 首个创世 Memecoin 冠军，锁定 DarkHorse 主网首发席位。【12-26 进展】官方确认 0.15 BTC 硬顶公平超募预售定于 12/26（UTC）在 DarkHorse 开启（超额 BTC 自动退还），5,000 万枚创世空投仅剩约 20%；本轮获早期猎手 @8x8x8_x 与 @BTC_Lab 多号共振拆解。 12 月 26 日刷新：@BadgerRGB 发帖 Tick tock. Just a few hours left，指向与 @RGBHorse 相关的临近节点；@BTC_Lab 日报称 $BADGER 领取剩余约 18%。加入时间不变。 【12/27 重大进展】$BADGER 已在 DarkHorse（@RGBHorse）正式开启 48 小时按比例超募预售（UTC Dec 27–29 06:30，北京时间 29 日 14:30 截止，硬顶 0.15 BTC 占 50% 筹码）；创世池 16,780 地址认领 96.3%，剩余未领的 1,859,521 枚开盘前直接销毁。 【12-29 23:35 主网开盘大进展】20:30（东八区）$BADGER 在黑马主网（dhorse.fun）正式开盘交易，最高冲破 314 万美元市值（较预售价约 214 倍），首 40 分钟成交 54.5 万美元、持币地址 4,865 个、初始 LP 永久销毁锁死；3 个社区空投池已于 22:39 开放领取。获 @AKAKAY04（用户重点关注）、@0xliuxing（阿尔法共振）、@BTC_Lab（早期猎手）三号共振提及。 【12-30 进展】@BadgerRGB 披露比特币 RGB 主网运行 18 小时达 16,520+ 持币地址（单钱包上限 <2%），并开放 DarkHorse 两池空投领取（30 天全领或立领 30% 并永久销毁 70%）。【12/31 晚新进展】@RGBHorse 正式承诺将首月净利润的 70% 回馈 $BADGER，早期猎手 @BTC_Lab 发文复盘其 1,669 倍超募后的换手与赔率。",
       "whyWatch": "早期猎手 @0x7776 在 12.23 饼子雷达中标为「🔥Alpha」；作为 DarkHorse RGB 主网发射台最可能拿下的 1 号创世首发标的，叠加免连钱包的历史地址免费空投，具备比特币 RGB 新发射台龙一博弈看点。 【12-25 进展】早期猎手 @0x7776 日报点名：$BADGER 获 DarkHorse 主网 Genesis Vote 第一，预售硬顶 0.15 BTC 预计 48 小时内开启；官推同步将 @HoneyBadgersBtc 持有者纳入 5,000 万枚 $BADGER 创世空投。",
       "volume": "黑马主网开盘首 40 分钟成交 $54.5 万、峰值市值 >$314 万（214x），洗盘后稳在 ~$170 万市值上方、流动性约 $13.7 万（初始 LP 永久销毁）。",
-      "latestAt": "2026-12-30 15:23（东八区）",
-      "latestSort": "2026-12-30T15:23:00+08:00",
+      "latestAt": "2026-12-31 20:14（东八区）",
+      "latestSort": "2026-12-31T20:14:00+08:00",
       "firstSeen": "2026-12-23 14:49（东八区）",
       "addedAt": "2026-12-23T16:22:00+08:00",
       "risk": "早期 RGB 生态与空投规则风险：DarkHorse 主网尚未正式开盘，发行价量未披露；历史快照资格不可通过现买补齐，部分社区反馈 Solana 地址查资格接口偶发不可用，股票配对机制细节尚待主网落地核实。",
@@ -7822,6 +8204,18 @@
       ],
       "kolMentionsLabel": "用户重点关注（@AKAKAY04 +10）· 多号共振（@AKAKAY04 / @0xliuxing / @BTC_Lab）",
       "keyTweets": [
+        {
+          "title": "早期猎手 @BTC_Lab：复盘 $BADGER 黑马主网打新与 RGB 生态赔率",
+          "site": "X / @BTC_Lab",
+          "date": "2026-12-31 16:27",
+          "href": "https://x.com/BTC_Lab/status/2138552494590743023"
+        },
+        {
+          "title": "@BadgerRGB：@RGBHorse 承诺首月净利润 70% 回馈 $BADGER",
+          "site": "X / @BadgerRGB",
+          "date": "2026-12-31 20:14",
+          "href": "https://x.com/BadgerRGB/status/2138609865123672404"
+        },
         {
           "title": "@BadgerRGB：比特币 RGB 主网运行 18 小时首日数据 — 16,520+ 持币地址，单钱包占比 <2%",
           "site": "X / @BadgerRGB",
@@ -10145,7 +10539,7 @@
       "type": "新协议/新机制",
       "status": "观察",
       "firstSeen": "2026-12-20T16:20:00+08:00",
-      "latestAt": "2026-12-20T23:00:00+08:00",
+      "latestAt": "2026-12-31 21:22（东八区）",
       "keywords": [
         "PRISM",
         "prismprotocolhq",
@@ -10154,11 +10548,23 @@
         "交易模拟",
         "销毁换API"
       ],
-      "summary": "Robinhood Chain 生态早期交易模拟与安全工具：提供首尾近似地址投毒预警、多路径链上实时滑点报价，并于本轮正式上线首个代币实用场景——用户直接从钱包销毁 1,000 枚 PRISM 兑换 1 点 PRISM Console API 额度，同步通过 fomo 官方 Team 认证标签。",
+      "summary": "Robinhood Chain 生态早期交易模拟与安全工具：提供首尾近似地址投毒预警、多路径链上实时滑点报价，并于本轮正式上线首个代币实用场景——用户直接从钱包销毁 1,000 枚 PRISM 兑换 1 点 PRISM Console API 额度，同步通过 fomo 官方 Team 认证标签。【12/31 晚新进展】PRISM Launchpad 正式上线主网并以 MIT 协议在 GitHub 开源全套合约与前端；自有模型 Lumen 开源上线 HuggingFace（可从 PRISM Chain 加载并在浏览器运行）；4 个验证节点升级后，Robinhood Chain→PRISM Chain 跨链桥提速约 20 倍（9.5 分钟降至 29 秒）。",
       "whyWatch": "由跨轮候选台账 candidates.json 连续两轮追踪自动晋升（seenCount=2）：团队两轮内连续交付真实安全功能与销毁换 API 额度闭环，具备 Robinhood Chain 基础设施工具属性。非 NFT，不计入 20% 配额。",
       "volume": "官号 @prismprotocolhq（48 粉，较上轮 11 粉增长）连续发布功能更新，Robinhood Chain Uniswap 24h 成交约 $6,964 / 228 笔。KOL 加权 —。",
       "risk": "极早期超微盘（当前市值仅约 $4,797、流动性约 $4,495），流动性极浅、随时面临归零或剧烈滑点风险，仅作 Robinhood Chain 生态工具追踪，切勿盲目追高。",
       "keyTweets": [
+        {
+          "title": "@prismprotocolhq：PRISM Launchpad 智能合约与前端按 MIT 协议开源上线 GitHub",
+          "site": "X / @prismprotocolhq",
+          "date": "2026-12-31 21:22",
+          "href": "https://x.com/prismprotocolhq/status/2138626844199186747"
+        },
+        {
+          "title": "@prismprotocolhq：PRISM Launchpad 上线主网、Lumen 模型登 HuggingFace、跨链桥提速 20 倍至 29 秒",
+          "site": "X / @prismprotocolhq",
+          "date": "2026-12-31 18:44",
+          "href": "https://x.com/prismprotocolhq/status/2138587208856605095"
+        },
         {
           "id": "2134665141010538835",
           "author": "prismprotocolhq",
@@ -10174,7 +10580,8 @@
           "author": "prismprotocolhq",
           "createdAt": "2026-12-20T21:30:00+08:00"
         }
-      ]
+      ],
+      "latestSort": "2026-12-31T21:22:00+08:00"
     },
     {
       "isNftOffering": false,
@@ -11893,7 +12300,7 @@
       "type": "新机制/新发射台",
       "status": "值得盯",
       "firstSeen": "2026-12-16T20:44:43+08:00",
-      "latestAt": "2026-12-30 12:26（东八区）",
+      "latestAt": "2026-12-31 20:14（东八区）",
       "keywords": [
         "DarkHorse",
         "RGBHorse",
@@ -11903,11 +12310,23 @@
         "UTEXO",
         "BTC原生USDT"
       ],
-      "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。【12.21 更新】宣布与 @PPRGBthereal 达成比特币 RGB 生态合作，共建 RGB 生态流动性。【12.22 晚更新】创世首发 Meme 投票冲刺中（总票数破 950 万、2500+ 人参与，12 月 24 日 20:00 东八区截止）：@BadgerRGB（平头哥）556.7 万票暂居第一、@Bitcat_RGB 287.9 万票第二，低硬顶公平超额认购；获用户重点关注 @AKAKAY04（+10）与早期猎手 @BTC_Lab 多号共振跟进。 【12-27 更新】正式发布完整技术白皮书，获生态项目 @BadgerRGB 转发推荐（37 赞 / 1,582 浏览）。 【12-30 进展】DarkHorse 上线主网 BTC 与 RGB 兑换，首个交易对为 BTC/BADGER，支持自设滑点与增减流动性（@0x7776 饼子雷达 Alpha 收录）。",
+      "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。【12.21 更新】宣布与 @PPRGBthereal 达成比特币 RGB 生态合作，共建 RGB 生态流动性。【12.22 晚更新】创世首发 Meme 投票冲刺中（总票数破 950 万、2500+ 人参与，12 月 24 日 20:00 东八区截止）：@BadgerRGB（平头哥）556.7 万票暂居第一、@Bitcat_RGB 287.9 万票第二，低硬顶公平超额认购；获用户重点关注 @AKAKAY04（+10）与早期猎手 @BTC_Lab 多号共振跟进。 【12-27 更新】正式发布完整技术白皮书，获生态项目 @BadgerRGB 转发推荐（37 赞 / 1,582 浏览）。 【12-30 进展】DarkHorse 上线主网 BTC 与 RGB 兑换，首个交易对为 BTC/BADGER，支持自设滑点与增减流动性（@0x7776 饼子雷达 Alpha 收录）。【12/31 晚新进展】DarkHorse PUMP 与 v1.2.9 正式上线比特币主网，并承诺将首月净利润的 70% 回馈生态龙头 $BADGER，获早期猎手 @BTC_Lab 与 @RGB_Pioneers 重点报道。",
       "whyWatch": "比特币 RGB 主网生态的早期发射台与原生资产基础设施，定位类似早期 BTC 铭文/符文生态入口；非 NFT，不计入 20% 配额。可重点跟踪 1 月 15 日前 Launchpad 上线进度、社区投票选出的首个 RGB Memecoin 及 UTEXO 原生 USDT 流动性接入情况。",
       "volume": "DarkHorse 主网发射台 12.27 正式开闸，创世项目 $BADGER 预售数小时冲破 $47.7 万（63x 超募、近千人参与）",
       "risk": "Launchpad 尚未正式开盘（预计 1 月 15 日前），目前仍处于项目报名与社区投票阶段；投票权绑定 DarkHorse Knights & Horseshoe 持有者，存在筹码集中与二级预期透支风险；RGB 生态整体流动性与工具成熟度仍有待主网实际成交验证，本看板未核验合约与钱包代码。",
       "keyTweets": [
+        {
+          "title": "早期猎手 @BTC_Lab：12/31 BTC 生态热点——黑马 PUMP 上主网",
+          "site": "X / @BTC_Lab",
+          "date": "2026-12-31 19:09",
+          "href": "https://x.com/BTC_Lab/status/2138593338131353838"
+        },
+        {
+          "title": "@RGB_Pioneers：@RGBHorse 正式在比特币主网上线 DarkHorse PUMP 与 v1.2.9",
+          "site": "X / @RGB_Pioneers",
+          "date": "2026-12-31 20:14",
+          "href": "https://x.com/RGB_Pioneers/status/2138609931985318025"
+        },
         {
           "title": "【早期猎手/阿尔法共振】@0x7776：DarkHorse (@RGBHorse) 上线主网 BTC/RGB 兑换，首个交易对 BTC/BADGER",
           "site": "X / @0x7776",
@@ -11961,7 +12380,7 @@
         }
       ],
       "progressNote": "【2026-12-22 16:28 更新】@RGBHorse 创世首发 Memecoin 社区投票已开启：官方称 300 多个申请中先筛出 8 个入围项目，Horseshoe 持有人 1 个马蹄铁 = 1 票，投票截止 12 月 24 日 20:00（东八区）；首名采用低硬顶、超募按比例分配、统一底价，候选项目拉票时承诺的硬顶与空投参数将在发射时锁定执行（据 @BTC_Lab、@0x7776 整理）。",
-      "latestSort": "2026-12-30T12:26:00+08:00",
+      "latestSort": "2026-12-31T20:14:00+08:00",
       "kolMentionsLabel": "用户重点关注：@AKAKAY04 (+10)；早期猎手/阿尔法共振：@BTC_Lab（多号共振）"
     },
     {
