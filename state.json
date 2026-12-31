@@ -1,9 +1,216 @@
 {
-  "lastCheckedAt": "2026-12-31T06:22:00+08:00",
-  "previousCheckedAt": "2026-12-30T23:32:00+08:00",
-  "windowStart": "2026-12-30T23:32:00+08:00",
+  "lastCheckedAt": "2026-12-31T16:22:00+08:00",
+  "previousCheckedAt": "2026-12-31T06:22:00+08:00",
+  "windowStart": "2026-12-31T06:22:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "DreggNet / SPLIFF（@DreggNet / github.com/emberian/spliff / $DREGG XkeTXo1125vz5H9svJpGiw4JvLbN8VmMu9cmMvspump / Solana 开源后量子零知识证明系统：~157μs 验证、~21 KiB 证明、<70k CU）",
+      "type": "新协议/新机制",
+      "summary": "硬核系统工程师 @ember_arlynx 旗下 @DreggNet 于 12 月 31 日开源后量子零知识证明系统 SPLIFF（Positive Cone Gram Folding，仓库 github.com/emberian/spliff，预印本发布于 Zenodo 25770423，密码分析在 Lean 中形式化验证）。实测与公开复核显示其约 157μs 验证耗时、约 21 KiB 证明体积、在 Solana 上低于 70k CU，可用于实时链上后量子 ZK 验证与浏览器端验证。24 小时同名联动核查：Solana 已有社区/生态代币 $DREGG（CA：XkeTXo1125vz5H9svJpGiw4JvLbN8VmMu9cmMvspump，公开帖文称市值约 $1.49M、持币约 1,950、池子约 $120K，属「社区共振/待官方明确代币效用」层）。",
+      "whyWatch": "属于「抗量子 + 链上密码学底层原语」高赔率前沿赛道，有可验证的开源 Rust/Lean 代码库与论文，非空壳叙事；Solana 社区已出现实时讨论与同名流动性载体。",
+      "volume": "开源发布主帖获 37 赞 / 1,532 浏览，@Howling__Husky 等跟进讨论；$DREGG 社区帖称市值约 $1.49M（未独立二次审计池子深度，仅作公开帖文口径参考）。KOL 加权 0（小粉丝硬核构建者不降级）。",
+      "risk": "SPLIFF 密码学构造仍需独立同行评审；$DREGG 代币效用与官方绑定关系尚待进一步确认，二级波动大，切勿将技术发布等同于官方喊单。",
+      "status": "值得盯",
+      "websites": [
+        "https://github.com/emberian/spliff",
+        "https://github.com/emberian/dregg",
+        "https://zenodo.org/records/25770423"
+      ],
+      "keywords": [
+        "DreggNet",
+        "@DreggNet",
+        "SPLIFF",
+        "$DREGG",
+        "XkeTXo1125vz5H9svJpGiw4JvLbN8VmMu9cmMvspump",
+        "后量子",
+        "ZK",
+        "Solana"
+      ],
+      "latestAt": "2026-12-31 15:11（东八区）",
+      "latestSort": "2026-12-31T15:11:40+08:00",
+      "firstSeen": "2026-12-31",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@DreggNet：开源后量子零知识证明系统 SPLIFF（Positive Cone Gram Folding）与 Zenodo 预印本",
+          "site": "X / @DreggNet",
+          "date": "2026-12-31 14:12",
+          "href": "https://x.com/DreggNet/status/2138518758062801230"
+        },
+        {
+          "title": "@Howling__Husky：拆解 SPLIFF ~157μs 验证、~21 KiB 证明、<70k CU Solana 表现",
+          "site": "X / @Howling__Husky",
+          "date": "2026-12-31 15:34",
+          "href": "https://x.com/Howling__Husky/status/2138539126622142715"
+        },
+        {
+          "title": "@19creed91：$DREGG（XkeTXo…pump）链上数据与项目梳理",
+          "site": "X / @19creed91",
+          "date": "2026-12-30 13:02",
+          "href": "https://x.com/19creed91/status/2138138717000982995"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T16:22:00+08:00"
+    },
+    {
+      "name": "LayerOS（@UseLayerOS / uselayeros.xyz / 0xecc778c7269b25ec677c00da4f7fa48145646be3 / X Layer 链上桌面操作系统：已上线 Perps 永续合约与同屏图表限价单）",
+      "type": "新协议/新机制",
+      "summary": "跨轮候选台账自动晋升标的（累计命中 2 轮）。@UseLayerOS 为 X Layer 打造的链上桌面操作系统（官网 uselayeros.xyz，简介标注合约 0xecc778c7269b25ec677c00da4f7fa48145646be3）。本轮宣布 Perps 永续合约功能已上线，支持将 K 线图表与永续下单面板同屏并排，不切换标签页即可观察成交并下限价单。",
+      "whyWatch": "X Layer 生态近期 TVL 创 $302.8M 新高，资金正从单一发射台向交易终端/链上桌面工具扩散；LayerOS 连续两轮有真实产品迭代，按台账规则晋升观察。",
+      "volume": "官推约 142 粉，Perps 上线帖 8 赞 / 274 浏览；未获取独立验证的合约成交与池子深度，不编造数字。KOL 加权 0。",
+      "risk": "账号创建于 2026-12-30，属极早期项目，合约安全性、永续底层流动性来源与真实用户留存均待核验。",
+      "status": "观察",
+      "websites": [
+        "https://uselayeros.xyz"
+      ],
+      "keywords": [
+        "LayerOS",
+        "@UseLayerOS",
+        "uselayeros.xyz",
+        "0xecc778c7269b25ec677c00da4f7fa48145646be3",
+        "X Layer",
+        "Perps"
+      ],
+      "latestAt": "2026-12-31 15:13（东八区）",
+      "latestSort": "2026-12-31T15:13:07+08:00",
+      "firstSeen": "2026-12-30",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@UseLayerOS：Perps 永续合约上线，支持图表与下单面板同屏操作",
+          "site": "X / @UseLayerOS",
+          "date": "2026-12-31 15:13",
+          "href": "https://x.com/UseLayerOS/status/2138533896585359557"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T16:22:00+08:00"
+    },
+    {
+      "name": "Stoxes.fun（@Stoxesfun / stoxes.fun / BNB Chain 股票配对发射台：由 PancakeSwap 驱动，新币与真实代币化美股配对，税费与金库全透明）",
+      "type": "新协议/新机制",
+      "summary": "面向 BNB Chain 的代币化美股配对发射台（官推 @Stoxesfun 约 5,809 粉，官网 stoxes.fun，简介标注 powered by @pancakefi），主打「新币直接与真实美股代币配对，每笔税费与金库链上可见」。本轮与 @renaissxyz 联合上线 Token Book（$BOOK，CA：0x7cba07a06cb377050decad99ca66236a39bf4444）并出现社区密集讨论。",
+      "whyWatch": "切中「币股 / 代币化美股配对发射台」高赔率主线，且已有 PancakeSwap 生态关联与联合首发案例，属于可跟踪的 BNB 侧币股发射台新样本。",
+      "volume": "官推 5,809 粉，社区自发制作发布视频与扫链讨论较多（部分中文扫链帖模板化明显，已降权看待）。KOL 加权 0。",
+      "risk": "部分中文推文呈现矩阵式模板跟单推广特征；代币化美股底层托管、流动性深度与 $STX/$BOOK 真实成交需自行在链上核验。",
+      "status": "观察",
+      "websites": [
+        "https://stoxes.fun"
+      ],
+      "keywords": [
+        "Stoxes.fun",
+        "@Stoxesfun",
+        "stoxes.fun",
+        "BNB Chain",
+        "股票配对",
+        "PancakeSwap",
+        "$BOOK"
+      ],
+      "latestAt": "2026-12-31 15:13（东八区）",
+      "latestSort": "2026-12-31T15:13:21+08:00",
+      "firstSeen": "2026-12-31",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@DJCrypto6767：Stoxes.fun 股票配对发射台概念宣传视频（税费与金库全透明）",
+          "site": "X / @DJCrypto6767",
+          "date": "2026-12-31 15:13",
+          "href": "https://x.com/DJCrypto6767/status/2138533955410493458"
+        },
+        {
+          "title": "@Token_Book：Stoxes.fun × Renaiss 联合推出 $BOOK",
+          "site": "X / @Token_Book",
+          "date": "2026-12-31 15:10",
+          "href": "https://x.com/Token_Book/status/2138533293843001787"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T16:22:00+08:00"
+    },
+    {
+      "name": "Mogo（@mogo_fun / app.mogo.fun / X Layer 抗量子 Agent 策略跟随市场：启动 Post-Quantum Season 积分季）",
+      "type": "新协议/新机制",
+      "summary": "X Layer 生态的 AI Agent 交易策略跟随市场（官推 @mogo_fun 约 824 粉，应用入口 app.mogo.fun），探索基于 X Layer 的抗量子签名 Agent 授权机制，用户可查看规则与模拟回测后让自己的 Agent 跟单。本轮官宣启动 Post-Quantum Season 积分季，面向 @XLayerOfficial SBT 持有人与 @Ignixbot 社区，玩法含 Q-Day 量子攻击应对演练、抗量子签名 BTC 价格竞猜与问答。",
+      "whyWatch": "将「AI Agent 策略市场」与「X Layer 抗量子签名授权」结合，属于未发币/早期积分阶段的可核验新应用，非普通 NFT/白名单营销。",
+      "volume": "官推 824 粉，Post-Quantum Season 预告帖获 52 赞；暂未发币，无二级市场数据。KOL 加权 0。",
+      "risk": "目前处于积分季与模拟结果阶段，抗量子授权合约细节、策略实盘表现及后续是否发币均待验证。",
+      "status": "观察",
+      "websites": [
+        "https://app.mogo.fun"
+      ],
+      "keywords": [
+        "Mogo",
+        "@mogo_fun",
+        "app.mogo.fun",
+        "X Layer",
+        "抗量子",
+        "AI Agent",
+        "策略市场"
+      ],
+      "latestAt": "2026-12-31 11:54（东八区）",
+      "latestSort": "2026-12-31T11:54:41+08:00",
+      "firstSeen": "2026-12-31",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@mogo_fun：预告 Post-Quantum Season 积分季，面向 X Layer SBT 与 Ignix 持有人",
+          "site": "X / @mogo_fun",
+          "date": "2026-12-31 11:54",
+          "href": "https://x.com/mogo_fun/status/2138483961148191097"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T16:22:00+08:00"
+    },
+    {
+      "name": "XPaired（@XPaired_ / X Layer 跨链任意资产配对发射台：X Article 首发，支持 Solana/ETH/Base 任意代币作配对池）",
+      "type": "新协议/新机制",
+      "summary": "通过 X Article 解包捕获的极早期新发射台概念。新账号 @XPaired_（2026-12-31 注册）首发长文《Introducing a new way to launch tokens on X Layer》，提出在 X Layer 上发币时不再局限于本链计价资产，可直接选择 Solana Meme、Ethereum 资产或 Base 生态代币作为跨链配对资产。",
+      "whyWatch": "切中「X Layer 发射台大战 + 跨链资产配对」叙事延伸，按 X Article 长文首发防漏筛规则先行收录观察。",
+      "volume": "极早期 0 粉新号首发长文，暂无官网、代码库或合约地址。KOL 加权 0。",
+      "risk": "0 粉刚注册账号、无官网/无合约/无跨链桥实现细节，存在纯概念试水或仿盘风险，仅列入观察跟踪后续落地。",
+      "status": "观察",
+      "websites": [],
+      "keywords": [
+        "XPaired",
+        "@XPaired_",
+        "X Layer",
+        "跨链配对",
+        "发射台",
+        "X Article"
+      ],
+      "latestAt": "2026-12-31 15:41（东八区）",
+      "latestSort": "2026-12-31T15:41:45+08:00",
+      "firstSeen": "2026-12-31",
+      "isNftOffering": false,
+      "restricted": false,
+      "keyTweets": [
+        {
+          "title": "@XPaired_：X Article 首发——在 X Layer 上用任意链资产配对发币",
+          "site": "X / @XPaired_",
+          "date": "2026-12-31 15:41",
+          "href": "https://x.com/XPaired_/status/2138541105553547734"
+        }
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "addedAt": "2026-12-31T16:22:00+08:00"
+    },
     {
       "name": "Longpad（@Uselongpadxyz / uselongpad.xyz / Solana 股票配对发射台：新币可与 NVDAx、TSLAx、SPCXx 等约 25 只代币化美股配对）",
       "type": "新机制/新发射台",
@@ -1675,7 +1882,7 @@
     {
       "name": "量子猫 $QCAT（X Layer 0x1ec639bd0da5b45b63f2939fc9b9bf3c36aa98bb / 抗量子发射台 VECT 跑出的首个龙头 Meme，市场当作「X Layer 抗量子 + VECT」影子载体）",
       "type": "新资产/新叙事",
-      "summary": "X Layer 上由抗量子发射台 VECT（@vectdotfun）发出的 Meme 币，12.23 22:55（东八区）开主池、与 WOKB 配对。借 2024 年 Taproot Wizards「Quantum Cats」老 IP 名字，但市场交易的是「X Layer 主网原生抗量子签名 + VECT 平台」这条叙事。12.28 15:38 @star_okx 发帖称 X Layer 为「the post-quantum chain」，量子猫随即脉冲拉升。BSC 上随后出现了跟风的「量子狗」。",
+      "summary": "X Layer 上由抗量子发射台 VECT（@vectdotfun）发出的 Meme 币，12.23 22:55（东八区）开主池、与 WOKB 配对。借 2024 年 Taproot Wizards「Quantum Cats」老 IP 名字，但市场交易的是「X Layer 主网原生抗量子签名 + VECT 平台」这条叙事。12.28 15:38 @star_okx 发帖称 X Layer 为「the post-quantum chain」，量子猫随即脉冲拉升。BSC 上随后出现了跟风的「量子狗」。【12/31 下午新进展】VECT 发射台官宣将 60% 平台收入用于回购并添加 $量子猫 流动性（50% 买币 + 50% 加池），形成「发射台手续费反哺社区龙头」催化，获共振号 @zx_hey 关注。",
       "whyWatch": "这是已收录主线「X Layer 抗量子主网 → VECT 发射台」第一次落到一个有成交的龙头代币上：链有签名，台有算法，猫是台子上第一个跑出来的币，属于这条叙事里离源头最近的可交易标的。多个中文区账号在独立讨论（@MrYuan_0X、@LSAHBNB、@52Hz_eth、@0xLin88、@realkaicrypto）。注意 @star_okx 背书的是链，没有点名这个币。",
       "volume": "据 @MrYuan_0X 12.28 16:15（东八区）推文：FDV 从约 $214 万涨到最高 $472.6 万，回落到约 $391 万，主池流动性约 $14.2 万；据 @LSAHBNB：主池单日成交超 127 万 U。DexScreener 暂未收录该 X Layer 池子，以上数字未独立核实。",
       "risk": "属于社区共振 Meme，不是官方发行，也没有官方点名；主池流动性仅约 $14 万，脉冲拉得快砸得也快，有推文提到前排筹码集中度不低。同名仿盘很多：英文区「$qcat」0x6c38a3E53B9c2703e87220247832AcaD403Cf204 不是同一个币，BSC「量子狗」也不是同一个项目，买前核对 CA。数字来自 KOL 推文，未用 DexScreener 核验。",
@@ -1696,13 +1903,19 @@
         "WOKB",
         "量子狗"
       ],
-      "latestAt": "2026-12-28 16:15（东八区）",
-      "latestSort": "2026-12-28T16:15:00+08:00",
+      "latestAt": "2026-12-31 14:13（东八区）",
+      "latestSort": "2026-12-31T14:13:28+08:00",
       "firstSeen": "2026-12-28T16:20:00+08:00",
       "addedAt": "2026-12-28T16:20:00+08:00",
       "isNftOffering": false,
       "restricted": false,
       "keyTweets": [
+        {
+          "title": "@vectdotfun：60% 平台收入回购并加池 $量子猫",
+          "site": "X / @vectdotfun",
+          "date": "2026-12-31 14:08",
+          "href": "https://x.com/vectdotfun/status/2138517594420506809"
+        },
         {
           "title": "@MrYuan_0X：@star_okx 称 X Layer 为「the post-quantum chain」后，$量子猫 15 分钟线从约 $364 万 FDV 拉到最高 $472.6 万，主池流动性约 $14.2 万（附 CA）",
           "site": "X / @MrYuan_0X",
@@ -1872,7 +2085,7 @@
     {
       "name": "XENO（@XenoDotCash / xeno.cash / X Layer 新发射台：可与任意美股代币配对、Uniswap v4 Hook 联合曲线打满原子迁移永久全区间池，新增抗量子签名校验）",
       "type": "新协议/新机制",
-      "summary": "12.26 新建的 X Layer 发射台，主打可与任意股票代币配对、创作者保留手续费、可玩 Hook。中文博主 @baolingD 扒源码称其用原生 Uniswap v4 Hook 在 PoolManager 内以双区间实现联合曲线，打满的同一笔交易里原子迁移成永久全区间池、资产不离开 PoolManager（ERC-6909）。12.28 新上「Quantum check」：浏览器内用抗量子签名签消息由 X Layer 校验，并可查任一 Xeno 代币的创建者是否签署发射条款。",
+      "summary": "12.26 新建的 X Layer 发射台，主打可与任意股票代币配对、创作者保留手续费、可玩 Hook。中文博主 @baolingD 扒源码称其用原生 Uniswap v4 Hook 在 PoolManager 内以双区间实现联合曲线，打满的同一笔交易里原子迁移成永久全区间池、资产不离开 PoolManager（ERC-6909）。12.28 新上「Quantum check」：浏览器内用抗量子签名签消息由 X Layer 校验，并可查任一 Xeno 代币的创建者是否签署发射条款。【12/31 下午新进展】平台币 $XENO 涨势强劲，社区追踪市值触及 $2.7M–$3.3M ATH，获共振号 @zx_hey 提及，与 VECT 展开 X Layer 发射台手续费模型贴身竞争。",
       "whyWatch": "同时踩中「X Layer 新发射台 + 币股配对 + 抗量子」三条前沿赛道；有独立技术博主读源码解读。",
       "volume": "官推 @XenoDotCash 约 121 粉（12.26 注册）；更新帖 14 赞；@baolingD（1.5 万粉）源码解读帖 14 赞；12.28 22:32（东八区）上线新版代币经济：创作者费自动链上回购销毁 $XENO + 交易者 30 天内领返现（逾期未领自动销毁 $XENO），官方已注入 7 OKB 启动；12.29 上线代币页实时回购、销毁与历史分红展示，每笔附链上交易链接（15 赞、584 浏览）",
       "risk": "极早期，未见官方平台币；@baolingD 称其为「OKX 新发射台」，但官方是否与 OKX 有关联未经核实；Hook 合约未见审计。",
@@ -1890,13 +2103,19 @@
         "币股配对",
         "发射台"
       ],
-      "latestAt": "2026-12-29 03:49（东八区）",
-      "latestSort": "2026-12-29T03:49:00+08:00",
+      "latestAt": "2026-12-31 13:39（东八区）",
+      "latestSort": "2026-12-31T13:39:00+08:00",
       "firstSeen": "2026-12-28T06:20:00+08:00",
       "addedAt": "2026-12-28T06:20:00+08:00",
       "isNftOffering": false,
       "restricted": false,
       "keyTweets": [
+        {
+          "title": "阿尔法共振 @zx_hey：$XENO 平台币上涨迅速",
+          "site": "X / @zx_hey",
+          "date": "2026-12-31 13:39",
+          "href": "https://x.com/zx_hey/status/2138510198465790186"
+        },
         {
           "title": "@XenoDotCash 上线代币页透明看板：实时展示回购、销毁与历史分红并附每笔链上交易链接",
           "site": "X / @XenoDotCash",
@@ -6025,11 +6244,11 @@
     {
       "name": "VECT（@vectdotfun / vect.fun / X Layer 抗量子发射台：每次发币需一次性 ML-DSA-65 签名许可，跨轮 ≥2 次命中晋升）",
       "type": "新协议/新机制",
-      "summary": "部署在 X Layer 上的后量子代币发射台（注意与看板此前收录的 Vectr 为不同项目，官推 @vectdotfun 475 粉，官网 vect.fun）。核心机制为每次代币发行均需一次性 ML-DSA-65 后量子签名许可，紧贴 X Layer 主网在区块 79,229,500 原生上线 ML-DSA-65 / SLH-DSA 签名验证的生态节点。已在跨轮候选台账连续 2 轮被捕捉（本轮获新发射台日报 @Forge_pulse 收录及社区讨论），按规则自动晋升至看板观察。【12-26 进展】官宣已获 OKX DEX、GMGN 与 Debot 三大交易终端集成支持。 【12/27 重大进展·多号共振】@vectdotfun 宣布接入 @Pumpfun 并发布抗量子发射长文《Post-Quantum Security Starts at Launch》；阿尔法共振观察账号 @0xliuxing 与 @zx_hey 共振提及 VECT 无平台币生态龙一「量子猫」（0x1Ec639BD0DA5b45b63f2939fC9b9BF3C36aA98BB），同期 @PumpfunEco 披露 X Layer 在 Pumpfun 上交易量已破 $300 万。 【12-29 23:24 进展】vect.fun 发射代币现已支持在 @Pumpfun 直接交易，并推出 X Layer 每日 25 万美元 Callout Rewards；单日成交达 1,830 万美元、发射 13,870 个代币、毕业 21 个。 【12-30 进展】官宣与 @Pumpfun 合作（可在 Pump.fun 购买 VECT pre-bond 代币）、与 @fomo 合作（X Layer 登陆 fomo 且 VECT 发射代币展示标识），同时 xStocks 数量由 8 只扩展至 16 只。",
+      "summary": "部署在 X Layer 上的后量子代币发射台（注意与看板此前收录的 Vectr 为不同项目，官推 @vectdotfun 475 粉，官网 vect.fun）。核心机制为每次代币发行均需一次性 ML-DSA-65 后量子签名许可，紧贴 X Layer 主网在区块 79,229,500 原生上线 ML-DSA-65 / SLH-DSA 签名验证的生态节点。已在跨轮候选台账连续 2 轮被捕捉（本轮获新发射台日报 @Forge_pulse 收录及社区讨论），按规则自动晋升至看板观察。【12-26 进展】官宣已获 OKX DEX、GMGN 与 Debot 三大交易终端集成支持。 【12/27 重大进展·多号共振】@vectdotfun 宣布接入 @Pumpfun 并发布抗量子发射长文《Post-Quantum Security Starts at Launch》；阿尔法共振观察账号 @0xliuxing 与 @zx_hey 共振提及 VECT 无平台币生态龙一「量子猫」（0x1Ec639BD0DA5b45b63f2939fC9b9BF3C36aA98BB），同期 @PumpfunEco 披露 X Layer 在 Pumpfun 上交易量已破 $300 万。 【12-29 23:24 进展】vect.fun 发射代币现已支持在 @Pumpfun 直接交易，并推出 X Layer 每日 25 万美元 Callout Rewards；单日成交达 1,830 万美元、发射 13,870 个代币、毕业 21 个。 【12-30 进展】官宣与 @Pumpfun 合作（可在 Pump.fun 购买 VECT pre-bond 代币）、与 @fomo 合作（X Layer 登陆 fomo 且 VECT 发射代币展示标识），同时 xStocks 数量由 8 只扩展至 16 只。【12/31 下午新进展】@vectdotfun 正式启动 Liquidity Support Program，将平台收入的 60% 注入社区龙头 $量子猫（50% 买币 + 50% 加池，已贴链上证明，124 赞 / 2.4 万浏览），获共振号 @zx_hey 关注；另据 @lin_btc，Pumpfun App 已先后接入 @vectdotfun 与 @Ignixbot 的 X Layer 内盘。",
       "whyWatch": "多号共振（@0xliuxing、@zx_hey）+ @Pumpfun 官方生态联动，VECT 无平台币结构下龙一「量子猫」承接 X Layer 抗量子与回春主线，升级为值得盯。",
       "volume": "早期（官推 475 粉，已入 @Forge_pulse 12.24 新发射台日报，社区开始提及）；12.28：平台首个龙头 Meme 量子猫 $QCAT（0x1ec639…98bb）FDV 据 KOL 推文一度到约 $472 万（已单独收录）",
-      "latestAt": "2026-12-30 15:37（东八区）",
-      "latestSort": "2026-12-30T15:37:00+08:00",
+      "latestAt": "2026-12-31 14:08（东八区）",
+      "latestSort": "2026-12-31T14:08:20+08:00",
       "firstSeen": "2026-12-24 16:22（东八区）",
       "addedAt": "2026-12-24T23:20:00+08:00",
       "risk": "需与同名/近名项目 Vectr 严格区分；上一轮社区围绕其喊单的 $量子猫（0x1ec6…98bb）在 DexScreener 查无流动性池，当前平台合约安全性、真实交易量与官方资产均待核验。",
@@ -6051,6 +6270,24 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@lin_btc：Pumpfun 接连接入 X Layer 上 @vectdotfun 与 @Ignixbot 内盘",
+          "site": "X / @lin_btc",
+          "date": "2026-12-31 14:09",
+          "href": "https://x.com/lin_btc/status/2138517889074561497"
+        },
+        {
+          "title": "阿尔法共振 @zx_hey：vect 将 60% 收入买入 #量子猫，把量子猫当龙头",
+          "site": "X / @zx_hey",
+          "date": "2026-12-31 14:13",
+          "href": "https://x.com/zx_hey/status/2138518885209116942"
+        },
+        {
+          "title": "@vectdotfun：启动流动性支持计划，60% 平台收入投入 $量子猫（半买币半加池）",
+          "site": "X / @vectdotfun",
+          "date": "2026-12-31 14:08",
+          "href": "https://x.com/vectdotfun/status/2138517594420506809"
+        },
         {
           "title": "@vectdotfun：@vectdotfun × @Pumpfun 正式合作，可直接购买 VECT pre-bond 代币",
           "site": "X / @vectdotfun",
