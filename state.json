@@ -1,9 +1,558 @@
 {
-  "lastCheckedAt": "2027-01-01T16:30:00+08:00",
-  "previousCheckedAt": "2027-01-01T06:30:00+08:00",
-  "windowStart": "2027-01-01T06:30:00+08:00",
+  "lastCheckedAt": "2027-01-02T06:22:00+08:00",
+  "previousCheckedAt": "2027-01-01T16:30:00+08:00",
+  "windowStart": "2027-01-01T16:30:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "LeanBoy（@Leanboysol / $LEANBOY 5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump / leanboy.shop / Solana 抗量子硬件签名器：64KiB Game Boy ROM 跑 Lean 4 形式化验证解析器与 ML-DSA-44 签名，主网刚支持 Squads v4 多签且实体硬件已收首批订单）",
+      "type": "新协议/新机制",
+      "summary": "Solana 抗量子硬件签名器项目，在 64KiB Game Boy ROM 上运行 Lean 4 形式化验证交易解析器与 ML-DSA-44 抗量子签名，网页版与实体硬件卡带并进。本轮官推宣布正式上线 Squads v4（@multisig）主网多签支持（回应 @toly 此前提出的多签解析需求），实测以抗量子密钥在 Solana 主网完成 Squads v4 投票，同时确认首批实体硬件订单已收到并启动排产。",
+      "whyWatch": "硬核工程落地 + Solana 抗量子与形式化验证稀缺叙事，获早期猎手 @Forge_pulse 精选收录，多条技术更新帖点赞破百；$LEANBOY（PumpSwap）市值约 28.5 万美元、24h 成交约 144 万美元，换手活跃。",
+      "volume": "$LEANBOY 市值约 $28.5 万、流动性 $4.2 万、24h 成交约 $144 万（DexScreener）；官推 1,515 粉，多签主网帖 90–127 赞",
+      "latestAt": "2027-01-02 02:31（东八区）",
+      "latestSort": "2027-01-02T02:31:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-01 20:30（东八区）",
+      "risk": "硬件交付周期与小盘流动性波动风险；合约未做独立安全审计复验。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "抗量子",
+        "ML-DSA-44",
+        "Lean 4",
+        "Solana",
+        "硬件签名器",
+        "Squads v4",
+        "LeanBoy"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        "早期猎手/阿尔法共振：@Forge_pulse"
+      ],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://leanboy.shop"
+      ],
+      "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @Forge_pulse：收录 LeanBoy（64KiB Game Boy ROM 抗量子硬件签名器）",
+          "site": "X / @Forge_pulse",
+          "date": "2027-01-01 20:30（东八区）",
+          "href": "https://x.com/Forge_pulse/status/2138976193214816420",
+          "kolScore": 0
+        },
+        {
+          "title": "@Leanboysol：LeanBoy 主网支持 Squads v4 多签，抗量子密钥在 Game Boy ROM 上完成投票",
+          "site": "X / @Leanboysol",
+          "date": "2027-01-02 02:31（东八区）",
+          "href": "https://x.com/Leanboysol/status/2139066953201258688",
+          "kolScore": 0
+        },
+        {
+          "title": "@Leanboysol：实体硬件已收到首批订单并开始搭建产线",
+          "site": "X / @Leanboysol",
+          "date": "2027-01-01 20:30（东八区）",
+          "href": "https://x.com/Leanboysol/status/2138976035098231046",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "Vanish Network MCP（@VanishNetwork_ / $VANISH / vanishnetwork.xyz / 隐私发币协议发布 Vanish MCP：直接与 AI 对话一键隐私发射代币，个人钱包全程不接触新币合约）",
+      "type": "新协议/新机制",
+      "summary": "隐私交易与发币协议 Vanish Network（@VanishNetwork_）正式发布 Vanish MCP：用户将 MCP 接入 ChatGPT、Grok 或 Claude 等 AI Agent，对话确定想法后只需说“launch it”并向单一地址支付已有代币即可完成发币，个人钱包全程不与新代币产生链上关联，实现“发币即隐身”。",
+      "whyWatch": "踩中 MCP + AI 自主执行 + 隐私发射台前沿交叉赛道，将发币交互压缩为自然语言指令并叠加隐私保护；获 5.1 万粉博主 @LyvoCrypto 重点转发评测，官推目前仅 310 粉、处于极早期传播阶段。",
+      "volume": "官推 310 粉；@LyvoCrypto（5.1 万粉）转发帖引发关注，具体币价与池子待进一步核实",
+      "latestAt": "2027-01-02 04:43（东八区）",
+      "latestSort": "2027-01-02T04:43:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-02 04:33（东八区）",
+      "risk": "隐私代发机制涉及资金中转托管信任与合规风险，MCP 服务端代码与合约安全性未核验。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "MCP",
+        "AI发币",
+        "隐私发射台",
+        "Vanish",
+        "$VANISH"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://vanishnetwork.xyz/"
+      ],
+      "keyTweets": [
+        {
+          "title": "@VanishNetwork_：正式发布 Vanish MCP，与 AI 对话一键隐私发币",
+          "site": "X / @VanishNetwork_",
+          "date": "2027-01-02 04:33（东八区）",
+          "href": "https://x.com/VanishNetwork_/status/2139097783558881585",
+          "kolScore": 0
+        },
+        {
+          "title": "@LyvoCrypto（5.1 万粉）：评测 $VANISH MCP，称加密执行层正全面转向 AI",
+          "site": "X / @LyvoCrypto",
+          "date": "2027-01-02 04:43（东八区）",
+          "href": "https://x.com/LyvoCrypto/status/2139100189470408934",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "qPEG（@qpegdotfun / qpeg.fun / X Layer 抗量子混合代币协议：ML-DSA-65 抗量子签名、10,000 枚固定总量、100% 联合曲线无预售无团队预留并支持 1:1 量子猫资产配对，倒计时 2 天上线）",
+      "type": "新协议/新机制",
+      "summary": "X Layer 上的抗量子混合代币协议（Hybrid Token Protocol），采用 ML-DSA-65 抗量子签名，总量固定 10,000 枚，无预售、无团队预留，100% 通过联合曲线发行，并带有 1:1 量子猫（quantum cat）资产配对机制（核心定位为混合代币协议，非纯 NFT/白名单收藏）。",
+      "whyWatch": "踩中 X Layer 抗量子主网一级抢筹主线，官推建号不到一周已积累 2,733 粉丝，最新公告倒计时 2 天开盘（约 1 月 3 日）；获早期猎手 @Forge_pulse 精选收录。",
+      "volume": "官推 2,733 粉，倒计时预告帖 61 赞；尚未开盘，无二级交易数据",
+      "latestAt": "2027-01-01 22:10（东八区）",
+      "latestSort": "2027-01-01T22:10:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-01 20:30（东八区）",
+      "risk": "尚未开源/审计，混合代币配对与 ML-DSA-65 实际链上验签逻辑需等上线后验证。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "X Layer",
+        "抗量子",
+        "ML-DSA-65",
+        "混合代币",
+        "联合曲线",
+        "qPEG"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        "早期猎手/阿尔法共振：@Forge_pulse"
+      ],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://qpeg.fun"
+      ],
+      "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @Forge_pulse：收录 qPEG（X Layer ML-DSA-65 抗量子混合代币协议）",
+          "site": "X / @Forge_pulse",
+          "date": "2027-01-01 20:30（东八区）",
+          "href": "https://x.com/Forge_pulse/status/2138976193214816420",
+          "kolScore": 0
+        },
+        {
+          "title": "@qpegdotfun：官方倒计时 2 天预告",
+          "site": "X / @qpegdotfun",
+          "date": "2027-01-01 22:10（东八区）",
+          "href": "https://x.com/qpegdotfun/status/2139001207670837712",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "Satlings（@SatlingsRGB / $SATLINGS rgb:kv~MYHi5-bD1MOy8-xKygwK9-GVypuY5-Ft7yae9-Cvk6Oqw / satlings.xyz / 比特币 RGB 生态原生挖矿资产登陆 DarkHorse 主网交易，Deep Vein 挖矿第 5 天达 463 钱包、1.54 万次挖掘）",
+      "type": "新资产/新叙事",
+      "summary": "比特币 RGB 生态原生挖矿项目，通过 Deep Vein 在比特币区块中挖矿赚取矿石并领取 $SATLINGS（RGB 合约 rgb:kv~MYHi5-bD1MOy8-xKygwK9-GVypuY5-Ft7yae9-Cvk6Oqw）。1 月 1 日 12:00 UTC 正式登陆 DarkHorse（@RGBHorse）主网开放交易。",
+      "whyWatch": "Bitcoin RGB 主网 DarkHorse PUMP 首日实质落地标的之一，挖矿第 5 天达 463 钱包、1.54 万次挖掘；获早期猎手 @BTC_Lab 日报重点追踪。",
+      "volume": "官推 1,369 粉；Deep Vein 挖矿 463 钱包、1.54 万次挖掘，已登陆 DarkHorse 主网交易（二级深度待观察）",
+      "latestAt": "2027-01-01 22:38（东八区）",
+      "latestSort": "2027-01-01T22:38:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-01 18:22（东八区）",
+      "risk": "Bitcoin RGB 生态早期基础设施与钱包兼容性仍在磨合，流动性较薄、波动大。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "Bitcoin RGB",
+        "DarkHorse",
+        "Satlings",
+        "$SATLINGS",
+        "RGB主网"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        "早期猎手/阿尔法共振：@BTC_Lab"
+      ],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "http://satlings.xyz"
+      ],
+      "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @BTC_Lab：01.01 BTC 生态日报重点报道 $SATLINGS 登陆黑马主网",
+          "site": "X / @BTC_Lab",
+          "date": "2027-01-01 22:38（东八区）",
+          "href": "https://x.com/BTC_Lab/status/2139008139139903567",
+          "kolScore": 0
+        },
+        {
+          "title": "@SatlingsRGB：$SATLINGS 正式登陆 DarkHorse 主网并公布官方 RGB 资产 ID",
+          "site": "X / @SatlingsRGB",
+          "date": "2027-01-01 20:00（东八区）",
+          "href": "https://x.com/SatlingsRGB/status/2138968488052154589",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "TURRET（@turretobelisk / turret.live / X Layer 基于 Uniswap v4 构建的无许可代币发射台：支持即时交易与永久锁仓流动性，无币极早期）",
+      "type": "新协议/新机制",
+      "summary": "X Layer 上基于 Uniswap v4 基础设施构建的无许可代币发射台，支持一键发币、即时交易与永久锁仓流动性。",
+      "whyWatch": "X Layer 生态新发射台基建，切入 Uniswap v4 Hook/池子架构，目前官推仅 82 粉、无币极早期；获早期猎手 @Forge_pulse 置顶推荐。",
+      "volume": "官推 82 粉，极早期阶段，暂无平台币数据",
+      "latestAt": "2027-01-01 20:30（东八区）",
+      "latestSort": "2027-01-01T20:30:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-01 20:30（东八区）",
+      "risk": "X Layer 发射台竞争密集，尚未看到实际主网成交与合约审计。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "X Layer",
+        "Uniswap v4",
+        "发射台",
+        "TURRET"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        "早期猎手/阿尔法共振：@Forge_pulse"
+      ],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "http://Turret.live"
+      ],
+      "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @Forge_pulse：收录 TURRET（X Layer Uniswap v4 无许可发射台）",
+          "site": "X / @Forge_pulse",
+          "date": "2027-01-01 20:30（东八区）",
+          "href": "https://x.com/Forge_pulse/status/2138976193214816420",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "Foldsat（@foldsatxyz / foldsat.xyz / Solana 上发行 BTC 计价代币发射台：同步预览比特币 ticker 并生成铭刻记录，手续费以聪（sats）在创作者、平台与协议回购间分配）",
+      "type": "新协议/新机制",
+      "summary": "跨 BTC 与 Solana 叙事的新发射台，支持在 Solana 上创建以 BTC 计价的代币，同时预览比特币 ticker 并生成对应铭刻记录，交易手续费以聪（sats）计价在创作者、平台与协议回购之间分配。",
+      "whyWatch": "将 Solana 高速交易体验与比特币 sats 计价/铭刻记录结合，属于新发射台形态探索，官推仅 118 粉；获早期猎手 @Forge_pulse 收录。",
+      "volume": "官推 118 粉，早期阶段",
+      "latestAt": "2027-01-01 20:30（东八区）",
+      "latestSort": "2027-01-01T20:30:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-01 20:30（东八区）",
+      "risk": "跨链铭刻记录与实际比特币主网绑定程度待核实，早期流动性与留存未知。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "Solana",
+        "Bitcoin",
+        "sats",
+        "铭刻",
+        "发射台",
+        "Foldsat"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        "早期猎手/阿尔法共振：@Forge_pulse"
+      ],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://foldsat.xyz"
+      ],
+      "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @Forge_pulse：收录 Foldsat（Solana 上 BTC 计价发射台）",
+          "site": "X / @Forge_pulse",
+          "date": "2027-01-01 20:30（东八区）",
+          "href": "https://x.com/Forge_pulse/status/2138976193214816420",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "Dusq（@dusqfi / dusqfi.com / Ink 链隐私借贷协议公测上线：抵押 ETH/BTC/kBTC/USDT 借出 USDC 并隐私转账，借贷金额通过浏览器端 ZK 证明隐藏，无币阶段）",
+      "type": "新协议/新机制",
+      "summary": "Ink 链上的隐私借贷协议，允许用户抵押 ETH、BTC、kBTC 或 USDT 借出 USDC 并进行隐私转账，借贷金额通过浏览器端零知识证明（ZK）隐藏。目前公开测试网已上线，明确标注无代币（no token）。",
+      "whyWatch": "Ink 新链生态隐私 DeFi 原语，已上线可交互公测网且无币，适合早期跟踪协议进展；获早期猎手 @Forge_pulse 收录。",
+      "volume": "官推 207 粉，Public Testnet 已开放，无代币",
+      "latestAt": "2027-01-01 20:30（东八区）",
+      "latestSort": "2027-01-01T20:30:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-01 20:30（东八区）",
+      "risk": "仅处于测试网阶段，ZK 隐私电路与借贷清算合约未经公开审计。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "Ink",
+        "隐私DeFi",
+        "ZK",
+        "借贷",
+        "Testnet",
+        "Dusq"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        "早期猎手/阿尔法共振：@Forge_pulse"
+      ],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://dusqfi.com"
+      ],
+      "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @Forge_pulse：收录 Dusq（Ink 链浏览器端 ZK 隐私借贷公测网）",
+          "site": "X / @Forge_pulse",
+          "date": "2027-01-01 20:30（东八区）",
+          "href": "https://x.com/Forge_pulse/status/2138976193214816420",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "ChameoX（@ChameoXtech / chameo.tech / X Layer 自主 AI Agent 可编程治理与执行策略层：分离 Agent 决策与资金授权，支持消费限额与地址白名单，无币极早期）",
+      "type": "新协议/新机制",
+      "summary": "X Layer 面向自主 AI Agent 的可编程治理与执行策略层，将 Agent 的链上决策与实际资金授权分离，支持可编程消费限额、地址白名单等风控策略。官推简介已留 CA 占位符，目前无币极早期。",
+      "whyWatch": "AI Agent 链上资金权限控制刚需基建，切入 X Layer 生态且极早期（官推 15 粉）；获早期猎手 @Forge_pulse 收录。",
+      "volume": "官推 15 粉，极早期阶段，尚未发币",
+      "latestAt": "2027-01-02 00:05（东八区）",
+      "latestSort": "2027-01-02T00:05:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-01 20:30（东八区）",
+      "risk": "账号极新（12 月 28 日建号）、产品代码与主网合约尚未验证。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "X Layer",
+        "AI Agent",
+        "治理策略层",
+        "ChameoX"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        "早期猎手/阿尔法共振：@Forge_pulse"
+      ],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://chameo.tech"
+      ],
+      "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @Forge_pulse：收录 ChameoX（X Layer AI Agent 执行策略层）",
+          "site": "X / @Forge_pulse",
+          "date": "2027-01-01 20:30（东八区）",
+          "href": "https://x.com/Forge_pulse/status/2138976193214816420",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "Tikli（@tikli_fun / tikli.fun / 拥有独立 Solana 钱包的消费型 AI Agent：通过 x402 支付协议用 SOL 购买披萨、打车、游戏码与话费充值并上链存证，持币享返现）",
+      "type": "新协议/新机制",
+      "summary": "自带独立 Solana 钱包的消费型 AI Agent（猫形 IP），接入 x402 支付协议，用户发消息即可让其用 SOL 购买现实商品/服务（披萨、打车、游戏兑换码、咖啡、话费充值），并输出链上完成凭证，设计持币者返现机制。",
+      "whyWatch": "踩中 AI 自主消费闭环 + x402 支付协议前沿赛道，展示真实消费支付场景，目前官推仅 47 粉；获早期猎手 @Forge_pulse 收录。",
+      "volume": "官推 47 粉，极早期实验阶段",
+      "latestAt": "2027-01-02 01:20（东八区）",
+      "latestSort": "2027-01-02T01:20:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-01 20:30（东八区）",
+      "risk": "现实商品代付依赖第三方商户接口与法币通道，长期履约与合规性待验证。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "x402",
+        "AI Agent",
+        "Solana",
+        "自主消费",
+        "Tikli"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        "早期猎手/阿尔法共振：@Forge_pulse"
+      ],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://tikli.fun"
+      ],
+      "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @Forge_pulse：收录 Tikli（x402 + Solana AI 自主消费支付）",
+          "site": "X / @Forge_pulse",
+          "date": "2027-01-01 20:30（东八区）",
+          "href": "https://x.com/Forge_pulse/status/2138976193214816420",
+          "kolScore": 0
+        },
+        {
+          "title": "@tikli_fun：演示通过 x402 用 Solana 钱包直接下单买披萨",
+          "site": "X / @tikli_fun",
+          "date": "2027-01-02 01:20（东八区）",
+          "href": "https://x.com/tikli_fun/status/2139049148523712670",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "dontblink（@dontblink_cto / dontblink.community / 可复用发射台基础设施与 SDK 合约层：让钱包、社区与创作者部署自有品牌发射台并自定义链上手续费分成）",
+      "type": "新协议/新机制",
+      "summary": "发射台底层基础设施（Launchpad-as-a-Service），提供可复用发射台 SDK 与合约层，使钱包、社区和创作者能够快速运行自有品牌发射台，并配置可编程链上手续费分成。",
+      "whyWatch": "从单一发射台向“发射台背后的发射台”B2B/社区基建延伸，官推已有 1,600 粉；获早期猎手 @Forge_pulse 收录。",
+      "volume": "官推 1,600 粉，早期生态接入阶段",
+      "latestAt": "2027-01-01 20:30（东八区）",
+      "latestSort": "2027-01-01T20:30:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-01 20:30（东八区）",
+      "risk": "实际接入的大钱包或社区客户案例尚待观察，商业分成可持续性未验证。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "发射台SDK",
+        "基础设施",
+        "可编程分成",
+        "dontblink"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        "早期猎手/阿尔法共振：@Forge_pulse"
+      ],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://dontblink.community"
+      ],
+      "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @Forge_pulse：收录 dontblink（可复用发射台 SDK 与合约层）",
+          "site": "X / @Forge_pulse",
+          "date": "2027-01-01 20:30（东八区）",
+          "href": "https://x.com/Forge_pulse/status/2138976193214816420",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "Inferon（@inferonai / $INFR AHAsanvQ4MmWPKdTpiY3rCRPU7JejMfC3SFeqZCAtech / Solana 统一 AI 推理市场与 DePIN 协议：独立 GPU 赚 USDC + Morph 路由与源码验证 MCP + 证据驱动 Evo 模型 + 销毁换算力）",
+      "type": "新资产/新叙事",
+      "summary": "Solana 原生统一 AI 推理平台与去中心化 GPU 市场：用户通过单一 API Key 访问多款开源与闭源模型，独立 GPU 节点接入赚取 USDC；上层叠加 Morph 成本/质量路由及面向编程 Agent 的可验证源码引用 MCP 工具、强调证据溯源的 Evo 模型，以及无需质押锁仓的“销毁 $INFR 换真实 GPU 算力时长（burn-to-compute）”机制。",
+      "whyWatch": "在 Nosana/Venice 推理 DePIN 基础上叠加 MCP 源码验证与销毁换算力直连机制；官推 1,802 粉，$INFR（Meteora）市值约 14.9 万美元，处于低估值早期观察区间。",
+      "volume": "$INFR 市值约 $14.9 万、流动性 $4.2 万、24h 成交约 $2.4 万（DexScreener）；官推 1,802 粉",
+      "latestAt": "2027-01-02 03:35（东八区）",
+      "latestSort": "2027-01-02T03:35:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-02 03:35（东八区）",
+      "risk": "24h 成交量偏薄，实际 GPU 算力供给规模与销毁换算力需求尚处早期未验证阶段。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "Solana",
+        "AI推理",
+        "DePIN",
+        "MCP",
+        "销毁换算力",
+        "Inferon",
+        "$INFR"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [],
+      "keyTweets": [
+        {
+          "title": "@FiFiTheMouse：拆解 Inferon（$INFR）Morph MCP 路由、Evo 证据模型与销毁换算力机制",
+          "site": "X / @FiFiTheMouse",
+          "date": "2027-01-02 03:35（东八区）",
+          "href": "https://x.com/FiFiTheMouse/status/2139083129151193408",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "bRUNE（@bnbrunes / brunes.online / 连接 BNB Chain 流动性与比特币 Runes 的跨链发射台：支持 BNB 桥接原生 BTC、配置铸造条款并直接在比特币主网发行 Runes 与追踪确认）",
+      "type": "新协议/新机制",
+      "summary": "跨链 Runes 发射台，主打“从 BNB 出发、在比特币主网发射”，将 BNB Chain 流动性桥接为原生 BTC，支持配置 Rune 铸造参数、直接在比特币主网部署并追踪链上确认，已同步发布长文 X Article 阐述流程。",
+      "whyWatch": "跨链资产发行新实验，尝试打通 BNB 散户资金与比特币 Runes 原生发行；1 月 1 日刚建号首发（8 粉），纳入极早期观察。",
+      "volume": "官推 8 粉（2027-01-01 新建），首发帖与长文刚发布",
+      "latestAt": "2027-01-02 05:47（东八区）",
+      "latestSort": "2027-01-02T05:47:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-02 05:43（东八区）",
+      "risk": "极早期新号（8 粉），跨链桥接原生 BTC 的托管/安全机制与合约尚未经验证，切勿盲目转入资金。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "BNB Chain",
+        "Bitcoin Runes",
+        "跨链发射台",
+        "bRUNE"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://brunes.online/"
+      ],
+      "keyTweets": [
+        {
+          "title": "@bnbrunes：发布 bRUNE 跨链 Runes 发射台介绍",
+          "site": "X / @bnbrunes",
+          "date": "2027-01-02 05:43（东八区）",
+          "href": "https://x.com/bnbrunes/status/2139115382178783271",
+          "kolScore": 0
+        },
+        {
+          "title": "@bnbrunes：发布长文 X Article 详解 BNB 桥接 BTC 发行 Runes 流程",
+          "site": "X / @bnbrunes",
+          "date": "2027-01-02 05:47（东八区）",
+          "href": "https://x.com/bnbrunes/status/2139116316854243429",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "SORM / Self Optimized Robot Maker（@SORMdotfun / sorm.lol / 物理 AI 具身机器人实时采购仿真实验：AI 公开浏览真实机器人零件商店动态选型设计，利用 Pump.fun 交易手续费出资制造实体 3D 机器人）",
+      "type": "新资产/新叙事",
+      "summary": "物理 AI / 具身机器人链上实验：AI 在网站上公开实时浏览真实机器人硬件商店（如 @waveshare00），自动对比零件规格并持续迭代选型设计，用 @pumpfun 交易手续费资助将设计出的 3D 机器人制造为实体。",
+      "whyWatch": "精准命中物理 AI + 实时采购仿真直播 + 交易手续费反哺实体制造的前沿实验形态；2027-01-01 新建号刚发布，纳入极早期跟踪。",
+      "volume": "官推 0 粉（2027-01-01 新建），极早期首发实验",
+      "latestAt": "2027-01-02 06:08（东八区）",
+      "latestSort": "2027-01-02T06:08:00+08:00",
+      "addedAt": "2027-01-02T06:22:00+08:00",
+      "firstSeen": "2027-01-02 06:08（东八区）",
+      "risk": "0 粉全新匿名实验账号，AI 自主采购与实体制造履约真实性待验证，警惕同名蹭盘或跑路风险。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "物理AI",
+        "具身机器人",
+        "Pump.fun",
+        "实时采购",
+        "SORM"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "http://sorm.lol"
+      ],
+      "keyTweets": [
+        {
+          "title": "@SORMdotfun：发布 Self Optimized Robot Maker（AI 实时选型采购 + 手续费造实体机器人）",
+          "site": "X / @SORMdotfun",
+          "date": "2027-01-02 06:08（东八区）",
+          "href": "https://x.com/SORMdotfun/status/2139121621805711558",
+          "kolScore": 0
+        }
+      ]
+    },
     {
       "websites": [],
       "firstSeen": "2027-01-01",
@@ -12982,7 +13531,7 @@
       "type": "新机制/新发射台",
       "status": "值得盯",
       "firstSeen": "2026-12-16T20:44:43+08:00",
-      "latestAt": "2027-01-01 10:59（东八区）",
+      "latestAt": "2027-01-02 03:02（东八区）",
       "keywords": [
         "DarkHorse",
         "RGBHorse",
@@ -12992,11 +13541,25 @@
         "UTEXO",
         "BTC原生USDT"
       ],
-      "summary": "比特币 RGB v0.11 生态项目 DarkHorse（@RGBHorse）正在构建原生 Launchpad 与 Swap（自托管 RGB v0.11 钱包已在主网上线），并计划在 2027 年 1 月 15 日前正式上线 Launchpad，配合 UTEXO 的比特币原生 USDT 路线图。目前官方已开放首个 Memecoin 全球申请，据 @8x8x8_x（BTC 生态日报 No.079）披露，开放不到 24 小时已有 200 多个项目申请，平台统一设定代币总量 10 亿，并采用「项目申请 + DarkHorse Knights & Horseshoe 持有者 100% 社区投票」决定首发名额（平台不内定），获胜项目可获 3,000 美元奖励与主网首发权。【12.21 更新】宣布与 @PPRGBthereal 达成比特币 RGB 生态合作，共建 RGB 生态流动性。【12.22 晚更新】创世首发 Meme 投票冲刺中（总票数破 950 万、2500+ 人参与，12 月 24 日 20:00 东八区截止）：@BadgerRGB（平头哥）556.7 万票暂居第一、@Bitcat_RGB 287.9 万票第二，低硬顶公平超额认购；获用户重点关注 @AKAKAY04（+10）与早期猎手 @BTC_Lab 多号共振跟进。 【12-27 更新】正式发布完整技术白皮书，获生态项目 @BadgerRGB 转发推荐（37 赞 / 1,582 浏览）。 【12-30 进展】DarkHorse 上线主网 BTC 与 RGB 兑换，首个交易对为 BTC/BADGER，支持自设滑点与增减流动性（@0x7776 饼子雷达 Alpha 收录）。【12/31 晚新进展】DarkHorse PUMP 与 v1.2.9 正式上线比特币主网，并承诺将首月净利润的 70% 回馈生态龙头 $BADGER，获早期猎手 @BTC_Lab 与 @RGB_Pioneers 重点报道。 【2027-01-01 重大主网进展（多号共振：用户重点关注 @CG_BRC20 + 早期猎手/阿尔法共振 @8x8x8_x）】黑马 @RGBHorse 已在比特币主网正式向所有人开放 PUMP 一键发币功能：上传图标、填好代币简称即可立即或定时发行 RGB Meme 币，创作者可分得 20% 交易手续费；官方还承诺拿出首月净利润的 70% 扶持表现好的 RGB Meme 币，公布的 0.231 BTC 正分批转入专用钱包。",
+      "summary": "比特币 RGB v0.11 主网生态 Launchpad + Swap（@RGBHorse / dhorse.fun）。最新进展：DarkHorse PUMP 已在比特币主网正式开放 RGB 一键发币（初始流动性永久销毁，创作者享 20% 交易手续费），同时正式上线 DarkHorse Airdrop & Mining Hub（dhorse.fun/airdrop-pools）；官方已公开首月 70% 净利透明钱包，两天累计入账 0.231 BTC（约 1.14 万美元），$SATLINGS 等首批标的已登陆主网交易。",
       "whyWatch": "比特币 RGB 主网生态的早期发射台与原生资产基础设施，定位类似早期 BTC 铭文/符文生态入口；非 NFT，不计入 20% 配额。可重点跟踪 1 月 15 日前 Launchpad 上线进度、社区投票选出的首个 RGB Memecoin 及 UTEXO 原生 USDT 流动性接入情况。",
-      "volume": "DarkHorse 主网发射台 12.27 正式开闸，创世项目 $BADGER 预售数小时冲破 $47.7 万（63x 超募、近千人参与）",
+      "volume": "官推 3.48 万粉；DarkHorse PUMP 与 Airdrop/Mining Hub 均已上线主网，两天透明钱包入账 0.231 BTC；获 @BTC_Lab、@0x7776 共振报道",
       "risk": "Launchpad 尚未正式开盘（预计 1 月 15 日前），目前仍处于项目报名与社区投票阶段；投票权绑定 DarkHorse Knights & Horseshoe 持有者，存在筹码集中与二级预期透支风险；RGB 生态整体流动性与工具成熟度仍有待主网实际成交验证，本看板未核验合约与钱包代码。",
       "keyTweets": [
+        {
+          "title": "@RGBHorse：DarkHorse Airdrop & Mining Hub 正式上线（dhorse.fun/airdrop-pools）",
+          "site": "X / @RGBHorse",
+          "date": "2027-01-02 03:02（东八区）",
+          "href": "https://x.com/RGBHorse/status/2139074772957057237",
+          "kolScore": 0
+        },
+        {
+          "title": "早期猎手/阿尔法共振 @0x7776：黑马 PUMP 上比特币主网开放 RGB 一键发币（LP 销毁、20% 分创作者）",
+          "site": "X / @0x7776",
+          "date": "2027-01-01 17:35（东八区）",
+          "href": "https://x.com/0x7776/status/2138931970230923329",
+          "kolScore": 0
+        },
         {
           "title": "用户重点关注 @CG_BRC20：黑马 @RGBHorse 在比特币主网开放 PUMP 一键发币（20% 创作者费 + 70% 首月净利扶持，0.231 BTC 转入专用钱包）",
           "site": "X / @CG_BRC20",
@@ -13021,61 +13584,10 @@
           "site": "X / @RGB_Pioneers",
           "date": "2026-12-31 20:14",
           "href": "https://x.com/RGB_Pioneers/status/2138609931985318025"
-        },
-        {
-          "title": "【早期猎手/阿尔法共振】@0x7776：DarkHorse (@RGBHorse) 上线主网 BTC/RGB 兑换，首个交易对 BTC/BADGER",
-          "site": "X / @0x7776",
-          "date": "2026-12-30 12:26",
-          "href": "https://x.com/0x7776/status/2138129683522916643"
-        },
-        {
-          "title": "@BadgerRGB：DarkHorse 发布完整技术白皮书（37 赞 / 1,582 浏览）",
-          "site": "X / @BadgerRGB",
-          "date": "2026-12-27 00:35",
-          "href": "https://x.com/BadgerRGB/status/2136863529374449818"
-        },
-        {
-          "title": "用户重点关注 @AKAKAY04（+10）：跟进 @RGBHorse DarkHorse 首发 Meme 争夺战投票（@BadgerRGB vs @Bitcat_RGB）",
-          "site": "X (@AKAKAY04)",
-          "date": "2026-12-22 20:49",
-          "href": "https://x.com/AKAKAY04/status/2135357044660297875",
-          "kolScore": 10
-        },
-        {
-          "title": "早期猎手/阿尔法共振 @BTC_Lab：12.22 BTC 生态热点整理收录 RGB 隐私永续与 $BADGER 空投动态",
-          "site": "X (@BTC_Lab)",
-          "date": "2026-12-22 21:41",
-          "href": "https://x.com/BTC_Lab/status/2135370099704086735"
-        },
-        {
-          "author": "@xgxg7s",
-          "url": "https://x.com/xgxg7s/status/2134823706266620062",
-          "note": "点评 @RGBHorse 与 @PPRGBthereal 合作对 RGB 生态流动性的协同作用"
-        },
-        {
-          "id": "2133891130618191935",
-          "author": "zenyield",
-          "createdAt": "2026-12-18T19:44:25+08:00"
-        },
-        {
-          "id": "2133683720335073400",
-          "author": "8x8x8_x",
-          "createdAt": "2026-12-18T06:00:15+08:00"
-        },
-        {
-          "id": "2133686081782452431",
-          "author": "elviz131",
-          "createdAt": "2026-12-18T06:09:38+08:00"
-        },
-        {
-          "title": "@BTC_Lab（早期猎手）：整理 DarkHorse 创世首发投票规则、8 个入围项目与截止时间",
-          "site": "X (@BTC_Lab)",
-          "date": "2026-12-22 15:46",
-          "href": "https://x.com/BTC_Lab/status/2135280901516918984"
         }
       ],
       "progressNote": "【2026-12-22 16:28 更新】@RGBHorse 创世首发 Memecoin 社区投票已开启：官方称 300 多个申请中先筛出 8 个入围项目，Horseshoe 持有人 1 个马蹄铁 = 1 票，投票截止 12 月 24 日 20:00（东八区）；首名采用低硬顶、超募按比例分配、统一底价，候选项目拉票时承诺的硬顶与空投参数将在发射时锁定执行（据 @BTC_Lab、@0x7776 整理）。",
-      "latestSort": "2027-01-01T10:59:00+08:00",
+      "latestSort": "2027-01-02T03:02:00+08:00",
       "kolMentionsLabel": "@CG_BRC20（用户重点关注 +10）；@8x8x8_x（早期猎手/阿尔法共振）；用户重点关注：@AKAKAY04 (+10)；早期猎手/阿尔法共振：@BTC_Lab（多号共振）"
     },
     {
@@ -17684,7 +18196,7 @@
       "isNftOffering": false,
       "addedAt": "2026-12-03T06:50:00+08:00",
       "firstSeen": "2026-12-03T00:00:04+08:00",
-      "latestAt": "2026-12-18T16:43:16+08:00",
+      "latestAt": "2027-01-02 02:25（东八区）",
       "kolScore": 10,
       "keywords": [
         "LOOP",
@@ -17696,15 +18208,24 @@
         "新机制"
       ],
       "kolMentions": [
-        {
-          "username": "AKAKAY04",
-          "board": "用户重点关注",
-          "rank": 0,
-          "score": 10,
-          "label": "用户重点关注"
-        }
+        "用户重点关注：@AKAKAY04 (+10)",
+        "早期猎手/阿尔法共振：@juesaiquan、@0xliuxing（多号共振）"
       ],
       "keyTweets": [
+        {
+          "title": "用户重点关注 @AKAKAY04（+10）：拆解 $LFB（0x5edb…6666）23 万 U NFT 资金回购机制（10 秒买 300 USD1 转 CZ）",
+          "site": "X / @AKAKAY04",
+          "date": "2027-01-02 00:02（东八区）",
+          "href": "https://x.com/AKAKAY04/status/2139029424196739508",
+          "kolScore": 10
+        },
+        {
+          "title": "阿尔法共振 @juesaiquan：点评 LOOP 首盘表现不如预期",
+          "site": "X / @juesaiquan",
+          "date": "2027-01-01 23:29（东八区）",
+          "href": "https://x.com/juesaiquan/status/2139021066840482042",
+          "kolScore": 0
+        },
         {
           "id": "2133845542757429388",
           "author": "AKAKAY04",
@@ -17721,47 +18242,13 @@
           "id": "2130463061282603124",
           "author": "tangyuan131419",
           "createdAt": "2026-12-09T08:42:30+08:00"
-        },
-        {
-          "id": "2130580272274145373",
-          "author": "Mulight",
-          "createdAt": "2026-12-09T16:28:15+08:00"
-        },
-        {
-          "id": "2128864462958678392",
-          "author": "AKAKAY04",
-          "createdAt": "2026-12-04 22:50（Asia/Shanghai）",
-          "kolScore": 10
-        },
-        {
-          "id": "2128687597241418081",
-          "author": "looplabsmeme",
-          "createdAt": "2026-12-04 11:07（Asia/Shanghai）"
-        },
-        {
-          "id": "2128700823064711196",
-          "author": "looplabsmeme",
-          "createdAt": "2026-12-04 12:00（Asia/Shanghai）"
-        },
-        {
-          "id": "2128488705040191674",
-          "author": "7777chu",
-          "createdAt": "2026-12-03 21:57（Asia/Shanghai）"
-        },
-        {
-          "id": "2128483196816048403",
-          "author": "looplabsmeme",
-          "createdAt": "2026-12-03 21:35（Asia/Shanghai）"
-        },
-        {
-          "id": "2128385506685980856",
-          "author": "HM010169",
-          "createdAt": "2026-12-03 15:07（Asia/Shanghai）"
         }
       ],
-      "summary": "LOOP（官号 @looplabsmeme，样本约 3.04 万粉）仍是 BNB Chain 上的社区驱动发射台跟踪项，上一轮已记录其仍在预注册、自称限制上币频率，并会先做筛查。本窗口用户重点关注 @AKAKAY04 在 12 月 4 日 22:50（Asia/Shanghai）发帖（5 赞）写「搞一下这个。邮箱注册就行」，链接指向 https://join.looplabs.meme 邀请页；该页卡片文案提到「现在注册 LOOP，可参与平台币空投，也有机会进入首发 MEME 的 NFT 白名单」，这是邀请页自己的营销表述，不是官号在本窗口宣布铸造或空投已经开放，本看板也不把空投写成可领取的机会。官号在 11:07 发帖（18 赞）称最近太兴奋、向团队请了三天假休息；12:00 另发 #LOOP #BNB #MEME 短帖（37 赞），没有新的注册数字或开盘时间。官号还回复 @DEVDAOOfficial 称达成合作，具体协作内容未见展开。截止本轮仍未见发射开始。KOL 加权更新为 10（用户重点关注 @AKAKAY04 +10）。这是代币发射台/积分机制，不是以白名单为核心的 NFT 发行，不计入 20% 配额。 12 月 9 日官方公布首发 meme 规则：以 300U 的 MEME-NFT（3,000 枚）换取 bonding curve 优先轮资格，毕业后用合约内资金持续回购销毁（帖文口径）。核心仍是发射台与 meme 代币，NFT 是参与凭证，暂不计为 NFT 发行类，但其 NFT 销售部分需留意。",
-      "whyWatch": "仍是可核对的具体标的：BNB Chain 上的社区发射台，仍在预注册。本窗口用户重点关注 @AKAKAY04 转发了邮箱注册/邀请页，官号没有宣布发射已经开始，还发帖说团队要休息三天。邀请页文案提到平台币空投和首发 MEME 的 NFT 白名单，这是落地页口径，不是已经开放的铸造或已确认的空投。继续观察，不要写成已经可打新的确认机会。",
-      "volume": "12 月 9 日更新：用户重点关注 @AKAKAY04 在 16:59（Asia/Shanghai）发帖（47 赞），称 LOOP 首发 meme 规则已公布：MEME-NFT 共 3,000 枚（白名单 2,500、公开 500），mint 提前 3 天开放，持 NFT 可优先进入 bonding curve；初始市值 4.2 万、毕业 66.6 万，分优先轮与公开轮间隔 1 小时，单钱包限购 0.2%，交易税 bonding 阶段 10%、毕业后 2%，帖文称主要用于回购销毁与慈善，NFT mint 资金进合约、毕业后自动每 10 秒回购销毁 300 美元；并提到与 @Four_FORM_ 合作联名 NFT、45% $LOOP 挖矿权。华语区 @tangyuan131419（约 3.5 万粉，50 赞，08:42）、@Mulight（约 1.8 万粉，16:28，写单价 300U）、@qmmmike、@mjhuo888、@Hovz0217（写截止 12 月 15 日）同日跟进。以上参数均为帖文口径。KOL 加权仍为 10（@AKAKAY04 已计入，不重复叠加）。 用户重点关注 @AKAKAY04（约 1.62 万粉）在 22:50（Asia/Shanghai）发帖「搞一下这个。邮箱注册就行」（5 赞），指向 https://join.looplabs.meme 的邀请页。官号 @looplabsmeme 现约 3.04 万粉；本窗口互动较高的是 12:00 的 #LOOP 短帖约 37 赞，以及 11:07 称请三天假休息的帖约 18 赞。另有官号回复 @DEVDAOOfficial 称达成合作。KOL 加权 10：用户重点关注 @AKAKAY04 +10。 12月18日16:43 用户重点关注 @AKAKAY04 跟进称预注册积分已开放兑换（创世666 NFT 30000分 / 首发MEME白名单 5000分 / 平台代币 10分=50个，官方称后续按1分=0.1U回购）。"
+      "summary": "BNB Chain 社区发射台 2.0（@looplabsmeme / looplabs.meme），首枚 MEME 币 $LFB（CA: 0x5edb1d9c96240a6e09c6c4ec9335999eb61c6666，USD1 交易对）已正式开盘。据 @AKAKAY04 实测与链上核查，项目方手中尚有约 23 万 USDT 的 NFT 资金须用于回购（启动后按每 10 秒买 300 USD1、共 785 笔，买到的币转给 CZ），但节奏由项目方掌控，开盘表现与社区预期存在分歧。",
+      "whyWatch": "多号共振（@AKAKAY04 用户重点关注 +10、@juesaiquan、@0xliuxing 同步讨论）：首枚代币 $LFB 已开盘，$LFB 市值约 $95.5 万、流动性 $31.9 万、24h 成交约 $69.9 万，关注 23 万 U 回购是否实质启动。",
+      "volume": "$LFB 市值约 $95.5 万、流动性 $31.9 万、24h 成交约 $69.9 万（DexScreener）；@AKAKAY04、@juesaiquan、@0xliuxing 多号共振",
+      "latestSort": "2027-01-02T02:25:00+08:00",
+      "kolMentionsLabel": "用户重点关注：@AKAKAY04 (+10)；多号共振：@juesaiquan、@0xliuxing"
     },
     {
       "name": "Note Systems（@notesystems）",
@@ -23420,7 +23907,7 @@
     }
   ],
   "nftFilter": {
-    "updatedAt": "2027-01-01T06:30:00+08:00",
+    "updatedAt": "2027-01-02T06:22:00+08:00",
     "dataCutoffAt": "2027-01-01T06:30:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
@@ -23434,7 +23921,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 471,
+    "activeNonNft": 490,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -23452,8 +23939,8 @@
       "newRestrictedArchived": 0,
       "note": "本轮新增均为非受限类。Glowblock 提到 logo minted as an NFT，但核心是抗量子发射台，不计入受限类。"
     },
-    "activeRatio": 0.0105,
-    "activeTotal": 476,
+    "activeRatio": 0.0101,
+    "activeTotal": 495,
     "activeNonRestricted": 447,
     "activeRestricted": 5,
     "activeRestrictedRatio": 0.0111,

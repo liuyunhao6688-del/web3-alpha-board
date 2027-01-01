@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T06:30:00+08:00",
-  "dataCutoffAt": "2027-01-01T06:30:00+08:00",
+  "updatedAt": "2027-01-02T06:22:00+08:00",
+  "dataCutoffAt": "2027-01-02T06:22:00+08:00",
   "nftQuota": {
-    "updatedAt": "2027-01-01T06:30:00+08:00",
-    "dataCutoffAt": "2027-01-01T06:30:00+08:00",
+    "updatedAt": "2027-01-02T06:22:00+08:00",
+    "dataCutoffAt": "2027-01-02T06:22:00+08:00",
     "maxRatio": 0.2,
     "formula": "K <= floor(nonNftCount / 4)",
     "scope": "NFT发行、图片收藏、以白名单为核心的项目",
@@ -17,7 +17,7 @@
     "selectionPriority": "NFT类在Alpha候选筛选中优先级较低；仅换链、换图或白名单营销不视为强新意；有可核验的机制创新再单独评估。降权只影响收录与精选，不改XHunt客观KOL加分，也不改变按addedAt倒序的默认展示。",
     "canBeBelowCap": true,
     "doNotPadWithLowQuality": true,
-    "activeNonNft": 471,
+    "activeNonNft": 490,
     "activeNft": 5,
     "archivedNft": 27,
     "keptNft": [
@@ -28,15 +28,15 @@
       "Primordia（@PrimordiaInk / primordia.ink / Ink 链上自称首个「活着的 NFT」：每个 NFT 是一个完全链上运行的生命/文明模拟世界，共 2,500 个）"
     ],
     "lastRoundNewSet": {
-      "round": "round_20270101_0617",
-      "M": 11,
+      "round": "round_20270102_0613",
+      "M": 13,
       "K": 0,
       "newRestrictedAdded": 0,
       "newRestrictedArchived": 0,
-      "note": "本轮新增均为非受限类。Glowblock 提到 logo minted as an NFT，但核心是抗量子发射台，不计入受限类。"
+      "note": "本轮新增 13 条均为非受限类（含 qPEG 混合代币协议、Satlings RGB 挖矿代币等）；RedSealBTC 仍偏 NFT/白单故留在候选台账不晋升。"
     },
-    "activeRatio": 0.0105,
-    "activeTotal": 476
+    "activeRatio": 0.0101,
+    "activeTotal": 495
   },
   "notes": "后续例行刷新应先按原标准收录非NFT条目，再对NFT/白名单类按优先级降权精选，使活跃集满足 K/(非NFT+K)<=20%。归档进 archivedSignals，保留 addedAt 与去重记录（reportedNames / reportedTweetIds）。不要把代币公平铸造、fair mint、铭文算进配额。不要改 kolScore 来表示降权。默认展示仍按 addedAt 倒序。",
   "priorityKols": {
@@ -98,7 +98,7 @@
     ]
   },
   "builderAndLaunchpadWatchlist": {
-    "updatedAt": "2027-01-01T16:30:00+08:00",
+    "updatedAt": "2027-01-02T06:22:00+08:00",
     "label": "一线构建者与新发射台直拉",
     "combinedOrQuery": true,
     "dynamicExpand": true,
@@ -349,7 +349,20 @@
       "Klarheitfi",
       "TsunamiLaunch",
       "DiamondHandsRGB",
-      "BTC_CRC30"
+      "BTC_CRC30",
+      "Leanboysol",
+      "VanishNetwork_",
+      "qpegdotfun",
+      "turretobelisk",
+      "foldsatxyz",
+      "dusqfi",
+      "ChameoXtech",
+      "tikli_fun",
+      "dontblink_cto",
+      "inferonai",
+      "bnbrunes",
+      "SORMdotfun",
+      "SatlingsRGB"
     ],
     "rule": "每次运行用合并 OR 查询直拉上述构建者与新发射台自上次检查以来的新帖；发现新的高潜发射台或硬核构建者账号时动态追加进此列表。"
   },
