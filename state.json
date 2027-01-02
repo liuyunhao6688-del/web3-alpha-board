@@ -1,9 +1,202 @@
 {
-  "lastCheckedAt": "2027-01-02T06:22:00+08:00",
-  "previousCheckedAt": "2027-01-01T16:30:00+08:00",
-  "windowStart": "2027-01-01T16:30:00+08:00",
+  "lastCheckedAt": "2027-01-02T16:28:00+08:00",
+  "previousCheckedAt": "2027-01-02T06:22:00+08:00",
+  "windowStart": "2027-01-02T06:22:00+08:00",
   "timezone": "Asia/Shanghai",
   "signals": [
+    {
+      "name": "believein（believein.app / $BELIEVEIN / BSC 0xca52000000000000000000dddac7e55651132027 / BSC 原生 CAS20 + 抗量子双签 BEP-736 发射台：PancakeSwap Infinity 0.50% 低税飞轮，Dev 分成封顶 1 BNB 后自动转 0.20% 双倍回购销毁，支持 BNB/BTCB/XAUT 等多底池配对）",
+      "type": "新协议/新机制",
+      "summary": "BSC 新发射台 believein（believein.app）将 BNB Chain 最新底层标准打包落地：采用协议层原生代币标准 CAS20（BEP-702）替代传统 BEP-20 合约，发行凭证接入 BEP-736 原生抗量子预编译双签（ML-DSA-65 / SLH-DSA-SHA2-128s）；交易通过 PancakeSwap Infinity Hook 收取 0.50% 费用（自动加池锁死、回购销毁、Dev、平台、运维各 0.10%），Dev 分成设 1 BNB 硬顶，满额后该 0.10% 自动并入回购销毁（销毁率翻倍至 0.20%），链上 Keeper 已执行 6 次维护销毁 82.4 万枚，后端已接通 BNB、BTCB、XAUT、SPCXB、BNCB 多底池配对。",
+      "whyWatch": "精准切中 BSC 社区反分流痛点 + CAS20/BEP-736 抗量子双签原生标准 + Dev 1 BNB 硬顶转双倍销毁的清晰代币机制，上线即获 @aix_888、@baolingD、@wbybtc、@PSY_P488、@BNC168 等多名 BSC 活跃账号密集拆解与讨论；链上数据监测显示 $BELIEVEIN 早期市值约 $22.4 万、持币 831 人、前十占比 20.89%、零内部鼠仓。",
+      "volume": "$BELIEVEIN 监测市值约 $22.4 万、持币 831 人、Top10 占比 20.89%（@mlaeqe11 链上监测）；多条中文/英文拆解帖单小时浏览破千",
+      "latestAt": "2027-01-02 16:22（东八区）",
+      "latestSort": "2027-01-02T16:22:00+08:00",
+      "addedAt": "2027-01-02T16:28:00+08:00",
+      "firstSeen": "2027-01-02 15:47（东八区）",
+      "risk": "极早期发射台，尚未确认官推主体与独立安全审计；CAS20 新标准在主流钱包/安全扫描工具中兼容性仍在推进中，短线波动剧烈。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "believein",
+        "BELIEVEIN",
+        "BSC",
+        "CAS20",
+        "BEP-702",
+        "BEP-736",
+        "抗量子",
+        "PancakeSwap Infinity",
+        "发射台"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://believein.app"
+      ],
+      "keyTweets": [
+        {
+          "title": "@aix_888：拆解 BSC 新发射台 believein（CAS20 + BEP-736 抗量子 + Dev 1 BNB 封顶转双倍销毁）",
+          "site": "X / @aix_888",
+          "date": "2027-01-02 16:22（东八区）",
+          "href": "https://x.com/aix_888/status/2139276006787551556",
+          "kolScore": 0
+        },
+        {
+          "title": "@baolingD：实查 $BELIEVEIN 合约与不可撤池机制",
+          "site": "X / @baolingD",
+          "date": "2027-01-02 16:07（东八区）",
+          "href": "https://x.com/baolingD/status/2139272465318822091",
+          "kolScore": 0
+        },
+        {
+          "title": "@wbybtc：点评 believein 反分流机制与 BNB 底池设计",
+          "site": "X / @wbybtc",
+          "date": "2027-01-02 15:55（东八区）",
+          "href": "https://x.com/wbybtc/status/2139269268500066688",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "RGBVOX（@RGBVOX / $VOX / rgbvox.xyz / 比特币 RGB21×RGB20 同 UTXO 双资产协议：$VOX 正式开放 760 钱包逾 200 万枚领取并上线 MASKED 零费 P2P 交易，每枚验证资产含 2,520 $VOX）",
+      "type": "新资产/新叙事",
+      "summary": "比特币 RGB 主网原生的 RGB21 × RGB20 同 UTXO 双资产协议（One UTXO, Two Assets：同一比特币 UTXO 同时绑定 1 枚隐私体素身份与 2,520 枚同质化代币 $VOX）。北京时间 2027-01-02 00:59 官方宣布 $VOX 领取正式开放，760 个已验证早鸟钱包合计可领 200 多万枚 $VOX，同步在 MASKED 交易台开放 VOX/BTC 零平台费、无托管 P2P 交易并支持一键批量扫单。",
+      "whyWatch": "跨轮候选台账累计出现 2 次自动晋升；获早期猎手/阿尔法共振账号 @8x8x8_x《BTC 生态日报 No.094》头条 4 星推荐，属于比特币 RGB 主网已真实跑通发行、分发与 P2P 交易闭环的少数原生双资产实验。",
+      "volume": "760 个早鸟钱包开放领取 200 万+ $VOX，MASKED 已上线 VOX/BTC 交易；官推 3,397 粉，@8x8x8_x 日报浏览 2,093",
+      "latestAt": "2027-01-02 10:37（东八区）",
+      "latestSort": "2027-01-02T10:37:00+08:00",
+      "addedAt": "2027-01-02T16:28:00+08:00",
+      "firstSeen": "2027-01-01 16:30（东八区）",
+      "risk": "RGB 隐私架构下链上持有人分布透明度有限；MASKED 上 $VOX 领取后的二级买盘承接深度仍待检验，单 UTXO 双资产恢复依赖钱包兼容性。",
+      "status": "值得盯",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "RGBVOX",
+        "VOX",
+        "Bitcoin RGB",
+        "RGB20",
+        "RGB21",
+        "MASKED",
+        "UTXO"
+      ],
+      "kolScore": 0,
+      "kolMentions": [
+        "早期猎手/阿尔法共振：@8x8x8_x"
+      ],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://rgbvox.xyz"
+      ],
+      "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @8x8x8_x：BTC 生态日报 No.094 头条 4 星收录 $VOX 开领与 MASKED 交易上线",
+          "site": "X / @8x8x8_x",
+          "date": "2027-01-02 08:56（东八区）",
+          "href": "https://x.com/8x8x8_x/status/2139163771516211255",
+          "kolScore": 0
+        },
+        {
+          "title": "@RGBVOX：MASKED 交易台支持一键批量扫单 VOX/BTC（无托管、零市场费）",
+          "site": "X / @RGBVOX",
+          "date": "2027-01-02 10:37（东八区）",
+          "href": "https://x.com/RGBVOX/status/2139189231377658207",
+          "kolScore": 0
+        },
+        {
+          "title": "@RGBVOX：解释 RGB21×RGB20 单 UTXO 双资产绑定机制（每枚含 2,520 $VOX）",
+          "site": "X / @RGBVOX",
+          "date": "2027-01-02 10:19（东八区）",
+          "href": "https://x.com/RGBVOX/status/2139184696592351509",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "Quillock（@usequillock / quillock.xyz / X Layer 抗量子加密钱包私信收件箱：完成测试网验证后今日正式部署 @XLayerOfficial 主网，支持钱包地址间仅收件人可读的抗量子私密通信，无币极早期）",
+      "type": "新协议/新机制",
+      "summary": "面向 @XLayerOfficial 钱包地址的抗量子加密私信协议 Quillock（quillock.xyz）：用户连接 OKX Wallet 或 MetaMask 生成抗量子密钥与恢复码后，即可开通链上收件箱并向任意钱包地址发送仅收件人可解密的私密信件。继 1 月 1 日上线 X Layer 测试网公测后，官推今日正式宣布启动 X Layer 主网部署。",
+      "whyWatch": "紧扣 X Layer 抗量子生态主网落地窗口期，属于极早期无币原生应用（官推创建于 2026-12-30、仅 61 粉但产品已从测试网推进至主网部署），适合作为抗量子应用层早期标的提前跟踪。",
+      "volume": "无币极早期；官推 61 粉，测试网启动帖 643 浏览，今日主网部署预告刚发布",
+      "latestAt": "2027-01-02 16:21（东八区）",
+      "latestSort": "2027-01-02T16:21:00+08:00",
+      "addedAt": "2027-01-02T16:28:00+08:00",
+      "firstSeen": "2027-01-02 16:21（东八区）",
+      "risk": "极早期匿名团队小号，无代币经济与合约审计信息；具体采用的抗量子算法细节与主网合约地址尚未披露。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "Quillock",
+        "X Layer",
+        "抗量子",
+        "post-quantum",
+        "加密通信",
+        "主网"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://quillock.xyz"
+      ],
+      "keyTweets": [
+        {
+          "title": "@usequillock：今日计划将 Quillock 正式部署至 @XLayerOfficial 主网",
+          "site": "X / @usequillock",
+          "date": "2027-01-02 16:21（东八区）",
+          "href": "https://x.com/usequillock/status/2139275862172471661",
+          "kolScore": 0
+        },
+        {
+          "title": "@usequillock：Quillock 上线 X Layer 测试网（支持 OKX Wallet / MetaMask 开通抗量子收件箱）",
+          "site": "X / @usequillock",
+          "date": "2027-01-01 20:37（东八区）",
+          "href": "https://x.com/usequillock/status/2138978012804821384",
+          "kolScore": 0
+        }
+      ]
+    },
+    {
+      "name": "Runetch（@Runetch_xyz / $RUNETCH / Robinhood Chain 0x98d736c32855f3eb03cb4a679a713cf9f62e8bdb / runetch.xyz / 比特币符文跨链至 Robinhood Chain 交易协议：固定总量与 1:1 双向赎回模型，合约刚上线极早期）",
+      "type": "新协议/新机制",
+      "summary": "比特币 Runes 与 Robinhood Chain 跨链资产协议 Runetch（runetch.xyz），主打“在比特币蚀刻、在 Robinhood Chain 交易”的固定总量与 1:1 赎回模型（无增发）。官推刚宣布 $RUNETCH 正式上线 Robinhood Chain 并公布官方合约地址 0x98d736c32855f3eb03cb4a679a713cf9f62e8bdb。",
+      "whyWatch": "将比特币符文叙事引入 Robinhood Chain 这一高赔率新链生态，官网已上线且刚发布主网合约；因账号刚创建（16 粉）且尚缺独立流动性核验，先入观察池跟踪真实成交与跨链桥验证。",
+      "volume": "极早期刚上线；官推 16 粉，上线帖 35 浏览，DexScreener 暂未收录池子数据",
+      "latestAt": "2027-01-02 15:51（东八区）",
+      "latestSort": "2027-01-02T15:51:00+08:00",
+      "addedAt": "2027-01-02T16:28:00+08:00",
+      "firstSeen": "2027-01-02 15:51（东八区）",
+      "risk": "16 粉极早期新号，1:1 比特币符文托管/赎回机制与合约代码未经独立审计，流动性与市值尚未在主流聚合器核实，需防 Rug 或流动性不足。",
+      "status": "观察",
+      "isNftOffering": false,
+      "restricted": false,
+      "keywords": [
+        "Runetch",
+        "RUNETCH",
+        "Robinhood Chain",
+        "Bitcoin Runes",
+        "符文",
+        "跨链"
+      ],
+      "kolScore": 0,
+      "kolMentions": [],
+      "kolMentionsLabel": "—",
+      "websites": [
+        "https://runetch.xyz"
+      ],
+      "keyTweets": [
+        {
+          "title": "@Runetch_xyz：$RUNETCH 正式上线 Robinhood Chain 并公布官方合约",
+          "site": "X / @Runetch_xyz",
+          "date": "2027-01-02 15:51（东八区）",
+          "href": "https://x.com/Runetch_xyz/status/2139268226316149227",
+          "kolScore": 0
+        }
+      ]
+    },
     {
       "name": "LeanBoy（@Leanboysol / $LEANBOY 5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump / leanboy.shop / Solana 抗量子硬件签名器：64KiB Game Boy ROM 跑 Lean 4 形式化验证解析器与 ML-DSA-44 签名，主网刚支持 Squads v4 多签且实体硬件已收首批订单）",
       "type": "新协议/新机制",
@@ -567,7 +760,7 @@
       "status": "观察",
       "type": "新资产/新叙事",
       "name": "DIAMONDHANDS（@DiamondHandsRGB / $DH / Bitcoin RGB 原生 RGB20 公平铸造：UniSat Mint 页自托管直连 UniHexa 的 DH/USDT 交易对，跨轮候选晋升）",
-      "summary": "比特币 RGB 生态原生 RGB20 代币 $DH（@DiamondHandsRGB），采用 UniSat Mint 页面公平铸造与自托管路线，并衔接至 UniHexa 的 DH/USDT 交易对。上一轮首次进入跨轮候选台账（round_20270101_0617），本轮获早期猎手/阿尔法共振账号 @8x8x8_x 再次点评路线清晰，累计出现 ≥2 次自动晋升入看板。",
+      "summary": "比特币 RGB 生态原生 RGB20 代币 $DH（@DiamondHandsRGB），采用 UniSat Mint 页面公平铸造与自托管路线，并衔接至 UniHexa 的 DH/USDT 交易对。上一轮首次进入跨轮候选台账（round_20270101_0617），本轮获早期猎手/阿尔法共振账号 @8x8x8_x 再次点评路线清晰，累计出现 ≥2 次自动晋升入看板。【2027-01-02 进展】已于 1/1 23:27 正式在 UniSat 开铸（总量 2,100 万、单钱包限 5 万、每 1,000 枚 1,000 sats 封印费），获 @8x8x8_x 日报 3 星跟踪。",
       "whyWatch": "属于比特币 RGB 原生资产（RGB20 公平铸造，非 NFT 受限类），直接打通 UniSat 铸造自托管与 UniHexa USDT 交易对，且满足跨轮候选 ≥2 次晋升条件与早期猎手关注。",
       "volume": "早期猎手/阿尔法共振 @8x8x8_x 点评提及（KOL 榜内加权 0）；未做独立二级成交与市值核验，不编造行情数据。",
       "risk": "RGB 资产基础设施与流动性仍处极早期，需核实官方 Mint 入口与 UniHexa 真实深度，防范同名仿盘与流动性不足风险。",
@@ -581,8 +774,8 @@
         "UniHexa",
         "公平铸造"
       ],
-      "latestAt": "2027-01-01 11:15（东八区）",
-      "latestSort": "2027-01-01T11:15:00+08:00",
+      "latestAt": "2027-01-02 08:56（东八区）",
+      "latestSort": "2027-01-02T08:56:00+08:00",
       "keyTweets": [
         {
           "title": "早期猎手/阿尔法共振 @8x8x8_x：点评 @DiamondHandsRGB 从 UniSat Mint 自托管衔接 UniHexa DH/USDT 交易对",
@@ -5403,6 +5596,13 @@
       ],
       "keyTweets": [
         {
+          "title": "@QubitStead：Falcon-512 抗量子金库上线 Solana 主网，完成首笔 Falcon 签名主网提现",
+          "site": "X / @QubitStead",
+          "date": "2027-01-02 13:25（东八区）",
+          "href": "https://x.com/QubitStead/status/2139231577003749753",
+          "kolScore": 0
+        },
+        {
           "title": "官推 @QubitStead：Solana Edgenet 上完成纯原生 ML-DSA-44 V2 交易",
           "site": "X / @QubitStead",
           "date": "2026-12-28 10:20",
@@ -5423,11 +5623,11 @@
       ],
       "name": "QubitStead（@QubitStead / qubitstead.com / $QBTSTD / 2WPoQ2svfpR2rnYSp2uCRoUQTaVeonPrT4tr1rGw5vHk / Solana 主网抗量子策略金库：Falcon-512 与 XMSS 验证，升级权限称已撤销）",
       "type": "新协议/新机制",
-      "summary": "构建者 @QubitStead 上一轮进入候选台账，本轮再次连续发帖。官推称 Policy-Vault v2.3.1 已锁在 Solana 主网，升级权限为 none，并给出程序地址 7VJJANNdzUnh6cyvoNEPhD34NqBEGBT3jJBGNWUxjsVH，以及一笔 Falcon-512 Jupiter 交换证明。上一轮台账记录 $QBTSTD 市值约 7.2K 美元、缺少独立池子流动性；本轮没有重新核验市值。因构建者账号且跨轮再现，按候选晋升规则写入观察，并标明代币流动性风险。 ｜ 12 月 30 日刷新：@QubitStead 06:15（东八区）称 QDex 已在 Solana 上线，提供代币资料、真实流通量、链上检查和机器人过滤；持有 1 枚 QBTSTD 即可解锁，只读钱包检查。属于既有项目的新产品，加入时间不变。",
+      "summary": "构建者 @QubitStead 上一轮进入候选台账，本轮再次连续发帖。官推称 Policy-Vault v2.3.1 已锁在 Solana 主网，升级权限为 none，并给出程序地址 7VJJANNdzUnh6cyvoNEPhD34NqBEGBT3jJBGNWUxjsVH，以及一笔 Falcon-512 Jupiter 交换证明。上一轮台账记录 $QBTSTD 市值约 7.2K 美元、缺少独立池子流动性；本轮没有重新核验市值。因构建者账号且跨轮再现，按候选晋升规则写入观察，并标明代币流动性风险。 ｜ 12 月 30 日刷新：@QubitStead 06:15（东八区）称 QDex 已在 Solana 上线，提供代币资料、真实流通量、链上检查和机器人过滤；持有 1 枚 QBTSTD 即可解锁，只读钱包检查。属于既有项目的新产品，加入时间不变。【2027-01-02 进展】Falcon-512 抗量子金库已正式上线 Solana 主网，并完成首笔主网 Falcon 签名提现。",
       "whyWatch": "主网抗量子金库是可指出程序地址的具体新机制，不是单纯口号。代币侧此前记录为微盘，不能把协议进展写成已确认交易机会。",
       "volume": "官推本轮多条主网说明；上一轮台账记约 112 粉；12.28 官推：在 Solana Edgenet 上执行了纯原生 ML-DSA-44 V2 交易（无 Ed25519 签名者，7,086 CU，4,194 字节）",
-      "latestAt": "2026-12-30 06:15（东八区）",
-      "latestSort": "2026-12-30T06:15:00+08:00",
+      "latestAt": "2027-01-02 15:11（东八区）",
+      "latestSort": "2027-01-02T15:11:00+08:00",
       "risk": "上一轮候选记录称 $QBTSTD 市值约 7.2K 美元且无独立池子流动性，低于对已发币微盘的常规门槛；本轮未复测。项目自称 developer-reviewed, not independently audited。"
     },
     {
@@ -8777,11 +8977,11 @@
     {
       "name": "QYRON（@qyronpq / Robinhood Chain AI Agent 抗量子双签金库与限额消费：ERC-8004 身份 + Orbio 推理 + Lighter 永续数据）",
       "type": "新协议/新机制",
-      "summary": "@qyronpq 在 Robinhood Chain 构建面向 AI Agent 的抗量子双签金库与五层权限隔离框架（ERC-8004 链上身份、可配置 LLM 推理、策略评估、限额边界、抗量子授权），实现模型回复与资金签名分离。今日连续落地三项集成：接入 @orbiodotso 推理 API、接入 @Lighter_xyz 实时永续订单簿与模拟成交，并获 @HeyResearch Verified Builder 认证（30 天内 10 次公开版本迭代、合约开源）。",
+      "summary": "@qyronpq 在 Robinhood Chain 构建面向 AI Agent 的抗量子双签金库与五层权限隔离框架（ERC-8004 链上身份、可配置 LLM 推理、策略评估、限额边界、抗量子授权），实现模型回复与资金签名分离。今日连续落地三项集成：接入 @orbiodotso 推理 API、接入 @Lighter_xyz 实时永续订单簿与模拟成交，并获 @HeyResearch Verified Builder 认证（30 天内 10 次公开版本迭代、合约开源）。【2027-01-02 进展】发布面向 Robinhood Chain ERC-8004 Agent 的 Check Before You Pay 抗量子支付验证层，并接入 @Hookrfun Agent 收入基建。",
       "whyWatch": "与 Solana 上的 NULL403 形成跨链呼应，属于 Robinhood Chain 上少有的「开源持续迭代 + 抗量子 AI Agent 金库」工程向构建者，先行列入观察。",
       "volume": "早期（官推 56 粉，Verified Builder 公告 16 赞 / 203 曝光，Trading Agents 发布 11 赞 / 101 曝光）",
-      "latestAt": "2026-12-24 04:13（东八区）",
-      "latestSort": "2026-12-24T04:13:00+08:00",
+      "latestAt": "2027-01-02 13:53（东八区）",
+      "latestSort": "2027-01-02T13:53:00+08:00",
       "firstSeen": "2026-12-24 02:04（东八区）",
       "addedAt": "2026-12-24T06:24:00+08:00",
       "risk": "官推体量极小（56 粉），Robinhood Chain 生态二级流动性尚浅，简介所列合约（0x480400115cd265dea4f2e692...）流动性与审计状态尚未独立核验。",
@@ -8802,6 +9002,13 @@
       "kolMentions": [],
       "kolMentionsLabel": "—",
       "keyTweets": [
+        {
+          "title": "@qyronpq：发布 Check Before You Pay（Robinhood Chain ERC-8004 Agent 抗量子支付验证层）",
+          "site": "X / @qyronpq",
+          "date": "2027-01-02 13:53（东八区）",
+          "href": "https://x.com/qyronpq/status/2139238712370466864",
+          "kolScore": 0
+        },
         {
           "title": "@qyronpq：接入 @orbiodotso 推理平台，打通 Robinhood Chain ERC-8004 身份与 Agent 工作台",
           "site": "X (@qyronpq)",
@@ -9001,11 +9208,11 @@
     {
       "name": "UniSat 主网 RGB 正式上线（@unisat_wallet / @Uni_Hexa / 比特币主网 RGB 资产收发、UniSat Inscribe 发币、自动云备份与 UniHexa 交易接入）",
       "type": "新协议/新机制",
-      "summary": "UniSat 钱包插件与手机端正式从测试网迈入比特币主网 RGB：支持主网直接收发 RGB 资产、通过 UniSat Inscribe 一键发行 RGB 代币，默认提供自动云备份并在重装后可用原助记词一键恢复；RGB NFT 及配套工具已列入路线图，同时 @Uni_Hexa 开始接入 RGB 资产交易。 【12-24 01:20 刷新】生态联动提速：KaleidoSwap 同步开源上架 Extension 1.0，@utexocom 确认下一步在 @Uni_Hexa 上线 RGB 支持并率先开放 $USDT 交易对。",
-      "whyWatch": "较 12 月 10 日测试网阶段实现核心里程碑跃迁（主网正式上线），显著降低 RGB 客户端验证与数据备份门槛；获用户重点关注博主 @CG_BRC20（+10）第一时间解读，配合 DarkHorse 投票与 UniHexa 接入，可能催化比特币 RGB 主网新资产发射与交易窗口。",
+      "summary": "UniSat 钱包插件与手机端正式从测试网迈入比特币主网 RGB：支持主网直接收发 RGB 资产、通过 UniSat Inscribe 一键发行 RGB 代币，默认提供自动云备份并在重装后可用原助记词一键恢复；RGB NFT 及配套工具已列入路线图，同时 @Uni_Hexa 开始接入 RGB 资产交易。 【12-24 01:20 刷新】生态联动提速：KaleidoSwap 同步开源上架 Extension 1.0，@utexocom 确认下一步在 @Uni_Hexa 上线 RGB 支持并率先开放 $USDT 交易对。【2027-01-02 进展】UniSat 发布 2027 路线图：Q1 推进抗量子资产影响研究，今年计划接入 Utexo RGB 桥接版 USDT 打通 UniHexa 卖 BRC-20 买符文结算，并修订 BRC-20 单步转账草案。",
+      "whyWatch": "【多号共振：@CG_BRC20 + @8x8x8_x】较 12 月 10 日测试网阶段实现核心里程碑跃迁（主网正式上线），显著降低 RGB 客户端验证与数据备份门槛；获用户重点关注博主 @CG_BRC20（+10）第一时间解读，配合 DarkHorse 投票与 UniHexa 接入，可能催化比特币 RGB 主网新资产发射与交易窗口。",
       "volume": "高（@unisat_wallet X 长文官宣 97 赞 / 29 转发，@CG_BRC20 23 赞 / 2 转发，@juechen6688 等比特币生态账号同步跟进）；12.28：UniSat Inscribe 支持在比特币主网发行固定供应 RGB 资产（NIA），名称、ticker、供应量自选；@CG_BRC20 与 @8x8x8_x 日报均有提及",
-      "latestAt": "2026-12-28 07:18（东八区）",
-      "latestSort": "2026-12-28T07:18:19+08:00",
+      "latestAt": "2027-01-02 09:57（东八区）",
+      "latestSort": "2027-01-02T09:57:00+08:00",
       "firstSeen": "2026-12-23 21:00（东八区）",
       "addedAt": "2026-12-23T23:24:00+08:00",
       "risk": "RGB v0.11 客户端验证仍处早期主网磨合期，云备份依赖托管服务可用性；主网首批 RGB 代币流动性薄、易出现高波动与同名仿盘，参与前需核对资产 ID 与官方入口。",
@@ -9033,6 +9240,20 @@
       ],
       "kolMentionsLabel": "@CG_BRC20（用户重点关注，+10）",
       "keyTweets": [
+        {
+          "title": "早期猎手/阿尔法共振 @8x8x8_x：解读 UniSat 2027 钱包规划与 Utexo RGB 版 $USDT 接入",
+          "site": "X / @8x8x8_x",
+          "date": "2027-01-02 09:07（东八区）",
+          "href": "https://x.com/8x8x8_x/status/2139166688629399771",
+          "kolScore": 0
+        },
+        {
+          "title": "用户重点关注 @CG_BRC20：UniSat 计划接入 Utexo RGB USDT 打通 BRC-20 与符文交易，并修订 BRC-20 单步转账",
+          "site": "X / @CG_BRC20",
+          "date": "2027-01-02 09:57（东八区）",
+          "href": "https://x.com/CG_BRC20/status/2139179087336001673",
+          "kolScore": 10
+        },
         {
           "title": "@8x8x8_x：UniSat Inscribe 可在主网发行固定供应量 RGB 资产（NIA）",
           "site": "X / @8x8x8_x",
@@ -13531,7 +13752,7 @@
       "type": "新机制/新发射台",
       "status": "值得盯",
       "firstSeen": "2026-12-16T20:44:43+08:00",
-      "latestAt": "2027-01-02 03:02（东八区）",
+      "latestAt": "2027-01-02 11:28（东八区）",
       "keywords": [
         "DarkHorse",
         "RGBHorse",
@@ -13541,7 +13762,7 @@
         "UTEXO",
         "BTC原生USDT"
       ],
-      "summary": "比特币 RGB v0.11 主网生态 Launchpad + Swap（@RGBHorse / dhorse.fun）。最新进展：DarkHorse PUMP 已在比特币主网正式开放 RGB 一键发币（初始流动性永久销毁，创作者享 20% 交易手续费），同时正式上线 DarkHorse Airdrop & Mining Hub（dhorse.fun/airdrop-pools）；官方已公开首月 70% 净利透明钱包，两天累计入账 0.231 BTC（约 1.14 万美元），$SATLINGS 等首批标的已登陆主网交易。",
+      "summary": "比特币 RGB v0.11 主网生态 Launchpad + Swap（@RGBHorse / dhorse.fun）。最新进展：DarkHorse PUMP 已在比特币主网正式开放 RGB 一键发币（初始流动性永久销毁，创作者享 20% 交易手续费），同时正式上线 DarkHorse Airdrop & Mining Hub（dhorse.fun/airdrop-pools）；官方已公开首月 70% 净利透明钱包，两天累计入账 0.231 BTC（约 1.14 万美元），$SATLINGS 等首批标的已登陆主网交易。【2027-01-02 进展】空投挖矿中心（Airdrop & Mining Hub）已上线，现价逾 8 万美元 RGB 代币分发中，11 个矿池全满、超 82% 选择线性释放。",
       "whyWatch": "比特币 RGB 主网生态的早期发射台与原生资产基础设施，定位类似早期 BTC 铭文/符文生态入口；非 NFT，不计入 20% 配额。可重点跟踪 1 月 15 日前 Launchpad 上线进度、社区投票选出的首个 RGB Memecoin 及 UTEXO 原生 USDT 流动性接入情况。",
       "volume": "官推 3.48 万粉；DarkHorse PUMP 与 Airdrop/Mining Hub 均已上线主网，两天透明钱包入账 0.231 BTC；获 @BTC_Lab、@0x7776 共振报道",
       "risk": "Launchpad 尚未正式开盘（预计 1 月 15 日前），目前仍处于项目报名与社区投票阶段；投票权绑定 DarkHorse Knights & Horseshoe 持有者，存在筹码集中与二级预期透支风险；RGB 生态整体流动性与工具成熟度仍有待主网实际成交验证，本看板未核验合约与钱包代码。",
@@ -13587,7 +13808,7 @@
         }
       ],
       "progressNote": "【2026-12-22 16:28 更新】@RGBHorse 创世首发 Memecoin 社区投票已开启：官方称 300 多个申请中先筛出 8 个入围项目，Horseshoe 持有人 1 个马蹄铁 = 1 票，投票截止 12 月 24 日 20:00（东八区）；首名采用低硬顶、超募按比例分配、统一底价，候选项目拉票时承诺的硬顶与空投参数将在发射时锁定执行（据 @BTC_Lab、@0x7776 整理）。",
-      "latestSort": "2027-01-02T03:02:00+08:00",
+      "latestSort": "2027-01-02T11:28:00+08:00",
       "kolMentionsLabel": "@CG_BRC20（用户重点关注 +10）；@8x8x8_x（早期猎手/阿尔法共振）；用户重点关注：@AKAKAY04 (+10)；早期猎手/阿尔法共振：@BTC_Lab（多号共振）"
     },
     {
